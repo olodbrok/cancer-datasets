@@ -1,10 +1,11 @@
 age	70 <= age < 80
+ajcc_m	cM0
 broad_disease_stage	early stage
 cancers	Non-Small Cell Lung Cancer
-clinical_conditions	anemia
 disease_status	newly diagnosed disease
 gender	male
 histologic_invasiveness	invasive
+histologies	non-small cell
 histologies	squamous
 lab_values	Hb low
 lab_values	platelet count normal
@@ -22,5 +23,6 @@ therapies	R0 resection
 treatment_intent	curative intent
 treatment_setting	adjuvant setting
 proposed_therapies:
-proposed_therapies/therapies	immunotherapy [proposal_id=proposal-b975c590931144f8b5b6; status=possible option; validation=supported; relationship=single; relationship_validation=supported; concept_validation=supported; date=unknown; cancer=cancer:non_small_cell_lung_cancer]
-proposed_therapies/treatment_setting	adjuvant setting [proposal_id=proposal-b975c590931144f8b5b6; status=possible option; validation=supported; relationship=single; relationship_validation=supported; concept_validation=supported; date=unknown; cancer=cancer:non_small_cell_lung_cancer]
+proposed_therapies/therapies	immunotherapy
+proposed_therapies/treatment_setting	adjuvant setting
+proposed_therapies/therapies	systemic therapy

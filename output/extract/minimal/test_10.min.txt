@@ -1,7 +1,7 @@
 patient_id:	test_10
-bundle_path:	/home/ec2-user/Data/test/test_10.txt
+bundle_path:	textfiles/test_10.txt
 input_type:	plain_text
-run_time:	2026-10-13T04:50:58Z
+run_time:	2026-11-02T21:01:54Z
 matched_terms:
 date	cancer	status	category	term	value	source_key
 unknown	unknown	fact	age	60 <= age < 70		
@@ -18,8 +18,6 @@ unknown	Follicular Lymphoma	fact	clinical_conditions	anemia
 2023-10	Follicular Lymphoma	fact	disease_status	relapsed disease		
 2018-03	Follicular Lymphoma	fact	hematologic_extent	disseminated or systemic		
 2018-03	Follicular Lymphoma	fact	histologies	follicular		
-2021-06	Follicular Lymphoma	fact	histologies	follicular		
-2023-10	Follicular Lymphoma	fact	histologies	follicular		
 unknown	Follicular Lymphoma	fact	lab_values	Hb value reported	10.4 g/dL	
 unknown	Follicular Lymphoma	fact	lab_values	WBC value reported	3.2 x10^9/L	
 unknown	Follicular Lymphoma	fact	lab_values	ANC value reported	1.4 x10^9/L	
@@ -46,12 +44,15 @@ unknown	Follicular Lymphoma	fact	drugs	rituximab
 2024-01	Follicular Lymphoma	fact	drugs	obinutuzumab		
 2024-01	Follicular Lymphoma	fact	drugs	lenalidomide		
 2018-04	Follicular Lymphoma	fact	regimens	BR		
-2022-01	Follicular Lymphoma	fact	regimens	R-CHOP		
+2021-07	Follicular Lymphoma	fact	regimens	R-CHOP		
 2018-03	Follicular Lymphoma	fact	therapies	biopsy		
 2018-03	Follicular Lymphoma	fact	therapies	biopsy		
 2021-06	Follicular Lymphoma	fact	therapies	biopsy		
 2023-10	Follicular Lymphoma	fact	therapies	biopsy		
 unknown	Follicular Lymphoma	fact	therapies	systemic therapy		
+2018-03	Follicular Lymphoma	fact	therapies	biopsy		
+2018-11	Follicular Lymphoma	fact	residual_disease	no residual disease		
+2018-03	Follicular Lymphoma	fact	recurrence_risk	high risk of recurrence or progression		
 unknown	Follicular Lymphoma	option	drug_classes	CAR-T therapy		
 unknown	Follicular Lymphoma	option	therapies	cellular therapy		
 unknown	Follicular Lymphoma	option	therapies	cellular therapy		

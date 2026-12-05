@@ -23,8 +23,9 @@ lab_values	platelet count normal
 lab_values	RBC normal
 lab_values	WBC low
 lab_values	WBC normal
+therapies	cancer surgery
 therapies	chemotherapy
 therapies	radiation therapy
 proposed_therapies:
-proposed_therapies/drugs	leucovorin [proposal_id=proposal-4c8b1e0b1094a3c11096; status=planned; validation=supported; source_mentions=['leucovorin 100 mg injection', '10 ml oxaliplatin 5 mg/ml injection']; relationship=unspecified; relationship_validation=unresolved; concept_validation=supported; date=2018-05-17; cancer=cancer:colon_cancer]
-proposed_therapies/drugs	oxaliplatin [proposal_id=proposal-4c8b1e0b1094a3c11096; status=planned; validation=supported; source_mentions=['leucovorin 100 mg injection', '10 ml oxaliplatin 5 mg/ml injection']; relationship=unspecified; relationship_validation=unresolved; concept_validation=supported; date=2018-05-17; cancer=cancer:colon_cancer]
+proposed_therapies/drugs	leucovorin
+proposed_therapies/drugs	oxaliplatin

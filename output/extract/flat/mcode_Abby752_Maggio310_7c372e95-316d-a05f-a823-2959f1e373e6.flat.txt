@@ -50,6 +50,6 @@ therapies	chemotherapy
 therapies	radiation therapy
 therapies	tumor resection
 proposed_therapies:
-proposed_therapies/drugs	tamoxifen [proposal_id=proposal-08c540cd40773909706f; status=planned; validation=supported; source_mentions=['tamoxifen 10 mg oral tablet']; relationship=single; relationship_validation=supported; concept_validation=supported; date=2019-12-06; cancer=cancer:colon_cancer]
-proposed_therapies/drugs	leucovorin [proposal_id=proposal-40d1ecffd5fa2b23fd10; status=planned; validation=supported; source_mentions=['leucovorin 100 mg injection', '10 ml oxaliplatin 5 mg/ml injection']; relationship=unspecified; relationship_validation=unresolved; concept_validation=supported; date=unknown; cancer=cancer:colon_cancer]
-proposed_therapies/drugs	oxaliplatin [proposal_id=proposal-40d1ecffd5fa2b23fd10; status=planned; validation=supported; source_mentions=['leucovorin 100 mg injection', '10 ml oxaliplatin 5 mg/ml injection']; relationship=unspecified; relationship_validation=unresolved; concept_validation=supported; date=unknown; cancer=cancer:colon_cancer]
+proposed_therapies/drugs	leucovorin
+proposed_therapies/drugs	oxaliplatin
+proposed_therapies/drugs	tamoxifen

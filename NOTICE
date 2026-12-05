@@ -3,8 +3,8 @@ Cancer Dataset Notices
 
 Copyright 2026 Olaf Lodbrok.
 
-This repository is licensed under the Apache License, Version 2.0. See
-LICENSE.
+The repository's original material is licensed under the Apache License,
+Version 2.0. See LICENSE. Source data and terminology retain their own terms.
 
 
 Synthetic Data Notice
@@ -95,7 +95,13 @@ RxNorm releases requires acceptance of the UMLS Metathesaurus License
 Agreement. Drug names and codes from other source vocabularies included in
 RxNorm may carry separate source vocabulary terms.
 
+Source: U.S. National Library of Medicine, National Institutes of Health,
+Department of Health and Human Services. NLM has not endorsed this project.
+The benchmark preserves historical RxNorm data from the synthetic source bundles.
+
 Reference: https://www.nlm.nih.gov/research/umls/rxnorm/docs/termsofservice.html
+Citation: Nelson et al., Normalized names for clinical drugs: RxNorm at 6 years,
+https://doi.org/10.1136/amiajnl-2011-000116.
 
 UCUM
 
@@ -125,9 +131,17 @@ and redistribution terms before bundling ICD-10-CM data.
 
 Reference: https://www.cdc.gov/nchs/icd/icd-10-cm/index.html
 
-Extraction Snapshot Notice
----------------------------
+AJCC
 
-These files were copied from OncoParser benchmark/extract for version 3.0.0.
-The application code license does not relicense third-party terminology; stored
-codes, displays, units and examples retain their source conditions.
+The synthetic mCODE bundles and derived patient records contain coded TNM
+results. AJCC staging manuals and products have separate terms.
+
+Reference: https://www.facs.org/quality-programs/cancer-programs/american-joint-committee-on-cancer/cancer-staging-systems/cancer-staging-system-products/
+
+Benchmark Snapshot Notice
+-------------------------
+
+The source-evidence and journey exports are derived from the curated OncoParser
+3.1.0 benchmark. Source codes, displays, units, and observations retained from
+the synthetic test data remain subject to their upstream terms. The Apache
+license covers the repository's original material.

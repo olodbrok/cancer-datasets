@@ -1,12 +1,13 @@
 patient_id:	test_07
-bundle_path:	/home/ec2-user/Data/test/test_07.txt
+bundle_path:	textfiles/test_7.txt
 input_type:	plain_text
-run_time:	2026-10-13T04:44:18Z
+run_time:	2026-11-02T20:55:59Z
 matched_terms:
 date	cancer	status	category	term	value	source_key
 unknown	unknown	fact	age	60 <= age < 70		
 unknown	unknown	fact	gender	male		
 2022	Colon Cancer	fact	ajcc_m	cM0		
+unknown	Colon Cancer	fact	ajcc_m	cM1		
 2022	Colon Cancer	fact	ajcc_n	pN1b		
 2022	Colon Cancer	fact	ajcc_t	pT3		
 unknown	Colon Cancer	fact	biomarkers	KRAS mutation detected	G12D	

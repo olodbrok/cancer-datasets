@@ -1,10 +1,10 @@
 {
   "schema_version": "onco-source-evidence/1",
   "patient_id": "test_01",
-  "bundle_path": "/home/ec2-user/Data/test/test_01.txt",
+  "bundle_path": "textfiles/test_1.txt",
   "input_type": "plain_text",
-  "run_time": "2026-10-13T06:22:53Z",
-  "catalog_sha256": "d2cb2d8f80955be4907cfe3e7f9d88ea3fbac926ec9e9ae37b9831a3745b92b7",
+  "run_time": "2026-11-02T20:44:25Z",
+  "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
   "facts": [
     {
       "polarity": "positive",
@@ -39,7 +39,7 @@
         "evidence": "70 year old",
         "reason": "Explicit patient demographic mapped deterministically to reviewed terminology.",
         "source_fact_ids": [],
-        "catalog_sha256": "d2cb2d8f80955be4907cfe3e7f9d88ea3fbac926ec9e9ae37b9831a3745b92b7"
+        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c"
       },
       "establishment": "derived",
       "validation": "supported",
@@ -113,7 +113,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Pre- and postoperative imaging, including CT chest and PET-CT prior to surgery, demonstrated no evidence of distant metastatic disease.",
-      "rationale": "Preoperative CT and PET-CT showed no distant metastatic disease, supporting a clinical M0 classification for this lung cancer.",
+      "rationale": "Preoperative CT and PET-CT showed no distant metastatic disease, supporting a clinical M0 classification at that assessment.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
       "source_concept": null,
@@ -122,9 +122,9 @@
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
         "evidence": "Pre- and postoperative imaging, including CT chest and PET-CT prior to surgery, demonstrated no evidence of distant metastatic disease.",
-        "reason": "Preoperative CT and PET-CT showed no distant metastatic disease, supporting a clinical M0 classification for this lung cancer.",
+        "reason": "Preoperative CT and PET-CT showed no distant metastatic disease, supporting a clinical M0 classification at that assessment.",
         "source_fact_ids": [],
-        "catalog_sha256": "d2cb2d8f80955be4907cfe3e7f9d88ea3fbac926ec9e9ae37b9831a3745b92b7"
+        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c"
       },
       "establishment": "derived",
       "validation": "supported",
@@ -158,8 +158,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "non–small cell lung cancer (NSCLC), squamous cell subtype, stage IIB disease, who has undergone complete surgical resection with curative intent",
-      "rationale": "The documented NSCLC is stage IIB and was completely resected with curative intent. Stage IIB falls within the early-stage classification for resectable NSCLC; this is a cancer-specific implication, not a universal stage-number rule.",
+      "evidence": "non–small cell lung cancer (NSCLC), squamous cell subtype, stage IIB disease",
+      "rationale": "The documented NSCLC is stage IIB, which falls within early-stage NSCLC; the resection and absence of distant metastases are consistent with that classification.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
       "source_concept": null,
@@ -167,17 +167,17 @@
       "derivation": {
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
-        "evidence": "non–small cell lung cancer (NSCLC), squamous cell subtype, stage IIB disease, who has undergone complete surgical resection with curative intent",
-        "reason": "The documented NSCLC is stage IIB and was completely resected with curative intent. Stage IIB falls within the early-stage classification for resectable NSCLC; this is a cancer-specific implication, not a universal stage-number rule.",
+        "evidence": "non–small cell lung cancer (NSCLC), squamous cell subtype, stage IIB disease",
+        "reason": "The documented NSCLC is stage IIB, which falls within early-stage NSCLC; the resection and absence of distant metastases are consistent with that classification.",
         "source_fact_ids": [],
-        "catalog_sha256": "d2cb2d8f80955be4907cfe3e7f9d88ea3fbac926ec9e9ae37b9831a3745b92b7"
+        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c"
       },
       "establishment": "derived",
       "validation": "supported",
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "non–small\ncell lung cancer (NSCLC), squamous cell subtype, stage IIB disease, who has\nundergone complete surgical resection with curative intent",
+      "date_evidence": "non–small\ncell lung cancer (NSCLC), squamous cell subtype, stage IIB disease",
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -193,7 +193,7 @@
       "qualifiers": {
         "validation_method": "semantic_verification"
       },
-      "fact_id": "fact-73d40d804d617600"
+      "fact_id": "fact-d5ba9313a6cb3fdb"
     },
     {
       "polarity": "positive",
@@ -204,7 +204,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "recent diagnosis of non–small cell lung cancer (NSCLC), squamous cell subtype, stage IIB disease",
+      "evidence": "recent diagnosis of non–small cell lung cancer (NSCLC)",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
@@ -216,7 +216,7 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "recent diagnosis of non–small\ncell lung cancer (NSCLC), squamous cell subtype, stage IIB disease",
+      "date_evidence": "recent diagnosis of non–small\ncell lung cancer (NSCLC)",
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -232,7 +232,7 @@
       "qualifiers": {
         "validation_method": "deterministic_validation"
       },
-      "fact_id": "fact-30ab4afa1df6738c"
+      "fact_id": "fact-24b0255b69f2780f"
     },
     {
       "polarity": "positive",
@@ -244,7 +244,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "recent diagnosis of non–small cell lung cancer (NSCLC)",
-      "rationale": "A recent diagnosis of NSCLC directly supports newly diagnosed disease in that assessment scope.",
+      "rationale": "“Recent diagnosis” directly conveys newly diagnosed NSCLC.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
       "source_concept": null,
@@ -282,8 +282,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Histopathologic evaluation of the resected specimen confirms squamous cell carcinoma of the lung, with features such as keratinization and intercellular bridges. Pathologic staging demonstrates involvement consistent with stage IIB disease.",
-      "rationale": "The resected lung squamous cell carcinoma has pathologic stage IIB disease; stage IIB NSCLC is invasive rather than carcinoma in situ.",
+      "evidence": "non–small cell lung cancer (NSCLC), squamous cell subtype, stage IIB disease",
+      "rationale": "Pathologically staged stage IIB squamous NSCLC is beyond carcinoma in situ and therefore invasive.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
       "source_concept": null,
@@ -291,17 +291,17 @@
       "derivation": {
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
-        "evidence": "Histopathologic evaluation of the resected specimen confirms squamous cell carcinoma of the lung, with features such as keratinization and intercellular bridges. Pathologic staging demonstrates involvement consistent with stage IIB disease.",
-        "reason": "The resected lung squamous cell carcinoma has pathologic stage IIB disease; stage IIB NSCLC is invasive rather than carcinoma in situ.",
+        "evidence": "non–small cell lung cancer (NSCLC), squamous cell subtype, stage IIB disease",
+        "reason": "Pathologically staged stage IIB squamous NSCLC is beyond carcinoma in situ and therefore invasive.",
         "source_fact_ids": [],
-        "catalog_sha256": "d2cb2d8f80955be4907cfe3e7f9d88ea3fbac926ec9e9ae37b9831a3745b92b7"
+        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c"
       },
       "establishment": "derived",
       "validation": "supported",
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "Histopathologic evaluation of the resected specimen confirms squamous cell\ncarcinoma of the lung, with features such as keratinization and\nintercellular bridges. Pathologic staging demonstrates involvement\nconsistent with stage IIB disease.",
+      "date_evidence": "non–small\ncell lung cancer (NSCLC), squamous cell subtype, stage IIB disease",
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -317,7 +317,46 @@
       "qualifiers": {
         "validation_method": "semantic_verification"
       },
-      "fact_id": "fact-20d051e88877e871"
+      "fact_id": "fact-99e2e22b780834fd"
+    },
+    {
+      "polarity": "positive",
+      "group": "histologies",
+      "term": "non-small cell",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "non–small cell lung cancer (NSCLC), squamous cell subtype",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "non–small\ncell lung cancer (NSCLC), squamous cell subtype",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "histologies",
+        "node": "non_small_cell",
+        "axis": "terms",
+        "state": "non_small_cell"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "deterministic_validation"
+      },
+      "fact_id": "fact-30a0e5225631a02b"
     },
     {
       "polarity": "positive",
@@ -368,7 +407,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "hemoglobin typically slightly reduced postoperatively but stable (~11–13 g/dL)",
-      "rationale": "The baseline-laboratory description explicitly says hemoglobin is slightly reduced postoperatively.",
+      "rationale": "Hemoglobin is explicitly described as slightly reduced postoperatively.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
       "source_concept": null,
@@ -407,7 +446,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "normal white blood cell count",
-      "rationale": "The white blood cell count is explicitly described as normal.",
+      "rationale": "The white blood cell count is explicitly normal.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
       "source_concept": null,
@@ -446,7 +485,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "platelets within normal range",
-      "rationale": "Platelets are explicitly described as within the normal range.",
+      "rationale": "Platelets are explicitly within the normal range.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
       "source_concept": null,
@@ -485,7 +524,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Brain imaging (MRI) is negative for intracranial metastases.",
-      "rationale": "Brain MRI is explicitly negative for intracranial metastases.",
+      "rationale": "Brain MRI is negative for intracranial metastases, establishing no brain metastases at that assessment.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
       "source_concept": null,
@@ -563,7 +602,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Renal and hepatic function are within normal limits",
-      "rationale": "Renal function is explicitly stated to be within normal limits.",
+      "rationale": "Renal function is explicitly within normal limits.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
       "source_concept": null,
@@ -602,7 +641,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Renal and hepatic function are within normal limits",
-      "rationale": "Hepatic function is explicitly stated to be within normal limits.",
+      "rationale": "Hepatic function is explicitly within normal limits.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
       "source_concept": null,
@@ -641,7 +680,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Pulmonary function tests prior to surgery demonstrated sufficient reserve",
-      "rationale": "Preoperative pulmonary function testing explicitly demonstrated sufficient reserve, supporting adequate pulmonary function in that preoperative scope.",
+      "rationale": "Preoperative pulmonary function testing explicitly demonstrated sufficient reserve.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
       "source_concept": null,
@@ -789,52 +828,6 @@
     },
     {
       "polarity": "positive",
-      "group": "surgical_feasibility",
-      "term": "resectable",
-      "date": null,
-      "source": "document",
-      "source_key": null,
-      "resource_type": null,
-      "resource_id": null,
-      "evidence": "undergone complete surgical resection with curative intent",
-      "rationale": "The patient underwent complete surgical resection of this cancer, establishing that it was resectable at the time of surgery.",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-      "source_concept": null,
-      "source_value": null,
-      "derivation": {
-        "action": "semantic_verification",
-        "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
-        "evidence": "undergone complete surgical resection with curative intent",
-        "reason": "The patient underwent complete surgical resection of this cancer, establishing that it was resectable at the time of surgery.",
-        "source_fact_ids": [],
-        "catalog_sha256": "d2cb2d8f80955be4907cfe3e7f9d88ea3fbac926ec9e9ae37b9831a3745b92b7"
-      },
-      "establishment": "derived",
-      "validation": "supported",
-      "treatment_status": null,
-      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
-      "documentation_date": null,
-      "date_evidence": "undergone complete surgical resection with curative intent",
-      "treatment_period": null,
-      "assessment_ref": null,
-      "specimen_ref": null,
-      "course_ref": null,
-      "occurrence_ref": null,
-      "concept_ref": {
-        "category": "surgical_feasibility",
-        "node": "surgical_feasibility",
-        "axis": "resectability",
-        "state": "resectable"
-      },
-      "line_number": null,
-      "qualifiers": {
-        "validation_method": "semantic_verification"
-      },
-      "fact_id": "fact-35575b2d27c26207"
-    },
-    {
-      "polarity": "positive",
       "group": "treatment_intent",
       "term": "curative intent",
       "date": null,
@@ -921,7 +914,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "undergone complete surgical resection with curative intent",
-      "rationale": "The source explicitly states that complete surgical resection was performed.",
+      "rationale": "The patient explicitly underwent complete surgical resection.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
       "source_concept": null,
@@ -996,7 +989,7 @@
       "cancer_term": "Non-Small Cell Lung Cancer",
       "episode_key": null,
       "diagnosis_date": null,
-      "evidence": "recent diagnosis of non–small cell lung cancer (NSCLC), squamous cell subtype, stage IIB disease",
+      "evidence": "recent diagnosis of non–small cell lung cancer (NSCLC)",
       "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text"
     }
   ],
@@ -1023,7 +1016,7 @@
         "status:possible option": {
           "validation": "supported",
           "establishment": "direct",
-          "reason": "“Potential adjuvant immunotherapy considerations” supports a possible, conditional option; it does not establish testing or treatment receipt."
+          "reason": "Potential adjuvant immunotherapy is explicitly identified as a consideration that possible PD-L1 assessment may guide; neither testing nor treatment is confirmed."
         },
         "modality_labels:immunotherapy": {
           "validation": "supported",
@@ -1046,7 +1039,7 @@
         "relationship:single": {
           "validation": "supported",
           "establishment": "direct",
-          "reason": "Immunotherapy is the sole treatment option named; adjuvant describes its setting, not another treatment."
+          "reason": "Immunotherapy is the only therapy in this option; adjuvant describes its setting, not a second treatment."
         }
       },
       "proposed_labels": {
@@ -1061,7 +1054,7 @@
           {
             "group": "therapies",
             "term": "immunotherapy",
-            "evidence": "PD-L1 expression may be assessed to guide potential adjuvant immunotherapy\nconsiderations.",
+            "evidence": "potential adjuvant immunotherapy\nconsiderations",
             "concept_ref": {
               "category": "therapies",
               "node": "immunotherapy",
@@ -1074,7 +1067,7 @@
           {
             "group": "treatment_setting",
             "term": "adjuvant setting",
-            "evidence": "PD-L1 expression may be assessed to guide potential adjuvant immunotherapy\nconsiderations.",
+            "evidence": "potential adjuvant immunotherapy\nconsiderations",
             "concept_ref": {
               "category": "treatment_setting",
               "node": "adjuvant_setting",
@@ -1093,7 +1086,7 @@
         {
           "group": "therapies",
           "term": "immunotherapy",
-          "evidence": "PD-L1 expression may be assessed to guide potential adjuvant immunotherapy\nconsiderations.",
+          "evidence": "potential adjuvant immunotherapy\nconsiderations",
           "concept_ref": {
             "category": "therapies",
             "node": "immunotherapy",
@@ -1108,7 +1101,7 @@
         {
           "group": "treatment_setting",
           "term": "adjuvant setting",
-          "evidence": "PD-L1 expression may be assessed to guide potential adjuvant immunotherapy\nconsiderations.",
+          "evidence": "potential adjuvant immunotherapy\nconsiderations",
           "concept_ref": {
             "category": "treatment_setting",
             "node": "adjuvant_setting",
@@ -1150,7 +1143,7 @@
         "status:candidate": {
           "validation": "supported",
           "establishment": "direct",
-          "reason": "The text explicitly says the patient’s organ function supports “candidacy for systemic therapy,” without establishing a treatment plan or receipt."
+          "reason": "The quote states that organ function supports candidacy for systemic therapy, directly matching candidate status."
         },
         "modality_labels:systemic therapy": {
           "validation": "supported",
@@ -1167,7 +1160,7 @@
         "relationship:single": {
           "validation": "supported",
           "establishment": "direct",
-          "reason": "Systemic therapy is the only treatment named in this candidacy statement."
+          "reason": "The quote identifies only systemic therapy as the therapy being considered; no additional therapy or alternative is named, supporting a single relationship."
         }
       },
       "proposed_labels": {
@@ -1177,7 +1170,9 @@
           "systemic therapy"
         ],
         "drug_or_regimen_mentions": [],
-        "intent_labels": [],
+        "intent_labels": [
+          "unknown"
+        ],
         "concepts": [
           {
             "group": "therapies",
@@ -1249,17 +1244,14 @@
         "Pre- and postoperative imaging, including CT chest and PET-CT prior to surgery, demonstrated no evidence of distant metastatic disease.": [
           1054
         ],
-        "non–small cell lung cancer (NSCLC), squamous cell subtype, stage IIB disease, who has undergone complete surgical resection with curative intent": [
+        "non–small cell lung cancer (NSCLC), squamous cell subtype, stage IIB disease": [
           62
-        ],
-        "recent diagnosis of non–small cell lung cancer (NSCLC), squamous cell subtype, stage IIB disease": [
-          42
         ],
         "recent diagnosis of non–small cell lung cancer (NSCLC)": [
           42
         ],
-        "Histopathologic evaluation of the resected specimen confirms squamous cell carcinoma of the lung, with features such as keratinization and intercellular bridges. Pathologic staging demonstrates involvement consistent with stage IIB disease.": [
-          544
+        "non–small cell lung cancer (NSCLC), squamous cell subtype": [
+          62
         ],
         "Histopathologic evaluation of the resected specimen confirms squamous cell carcinoma of the lung": [
           544
@@ -1303,6 +1295,9 @@
         "PD-L1 expression may be assessed to guide potential adjuvant immunotherapy considerations.": [
           963
         ],
+        "potential adjuvant immunotherapy considerations": [
+          1005
+        ],
         "Renal and hepatic function are within normal limits, supporting candidacy for systemic therapy.": [
           1512
         ],
@@ -1318,17 +1313,15 @@
       "documentation_date": null
     }
   ],
-  "cancer_related_unmatched_terms": [],
   "warnings": [],
   "errors": [],
   "debug_artifacts": {
     "run_config": {
+      "llm_provider": "openai",
       "document_model_name": "gpt-6-sol",
       "document_model_reasoning_effort": "xhigh",
       "screen_cancer_text_model_name": "gpt-6-luna",
       "screen_cancer_text_model_reasoning_effort": "xhigh",
-      "screen_cancer_text_batch_max_items": 20,
-      "screen_cancer_text_batch_max_chars": 12000,
       "structured_model_name": "gpt-6-sol",
       "structured_model_reasoning_effort": "xhigh",
       "allow_interpretation": true,
@@ -1337,433 +1330,33 @@
       "enable_cancer_text_screening": true,
       "enable_cancer_text_screening_regex": true,
       "enable_cancer_text_screening_llm": true,
-      "enable_structured_llm": true,
-      "document_llm_workers": 4,
-      "document_batch_max_items": 1,
-      "document_batch_max_chars": 12000,
-      "document_max_chars": 0,
-      "document_chunk_chars": 12000,
-      "document_chunk_overlap_chars": 1000,
-      "llm_timeout_seconds": 240.0,
-      "llm_connect_timeout_seconds": 5.0,
-      "llm_max_retries": 2,
-      "enable_prompt_cache": true,
-      "prompt_cache_key_prefix": "oncoparser"
+      "enable_structured_llm": true
     },
-    "structured_occurrences": [],
-    "structured_rule_matches": [],
-    "structured_runtime_matches": [],
-    "structured_no_rule": [],
-    "structured_runtime_skips": [],
-    "document_terms": [
-      {
-        "polarity": "positive",
-        "group": "age",
-        "term": "70 <= age < 80",
-        "evidence": "70 year old",
-        "confidence": "certain",
-        "source_value": {
-          "type": "Quantity",
-          "value": 70.0,
-          "unit": {
-            "system": "http://unitsofmeasure.org",
-            "code": "a",
-            "display": "years"
-          },
-          "codings": [],
-          "reference_ranges": []
-        },
-        "establishment": "derived",
-        "validation": "supported",
-        "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
-        "date_evidence": "This patient is a 70 year old"
-      },
-      {
-        "polarity": "positive",
-        "group": "gender",
-        "term": "male",
-        "evidence": "male",
-        "confidence": "certain",
-        "establishment": "direct",
-        "validation": "supported",
-        "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
-        "date_evidence": "This patient is a 70 year old male"
-      },
-      {
-        "polarity": "positive",
-        "group": "ajcc_m",
-        "term": "cM0",
-        "evidence": "Pre- and postoperative imaging, including CT chest and PET-CT prior to surgery, demonstrated no evidence of distant metastatic disease.",
-        "confidence": "certain",
-        "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-        "establishment": "derived",
-        "validation": "supported",
-        "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
-        "date_evidence": "Pre- and postoperative imaging, including CT chest and PET-CT prior to\nsurgery, demonstrated no evidence of distant metastatic disease."
-      },
-      {
-        "polarity": "positive",
-        "group": "broad_disease_stage",
-        "term": "early stage",
-        "evidence": "non–small cell lung cancer (NSCLC), squamous cell subtype, stage IIB disease, who has undergone complete surgical resection with curative intent",
-        "confidence": "certain",
-        "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-        "establishment": "derived",
-        "validation": "supported",
-        "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
-        "date_evidence": "non–small\ncell lung cancer (NSCLC), squamous cell subtype, stage IIB disease, who has\nundergone complete surgical resection with curative intent"
-      },
-      {
-        "polarity": "positive",
-        "group": "cancers",
-        "term": "Non-Small Cell Lung Cancer",
-        "evidence": "recent diagnosis of non–small cell lung cancer (NSCLC), squamous cell subtype, stage IIB disease",
-        "confidence": "certain",
-        "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-        "establishment": "direct",
-        "validation": "supported",
-        "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
-        "date_evidence": "recent diagnosis of non–small\ncell lung cancer (NSCLC), squamous cell subtype, stage IIB disease"
-      },
-      {
-        "polarity": "positive",
-        "group": "disease_status",
-        "term": "newly diagnosed disease",
-        "evidence": "recent diagnosis of non–small cell lung cancer (NSCLC)",
-        "confidence": "certain",
-        "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-        "establishment": "derived",
-        "validation": "supported",
-        "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
-        "date_evidence": "recent diagnosis of non–small\ncell lung cancer (NSCLC)"
-      },
-      {
-        "polarity": "positive",
-        "group": "histologic_invasiveness",
-        "term": "invasive",
-        "evidence": "Histopathologic evaluation of the resected specimen confirms squamous cell carcinoma of the lung, with features such as keratinization and intercellular bridges. Pathologic staging demonstrates involvement consistent with stage IIB disease.",
-        "confidence": "certain",
-        "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-        "establishment": "derived",
-        "validation": "supported",
-        "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
-        "date_evidence": "Histopathologic evaluation of the resected specimen confirms squamous cell\ncarcinoma of the lung, with features such as keratinization and\nintercellular bridges. Pathologic staging demonstrates involvement\nconsistent with stage IIB disease."
-      },
-      {
-        "polarity": "positive",
-        "group": "histologies",
-        "term": "squamous",
-        "evidence": "Histopathologic evaluation of the resected specimen confirms squamous cell carcinoma of the lung",
-        "confidence": "certain",
-        "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-        "establishment": "direct",
-        "validation": "supported",
-        "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
-        "date_evidence": "Histopathologic evaluation of the resected specimen confirms squamous cell\ncarcinoma of the lung"
-      },
-      {
-        "polarity": "positive",
-        "group": "lab_values",
-        "term": "Hb low",
-        "evidence": "hemoglobin typically slightly reduced postoperatively but stable (~11–13 g/dL)",
-        "confidence": "certain",
-        "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-        "establishment": "direct",
-        "validation": "supported",
-        "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
-        "date_evidence": "hemoglobin\ntypically slightly reduced postoperatively but stable (~11–13 g/dL)"
-      },
-      {
-        "polarity": "positive",
-        "group": "lab_values",
-        "term": "WBC normal",
-        "evidence": "normal white blood cell count",
-        "confidence": "certain",
-        "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-        "establishment": "direct",
-        "validation": "supported",
-        "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
-        "date_evidence": "normal\nwhite blood cell count"
-      },
-      {
-        "polarity": "positive",
-        "group": "lab_values",
-        "term": "platelet count normal",
-        "evidence": "platelets within normal range",
-        "confidence": "certain",
-        "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-        "establishment": "direct",
-        "validation": "supported",
-        "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
-        "date_evidence": "platelets within normal range"
-      },
-      {
-        "polarity": "positive",
-        "group": "metastatic_sites",
-        "term": "no brain metastases",
-        "evidence": "Brain imaging (MRI) is negative for intracranial metastases.",
-        "confidence": "certain",
-        "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-        "establishment": "direct",
-        "validation": "supported",
-        "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
-        "date_evidence": "Brain imaging (MRI) is\nnegative for intracranial metastases."
-      },
-      {
-        "polarity": "positive",
-        "group": "organ_function",
-        "term": "adequate organ function",
-        "evidence": "Baseline laboratory studies show adequate organ function",
-        "confidence": "certain",
-        "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-        "establishment": "direct",
-        "validation": "supported",
-        "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
-        "date_evidence": "Baseline laboratory studies show adequate organ function"
-      },
-      {
-        "polarity": "positive",
-        "group": "organ_function",
-        "term": "adequate renal function",
-        "evidence": "Renal and hepatic function are within normal limits",
-        "confidence": "certain",
-        "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-        "establishment": "direct",
-        "validation": "supported",
-        "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
-        "date_evidence": "Renal and\nhepatic function are within normal limits"
-      },
-      {
-        "polarity": "positive",
-        "group": "organ_function",
-        "term": "adequate hepatic function",
-        "evidence": "Renal and hepatic function are within normal limits",
-        "confidence": "certain",
-        "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-        "establishment": "direct",
-        "validation": "supported",
-        "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
-        "date_evidence": "Renal and\nhepatic function are within normal limits"
-      },
-      {
-        "polarity": "positive",
-        "group": "organ_function",
-        "term": "adequate pulmonary function",
-        "evidence": "Pulmonary function tests prior to surgery demonstrated sufficient reserve",
-        "confidence": "certain",
-        "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-        "establishment": "direct",
-        "validation": "supported",
-        "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
-        "date_evidence": "Pulmonary function tests prior to surgery demonstrated\nsufficient reserve"
-      },
-      {
-        "polarity": "positive",
-        "group": "residual_disease",
-        "term": "no residual disease",
-        "evidence": "Postoperative imaging confirms no residual disease.",
-        "confidence": "certain",
-        "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-        "establishment": "direct",
-        "validation": "supported",
-        "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
-        "date_evidence": "Postoperative imaging confirms no residual disease."
-      },
-      {
-        "polarity": "positive",
-        "group": "solid_tumor_extent",
-        "term": "no distant metastases",
-        "evidence": "Pre- and postoperative imaging, including CT chest and PET-CT prior to surgery, demonstrated no evidence of distant metastatic disease.",
-        "confidence": "certain",
-        "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-        "establishment": "direct",
-        "validation": "supported",
-        "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
-        "date_evidence": "Pre- and postoperative imaging, including CT chest and PET-CT prior to\nsurgery, demonstrated no evidence of distant metastatic disease."
-      },
-      {
-        "polarity": "positive",
-        "group": "stages",
-        "term": "Stage IIB",
-        "evidence": "Pathologic staging demonstrates involvement consistent with stage IIB disease.",
-        "confidence": "certain",
-        "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-        "establishment": "direct",
-        "validation": "supported",
-        "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
-        "date_evidence": "Pathologic staging demonstrates involvement\nconsistent with stage IIB disease."
-      },
-      {
-        "polarity": "positive",
-        "group": "surgical_feasibility",
-        "term": "resectable",
-        "evidence": "undergone complete surgical resection with curative intent",
-        "confidence": "certain",
-        "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-        "establishment": "derived",
-        "validation": "supported",
-        "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
-        "date_evidence": "undergone complete surgical resection with curative intent"
-      },
-      {
-        "polarity": "positive",
-        "group": "treatment_intent",
-        "term": "curative intent",
-        "evidence": "undergone complete surgical resection with curative intent",
-        "confidence": "certain",
-        "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-        "establishment": "direct",
-        "validation": "supported",
-        "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
-        "date_evidence": "undergone complete surgical resection with curative intent"
-      },
-      {
-        "polarity": "positive",
-        "group": "treatment_setting",
-        "term": "adjuvant setting",
-        "evidence": "is now being evaluated in the adjuvant setting.",
-        "confidence": "certain",
-        "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-        "establishment": "direct",
-        "validation": "supported",
-        "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
-        "date_evidence": "is now being\nevaluated in the adjuvant setting."
-      },
-      {
-        "polarity": "positive",
-        "group": "therapies",
-        "term": "complete resection",
-        "evidence": "undergone complete surgical resection with curative intent",
-        "confidence": "certain",
-        "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-        "establishment": "direct",
-        "validation": "supported",
-        "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
-        "date_evidence": "undergone complete surgical resection with curative intent"
-      },
-      {
-        "polarity": "positive",
-        "group": "therapies",
-        "term": "R0 resection",
-        "evidence": "Surgical margins are negative (R0 resection).",
-        "confidence": "certain",
-        "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-        "establishment": "direct",
-        "validation": "supported",
-        "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
-        "date_evidence": "Surgical margins are negative (R0\nresection)."
-      }
-    ],
-    "text_screen": [
-      {
-        "resource_type": "PlainTextDocument",
-        "resource_id": "test_01",
-        "fhir_path": "PlainTextDocument.text",
-        "date": null,
-        "chunk_index": 1,
-        "chunk_count": 1,
-        "passed": true,
-        "passed_by": [
-          "regex"
-        ],
-        "results": [
-          {
-            "gate": "regex",
-            "passed": true,
-            "confidence": "certain",
-            "evidence": "cancer",
-            "reason": "cancer diagnosis trigger",
-            "matches": [
-              {
-                "id": "cancer_terms",
-                "pattern": "\\b(cancer|carcinoma|adenocarcinoma|sarcoma|melanoma|lymphoma|leukemia|neoplasm|malignan(?:t|cy)|tumou?r)\\b",
-                "evidence": "cancer",
-                "start": 82,
-                "end": 88,
-                "reason": "cancer diagnosis trigger"
-              },
-              {
-                "id": "metastasis_progression_recurrence",
-                "pattern": "\\b(metast(?:asis|ases|atic)|progression|progressive disease|recurrence|recurrent disease|relapse|residual disease)\\b",
-                "evidence": "metastatic",
-                "start": 1172,
-                "end": 1182,
-                "reason": "disease status trigger"
-              },
-              {
-                "id": "stage_grade_tnm",
-                "pattern": "\\b(stage\\s*(?:[0-4]|I|II|III|IV|IVA|IVB|IVC|[ivx]+[abc]?)(?:\\s*[-/]\\s*(?:[0-4]|I|II|III|IV|IVA|IVB|IVC|[ivx]+[abc]?))?|AJCC|TNM|T[0-4][a-c]?|N[0-3][a-c]?|M[01][a-c]?|grade\\s*[1-4])\\b",
-                "evidence": "stage IIB",
-                "start": 121,
-                "end": 130,
-                "reason": "stage or grade trigger"
-              },
-              {
-                "id": "surgery_procedure",
-                "pattern": "\\b(resection|prostatectomy|colectomy|hemicolectomy|lumpectomy|mastectomy|lobectomy|pneumonectomy|nephrectomy|hysterectomy|cystectomy|lymphadenectomy|lymph\\s+node\\s+dissection|excision|debulking|metastasectomy|surgery|surgical|postoperative|preoperative)\\b",
-                "evidence": "surgical",
-                "start": 167,
-                "end": 175,
-                "reason": "surgery or procedure trigger"
-              },
-              {
-                "id": "biopsy_pathology",
-                "pattern": "\\b(biopsy|pathology|histology|histologic|histopathology|cytology|specimen|margin|R0|R1|R2|positive margin|negative margin)\\b",
-                "evidence": "specimen",
-                "start": 588,
-                "end": 596,
-                "reason": "pathology trigger"
-              },
-              {
-                "id": "systemic_therapy",
-                "pattern": "\\b(chemotherapy|immunotherapy|hormonal therapy|endocrine therapy|targeted therapy|systemic therapy|regimen|cycle\\s*[0-9]+|adjuvant|neoadjuvant|salvage therapy)\\b",
-                "evidence": "adjuvant",
-                "start": 241,
-                "end": 249,
-                "reason": "systemic therapy trigger"
-              },
-              {
-                "id": "biomarkers_genes",
-                "pattern": "\\b(HRD|HRP|dMMR|pMMR|MSS|FGFR[123]|FLT3|H3|PDGFRA|PDGFRB|KIT|NPM1|ESR1|PIK3CA|AKT1|PTEN|IDH[12]|EZH2|CLDN18(?:\\.2)?|FOLR1|HLA[- ]?A|NRG1|PML[- ]?RARA|rearrangement|overexpression|ultralow|PD-?L1|HER2|ERBB2|EGFR|ALK|BRAF|KRAS|NRAS|ROS1|RET|NTRK|MET|BRCA1?|BRCA2|MSI|MMR|TMB|AFP|PSA|CEA|CA[- ]?125|CA[- ]?19[- ]?9|mutation|amplification|fusion|expression|positive|negative|detected|not detected)\\b",
-                "evidence": "negative",
-                "start": 807,
-                "end": 815,
-                "reason": "biomarker trigger"
-              },
-              {
-                "id": "organ_function_labs",
-                "pattern": "\\b(creatinine|bilirubin|AST|ALT|alkaline phosphatase|albumin|hemoglobin|platelets?|neutrophils?|neutropenia|ANC|eGFR|glomerular filtration|urine protein|proteinuria|albuminuria|body mass index|BMI)\\b",
-                "evidence": "hemoglobin",
-                "start": 1369,
-                "end": 1379,
-                "reason": "lab or organ function trigger"
-              },
-              {
-                "id": "care_intent",
-                "pattern": "\\b(hospice|palliative|curative|definitive|terminal care|candidate for|planned|plan to|considering|under consideration|intended|prior therapy|previously treated|history of treatment)\\b",
-                "evidence": "curative",
-                "start": 191,
-                "end": 199,
-                "reason": "intent or care planning trigger"
-              }
-            ]
-          }
-        ]
-      }
-    ]
+    "benchmark_curation": {
+      "kind": "source_curated_text_benchmark",
+      "curated_at": "2026-11-03T18:35:51.286950+00:00",
+      "basis": "OpenAI GPT-6 Sol/xhigh extraction, independently checked against the original note",
+      "original_extraction_sha256": "010885eb41a75f376fabcc102f99bc641f3b42c1adaea5572a0f174c64123677",
+      "source_sha256": "44f490e49c1adf20d2141f2207eb91347a0c0bf15511668d89d77e175c3a2369",
+      "llm_calls_for_curation": 0,
+      "changes": [
+        "Add the explicitly stated systemic-therapy candidacy as an option, without asserting receipt."
+      ],
+      "preserved": "Original run_time, run_config and llm_usage describe the seed extraction, not this curation."
+    }
   },
   "llm_usage": {
     "total": {
       "calls": 3,
-      "input_tokens": 73288,
-      "cached_input_tokens": 55648,
-      "uncached_input_tokens": 17640,
-      "output_tokens": 12052,
-      "total_tokens": 85340,
-      "time_elapsed": 114.2,
-      "estimated_cost_usd": 0.1755146,
+      "input_tokens": 70501,
+      "cached_input_tokens": 0,
+      "uncached_input_tokens": 70501,
+      "output_tokens": 10699,
+      "total_tokens": 81200,
+      "time_elapsed": 77.8,
+      "estimated_cost_usd": 0.2830075,
       "cost_estimate_available": true,
-      "clock_time_elapsed": 116.3
+      "clock_time_elapsed": 79.3
     }
   },
   "allow_interpretation": true

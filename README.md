@@ -4,34 +4,57 @@ Curated links to public and semi-public datasets, registries, terminology system
 
 ## Scope
 
-This repository does not redistribute restricted datasets. It provides links, descriptions, access notes, and licensing/use constraints.
-
-All sample and test data in this repo is synthetically generated. See the T&Cs for external links.
-See `NOTICE` for Synthea/MITRE attribution and citation information.
+This repository provides dataset links, access notes, and synthetic test data.
+See [NOTICE](NOTICE) for Synthea/MITRE attribution and the terms for embedded
+terminology.
 
 ## OncoParser Test Data
 
-Minimal Common Oncology Data Elements (mCode):
-https://confluence.hl7.org/spaces/COD/pages/80119851/mCODE+Test+Data
+The [FHIR bundles](mcode/) come from the mCODE test dataset with ten years
+of medical history. The [synthetic clinical notes](textfiles/) are plain text.
+[mCODE Test Data](https://confluence.hl7.org/spaces/COD/pages/80119851/mCODE+Test+Data) ·
+[Original mCODE download](https://mitre.box.com/shared/static/7k7lk7wmza4m17916xnvc2uszidyv6vm.zip)
 
-Ten years of medical history: https://mitre.box.com/shared/static/7k7lk7wmza4m17916xnvc2uszidyv6vm.zip
+### OncoParser 3.1.0 benchmark
 
-Synthetically generated plain text clinical notes in cancer-datasets/textfiles.
+The published benchmark covers 11 synthetic mCODE bundles and 11 synthetic
+clinical notes. It comes from OncoParser's curated `benchmark/` and includes
+both source evidence and the patient journeys derived from it.
 
-`output/extract/` contains a one-time copy of OncoParser's reviewed
-`benchmark/extract/` snapshots for the coordinated 3.0.0 release. It covers
-11 mCODE patients and 11 plain-text tests, with three files per input:
+| Directory | Contents |
+| --- | --- |
+| [`output/extract/`](output/extract/) | Reviewed source evidence in `*.evidence.json` using `onco-source-evidence/1`. |
+| [`output/journey/`](output/journey/) | Episodes, linked treatment history, and clinical assessments in `*.out.json` using `oncojourney/2`. |
 
-- `<name>.evidence.json`: source-evidence JSON (`onco-source-evidence/1`).
-- `minimal/<name>.min.txt`: compact tab-separated terms.
-- `flat/<name>.flat.txt`: flattened concept terms for comparison.
+Each directory includes `minimal/*.min.txt` for tab-separated review and
+`flat/*.flat.txt` for concept comparison. mCODE exports use the `mcode_`
+prefix. Text exports use `test_XX`. Evidence files link to the corresponding
+input using a repository-relative path. The mCODE bundles match the reviewed
+inputs byte for byte. The public text files contain the same clinical text
+with formatting differences, so quotation offsets refer to the extraction
+input as reviewed.
 
-mCODE exports use the `mcode_` filename prefix; text exports use `test_XX`.
-These are extraction snapshots, including validated clinical interpretations
-and separately recorded proposed treatments. They do not include the subsequent
-patient-journey expansion or make an automatic approval claim for mappings.
-The older flat-only exports have been replaced. No automatic synchronization
-with OncoParser is configured.
+The benchmark comes from OncoParser commit
+`944f1a60170567693386444671a0dce3feac88b4`. The catalog hash is
+`44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c`.
+All extracts replayed with OncoJourney 3.1.0 at commit
+`99d277d9a3eec4d72933e607cfc4a48b976e66f1`, oncotx 3.1.0, and the matching
+`tx_support/tx_metadata.json`. Replay runs locally without a model call.
+The saved journeys preserve the benchmark for comparison. Replaying with the
+current builder can change dates or evidence links while retaining the same
+set of final concepts.
+
+```bash
+oncojourney build output/extract/test_01.evidence.json \
+  --catalog /path/to/oncoparser/tx_support/tx_metadata.json \
+  --output /tmp/test_01.out.json
+```
+
+The publication copy preserves clinical assertions, proposals, source
+references, and curation metadata. It omits extraction diagnostics and
+inventories of unmatched source concepts. See [NOTICE](NOTICE) for upstream
+terminology terms. The [3.0.0 snapshot](https://github.com/olodbrok/cancer-datasets/tree/c8df00ce6e58c5b8e012f5715e289fa34c712a53/output/extract)
+is available in Git history.
 
 ## Dataset Catalog
 
@@ -76,7 +99,8 @@ Suggestions are welcome. Please include:
 
 ## License
 
-This repository is licensed under the terms in `LICENSE`.
+The repository's original material is licensed under [Apache 2.0](LICENSE).
+See [NOTICE](NOTICE) for the terms on source data and terminology.
 
 ## Citations
 Jason Walonoski, Mark Kramer, Joseph Nichols, Andre Quina, Chris Moesel, Dylan Hall, Carlton Duffett, Kudakwashe Dube, Thomas Gallagher, Scott McLachlan, Synthea: An approach, method, and software mechanism for generating synthetic patients and the synthetic electronic health care record, Journal of the American Medical Informatics Association, Volume 25, Issue 3, March 2018, Pages 230–238, https://doi.org/10.1093/jamia/ocx079

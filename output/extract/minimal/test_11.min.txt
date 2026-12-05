@@ -1,11 +1,12 @@
 patient_id:	test_11
-bundle_path:	/home/ec2-user/Data/test/test_11.txt
+bundle_path:	textfiles/test_11.txt
 input_type:	plain_text
-run_time:	2026-10-13T04:54:02Z
+run_time:	2026-11-02T21:04:46Z
 matched_terms:
 date	cancer	status	category	term	value	source_key
 unknown	unknown	fact	age	50 <= age < 60		
 unknown	unknown	fact	gender	female		
+2021	Breast Cancer	fact	ajcc_m	M0		
 2023	Colon Cancer	fact	ajcc_m	cM0		
 unknown	Colon Cancer	fact	ajcc_m	pM1		
 2023	Colon Cancer	fact	ajcc_n	pN2a		
@@ -29,12 +30,15 @@ unknown	Breast Cancer	fact	lines_of_therapy	first line
 unknown	Colon Cancer	fact	lines_of_therapy	first line		
 unknown	Colon Cancer	fact	lines_of_therapy	second line		
 unknown	Colon Cancer	fact	metastatic_sites	liver metastases		
+unknown	Colon Cancer	fact	metastatic_sites	liver metastases		
 unknown	Colon Cancer	fact	metastatic_sites	lung metastases		
 unknown	Colon Cancer	fact	performance	ECOG 1	1.0	
 unknown	Breast Cancer	fact	residual_disease	no residual disease		
+2021	Breast Cancer	fact	solid_tumor_extent	no distant metastases		
 2023	Colon Cancer	fact	solid_tumor_extent	localized		
 2023	Colon Cancer	fact	solid_tumor_extent	no distant metastases		
 2023	Colon Cancer	fact	solid_tumor_extent	regional lymph node(s) positive		
+2023	Colon Cancer	fact	solid_tumor_extent	regionally advanced		
 unknown	Colon Cancer	fact	solid_tumor_extent	distant metastases		
 2021	Breast Cancer	fact	stages	Stage IIA		
 2023	Colon Cancer	fact	stages	Stage IIIB		

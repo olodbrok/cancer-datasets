@@ -1,7 +1,7 @@
 patient_id:	f3ac625e-55cd-6126-cc84-e14e70da7205
-bundle_path:	/home/ec2-user/Data/mcode/Abraham100_Feeney44_f3ac625e-55cd-6126-cc84-e14e70da7205.json
+bundle_path:	mcode/Abraham100_Feeney44_f3ac625e-55cd-6126-cc84-e14e70da7205.json
 input_type:	fhir_bundle
-run_time:	2026-10-13T13:09:37Z
+run_time:	2026-11-06T19:33:44Z
 matched_terms:
 date	cancer	status	category	term	value	source_key
 2022-05-20	unknown	fact	gender	male		
@@ -260,11 +260,11 @@ date	cancer	status	category	term	value	source_key
 2022-05-15	unknown	fact	lab_values	Hb normal	13.614 g/dL	http://loinc.org|718-7
 2022-05-15	unknown	fact	lab_values	HCT normal	47.296 %	http://loinc.org|4544-3
 2022-05-15	unknown	fact	lab_values	platelet count normal	265.66 10*3/uL	http://loinc.org|777-3
-2021-02-20	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2021-02-21	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2021-02-22	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2021-02-23	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2021-02-24	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2021-02-20–2021-02-20	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2021-02-21–2021-02-21	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2021-02-22–2021-02-22	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2021-02-23–2021-02-23	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2021-02-24–2021-02-24	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
 2021-02-09	unknown	fact	drugs	cisplatin		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
 2021-02-09	unknown	fact	drugs	paclitaxel		http://www.nlm.nih.gov/research/umls/rxnorm|583214
 2021-03-10	unknown	fact	drugs	cisplatin		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
@@ -297,116 +297,115 @@ date	cancer	status	category	term	value	source_key
 2022-04-14	unknown	fact	drugs	paclitaxel		http://www.nlm.nih.gov/research/umls/rxnorm|583214
 2022-05-15	unknown	fact	drugs	cisplatin		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
 2022-05-15	unknown	fact	drugs	paclitaxel		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2021-02-09	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2021-02-09	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2021-03-10	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2021-03-10	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2021-04-07	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2021-04-07	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2021-05-07	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2021-05-07	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2021-06-07	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2021-06-07	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2021-07-10	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2021-07-10	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2021-08-14	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2021-08-14	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2021-09-14	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2021-09-14	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2021-10-15	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2021-10-15	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2021-11-17	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2021-11-17	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2021-12-16	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2021-12-16	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2022-01-14	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2022-01-14	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2022-01-14	unknown	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
-2022-02-14	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2022-02-14	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2022-03-14	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2022-03-14	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2022-04-14	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2022-04-14	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2022-05-15	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2022-05-15	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2021-02-07	unknown	fact	lab_values	RBC value reported	41.13 fL	http://loinc.org|21000-5
-2021-09-14	unknown	fact	therapies	chemotherapy		
-2021-09-14	unknown	fact	therapies	radiation therapy		
-2021-12-16	unknown	fact	therapies	chemotherapy		
-2021-12-16	unknown	fact	therapies	radiation therapy		
-2022-02-13	unknown	fact	therapies	chemotherapy		
-2022-02-13	unknown	fact	therapies	radiation therapy		
-2021-06-07	unknown	fact	therapies	chemotherapy		
-2021-06-07	unknown	fact	therapies	radiation therapy		
+2021-02-09–2021-02-09	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+2021-02-09–2021-02-09	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+2021-03-10–2021-03-10	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+2021-03-10–2021-03-10	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+2021-04-07–2021-04-07	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+2021-04-07–2021-04-07	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+2021-05-07–2021-05-07	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+2021-05-07–2021-05-07	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+2021-06-07–2021-06-08	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+2021-06-07–2021-06-08	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+2021-07-10–2021-07-10	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+2021-07-10–2021-07-10	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+2021-08-14–2021-08-14	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+2021-08-14–2021-08-14	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+2021-09-14–2021-09-14	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+2021-09-14–2021-09-14	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+2021-10-15–2021-10-15	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+2021-10-15–2021-10-15	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+2021-11-17–2021-11-17	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+2021-11-17–2021-11-17	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+2021-12-16–2021-12-16	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+2021-12-16–2021-12-16	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+2022-01-14–2022-01-14	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+2022-01-14–2022-01-14	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+2022-02-14–2022-02-14	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+2022-02-14–2022-02-14	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+2022-03-14–2022-03-14	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+2022-03-14–2022-03-14	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+2022-04-14–2022-04-14	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+2022-04-14–2022-04-14	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+2022-05-15–2022-05-16	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+2022-05-15–2022-05-16	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+unknown	unknown	fact	therapies	chemotherapy		
+unknown	unknown	fact	therapies	radiation therapy		
+unknown	unknown	fact	therapies	chemotherapy		
+unknown	unknown	fact	therapies	radiation therapy		
+unknown	unknown	fact	therapies	chemotherapy		
+unknown	unknown	fact	therapies	radiation therapy		
+unknown	unknown	fact	therapies	chemotherapy		
+unknown	unknown	fact	therapies	radiation therapy		
 unknown	unknown	fact	therapies	hospice care		
 unknown	unknown	fact	therapies	chemotherapy		
 unknown	unknown	fact	therapies	radiation therapy		
 unknown	unknown	fact	clinical_conditions	BMI high		
-2021-03-09	unknown	fact	therapies	chemotherapy		
-2021-03-09	unknown	fact	therapies	radiation therapy		
-unknown	Non-Small Cell Lung Cancer	fact	ajcc_m	M0		
-unknown	Non-Small Cell Lung Cancer	fact	ajcc_n	N0		
+unknown	unknown	fact	therapies	chemotherapy		
+unknown	unknown	fact	therapies	radiation therapy		
 unknown	Non-Small Cell Lung Cancer	fact	broad_disease_stage	early stage		
 unknown	Non-Small Cell Lung Cancer	fact	cancers	Non-Small Cell Lung Cancer		
 unknown	Non-Small Cell Lung Cancer	fact	histologic_invasiveness	invasive		
 unknown	Non-Small Cell Lung Cancer	fact	histologies	non-small cell		
 unknown	Non-Small Cell Lung Cancer	fact	solid_tumor_extent	localized		
-unknown	Non-Small Cell Lung Cancer	fact	solid_tumor_extent	no distant metastases		
-unknown	Non-Small Cell Lung Cancer	fact	solid_tumor_extent	regional lymph node(s) negative		
 unknown	Non-Small Cell Lung Cancer	fact	stages	Stage I		
-2021-05-07	unknown	fact	therapies	chemotherapy		
-2021-05-07	unknown	fact	therapies	radiation therapy		
 unknown	unknown	fact	therapies	chemotherapy		
 unknown	unknown	fact	therapies	radiation therapy		
 unknown	unknown	fact	therapies	chemotherapy		
 unknown	unknown	fact	therapies	radiation therapy		
-2021-07-10	unknown	fact	therapies	chemotherapy		
-2021-07-10	unknown	fact	therapies	radiation therapy		
 unknown	unknown	fact	therapies	chemotherapy		
 unknown	unknown	fact	therapies	radiation therapy		
 unknown	unknown	fact	therapies	chemotherapy		
 unknown	unknown	fact	therapies	radiation therapy		
-2021-08-14	unknown	fact	therapies	chemotherapy		
-2021-08-14	unknown	fact	therapies	radiation therapy		
-2022-03-14	unknown	fact	therapies	chemotherapy		
-2022-03-14	unknown	fact	therapies	radiation therapy		
-2021-02-06	Non-Small Cell Lung Cancer	fact	cancers	Non-Small Cell Lung Cancer		
-2021-02-06	Non-Small Cell Lung Cancer	fact	clinical_conditions	anemia		
-2021-02-06	Non-Small Cell Lung Cancer	fact	histologies	non-small cell		
-2022-01-14	unknown	fact	therapies	chemotherapy		
-2022-01-14	unknown	fact	therapies	radiation therapy		
-2021-11-17	unknown	fact	therapies	chemotherapy		
-2021-11-17	unknown	fact	therapies	radiation therapy		
-2021-03-09	unknown	planned	drugs	cisplatin		
-2021-03-09	unknown	planned	drugs	paclitaxel		
-2021-05-07	unknown	planned	drugs	cisplatin		
-2021-05-07	unknown	planned	drugs	paclitaxel		
-2021-06-07	unknown	planned	drugs	cisplatin		
-2021-06-07	unknown	planned	drugs	paclitaxel		
-2021-07-10	unknown	planned	drugs	cisplatin		
-2021-07-10	unknown	planned	drugs	paclitaxel		
-2021-09-14	unknown	planned	drugs	cisplatin		
-2021-09-14	unknown	planned	drugs	paclitaxel		
-2021-11-17	unknown	planned	drugs	cisplatin		
-2021-11-17	unknown	planned	drugs	paclitaxel		
-2021-12-16	unknown	planned	drugs	cisplatin		
-2021-12-16	unknown	planned	drugs	paclitaxel		
-2022-01-14	unknown	planned	drugs	cisplatin		
-2022-01-14	unknown	planned	drugs	paclitaxel		
-2022-03-14	unknown	planned	drugs	cisplatin		
-2022-03-14	unknown	planned	drugs	paclitaxel		
-unknown	unknown	planned	drugs	cisplatin		
-unknown	unknown	planned	drugs	cisplatin		
+unknown	unknown	fact	therapies	chemotherapy		
+unknown	unknown	fact	therapies	radiation therapy		
+unknown	unknown	fact	therapies	chemotherapy		
+unknown	unknown	fact	therapies	radiation therapy		
+unknown	unknown	fact	therapies	chemotherapy		
+unknown	unknown	fact	therapies	radiation therapy		
+unknown	unknown	fact	therapies	chemotherapy		
+unknown	unknown	fact	therapies	radiation therapy		
+unknown	Non-Small Cell Lung Cancer	fact	cancers	Non-Small Cell Lung Cancer		
+unknown	Non-Small Cell Lung Cancer	fact	clinical_conditions	anemia		
+unknown	Non-Small Cell Lung Cancer	fact	histologies	non-small cell		
+unknown	unknown	fact	therapies	chemotherapy		
+unknown	unknown	fact	therapies	radiation therapy		
+unknown	unknown	fact	therapies	chemotherapy		
+unknown	unknown	fact	therapies	radiation therapy		
+2021-02-08	Non-Small Cell Lung Cancer	fact	ajcc_n	N0		http://snomed.info/sct|424132000
+2021-02-08	Non-Small Cell Lung Cancer	fact	ajcc_m	M0		http://snomed.info/sct|424132000
+2021-02-08	Non-Small Cell Lung Cancer	fact	solid_tumor_extent	regional lymph node(s) negative		http://snomed.info/sct|424132000
+2021-02-08	Non-Small Cell Lung Cancer	fact	solid_tumor_extent	no distant metastases		http://snomed.info/sct|424132000
+unknown	Non-Small Cell Lung Cancer	planned	unclassified	The patient was placed on a careplan: - terminal care		
 unknown	unknown	planned	drugs	cisplatin		
 unknown	unknown	planned	drugs	paclitaxel		
 unknown	unknown	planned	drugs	cisplatin		
 unknown	unknown	planned	drugs	paclitaxel		
 unknown	unknown	planned	drugs	cisplatin		
 unknown	unknown	planned	drugs	paclitaxel		
+unknown	unknown	planned	drugs	cisplatin		
+unknown	unknown	planned	drugs	paclitaxel		
+unknown	unknown	planned	drugs	cisplatin		
 unknown	unknown	planned	drugs	paclitaxel		
 unknown	unknown	planned	drugs	cisplatin		
 unknown	unknown	planned	drugs	paclitaxel		
 unknown	unknown	planned	drugs	cisplatin		
 unknown	unknown	planned	drugs	paclitaxel		
+unknown	unknown	planned	drugs	cisplatin		
+unknown	unknown	planned	drugs	paclitaxel		
+unknown	unknown	planned	drugs	cisplatin		
+unknown	unknown	planned	drugs	paclitaxel		
+unknown	unknown	planned	drugs	cisplatin		
+unknown	unknown	planned	drugs	paclitaxel		
+unknown	unknown	planned	drugs	cisplatin		
+unknown	unknown	planned	drugs	paclitaxel		
+unknown	unknown	planned	drugs	cisplatin		
+unknown	unknown	planned	drugs	paclitaxel		
+unknown	unknown	planned	drugs	cisplatin		
+unknown	unknown	planned	drugs	paclitaxel		
+unknown	unknown	planned	drugs	cisplatin		
+unknown	unknown	planned	drugs	paclitaxel		
+unknown	unknown	planned	drugs	cisplatin		
+unknown	unknown	planned	drugs	paclitaxel		
+unknown	unknown	planned	drugs	cisplatin		
 unknown	unknown	planned	drugs	paclitaxel		

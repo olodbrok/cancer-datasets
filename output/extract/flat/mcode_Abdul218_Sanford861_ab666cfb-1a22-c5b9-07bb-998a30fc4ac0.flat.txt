@@ -24,11 +24,10 @@ lab_values	HCT normal
 lab_values	inadequate GFR
 lab_values	platelet count normal
 lab_values	RBC normal
-lab_values	RBC value reported
 lab_values	WBC low
 lab_values	WBC normal
 therapies	chemotherapy
 therapies	radiation therapy
 proposed_therapies:
-proposed_therapies/drugs	leucovorin [proposal_id=proposal-7dfc653e6559448aafc4; status=planned; validation=supported; source_mentions=['leucovorin 100 mg injection', '10 ml oxaliplatin 5 mg/ml injection']; relationship=unspecified; relationship_validation=unresolved; concept_validation=supported; date=2021-08-25; cancer=unknown]
-proposed_therapies/drugs	oxaliplatin [proposal_id=proposal-7dfc653e6559448aafc4; status=planned; validation=supported; source_mentions=['leucovorin 100 mg injection', '10 ml oxaliplatin 5 mg/ml injection']; relationship=unspecified; relationship_validation=unresolved; concept_validation=supported; date=2021-08-25; cancer=unknown]
+proposed_therapies/drugs	leucovorin
+proposed_therapies/drugs	oxaliplatin

@@ -28,7 +28,6 @@ lab_values	WBC normal
 therapies	biopsy
 therapies	cancer surgery
 therapies	hospice care
-therapies	radical resection
 proposed_therapies:
-proposed_therapies/drugs	docetaxel [proposal_id=proposal-c72182e79b232a1f04da; status=planned; validation=supported; source_mentions=['docetaxel']; relationship=single; relationship_validation=supported; concept_validation=supported; date=unknown; cancer=cancer:prostate_cancer]
-proposed_therapies/drugs	leuprolide [proposal_id=proposal-4dba300243bf4ebcb2cb; status=planned; validation=supported; source_mentions=['leuprolide acetate']; relationship=single; relationship_validation=supported; concept_validation=supported; date=unknown; cancer=cancer:prostate_cancer]
+proposed_therapies/drugs	docetaxel
+proposed_therapies/drugs	leuprolide

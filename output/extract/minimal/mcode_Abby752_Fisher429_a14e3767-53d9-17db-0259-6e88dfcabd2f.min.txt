@@ -1,7 +1,7 @@
 patient_id:	a14e3767-53d9-17db-0259-6e88dfcabd2f
-bundle_path:	/home/ec2-user/Data/mcode/Abby752_Fisher429_a14e3767-53d9-17db-0259-6e88dfcabd2f.json
+bundle_path:	mcode/Abby752_Fisher429_a14e3767-53d9-17db-0259-6e88dfcabd2f.json
 input_type:	fhir_bundle
-run_time:	2026-10-13T11:58:42Z
+run_time:	2026-11-06T14:55:09Z
 matched_terms:
 date	cancer	status	category	term	value	source_key
 2022-02-03	unknown	fact	gender	female	female	http://hl7.org/fhir/administrative-gender|female
@@ -96,52 +96,53 @@ date	cancer	status	category	term	value	source_key
 2022-02-03	unknown	fact	lab_values	Hb normal	14.376 g/dL	http://loinc.org|718-7
 2022-02-03	unknown	fact	lab_values	HCT normal	48.536 %	http://loinc.org|4544-3
 2022-02-03	unknown	fact	lab_values	platelet count normal	254.58 10*3/uL	http://loinc.org|777-3
-2018-05-17	unknown	fact	drugs	leucovorin		http://www.nlm.nih.gov/research/umls/rxnorm|1803932
-2018-05-17	unknown	fact	drugs	oxaliplatin		http://www.nlm.nih.gov/research/umls/rxnorm|1736776
-2018-05-17	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2018-05-17	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2018-06-18	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2018-06-18	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2018-07-22	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2018-07-22	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2018-08-20	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2018-08-20	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2018-09-19	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2018-09-19	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2018-10-18	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2018-10-18	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2018-05-03	Colon Cancer	fact	cancers	Colon Cancer		
-2022-02-02	Colon Cancer	fact	cancers	Colon Cancer		
-2018-08-20	Colon Cancer	fact	cancers	Colon Cancer		
+unknown	unknown	fact	drugs	leucovorin		http://www.nlm.nih.gov/research/umls/rxnorm|1803932
+unknown	unknown	fact	drugs	oxaliplatin		http://www.nlm.nih.gov/research/umls/rxnorm|1736776
+2018-05-17–2018-05-17	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+2018-05-17–2018-05-17	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+2018-06-18–2018-06-18	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+2018-06-18–2018-06-18	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+2018-07-22–2018-07-22	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+2018-07-22–2018-07-22	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+2018-08-20–2018-08-20	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+2018-08-20–2018-08-20	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+2018-09-19–2018-09-19	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+2018-09-19–2018-09-19	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+2018-10-18–2018-10-18	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+2018-10-18–2018-10-18	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+unknown	Colon Cancer	fact	cancers	Colon Cancer		
+unknown	Colon Cancer	fact	therapies	cancer surgery		
+unknown	Colon Cancer	fact	cancers	Colon Cancer		
+unknown	Colon Cancer	fact	cancers	Colon Cancer		
 unknown	Colon Cancer	fact	therapies	chemotherapy		
 unknown	Colon Cancer	fact	therapies	radiation therapy		
-2018-05-17	Colon Cancer	fact	cancers	Colon Cancer		
-2018-05-17	Colon Cancer	fact	therapies	chemotherapy		
-2018-05-17	Colon Cancer	fact	therapies	radiation therapy		
+unknown	Colon Cancer	fact	cancers	Colon Cancer		
+unknown	Colon Cancer	fact	therapies	chemotherapy		
+unknown	Colon Cancer	fact	therapies	radiation therapy		
 unknown	unknown	fact	clinical_conditions	BMI high		
-2018-09-19	Colon Cancer	fact	cancers	Colon Cancer		
-2018-09-19	Colon Cancer	fact	therapies	chemotherapy		
-2018-09-19	Colon Cancer	fact	therapies	radiation therapy		
-2021-10-09	Colon Cancer	fact	cancers	Colon Cancer		
-2019-10-20	Colon Cancer	fact	cancers	Colon Cancer		
-2021-04-21	Colon Cancer	fact	cancers	Colon Cancer		
-2021-12-08	Colon Cancer	fact	cancers	Colon Cancer		
-2018-10-17	Colon Cancer	fact	cancers	Colon Cancer		
-2018-10-17	Colon Cancer	fact	therapies	chemotherapy		
-2018-10-17	Colon Cancer	fact	therapies	radiation therapy		
-2018-10-25	Colon Cancer	fact	cancers	Colon Cancer		
-2019-09-09	Colon Cancer	fact	cancers	Colon Cancer		
-2019-04-17	Colon Cancer	fact	cancers	Colon Cancer		
-2020-10-14	Colon Cancer	fact	cancers	Colon Cancer		
-2018-06-17	Colon Cancer	fact	cancers	Colon Cancer		
-2018-06-17	Colon Cancer	fact	therapies	chemotherapy		
-2018-06-17	Colon Cancer	fact	therapies	radiation therapy		
-2020-06-21	Colon Cancer	fact	cancers	Colon Cancer		
-2018-07-22	Colon Cancer	fact	cancers	Colon Cancer		
-2018-07-22	Colon Cancer	fact	therapies	chemotherapy		
-2018-07-22	Colon Cancer	fact	therapies	radiation therapy		
-2019-09-18	Colon Cancer	fact	cancers	Colon Cancer		
-2021-03-31	Colon Cancer	fact	cancers	Colon Cancer		
-2018-04-22	Colon Cancer	fact	cancers	Colon Cancer		
-2018-05-17	Colon Cancer	planned	drugs	leucovorin		
-2018-05-17	Colon Cancer	planned	drugs	oxaliplatin		
+unknown	Colon Cancer	fact	cancers	Colon Cancer		
+unknown	Colon Cancer	fact	therapies	chemotherapy		
+unknown	Colon Cancer	fact	therapies	radiation therapy		
+unknown	Colon Cancer	fact	cancers	Colon Cancer		
+unknown	Colon Cancer	fact	cancers	Colon Cancer		
+unknown	Colon Cancer	fact	cancers	Colon Cancer		
+unknown	Colon Cancer	fact	cancers	Colon Cancer		
+unknown	Colon Cancer	fact	cancers	Colon Cancer		
+unknown	Colon Cancer	fact	therapies	chemotherapy		
+unknown	Colon Cancer	fact	therapies	radiation therapy		
+unknown	Colon Cancer	fact	cancers	Colon Cancer		
+unknown	Colon Cancer	fact	cancers	Colon Cancer		
+unknown	Colon Cancer	fact	cancers	Colon Cancer		
+unknown	Colon Cancer	fact	cancers	Colon Cancer		
+unknown	Colon Cancer	fact	cancers	Colon Cancer		
+unknown	Colon Cancer	fact	therapies	chemotherapy		
+unknown	Colon Cancer	fact	therapies	radiation therapy		
+unknown	Colon Cancer	fact	cancers	Colon Cancer		
+unknown	Colon Cancer	fact	cancers	Colon Cancer		
+unknown	Colon Cancer	fact	therapies	chemotherapy		
+unknown	Colon Cancer	fact	therapies	radiation therapy		
+unknown	Colon Cancer	fact	cancers	Colon Cancer		
+unknown	Colon Cancer	fact	cancers	Colon Cancer		
+unknown	Colon Cancer	fact	cancers	Colon Cancer		
+unknown	Colon Cancer	planned	drugs	leucovorin		
+unknown	Colon Cancer	planned	drugs	oxaliplatin		

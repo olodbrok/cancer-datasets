@@ -1,7 +1,7 @@
 patient_id:	8856b53a-06cf-ec01-606a-2bbf79f5e2fa
-bundle_path:	/home/ec2-user/Data/mcode/Abe604_McKenzie376_8856b53a-06cf-ec01-606a-2bbf79f5e2fa.json
+bundle_path:	mcode/Abe604_McKenzie376_8856b53a-06cf-ec01-606a-2bbf79f5e2fa.json
 input_type:	fhir_bundle
-run_time:	2026-10-13T12:57:57Z
+run_time:	2026-11-06T19:24:22Z
 matched_terms:
 date	cancer	status	category	term	value	source_key
 2009-02-27	unknown	fact	gender	male		
@@ -44,38 +44,37 @@ date	cancer	status	category	term	value	source_key
 2008-05-30	unknown	fact	clinical_conditions	BMI high	29.72 kg/m2	http://loinc.org|39156-5
 2008-05-30	unknown	fact	lab_values	creatinine normal	0.94 mg/dL	http://loinc.org|38483-4
 2009-02-27	unknown	fact	performance	deceased	Overlapping malignant neoplasm of colon	http://loinc.org|69453-9
-2009-01-23	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2009-01-24	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2009-01-25	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2009-01-26	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2009-01-27	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2009-01-28	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2009-01-29	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2009-01-30	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2009-01-31	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2009-02-01	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2009-02-02	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2009-02-03	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2009-02-04	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2009-02-05	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2009-02-06	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2009-02-07	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2009-02-08	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2009-02-09	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2009-02-10	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2009-02-11	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2009-02-12	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2009-02-13	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2009-02-14	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2009-02-15	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2009-02-16	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2009-02-17	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2009-02-18	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2009-02-19	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2009-02-20	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2009-01-23–2009-01-23	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2009-01-24–2009-01-24	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2009-01-25–2009-01-25	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2009-01-26–2009-01-26	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2009-01-27–2009-01-27	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2009-01-28–2009-01-28	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2009-01-29–2009-01-29	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2009-01-30–2009-01-30	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2009-01-31–2009-01-31	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2009-02-01–2009-02-01	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2009-02-02–2009-02-02	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2009-02-03–2009-02-03	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2009-02-04–2009-02-04	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2009-02-05–2009-02-05	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2009-02-06–2009-02-06	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2009-02-07–2009-02-07	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2009-02-08–2009-02-08	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2009-02-09–2009-02-09	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2009-02-10–2009-02-10	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2009-02-11–2009-02-11	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2009-02-12–2009-02-12	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2009-02-13–2009-02-13	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2009-02-14–2009-02-14	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2009-02-15–2009-02-15	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2009-02-16–2009-02-16	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2009-02-17–2009-02-17	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2009-02-18–2009-02-18	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2009-02-19–2009-02-19	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2009-02-20–2009-02-20	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
 2009-02-27	unknown	fact	performance	deceased		http://loinc.org|69409-1
-2005-06-28	unknown	fact	lab_values	Hb value reported	11.15 ng/mL	http://loinc.org|57905-2
-1969-10-24	unknown	fact	clinical_conditions	anemia		
-2006-07-12	Colon Cancer	fact	cancers	Colon Cancer		
+unknown	unknown	fact	clinical_conditions	anemia		
+unknown	Colon Cancer	fact	cancers	Colon Cancer		
 unknown	unknown	fact	organ_function	hypertension		
-2009-01-23	unknown	fact	therapies	hospice care		
+unknown	unknown	fact	therapies	hospice care		

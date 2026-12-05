@@ -1,5 +1,6 @@
 age	50 <= age < 60
 ajcc_m	cM0
+ajcc_m	M0
 ajcc_m	pM1
 ajcc_n	pN2a
 ajcc_t	pT3
@@ -31,6 +32,7 @@ solid_tumor_extent	distant metastases
 solid_tumor_extent	localized
 solid_tumor_extent	no distant metastases
 solid_tumor_extent	regional lymph node(s) positive
+solid_tumor_extent	regionally advanced
 stages	Stage IIA
 stages	Stage IIIB
 stages	Stage IV

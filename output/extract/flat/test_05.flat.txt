@@ -1,5 +1,6 @@
 age	50 <= age < 60
 ajcc_m	cM1
+ajcc_m	M0
 ajcc_m	pM1
 ajcc_t	ypT2
 biomarkers	ER negative
@@ -35,6 +36,7 @@ residual_disease	residual disease
 solid_tumor_extent	distant lymph node(s) positive
 solid_tumor_extent	distant metastases
 solid_tumor_extent	locally advanced
+solid_tumor_extent	no distant metastases
 solid_tumor_extent	regional lymph node(s) positive
 stages	Stage IIIB
 stages	Stage IV
@@ -47,8 +49,9 @@ therapies	radiation therapy
 treatment_setting	adjuvant setting
 treatment_setting	neoadjuvant setting
 proposed_therapies:
-proposed_therapies/lines_of_therapy	second line [proposal_id=proposal-ffc1ff1207761c4cb337; status=planned; validation=supported; source_mentions=['sacituzumab govitecan']; line_number=2; relationship=single; relationship_validation=supported; concept_validation=supported; date=unknown; cancer=cancer:breast_cancer]
-proposed_therapies/therapies	systemic therapy [proposal_id=proposal-ffc1ff1207761c4cb337; status=planned; validation=supported; source_mentions=['sacituzumab govitecan']; line_number=2; relationship=single; relationship_validation=supported; concept_validation=supported; date=unknown; cancer=cancer:breast_cancer]
-proposed_therapies/drugs	sacituzumab govitecan [proposal_id=proposal-ffc1ff1207761c4cb337; status=planned; validation=supported; source_mentions=['sacituzumab govitecan']; line_number=2; relationship=single; relationship_validation=supported; concept_validation=supported; date=unknown; cancer=cancer:breast_cancer]
-proposed_therapies/therapies	radiation therapy [proposal_id=proposal-d53c2a1f7039710f7990; status=possible option; validation=supported; relationship=single; relationship_validation=supported; concept_validation=supported; date=unknown; cancer=cancer:breast_cancer]
-proposed_therapies/unclassified	zoledronic acid [proposal_id=proposal-50eb7172a0a6c78117d2; status=planned; validation=supported; source_mentions=['zoledronic acid']; relationship=unspecified; date=unknown; cancer=cancer:breast_cancer]
+proposed_therapies/unclassified	Continue supportive care measures including antiemetics and pain management.
+proposed_therapies/lines_of_therapy	second line
+proposed_therapies/therapies	systemic therapy
+proposed_therapies/drugs	sacituzumab govitecan
+proposed_therapies/drug_classes	bone-targeted
+proposed_therapies/therapies	radiation therapy

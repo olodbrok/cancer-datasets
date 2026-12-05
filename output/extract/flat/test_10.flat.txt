@@ -25,8 +25,10 @@ lines_of_therapy	second line
 lines_of_therapy	third line
 organ_function	hypertension
 performance	ECOG 1
+recurrence_risk	high risk of recurrence or progression
 regimens	BR
 regimens	R-CHOP
+residual_disease	no residual disease
 residual_disease	residual disease
 stages	Stage IV
 therapeutic_response	complete response
@@ -37,7 +39,6 @@ therapies	systemic therapy
 treatment_setting	maintenance
 tumor_bulk	bulky disease
 proposed_therapies:
-proposed_therapies/drug_classes	CAR-T therapy [proposal_id=proposal-83d5b8cfda1f71233b30; status=under consideration; validation=supported; relationship=single; relationship_validation=supported; concept_validation=supported; date=unknown; cancer=cancer:follicular_lymphoma]
-proposed_therapies/therapies	cellular therapy [proposal_id=proposal-83d5b8cfda1f71233b30; status=under consideration; validation=supported; relationship=single; relationship_validation=supported; concept_validation=supported; date=unknown; cancer=cancer:follicular_lymphoma]
-proposed_therapies/therapies	cellular therapy [proposal_id=proposal-29dcd427fb5a88e69f8d; status=under consideration; validation=supported; relationship=single; relationship_validation=supported; group_path=alternatives.1; option_validation=supported; alternatives_validation=supported; ancestor_relationship_verdicts=['unresolved']; option=1; alternatives=2; condition_evidence=depending on next response assessment; concept_validation=supported; date=unknown; cancer=cancer:follicular_lymphoma]
-proposed_therapies/drug_classes	bispecific antibodies [proposal_id=proposal-29dcd427fb5a88e69f8d; status=under consideration; validation=supported; relationship=single; relationship_validation=supported; group_path=alternatives.2; option_validation=supported; alternatives_validation=supported; ancestor_relationship_verdicts=['unresolved']; option=2; alternatives=2; condition_evidence=depending on next response assessment; concept_validation=supported; date=unknown; cancer=cancer:follicular_lymphoma]
+proposed_therapies/drug_classes	CAR-T therapy
+proposed_therapies/therapies	cellular therapy
+proposed_therapies/drug_classes	bispecific antibodies

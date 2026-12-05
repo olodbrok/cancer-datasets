@@ -1,7 +1,7 @@
 patient_id:	test_02
-bundle_path:	/home/ec2-user/Data/test/test_02.txt
+bundle_path:	textfiles/test_2.txt
 input_type:	plain_text
-run_time:	2026-10-13T04:31:37Z
+run_time:	2026-11-02T20:46:30Z
 matched_terms:
 date	cancer	status	category	term	value	source_key
 unknown	unknown	fact	age	70 <= age < 80		
@@ -9,7 +9,6 @@ unknown	unknown	fact	gender	male
 2019	Prostate Cancer	fact	ajcc_m	cM1b		
 unknown	Prostate Cancer	fact	biomarkers	BRCA2 mutation detected		
 2019	Prostate Cancer	fact	broad_disease_stage	advanced stage		
-2021	Prostate Cancer	fact	broad_disease_stage	advanced stage		
 2019	Prostate Cancer	fact	cancers	Prostate Cancer		
 2021	Prostate Cancer	fact	clinical_conditions	castration-resistant		
 2019	Prostate Cancer	fact	disease_status	newly diagnosed disease		
@@ -35,8 +34,8 @@ unknown	Prostate Cancer	fact	therapeutic_response	progressive disease
 2023	Prostate Cancer	fact	therapeutic_response	stable disease		
 unknown	Prostate Cancer	fact	therapeutic_response	PSA decline		
 unknown	Prostate Cancer	fact	therapeutic_response	stable disease		
-unknown	Prostate Cancer	fact	drugs	leuprolide		
-unknown	Prostate Cancer	fact	drugs	docetaxel		
+2019	Prostate Cancer	fact	drugs	leuprolide		
+2019	Prostate Cancer	fact	drugs	docetaxel		
 unknown	Prostate Cancer	fact	drugs	abiraterone		
 unknown	Prostate Cancer	fact	drugs	prednisone		
 unknown	Prostate Cancer	fact	drugs	enzalutamide		
@@ -44,7 +43,7 @@ unknown	Prostate Cancer	fact	drugs	enzalutamide
 2024	Prostate Cancer	fact	drugs	olaparib		
 2026	Prostate Cancer	fact	drugs	leuprolide		
 2026	Prostate Cancer	fact	drugs	olaparib		
-unknown	Prostate Cancer	fact	therapies	endocrine therapy		
-unknown	Prostate Cancer	fact	therapies	chemotherapy		
+2019	Prostate Cancer	fact	therapies	endocrine therapy		
+2019	Prostate Cancer	fact	therapies	chemotherapy		
 2023	Prostate Cancer	fact	therapies	chemotherapy		
 2026	Prostate Cancer	fact	therapies	endocrine therapy		

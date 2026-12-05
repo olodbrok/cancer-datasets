@@ -1,7 +1,7 @@
 patient_id:	4867c923-f61f-8182-c2bf-66be8356998a
-bundle_path:	/home/ec2-user/Data/mcode/Aaron697_Koelpin146_4867c923-f61f-8182-c2bf-66be8356998a.json
+bundle_path:	mcode/Aaron697_Koelpin146_4867c923-f61f-8182-c2bf-66be8356998a.json
 input_type:	fhir_bundle
-run_time:	2026-10-13T11:25:48Z
+run_time:	2026-11-06T18:56:17Z
 matched_terms:
 date	cancer	status	category	term	value	source_key
 2021-08-26	unknown	fact	gender	male		
@@ -73,65 +73,64 @@ date	cancer	status	category	term	value	source_key
 2020-08-20	unknown	fact	lab_values	creatinine normal	0.74 mg/dL	http://loinc.org|38483-4
 2021-08-26	unknown	fact	clinical_conditions	BMI high	27.62 kg/m2	http://loinc.org|39156-5
 2021-08-26	unknown	fact	lab_values	creatinine normal	0.7 mg/dL	http://loinc.org|38483-4
-2016-07-22	unknown	fact	therapies	biopsy		http://snomed.info/sct|65575008
-2016-07-22	unknown	fact	therapies	radical resection		http://snomed.info/sct|90470006
-2016-07-22	unknown	fact	therapies	cancer surgery		http://snomed.info/sct|90470006
-2020-02-13	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-02-14	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-02-15	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-02-16	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-02-17	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-02-18	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-02-19	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-02-20	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-02-21	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-02-22	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-02-23	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-02-24	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-02-25	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-02-26	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-02-27	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-02-28	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-02-29	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-03-01	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-03-02	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-03-03	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-03-04	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-03-05	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-03-06	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-03-07	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-03-08	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-03-09	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-03-10	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-03-11	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-03-12	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-03-13	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-03-14	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-03-15	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-03-16	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-03-17	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-03-18	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-03-19	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-03-20	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-03-21	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-03-22	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-03-23	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-03-24	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-03-25	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-03-26	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-03-27	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-03-28	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2020-03-29	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2016-07-22	unknown	fact	drugs	docetaxel		http://www.nlm.nih.gov/research/umls/rxnorm|1860480
-2016-07-22	unknown	fact	drugs	leuprolide		http://www.nlm.nih.gov/research/umls/rxnorm|752899
+2016-07-22–2016-07-22	unknown	fact	therapies	biopsy		http://snomed.info/sct|65575008
+2016-07-22–2016-07-22	unknown	fact	therapies	cancer surgery		http://snomed.info/sct|90470006
+2020-02-13–2020-02-13	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-02-14–2020-02-14	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-02-15–2020-02-15	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-02-16–2020-02-16	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-02-17–2020-02-17	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-02-18–2020-02-18	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-02-19–2020-02-19	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-02-20–2020-02-20	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-02-21–2020-02-21	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-02-22–2020-02-22	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-02-23–2020-02-23	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-02-24–2020-02-24	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-02-25–2020-02-25	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-02-26–2020-02-26	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-02-27–2020-02-27	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-02-28–2020-02-28	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-02-29–2020-02-29	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-03-01–2020-03-01	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-03-02–2020-03-02	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-03-03–2020-03-03	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-03-04–2020-03-04	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-03-05–2020-03-05	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-03-06–2020-03-06	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-03-07–2020-03-07	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-03-08–2020-03-08	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-03-09–2020-03-09	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-03-10–2020-03-10	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-03-11–2020-03-11	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-03-12–2020-03-12	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-03-13–2020-03-13	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-03-14–2020-03-14	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-03-15–2020-03-15	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-03-16–2020-03-16	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-03-17–2020-03-17	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-03-18–2020-03-18	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-03-19–2020-03-19	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-03-20–2020-03-20	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-03-21–2020-03-21	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-03-22–2020-03-22	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-03-23–2020-03-23	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-03-24–2020-03-24	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-03-25–2020-03-25	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-03-26–2020-03-26	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-03-27–2020-03-27	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-03-28–2020-03-28	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+2020-03-29–2020-03-29	unknown	fact	therapies	hospice care		http://snomed.info/sct|385763009
+unknown	unknown	fact	drugs	docetaxel		http://www.nlm.nih.gov/research/umls/rxnorm|1860480
+unknown	unknown	fact	drugs	leuprolide		http://www.nlm.nih.gov/research/umls/rxnorm|752899
 2016-07-22	unknown	fact	therapies	biopsy	Surgical biopsy result abnormal	http://loinc.org|46288-7
-2016-07-22	unknown	fact	therapies	biopsy		
+unknown	unknown	fact	therapies	biopsy		
 unknown	unknown	fact	clinical_conditions	BMI high		
 unknown	Prostate Cancer	fact	cancers	Prostate Cancer		
 unknown	Prostate Cancer	fact	histologic_invasiveness	in situ		
 unknown	Prostate Cancer	fact	histologies	carcinoma		
 unknown	Prostate Cancer	fact	therapies	cancer surgery		
 unknown	unknown	fact	therapies	hospice care		
-1989-02-23	unknown	fact	clinical_conditions	anemia		
+unknown	unknown	fact	clinical_conditions	anemia		
 unknown	Prostate Cancer	planned	drugs	docetaxel		
 unknown	Prostate Cancer	planned	drugs	leuprolide		

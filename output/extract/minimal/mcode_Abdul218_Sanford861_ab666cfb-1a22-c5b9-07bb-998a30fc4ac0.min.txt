@@ -1,7 +1,7 @@
 patient_id:	ab666cfb-1a22-c5b9-07bb-998a30fc4ac0
-bundle_path:	/home/ec2-user/Data/mcode/Abdul218_Sanford861_ab666cfb-1a22-c5b9-07bb-998a30fc4ac0.json
+bundle_path:	mcode/Abdul218_Sanford861_ab666cfb-1a22-c5b9-07bb-998a30fc4ac0.json
 input_type:	fhir_bundle
-run_time:	2026-10-13T12:09:00Z
+run_time:	2026-11-06T15:03:56Z
 matched_terms:
 date	cancer	status	category	term	value	source_key
 2022-02-04	unknown	fact	gender	male		
@@ -103,35 +103,34 @@ date	cancer	status	category	term	value	source_key
 2022-02-04	unknown	fact	lab_values	Hb low	11.837 g/dL	http://loinc.org|718-7
 2022-02-04	unknown	fact	lab_values	HCT low	27.565 %	http://loinc.org|4544-3
 2022-02-04	unknown	fact	lab_values	platelet count normal	345.19 10*3/uL	http://loinc.org|777-3
-2021-08-25	unknown	fact	drugs	leucovorin		http://www.nlm.nih.gov/research/umls/rxnorm|1803932
-2021-08-25	unknown	fact	drugs	oxaliplatin		http://www.nlm.nih.gov/research/umls/rxnorm|1736776
-2021-08-25	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2021-08-25	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2021-09-26	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2021-09-26	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2021-10-30	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2021-10-30	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2021-11-28	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2021-11-28	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2022-01-02	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2022-01-02	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2022-02-04	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2022-02-04	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2021-07-14	unknown	fact	lab_values	RBC value reported	45.744 fL	http://loinc.org|21000-5
-2022-02-04	unknown	fact	therapies	chemotherapy		
-2022-02-04	unknown	fact	therapies	radiation therapy		
-2021-11-28	unknown	fact	therapies	chemotherapy		
-2021-11-28	unknown	fact	therapies	radiation therapy		
-2021-09-26	unknown	fact	therapies	chemotherapy		
-2021-09-26	unknown	fact	therapies	radiation therapy		
-2022-01-02	unknown	fact	therapies	chemotherapy		
-2022-01-02	unknown	fact	therapies	radiation therapy		
-2005-02-06	unknown	fact	clinical_conditions	BMI high		
-2021-08-25	unknown	fact	therapies	chemotherapy		
-2021-08-25	unknown	fact	therapies	radiation therapy		
-2021-10-30	unknown	fact	therapies	chemotherapy		
-2021-10-30	unknown	fact	therapies	radiation therapy		
-2021-07-18	unknown	fact	clinical_conditions	anemia		
-2021-07-14	Colon Cancer	fact	cancers	Colon Cancer		
-2021-08-25	unknown	planned	drugs	leucovorin		
-2021-08-25	unknown	planned	drugs	oxaliplatin		
+unknown	unknown	fact	drugs	leucovorin		http://www.nlm.nih.gov/research/umls/rxnorm|1803932
+unknown	unknown	fact	drugs	oxaliplatin		http://www.nlm.nih.gov/research/umls/rxnorm|1736776
+2021-08-25–2021-08-25	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+2021-08-25–2021-08-25	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+2021-09-26–2021-09-26	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+2021-09-26–2021-09-26	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+2021-10-30–2021-10-30	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+2021-10-30–2021-10-30	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+2021-11-28–2021-11-28	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+2021-11-28–2021-11-28	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+2022-01-02–2022-01-02	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+2022-01-02–2022-01-02	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+2022-02-04–2022-02-04	unknown	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+2022-02-04–2022-02-04	unknown	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+unknown	unknown	fact	therapies	chemotherapy		
+unknown	unknown	fact	therapies	radiation therapy		
+unknown	unknown	fact	therapies	chemotherapy		
+unknown	unknown	fact	therapies	radiation therapy		
+unknown	unknown	fact	therapies	chemotherapy		
+unknown	unknown	fact	therapies	radiation therapy		
+unknown	unknown	fact	therapies	chemotherapy		
+unknown	unknown	fact	therapies	radiation therapy		
+unknown	unknown	fact	clinical_conditions	BMI high		
+unknown	unknown	fact	therapies	chemotherapy		
+unknown	unknown	fact	therapies	radiation therapy		
+unknown	unknown	fact	therapies	chemotherapy		
+unknown	unknown	fact	therapies	radiation therapy		
+unknown	unknown	fact	clinical_conditions	anemia		
+unknown	Colon Cancer	fact	cancers	Colon Cancer		
+unknown	unknown	planned	drugs	leucovorin		
+unknown	unknown	planned	drugs	oxaliplatin		
