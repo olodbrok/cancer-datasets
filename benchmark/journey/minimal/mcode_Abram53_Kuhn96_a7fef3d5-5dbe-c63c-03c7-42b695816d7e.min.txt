@@ -1,0 +1,925 @@
+patient_id:	a7fef3d5-5dbe-c63c-03c7-42b695816d7e
+bundle_path:	mcode/Abram53_Kuhn96_a7fef3d5-5dbe-c63c-03c7-42b695816d7e.json
+input_type:	fhir_bundle
+run_time:	2026-11-06T19:41:49Z
+matched_terms:
+date	documentation_date	cancer	status	category	term	value	source_key
+unknown	1956-10-24	unknown	fact	clinical_conditions	anemia		
+unknown	1956-10-24	unknown	fact	lab_values	Hb low		
+1956-10-30	1956-10-30	unknown	fact	clinical_conditions	anemia		http://snomed.info/sct|271737000
+unknown	1956-10-30	unknown	fact	clinical_conditions	anemia		
+1956-10-30	1956-10-30	unknown	fact	lab_values	Hb low		http://snomed.info/sct|271737000
+unknown	1956-10-30	unknown	fact	lab_values	Hb low		
+unknown	1959-08-04	unknown	fact	clinical_conditions	anemia		
+unknown	1959-08-04	unknown	fact	lab_values	Hb low		
+unknown	1961-08-08	unknown	fact	clinical_conditions	anemia		
+unknown	1961-08-08	unknown	fact	lab_values	Hb low		
+unknown	1963-07-16	unknown	fact	clinical_conditions	anemia		
+unknown	1963-07-16	unknown	fact	lab_values	Hb low		
+unknown	1964-07-21	unknown	fact	clinical_conditions	anemia		
+unknown	1964-07-21	unknown	fact	lab_values	Hb low		
+unknown	1966-08-02	unknown	fact	clinical_conditions	anemia		
+unknown	1966-08-02	unknown	fact	lab_values	Hb low		
+unknown	1967-08-08	unknown	fact	clinical_conditions	anemia		
+unknown	1967-08-08	unknown	fact	lab_values	Hb low		
+unknown	1968-08-13	unknown	fact	clinical_conditions	anemia		
+unknown	1968-08-13	unknown	fact	lab_values	Hb low		
+unknown	1969-08-19	unknown	fact	clinical_conditions	anemia		
+unknown	1969-08-19	unknown	fact	lab_values	Hb low		
+1975-09-23	1975-09-23	unknown	fact	organ_function	coronary heart disease		http://snomed.info/sct|53741008
+unknown	1975-09-23	unknown	fact	organ_function	coronary heart disease		
+1979-10-16	1979-10-16	unknown	fact	clinical_conditions	BMI high	27.14 kg/m2	http://loinc.org|39156-5
+1979-10-16	1979-10-16	unknown	fact	lab_values	PSA high	7.0087 ng/mL	http://loinc.org|2857-1
+1979-10-16	1979-10-16	unknown	fact	lab_values	creatinine normal	0.84 mg/dL	http://loinc.org|38483-4
+1979-10-16	unknown	unknown	fact	therapies	biopsy		http://snomed.info/sct|65575008
+1979-10-16	1979-10-16	unknown	fact	therapies	biopsy	Surgical biopsy result normal	http://loinc.org|46288-7
+unknown	1979-10-16	unknown	fact	therapies	biopsy		
+1980-10-15	1980-10-15	unknown	fact	lab_values	PSA normal	3.0278 ng/mL	http://loinc.org|2857-1
+1980-10-21	1980-10-21	unknown	fact	clinical_conditions	BMI high	27.14 kg/m2	http://loinc.org|39156-5
+1980-10-21	1980-10-21	unknown	fact	lab_values	HCT normal	46.916 %	http://loinc.org|4544-3
+1980-10-21	1980-10-21	unknown	fact	lab_values	Hb normal	14.653 g/dL	http://loinc.org|718-7
+1980-10-21	1980-10-21	unknown	fact	lab_values	RBC normal	5.1135 10*6/uL	http://loinc.org|789-8
+1980-10-21	1980-10-21	unknown	fact	lab_values	WBC normal	6.4277 10*3/uL	http://loinc.org|6690-2
+1980-10-21	1980-10-21	unknown	fact	lab_values	creatinine normal	0.83 mg/dL	http://loinc.org|38483-4
+1980-10-21	1980-10-21	unknown	fact	lab_values	platelet count normal	268.32 10*3/uL	http://loinc.org|777-3
+1981-10-27	1981-10-27	unknown	fact	clinical_conditions	BMI high	27.14 kg/m2	http://loinc.org|39156-5
+1981-10-27	1981-10-27	unknown	fact	lab_values	PSA normal	1.5576 ng/mL	http://loinc.org|2857-1
+1981-10-27	1981-10-27	unknown	fact	lab_values	creatinine normal	0.82 mg/dL	http://loinc.org|38483-4
+1982-10-27	1982-10-27	unknown	fact	lab_values	PSA normal	1.5545 ng/mL	http://loinc.org|2857-1
+1982-11-02	1982-11-02	unknown	fact	clinical_conditions	BMI high	27.14 kg/m2	http://loinc.org|39156-5
+1982-11-02	1982-11-02	unknown	fact	lab_values	creatinine normal	0.81 mg/dL	http://loinc.org|38483-4
+1983-11-08	1983-11-08	unknown	fact	clinical_conditions	BMI high	27.14 kg/m2	http://loinc.org|39156-5
+1983-11-08	1983-11-08	unknown	fact	lab_values	PSA normal	1.4524 ng/mL	http://loinc.org|2857-1
+1983-11-08	1983-11-08	unknown	fact	lab_values	creatinine normal	0.79 mg/dL	http://loinc.org|38483-4
+1984-11-07	1984-11-07	Prostate Cancer	fact	cancers	Prostate Cancer		http://snomed.info/sct|92691004
+1984-11-07	1984-11-07	Prostate Cancer	fact	cancers	Solid Tumor		http://snomed.info/sct|92691004
+1984-11-07	1984-11-07	Prostate Cancer	fact	histologic_invasiveness	in situ		http://snomed.info/sct|92691004
+1984-11-07	1984-11-07	Prostate Cancer	fact	histologies	carcinoma		http://snomed.info/sct|92691004
+1984-11-07	1984-11-07	Prostate Cancer	fact	histologies	epithelial		http://snomed.info/sct|92691004
+1984-11-07	1984-11-07	Prostate Cancer	fact	lab_values	ALT normal	34.416 U/L	http://loinc.org|1742-6
+1984-11-07	1984-11-07	Prostate Cancer	fact	lab_values	AST normal	14.017 U/L	http://loinc.org|1920-8
+1984-11-07	1984-11-07	Prostate Cancer	fact	lab_values	HCT low	35.668 %	http://loinc.org|4544-3
+1984-11-07	1984-11-07	Prostate Cancer	fact	lab_values	Hb low	12.121 g/dL	http://loinc.org|718-7
+1984-11-07	1984-11-07	Prostate Cancer	fact	lab_values	PSA high	6.5289 ng/mL	http://loinc.org|2857-1
+1984-11-07	1984-11-07	Prostate Cancer	fact	lab_values	RBC normal	5.3949 10*6/uL	http://loinc.org|789-8
+1984-11-07	1984-11-07	Prostate Cancer	fact	lab_values	WBC low	2.2554 10*3/uL	http://loinc.org|6690-2
+1984-11-07	1984-11-07	Prostate Cancer	fact	lab_values	albumin normal	3.7229 g/dL	http://loinc.org|1751-7
+1984-11-07	1984-11-07	Prostate Cancer	fact	lab_values	alkaline phosphatase value reported	93.497 U/L	http://loinc.org|6768-6
+1984-11-07	1984-11-07	Prostate Cancer	fact	lab_values	bilirubin normal	0.82244 mg/dL	http://loinc.org|1975-2
+1984-11-07	1984-11-07	Prostate Cancer	fact	lab_values	creatinine high	2.7924 mg/dL	http://loinc.org|38483-4
+1984-11-07	1984-11-07	Prostate Cancer	fact	lab_values	inadequate GFR	12.975 mL/min	http://loinc.org|33914-3
+1984-11-07	1984-11-07	Prostate Cancer	fact	lab_values	platelet count normal	330.69 10*3/uL	http://loinc.org|777-3
+1984-11-07	1984-11-07	Prostate Cancer	fact	lab_values	urine protein high	Urine protein test = +++ (finding)	http://loinc.org|20454-5
+1984-11-07	1984-11-07	Prostate Cancer	fact	lab_values	urine protein high	408.6 mg/dL	http://loinc.org|5804-0
+1984-11-07	unknown	Prostate Cancer	fact	therapies	biopsy		http://snomed.info/sct|65575008
+1984-11-07	1984-11-07	Prostate Cancer	fact	therapies	biopsy	Surgical biopsy result abnormal	http://loinc.org|46288-7
+1984-11-07	unknown	Prostate Cancer	fact	therapies	cancer surgery		http://snomed.info/sct|90470006
+1984-11-07	unknown	Prostate Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|90470006
+unknown	1984-11-07	Prostate Cancer	fact	cancers	Prostate Cancer		
+unknown	1984-11-07	Prostate Cancer	fact	cancers	Prostate Cancer		
+unknown	1984-11-07	Prostate Cancer	fact	cancers	Solid Tumor		
+unknown	1984-11-07	Prostate Cancer	fact	cancers	Solid Tumor		
+unknown	1984-11-07	Prostate Cancer	fact	histologic_invasiveness	in situ		
+unknown	1984-11-07	Prostate Cancer	fact	histologic_invasiveness	in situ		
+unknown	1984-11-07	Prostate Cancer	fact	histologies	carcinoma		
+unknown	1984-11-07	Prostate Cancer	fact	histologies	carcinoma		
+unknown	1984-11-07	Prostate Cancer	fact	histologies	epithelial		
+unknown	1984-11-07	Prostate Cancer	fact	histologies	epithelial		
+unknown	1984-11-07	Prostate Cancer	fact	therapies	biopsy		
+unknown	1984-11-07	Prostate Cancer	fact	therapies	cancer surgery		
+unknown	1984-11-07	Prostate Cancer	fact	therapies	cancer-directed therapy		
+unknown	1984-11-07	Prostate Cancer	planned	drugs	docetaxel		
+unknown	1984-11-07	Prostate Cancer	planned	drugs	leuprolide		
+unknown	1984-11-07	Prostate Cancer	planned	drug_classes	microtubule inhibitors		
+unknown	1984-11-07	Prostate Cancer	planned	drug_classes	taxanes		
+unknown	1984-11-07	Prostate Cancer	planned	therapies	chemotherapy		
+unknown	1984-11-07	Prostate Cancer	planned	therapies	cancer-directed therapy		
+unknown	1984-11-07	Prostate Cancer	planned	therapies	systemic therapy		
+unknown	1984-11-07	Prostate Cancer	planned	drug_classes	GnRH agonists		
+unknown	1984-11-07	Prostate Cancer	planned	drug_classes	hormonal therapy		
+unknown	1984-11-07	Prostate Cancer	planned	therapies	endocrine therapy		
+unknown	1984-11-07	Prostate Cancer	planned	drugs	docetaxel		
+unknown	1984-11-07	Prostate Cancer	planned	drug_classes	microtubule inhibitors		
+unknown	1984-11-07	Prostate Cancer	planned	drug_classes	taxanes		
+unknown	1984-11-07	Prostate Cancer	planned	therapies	chemotherapy		
+unknown	1984-11-07	Prostate Cancer	planned	therapies	cancer-directed therapy		
+unknown	1984-11-07	Prostate Cancer	planned	therapies	systemic therapy		
+unknown	1984-11-07	Prostate Cancer	planned	drugs	leuprolide		
+unknown	1984-11-07	Prostate Cancer	planned	drug_classes	GnRH agonists		
+unknown	1984-11-07	Prostate Cancer	planned	drug_classes	hormonal therapy		
+unknown	1984-11-07	Prostate Cancer	planned	therapies	endocrine therapy		
+unknown	1984-11-07	Prostate Cancer	planned	therapies	cancer-directed therapy		
+unknown	1984-11-07	Prostate Cancer	planned	therapies	systemic therapy		
+1984-11-13	1984-11-13	Prostate Cancer	fact	clinical_conditions	BMI high	27.14 kg/m2	http://loinc.org|39156-5
+1984-11-13	1984-11-13	Prostate Cancer	fact	lab_values	creatinine normal	0.78 mg/dL	http://loinc.org|38483-4
+1985-02-05	1985-02-05	Prostate Cancer	fact	lab_values	ALT high	54.336 U/L	http://loinc.org|1742-6
+1985-02-05	1985-02-05	Prostate Cancer	fact	lab_values	AST normal	36.484 U/L	http://loinc.org|1920-8
+1985-02-05	1985-02-05	Prostate Cancer	fact	lab_values	HCT normal	37.816 %	http://loinc.org|4544-3
+1985-02-05	1985-02-05	Prostate Cancer	fact	lab_values	Hb low	12.521 g/dL	http://loinc.org|718-7
+1985-02-05	1985-02-05	Prostate Cancer	fact	lab_values	RBC normal	5.3858 10*6/uL	http://loinc.org|789-8
+1985-02-05	1985-02-05	Prostate Cancer	fact	lab_values	WBC low	0.61887 10*3/uL	http://loinc.org|6690-2
+1985-02-05	1985-02-05	Prostate Cancer	fact	lab_values	albumin normal	3.6947 g/dL	http://loinc.org|1751-7
+1985-02-05	1985-02-05	Prostate Cancer	fact	lab_values	alkaline phosphatase value reported	33.209 U/L	http://loinc.org|6768-6
+1985-02-05	1985-02-05	Prostate Cancer	fact	lab_values	bilirubin normal	0.52783 mg/dL	http://loinc.org|1975-2
+1985-02-05	1985-02-05	Prostate Cancer	fact	lab_values	creatinine high	2.8236 mg/dL	http://loinc.org|38483-4
+1985-02-05	1985-02-05	Prostate Cancer	fact	lab_values	inadequate GFR	23.36 mL/min	http://loinc.org|33914-3
+1985-02-05	1985-02-05	Prostate Cancer	fact	lab_values	platelet count normal	314.93 10*3/uL	http://loinc.org|777-3
+1985-02-05	1985-02-05	Prostate Cancer	fact	lab_values	urine protein high	Urine protein test = +++ (finding)	http://loinc.org|20454-5
+1985-02-05	1985-02-05	Prostate Cancer	fact	lab_values	urine protein high	276.86 mg/dL	http://loinc.org|5804-0
+1985-11-19	1985-11-19	Prostate Cancer	fact	clinical_conditions	BMI high	27.14 kg/m2	http://loinc.org|39156-5
+1985-11-19	1985-11-19	Prostate Cancer	fact	lab_values	HCT normal	48.457 %	http://loinc.org|4544-3
+1985-11-19	1985-11-19	Prostate Cancer	fact	lab_values	Hb normal	15.602 g/dL	http://loinc.org|718-7
+1985-11-19	1985-11-19	Prostate Cancer	fact	lab_values	RBC normal	4.7244 10*6/uL	http://loinc.org|789-8
+1985-11-19	1985-11-19	Prostate Cancer	fact	lab_values	WBC normal	10.418 10*3/uL	http://loinc.org|6690-2
+1985-11-19	1985-11-19	Prostate Cancer	fact	lab_values	creatinine normal	0.8 mg/dL	http://loinc.org|38483-4
+1985-11-19	1985-11-19	Prostate Cancer	fact	lab_values	platelet count normal	224.73 10*3/uL	http://loinc.org|777-3
+1986-10-28	1986-10-28	Small Cell Lung Cancer	fact	cancers	Lung Cancer		http://snomed.info/sct|254632001
+1986-10-28	1986-10-28	Small Cell Lung Cancer	fact	cancers	Small Cell Lung Cancer		http://snomed.info/sct|254632001
+1986-10-28	1986-10-28	Small Cell Lung Cancer	fact	cancers	Solid Tumor		http://snomed.info/sct|254632001
+1986-10-28	1986-10-28	Small Cell Lung Cancer	fact	histologies	small cell		http://snomed.info/sct|254632001
+unknown	1986-10-28	Small Cell Lung Cancer	fact	cancers	Lung Cancer		
+unknown	1986-10-28	Small Cell Lung Cancer	fact	cancers	Small Cell Lung Cancer		
+unknown	1986-10-28	Small Cell Lung Cancer	fact	cancers	Solid Tumor		
+unknown	1986-10-28	Small Cell Lung Cancer	fact	histologies	small cell		
+1986-10-29	1986-10-29	Small Cell Lung Cancer	fact	cancers	Lung Cancer		http://snomed.info/sct|67811000119102
+1986-10-29	1986-10-29	Small Cell Lung Cancer	fact	cancers	Small Cell Lung Cancer		http://snomed.info/sct|67811000119102
+1986-10-29	1986-10-29	Small Cell Lung Cancer	fact	cancers	Solid Tumor		http://snomed.info/sct|67811000119102
+1986-10-29	1986-10-29	Small Cell Lung Cancer	fact	histologies	small cell		http://snomed.info/sct|67811000119102
+1986-10-29	1986-10-29	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
+1986-10-29	1986-10-29	Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+1986-10-29	1986-10-29	Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+unknown	1986-10-29	Small Cell Lung Cancer	fact	ajcc_m	M0		
+unknown	1986-10-29	Small Cell Lung Cancer	fact	ajcc_n	N0		
+unknown	1986-10-29	Small Cell Lung Cancer	fact	broad_disease_stage	early stage		
+unknown	1986-10-29	Small Cell Lung Cancer	fact	cancers	Lung Cancer		
+unknown	1986-10-29	Small Cell Lung Cancer	fact	cancers	Small Cell Lung Cancer		
+unknown	1986-10-29	Small Cell Lung Cancer	fact	cancers	Solid Tumor		
+unknown	1986-10-29	Small Cell Lung Cancer	fact	histologic_invasiveness	invasive		
+unknown	1986-10-29	Small Cell Lung Cancer	fact	histologies	small cell		
+unknown	1986-10-29	Small Cell Lung Cancer	fact	solid_tumor_extent	limited stage		
+unknown	1986-10-29	Small Cell Lung Cancer	fact	solid_tumor_extent	no distant metastases		
+unknown	1986-10-29	Small Cell Lung Cancer	fact	solid_tumor_extent	regional lymph node(s) negative		
+unknown	1986-10-29	Small Cell Lung Cancer	fact	stages	Stage I		
+unknown	1986-10-29	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
+unknown	1986-10-29	Small Cell Lung Cancer	fact	therapies	chemotherapy		
+unknown	1986-10-29	Small Cell Lung Cancer	fact	therapies	radiation therapy		
+unknown	1986-10-29	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1986-10-29	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1986-10-29	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1986-10-29	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1986-10-29	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1986-10-29	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1986-10-29	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1986-10-29	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1986-10-29	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1986-10-29	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1986-10-29	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1986-10-29	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1986-10-29	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1986-10-29	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1986-10-29	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1986-10-29	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1986-10-29	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1986-10-29	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1986-10-29	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1986-10-29	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+1986-11-25	1986-11-25	Small Cell Lung Cancer	fact	clinical_conditions	BMI high	27.14 kg/m2	http://loinc.org|39156-5
+1986-11-25	1986-11-25	Small Cell Lung Cancer	fact	lab_values	creatinine normal	0.76 mg/dL	http://loinc.org|38483-4
+1986-11-26	1986-11-26	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
+1986-11-26	1986-11-26	Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+1986-11-26	1986-11-26	Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+unknown	1986-11-26	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
+unknown	1986-11-26	Small Cell Lung Cancer	fact	therapies	chemotherapy		
+unknown	1986-11-26	Small Cell Lung Cancer	fact	therapies	radiation therapy		
+unknown	1986-11-26	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1986-11-26	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1986-11-26	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1986-11-26	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1986-11-26	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1986-11-26	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1986-11-26	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1986-11-26	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1986-11-26	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1986-11-26	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1986-11-26	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1986-11-26	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1986-11-26	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1986-11-26	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1986-11-26	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1986-11-26	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1986-11-26	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1986-11-26	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1986-11-26	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1986-11-26	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+1986-12-20	1986-12-20	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
+1986-12-20	1986-12-20	Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+1986-12-20	1986-12-20	Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+unknown	1986-12-20	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
+unknown	1986-12-20	Small Cell Lung Cancer	fact	therapies	chemotherapy		
+unknown	1986-12-20	Small Cell Lung Cancer	fact	therapies	radiation therapy		
+unknown	1986-12-20	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1986-12-20	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1986-12-20	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1986-12-20	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1986-12-20	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1986-12-20	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1986-12-20	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1986-12-20	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1986-12-20	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1986-12-20	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1986-12-20	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1986-12-20	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1986-12-20	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1986-12-20	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1986-12-20	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1986-12-20	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1986-12-20	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+1987-01-14	1987-01-14	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
+1987-01-14	1987-01-14	Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+1987-01-14	1987-01-14	Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+unknown	1987-01-14	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
+unknown	1987-01-14	Small Cell Lung Cancer	fact	therapies	chemotherapy		
+unknown	1987-01-14	Small Cell Lung Cancer	fact	therapies	radiation therapy		
+unknown	1987-01-14	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1987-01-14	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1987-01-14	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1987-01-14	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-01-14	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-01-14	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1987-01-14	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1987-01-14	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1987-01-14	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1987-01-14	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-01-14	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-01-14	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1987-01-14	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1987-01-14	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1987-01-14	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-01-14	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-01-14	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+1987-02-06	1987-02-06	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
+1987-02-06	1987-02-06	Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+1987-02-06	1987-02-06	Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+unknown	1987-02-06	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
+unknown	1987-02-06	Small Cell Lung Cancer	fact	therapies	chemotherapy		
+unknown	1987-02-06	Small Cell Lung Cancer	fact	therapies	radiation therapy		
+unknown	1987-02-06	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1987-02-06	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1987-02-06	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1987-02-06	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-02-06	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-02-06	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1987-02-06	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1987-02-06	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1987-02-06	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1987-02-06	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-02-06	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-02-06	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1987-02-06	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1987-02-06	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1987-02-06	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-02-06	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-02-06	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+1987-03-01	1987-03-01	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
+1987-03-01	1987-03-01	Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+1987-03-01	1987-03-01	Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+unknown	1987-03-01	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
+unknown	1987-03-01	Small Cell Lung Cancer	fact	therapies	chemotherapy		
+unknown	1987-03-01	Small Cell Lung Cancer	fact	therapies	radiation therapy		
+unknown	1987-03-01	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1987-03-01	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1987-03-01	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1987-03-01	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-03-01	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-03-01	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1987-03-01	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1987-03-01	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1987-03-01	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1987-03-01	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-03-01	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-03-01	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1987-03-01	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1987-03-01	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1987-03-01	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-03-01	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-03-01	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+1987-03-27	1987-03-27	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
+1987-03-27	1987-03-27	Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+1987-03-27	1987-03-27	Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+unknown	1987-03-27	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
+unknown	1987-03-27	Small Cell Lung Cancer	fact	therapies	chemotherapy		
+unknown	1987-03-27	Small Cell Lung Cancer	fact	therapies	radiation therapy		
+unknown	1987-03-27	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1987-03-27	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1987-03-27	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1987-03-27	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-03-27	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-03-27	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1987-03-27	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1987-03-27	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1987-03-27	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1987-03-27	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-03-27	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-03-27	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1987-03-27	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1987-03-27	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1987-03-27	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-03-27	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-03-27	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+1987-04-22	1987-04-22	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
+1987-04-22	1987-04-22	Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+1987-04-22	1987-04-22	Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+unknown	1987-04-22	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
+unknown	1987-04-22	Small Cell Lung Cancer	fact	therapies	chemotherapy		
+unknown	1987-04-22	Small Cell Lung Cancer	fact	therapies	radiation therapy		
+unknown	1987-04-22	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1987-04-22	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1987-04-22	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1987-04-22	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-04-22	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-04-22	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1987-04-22	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1987-04-22	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1987-04-22	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1987-04-22	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-04-22	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-04-22	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1987-04-22	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1987-04-22	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1987-04-22	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-04-22	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-04-22	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+1987-05-18	1987-05-18	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
+1987-05-18	1987-05-18	Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+1987-05-18	1987-05-18	Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+unknown	1987-05-18	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
+unknown	1987-05-18	Small Cell Lung Cancer	fact	therapies	chemotherapy		
+unknown	1987-05-18	Small Cell Lung Cancer	fact	therapies	radiation therapy		
+unknown	1987-05-18	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1987-05-18	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1987-05-18	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1987-05-18	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-05-18	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-05-18	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1987-05-18	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1987-05-18	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1987-05-18	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1987-05-18	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-05-18	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-05-18	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1987-05-18	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1987-05-18	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1987-05-18	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-05-18	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-05-18	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+1987-06-15	1987-06-15	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
+1987-06-15	1987-06-15	Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+1987-06-15	1987-06-15	Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+unknown	1987-06-15	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
+unknown	1987-06-15	Small Cell Lung Cancer	fact	therapies	chemotherapy		
+unknown	1987-06-15	Small Cell Lung Cancer	fact	therapies	radiation therapy		
+unknown	1987-06-15	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1987-06-15	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1987-06-15	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1987-06-15	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-06-15	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-06-15	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1987-06-15	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1987-06-15	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1987-06-15	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1987-06-15	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-06-15	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-06-15	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1987-06-15	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1987-06-15	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1987-06-15	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-06-15	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-06-15	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+1987-07-09	1987-07-09	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
+1987-07-09	1987-07-09	Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+1987-07-09	1987-07-09	Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+unknown	1987-07-09	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
+unknown	1987-07-09	Small Cell Lung Cancer	fact	therapies	chemotherapy		
+unknown	1987-07-09	Small Cell Lung Cancer	fact	therapies	radiation therapy		
+unknown	1987-07-09	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1987-07-09	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1987-07-09	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-07-09	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-07-09	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1987-07-09	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1987-07-09	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1987-07-09	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-07-09	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-07-09	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1987-07-09	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1987-07-09	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1987-07-09	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-07-09	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-07-09	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1987-07-09	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1987-07-09	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1987-07-09	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-07-09	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-07-09	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+1987-08-01	1987-08-01	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
+1987-08-01	1987-08-01	Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+1987-08-01	1987-08-01	Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+unknown	1987-08-01	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
+unknown	1987-08-01	Small Cell Lung Cancer	fact	therapies	chemotherapy		
+unknown	1987-08-01	Small Cell Lung Cancer	fact	therapies	radiation therapy		
+unknown	1987-08-01	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1987-08-01	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1987-08-01	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1987-08-01	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-08-01	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-08-01	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1987-08-01	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1987-08-01	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1987-08-01	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1987-08-01	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-08-01	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-08-01	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1987-08-01	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1987-08-01	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1987-08-01	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-08-01	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-08-01	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+1987-08-26	1987-08-26	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
+1987-08-26	1987-08-26	Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+1987-08-26	1987-08-26	Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+unknown	1987-08-26	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
+unknown	1987-08-26	Small Cell Lung Cancer	fact	therapies	chemotherapy		
+unknown	1987-08-26	Small Cell Lung Cancer	fact	therapies	radiation therapy		
+unknown	1987-08-26	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1987-08-26	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1987-08-26	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1987-08-26	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-08-26	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-08-26	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1987-08-26	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1987-08-26	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1987-08-26	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1987-08-26	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-08-26	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-08-26	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1987-08-26	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1987-08-26	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1987-08-26	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-08-26	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-08-26	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+1987-09-22	1987-09-22	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
+1987-09-22	1987-09-22	Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+1987-09-22	1987-09-22	Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+unknown	1987-09-22	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
+unknown	1987-09-22	Small Cell Lung Cancer	fact	therapies	chemotherapy		
+unknown	1987-09-22	Small Cell Lung Cancer	fact	therapies	radiation therapy		
+unknown	1987-09-22	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1987-09-22	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1987-09-22	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-09-22	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-09-22	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1987-09-22	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1987-09-22	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1987-09-22	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-09-22	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-09-22	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1987-09-22	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1987-09-22	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1987-09-22	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-09-22	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-09-22	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1987-09-22	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1987-09-22	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1987-09-22	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-09-22	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-09-22	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+1987-10-20	1987-10-20	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
+1987-10-20	1987-10-20	Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+1987-10-20	1987-10-20	Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+unknown	1987-10-20	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
+unknown	1987-10-20	Small Cell Lung Cancer	fact	therapies	chemotherapy		
+unknown	1987-10-20	Small Cell Lung Cancer	fact	therapies	radiation therapy		
+unknown	1987-10-20	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1987-10-20	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1987-10-20	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-10-20	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-10-20	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1987-10-20	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1987-10-20	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1987-10-20	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-10-20	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-10-20	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1987-10-20	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1987-10-20	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1987-10-20	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-10-20	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-10-20	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1987-10-20	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1987-10-20	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1987-10-20	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-10-20	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-10-20	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+1987-11-11	1987-11-11	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
+1987-11-11	1987-11-11	Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+1987-11-11	1987-11-11	Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+unknown	1987-11-11	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
+unknown	1987-11-11	Small Cell Lung Cancer	fact	therapies	chemotherapy		
+unknown	1987-11-11	Small Cell Lung Cancer	fact	therapies	radiation therapy		
+unknown	1987-11-11	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1987-11-11	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1987-11-11	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1987-11-11	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-11-11	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-11-11	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1987-11-11	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1987-11-11	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1987-11-11	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1987-11-11	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-11-11	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-11-11	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1987-11-11	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1987-11-11	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1987-11-11	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-11-11	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-11-11	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+1987-12-01	1987-12-01	Small Cell Lung Cancer	fact	clinical_conditions	BMI high	27.14 kg/m2	http://loinc.org|39156-5
+1987-12-01	1987-12-01	Small Cell Lung Cancer	fact	lab_values	creatinine normal	0.75 mg/dL	http://loinc.org|38483-4
+1987-12-07	1987-12-07	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
+1987-12-07	1987-12-07	Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+1987-12-07	1987-12-07	Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+unknown	1987-12-07	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
+unknown	1987-12-07	Small Cell Lung Cancer	fact	therapies	chemotherapy		
+unknown	1987-12-07	Small Cell Lung Cancer	fact	therapies	radiation therapy		
+unknown	1987-12-07	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1987-12-07	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1987-12-07	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1987-12-07	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-12-07	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-12-07	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1987-12-07	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1987-12-07	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1987-12-07	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1987-12-07	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-12-07	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-12-07	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1987-12-07	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1987-12-07	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1987-12-07	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1987-12-07	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1987-12-07	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+1988-01-03	1988-01-03	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
+1988-01-03	1988-01-03	Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+1988-01-03	1988-01-03	Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+unknown	1988-01-03	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
+unknown	1988-01-03	Small Cell Lung Cancer	fact	therapies	chemotherapy		
+unknown	1988-01-03	Small Cell Lung Cancer	fact	therapies	radiation therapy		
+unknown	1988-01-03	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1988-01-03	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1988-01-03	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1988-01-03	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-01-03	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-01-03	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1988-01-03	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1988-01-03	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1988-01-03	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1988-01-03	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-01-03	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-01-03	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1988-01-03	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1988-01-03	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1988-01-03	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-01-03	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-01-03	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+1988-01-27	1988-01-27	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
+1988-01-27	1988-01-27	Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+1988-01-27	1988-01-27	Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+unknown	1988-01-27	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
+unknown	1988-01-27	Small Cell Lung Cancer	fact	therapies	chemotherapy		
+unknown	1988-01-27	Small Cell Lung Cancer	fact	therapies	radiation therapy		
+unknown	1988-01-27	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1988-01-27	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1988-01-27	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1988-01-27	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-01-27	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-01-27	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1988-01-27	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1988-01-27	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1988-01-27	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1988-01-27	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-01-27	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-01-27	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1988-01-27	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1988-01-27	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1988-01-27	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-01-27	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-01-27	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+1988-02-24	1988-02-24	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
+1988-02-24	1988-02-24	Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+1988-02-24	1988-02-24	Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+unknown	1988-02-24	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
+unknown	1988-02-24	Small Cell Lung Cancer	fact	therapies	chemotherapy		
+unknown	1988-02-24	Small Cell Lung Cancer	fact	therapies	radiation therapy		
+unknown	1988-02-24	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1988-02-24	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1988-02-24	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1988-02-24	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-02-24	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-02-24	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1988-02-24	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1988-02-24	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1988-02-24	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1988-02-24	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-02-24	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-02-24	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1988-02-24	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1988-02-24	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1988-02-24	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-02-24	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-02-24	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+1988-03-19	1988-03-19	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
+1988-03-19	1988-03-19	Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+1988-03-19	1988-03-19	Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+unknown	1988-03-19	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
+unknown	1988-03-19	Small Cell Lung Cancer	fact	therapies	chemotherapy		
+unknown	1988-03-19	Small Cell Lung Cancer	fact	therapies	radiation therapy		
+unknown	1988-03-19	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1988-03-19	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1988-03-19	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1988-03-19	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-03-19	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-03-19	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1988-03-19	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1988-03-19	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1988-03-19	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1988-03-19	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-03-19	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-03-19	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1988-03-19	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1988-03-19	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1988-03-19	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-03-19	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-03-19	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+1988-04-11	1988-04-11	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
+1988-04-11	1988-04-11	Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+1988-04-11	1988-04-11	Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+unknown	1988-04-11	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
+unknown	1988-04-11	Small Cell Lung Cancer	fact	therapies	chemotherapy		
+unknown	1988-04-11	Small Cell Lung Cancer	fact	therapies	radiation therapy		
+unknown	1988-04-11	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1988-04-11	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1988-04-11	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1988-04-11	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-04-11	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-04-11	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1988-04-11	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1988-04-11	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1988-04-11	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1988-04-11	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-04-11	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-04-11	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1988-04-11	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1988-04-11	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1988-04-11	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-04-11	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-04-11	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+1988-05-07	1988-05-07	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
+1988-05-07	1988-05-07	Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+1988-05-07	1988-05-07	Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+unknown	1988-05-07	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
+unknown	1988-05-07	Small Cell Lung Cancer	fact	therapies	chemotherapy		
+unknown	1988-05-07	Small Cell Lung Cancer	fact	therapies	radiation therapy		
+unknown	1988-05-07	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1988-05-07	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1988-05-07	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1988-05-07	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-05-07	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-05-07	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1988-05-07	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1988-05-07	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1988-05-07	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1988-05-07	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-05-07	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-05-07	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1988-05-07	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1988-05-07	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1988-05-07	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-05-07	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-05-07	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+1988-06-02	1988-06-02	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
+1988-06-02	1988-06-02	Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+1988-06-02	1988-06-02	Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+unknown	1988-06-02	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
+unknown	1988-06-02	Small Cell Lung Cancer	fact	therapies	chemotherapy		
+unknown	1988-06-02	Small Cell Lung Cancer	fact	therapies	radiation therapy		
+unknown	1988-06-02	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1988-06-02	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1988-06-02	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1988-06-02	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-06-02	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-06-02	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1988-06-02	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1988-06-02	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1988-06-02	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1988-06-02	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-06-02	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-06-02	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1988-06-02	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1988-06-02	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1988-06-02	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-06-02	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-06-02	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+1988-06-24	1988-06-24	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
+1988-06-24	1988-06-24	Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+1988-06-24	1988-06-24	Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+unknown	1988-06-24	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
+unknown	1988-06-24	Small Cell Lung Cancer	fact	therapies	chemotherapy		
+unknown	1988-06-24	Small Cell Lung Cancer	fact	therapies	radiation therapy		
+unknown	1988-06-24	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1988-06-24	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1988-06-24	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-06-24	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1988-06-24	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-06-24	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1988-06-24	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1988-06-24	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1988-06-24	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1988-06-24	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-06-24	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-06-24	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1988-06-24	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1988-06-24	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1988-06-24	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-06-24	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-06-24	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+1988-07-20	1988-07-20	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
+1988-07-20	1988-07-20	Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+1988-07-20	1988-07-20	Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+unknown	1988-07-20	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
+unknown	1988-07-20	Small Cell Lung Cancer	fact	therapies	chemotherapy		
+unknown	1988-07-20	Small Cell Lung Cancer	fact	therapies	radiation therapy		
+unknown	1988-07-20	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1988-07-20	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1988-07-20	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1988-07-20	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-07-20	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-07-20	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1988-07-20	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1988-07-20	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1988-07-20	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1988-07-20	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-07-20	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-07-20	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1988-07-20	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1988-07-20	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1988-07-20	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-07-20	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-07-20	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+1988-07-26	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+unknown	1988-07-26	Small Cell Lung Cancer	fact	therapies	hospice care		
+1988-07-27	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-07-28	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-07-29	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-07-30	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-07-31	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-08-01	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-08-02	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-08-03	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-08-04	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-08-05	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-08-06	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-08-07	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-08-08	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-08-13	1988-08-13	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
+1988-08-13	1988-08-13	Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+1988-08-13	1988-08-13	Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+unknown	1988-08-13	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
+unknown	1988-08-13	Small Cell Lung Cancer	fact	therapies	chemotherapy		
+unknown	1988-08-13	Small Cell Lung Cancer	fact	therapies	radiation therapy		
+unknown	1988-08-13	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1988-08-13	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1988-08-13	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1988-08-13	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-08-13	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-08-13	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1988-08-13	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1988-08-13	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1988-08-13	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1988-08-13	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-08-13	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-08-13	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1988-08-13	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1988-08-13	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1988-08-13	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-08-13	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-08-13	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+1988-09-09	1988-09-09	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
+1988-09-09	1988-09-09	Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+1988-09-09	1988-09-09	Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+unknown	1988-09-09	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
+unknown	1988-09-09	Small Cell Lung Cancer	fact	therapies	chemotherapy		
+unknown	1988-09-09	Small Cell Lung Cancer	fact	therapies	radiation therapy		
+unknown	1988-09-09	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1988-09-09	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1988-09-09	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-09-09	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-09-09	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1988-09-09	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1988-09-09	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1988-09-09	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-09-09	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-09-09	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1988-09-09	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1988-09-09	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1988-09-09	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-09-09	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-09-09	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1988-09-09	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1988-09-09	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1988-09-09	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-09-09	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-09-09	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+1988-10-04	1988-10-04	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
+1988-10-04	1988-10-04	Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+1988-10-04	1988-10-04	Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+unknown	1988-10-04	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
+unknown	1988-10-04	Small Cell Lung Cancer	fact	therapies	chemotherapy		
+unknown	1988-10-04	Small Cell Lung Cancer	fact	therapies	radiation therapy		
+unknown	1988-10-04	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1988-10-04	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1988-10-04	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1988-10-04	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-10-04	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-10-04	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1988-10-04	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1988-10-04	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1988-10-04	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1988-10-04	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-10-04	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-10-04	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1988-10-04	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1988-10-04	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1988-10-04	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-10-04	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-10-04	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+1988-10-25	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+unknown	1988-10-25	Small Cell Lung Cancer	fact	therapies	hospice care		
+1988-10-26	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-10-27	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-10-28	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-10-29	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-10-30	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-10-31	1988-10-31	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
+1988-10-31	1988-10-31	Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
+1988-10-31	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-10-31	1988-10-31	Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
+unknown	1988-10-31	Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
+unknown	1988-10-31	Small Cell Lung Cancer	fact	therapies	chemotherapy		
+unknown	1988-10-31	Small Cell Lung Cancer	fact	therapies	hospice care		
+unknown	1988-10-31	Small Cell Lung Cancer	fact	therapies	radiation therapy		
+unknown	1988-10-31	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1988-10-31	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1988-10-31	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-10-31	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-10-31	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1988-10-31	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1988-10-31	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1988-10-31	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-10-31	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-10-31	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1988-10-31	Small Cell Lung Cancer	planned	drugs	cisplatin		
+unknown	1988-10-31	Small Cell Lung Cancer	planned	drug_classes	platinum agents		
+unknown	1988-10-31	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-10-31	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-10-31	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+unknown	1988-10-31	Small Cell Lung Cancer	planned	drugs	etoposide		
+unknown	1988-10-31	Small Cell Lung Cancer	planned	drug_classes	topoisomerase inhibitors		
+unknown	1988-10-31	Small Cell Lung Cancer	planned	therapies	chemotherapy		
+unknown	1988-10-31	Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
+unknown	1988-10-31	Small Cell Lung Cancer	planned	therapies	systemic therapy		
+1988-11-01	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-11-02	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-11-03	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-11-04	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-11-05	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-11-06	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-11-07	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-11-08	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-11-09	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-11-10	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-11-11	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-11-12	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+unknown	1988-11-12	Small Cell Lung Cancer	fact	therapies	hospice care		
+1988-11-13	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-11-14	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-11-15	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-11-16	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-11-17	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-11-18	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-11-19	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-11-20	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-11-21	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-11-22	unknown	Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
+1988-11-29	1988-11-29	Small Cell Lung Cancer	fact	age	70 <= age < 80		
+1988-11-29	1988-11-29	Small Cell Lung Cancer	fact	gender	male		
+1988-11-29	1988-11-29	Small Cell Lung Cancer	fact	performance	deceased	Small cell carcinoma of lung (disorder)	http://loinc.org|69453-9
+1988-11-29	1988-11-29	Small Cell Lung Cancer	fact	performance	deceased		http://loinc.org|69409-1

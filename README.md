@@ -23,29 +23,32 @@ both source evidence and the patient journeys derived from it.
 
 | Directory | Contents |
 | --- | --- |
-| [`output/extract/`](output/extract/) | Reviewed source evidence in `*.evidence.json` using `onco-source-evidence/1`. |
-| [`output/journey/`](output/journey/) | Episodes, linked treatment history, and clinical assessments in `*.out.json` using `oncojourney/2`. |
+| [`benchmark/extract/`](benchmark/extract/) | Reviewed source evidence in `*.evidence.json` using `onco-source-evidence/1`. |
+| [`benchmark/journey/`](benchmark/journey/) | Episodes, linked treatment history, and clinical assessments in `*.out.json` using `oncojourney/2`. |
 
 Each directory includes `minimal/*.min.txt` for tab-separated review and
 `flat/*.flat.txt` for concept comparison. mCODE exports use the `mcode_`
 prefix. Text exports use `test_XX`. Evidence files link to the corresponding
-input using a repository-relative path. The mCODE bundles match the reviewed
-inputs byte for byte. The public text files contain the same clinical text
-with formatting differences, so quotation offsets refer to the extraction
-input as reviewed.
+input using a repository-relative path. The mCODE bundles and text files match
+the reviewed inputs byte for byte.
 
-The benchmark comes from OncoParser commit
+The benchmark was seeded from OncoParser commit
 `944f1a60170567693386444671a0dce3feac88b4`. The catalog hash is
 `44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c`.
-All extracts replayed with OncoJourney 3.1.0 at commit
+The original extracts replayed with OncoJourney 3.1.0 at commit
 `99d277d9a3eec4d72933e607cfc4a48b976e66f1`, oncotx 3.1.0, and the matching
 `tx_support/tx_metadata.json`. Replay runs locally without a model call.
 The saved journeys preserve the benchmark for comparison. Replaying with the
 current builder can change dates or evidence links while retaining the same
 set of final concepts.
 
+The December 11 benchmark refresh adds the historical initial diagnosis events
+for `test_03`, `test_04`, and `test_05`. The breast diagnosis in `test_05` is dated
+2023. The other dates are unknown. This copy also includes the December 10
+OncoParser benchmark additions for qualitative low hemoglobin in the journeys.
+
 ```bash
-oncojourney build output/extract/test_01.evidence.json \
+oncojourney build benchmark/extract/test_01.evidence.json \
   --catalog /path/to/oncoparser/tx_support/tx_metadata.json \
   --output /tmp/test_01.out.json
 ```

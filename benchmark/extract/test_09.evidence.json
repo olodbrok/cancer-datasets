@@ -1,0 +1,1358 @@
+{
+  "schema_version": "onco-source-evidence/1",
+  "patient_id": "test_09",
+  "bundle_path": "textfiles/test_09.txt",
+  "input_type": "plain_text",
+  "run_time": "2026-11-02T20:59:29Z",
+  "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+  "facts": [
+    {
+      "polarity": "positive",
+      "group": "age",
+      "term": "70 <= age < 80",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "72-year-old",
+      "rationale": "Explicit patient demographic mapped deterministically to reviewed terminology.",
+      "confidence": 1.0,
+      "cancer_context_ref": null,
+      "source_concept": null,
+      "source_value": {
+        "type": "Quantity",
+        "value": 72.0,
+        "comparator": null,
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "a",
+          "display": "years"
+        },
+        "codings": [],
+        "text": null,
+        "reference_ranges": []
+      },
+      "derivation": {
+        "action": "deterministic_validation",
+        "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
+        "evidence": "72-year-old",
+        "reason": "Explicit patient demographic mapped deterministically to reviewed terminology.",
+        "source_fact_ids": [],
+        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "This is a 72-year-old",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "age",
+        "node": "age",
+        "axis": "value_bucket",
+        "state": "70_age_80"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "deterministic_validation"
+      },
+      "fact_id": "fact-95aa8e090ac735ac"
+    },
+    {
+      "polarity": "positive",
+      "group": "gender",
+      "term": "male",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "male",
+      "rationale": "Explicit patient demographic mapped deterministically to reviewed terminology.",
+      "confidence": 1.0,
+      "cancer_context_ref": null,
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "This is a 72-year-old male",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "gender",
+        "node": "male",
+        "axis": "terms",
+        "state": "male"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "deterministic_validation"
+      },
+      "fact_id": "fact-f722200c772d938e"
+    },
+    {
+      "polarity": "positive",
+      "group": "ajcc_m",
+      "term": "cM0",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "high-risk, locally advanced prostate cancer (cT3b cN0 cM0)",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:prostate_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "high-risk, locally advanced prostate cancer (cT3b cN0\ncM0)",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "ajcc_m",
+        "node": "cm0",
+        "axis": "terms",
+        "state": "cm0"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "deterministic_validation"
+      },
+      "fact_id": "fact-9bdb1034d969a39c"
+    },
+    {
+      "polarity": "positive",
+      "group": "ajcc_n",
+      "term": "cN0",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "high-risk, locally advanced prostate cancer (cT3b cN0 cM0)",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:prostate_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "high-risk, locally advanced prostate cancer (cT3b cN0\ncM0)",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "ajcc_n",
+        "node": "cn0",
+        "axis": "terms",
+        "state": "cn0"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "deterministic_validation"
+      },
+      "fact_id": "fact-f55fa022ddd3280a"
+    },
+    {
+      "polarity": "positive",
+      "group": "ajcc_t",
+      "term": "cT3b",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "high-risk, locally advanced prostate cancer (cT3b cN0 cM0)",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:prostate_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "high-risk, locally advanced prostate cancer (cT3b cN0\ncM0)",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "ajcc_t",
+        "node": "ct3b",
+        "axis": "terms",
+        "state": "ct3b"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "deterministic_validation"
+      },
+      "fact_id": "fact-24eabdfc5249a9ab"
+    },
+    {
+      "polarity": "positive",
+      "group": "broad_disease_stage",
+      "term": "advanced stage",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "high-risk, locally advanced prostate cancer (cT3b cN0 cM0)",
+      "rationale": "“Locally advanced prostate cancer” explicitly identifies an advanced disease phase; cN0 cM0 does not negate local advancement.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:prostate_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "high-risk, locally advanced prostate cancer (cT3b cN0\ncM0)",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "broad_disease_stage",
+        "node": "broad_disease_stage",
+        "axis": "broad_stage",
+        "state": "advanced"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "semantic_verification"
+      },
+      "fact_id": "fact-31e96ad031b7ff6a"
+    },
+    {
+      "polarity": "positive",
+      "group": "cancers",
+      "term": "Prostate Cancer",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "high-risk, locally advanced prostate cancer (cT3b cN0 cM0)",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:prostate_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "high-risk, locally advanced prostate cancer (cT3b cN0\ncM0)",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "cancers",
+        "node": "prostate_cancer",
+        "axis": "terms",
+        "state": "prostate_cancer"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "deterministic_validation"
+      },
+      "fact_id": "fact-21070025e3999204"
+    },
+    {
+      "polarity": "positive",
+      "group": "gleason",
+      "term": "total Gleason score >=8",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "Gleason score of 4+5=9 (Grade Group 5)",
+      "rationale": "The documented total Gleason score is 9, which meets the ≥8 interval.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:prostate_cancer",
+      "source_concept": null,
+      "source_value": {
+        "type": "Quantity",
+        "value": 9,
+        "comparator": null,
+        "unit": null,
+        "codings": [],
+        "text": "Gleason score of 4+5=9 (Grade Group 5)",
+        "reference_ranges": []
+      },
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
+        "evidence": "Gleason score of 4+5=9 (Grade Group 5)",
+        "reason": "The documented total Gleason score is 9, which meets the ≥8 interval.",
+        "source_fact_ids": [],
+        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "Gleason score of 4+5=9 (Grade Group 5)",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "gleason",
+        "node": "total_gleason_score",
+        "axis": "value_bucket",
+        "state": "ge_8"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "benchmark_curation": "Retain the exact source Gleason total 9 (4+5) alongside the >=8 category."
+      },
+      "fact_id": "fact-cd789525546632a9"
+    },
+    {
+      "polarity": "positive",
+      "group": "histologic_invasiveness",
+      "term": "invasive",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "Multiparametric MRI of the prostate demonstrated a large tumor involving both lobes with extracapsular extension and seminal vesicle invasion. Transrectal biopsy confirmed adenocarcinoma involving 10 out of 12 cores",
+      "rationale": "Biopsy-confirmed prostate adenocarcinoma with documented extracapsular extension and seminal vesicle invasion establishes invasive disease, rather than in situ disease.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:prostate_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
+        "evidence": "Multiparametric MRI of the prostate demonstrated a large tumor involving both lobes with extracapsular extension and seminal vesicle invasion. Transrectal biopsy confirmed adenocarcinoma involving 10 out of 12 cores",
+        "reason": "Biopsy-confirmed prostate adenocarcinoma with documented extracapsular extension and seminal vesicle invasion establishes invasive disease, rather than in situ disease.",
+        "source_fact_ids": [],
+        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "Multiparametric MRI of the prostate demonstrated a large tumor involving\nboth lobes with extracapsular extension and seminal vesicle invasion.\nTransrectal biopsy confirmed adenocarcinoma involving 10 out of 12 cores",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "histologic_invasiveness",
+        "node": "histologic_invasiveness",
+        "axis": "results",
+        "state": "invasive"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "semantic_verification"
+      },
+      "fact_id": "fact-0ea7531ef6ea6b33"
+    },
+    {
+      "polarity": "positive",
+      "group": "histologies",
+      "term": "adenocarcinoma",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "Transrectal biopsy confirmed adenocarcinoma involving 10 out of 12 cores",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:prostate_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "Transrectal biopsy confirmed adenocarcinoma involving 10 out of 12 cores",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "histologies",
+        "node": "adenocarcinoma",
+        "axis": "terms",
+        "state": "adenocarcinoma"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "deterministic_validation"
+      },
+      "fact_id": "fact-e84d1df274219cef"
+    },
+    {
+      "polarity": "positive",
+      "group": "lab_values",
+      "term": "PSA value reported",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "Initial laboratory evaluation revealed a PSA level of 48 ng/mL.",
+      "rationale": "A PSA value of 48 ng/mL is reported.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:prostate_cancer",
+      "source_concept": null,
+      "source_value": {
+        "type": null,
+        "value": 48.0,
+        "comparator": null,
+        "unit": {
+          "system": null,
+          "code": "ng/mL",
+          "display": "ng/mL"
+        },
+        "codings": [],
+        "text": null,
+        "reference_ranges": []
+      },
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "Initial laboratory evaluation revealed a PSA level of 48 ng/mL.",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "lab_values",
+        "node": "psa",
+        "axis": "observation",
+        "state": "reported"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "semantic_verification"
+      },
+      "fact_id": "fact-5c1023bac19242e6"
+    },
+    {
+      "polarity": "positive",
+      "group": "lines_of_therapy",
+      "term": "untreated",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "The patient has not received any prior oncologic treatment.",
+      "rationale": "The patient is explicitly documented as having received no prior oncologic treatment.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:prostate_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "The patient has not received any prior oncologic\ntreatment.",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "lines_of_therapy",
+        "node": "untreated",
+        "axis": "terms",
+        "state": "untreated"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "semantic_verification"
+      },
+      "fact_id": "fact-678c1d88fe3a13c1"
+    },
+    {
+      "polarity": "positive",
+      "group": "organ_function",
+      "term": "adequate renal function",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "Routine laboratory values, including renal function and testosterone levels, are within normal limits.",
+      "rationale": "Renal function is explicitly described as within normal limits, supporting adequate renal function.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:prostate_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "Routine laboratory values, including renal function and testosterone\nlevels, are within normal limits.",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "organ_function",
+        "node": "renal_function",
+        "axis": "results",
+        "state": "adequate"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "semantic_verification"
+      },
+      "fact_id": "fact-ee6412180b04f90b"
+    },
+    {
+      "polarity": "positive",
+      "group": "performance",
+      "term": "ECOG 0",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "His ECOG performance status is 0.",
+      "rationale": "Explicit score.ecog == 0 satisfies the reviewed interval.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:prostate_cancer",
+      "source_concept": null,
+      "source_value": {
+        "type": "Quantity",
+        "value": 0.0,
+        "comparator": null,
+        "unit": null,
+        "codings": [],
+        "text": null,
+        "reference_ranges": []
+      },
+      "derivation": {
+        "action": "deterministic_validation",
+        "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
+        "evidence": "His ECOG performance status is 0.",
+        "reason": "Explicit score.ecog == 0 satisfies the reviewed interval.",
+        "source_fact_ids": [],
+        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "His ECOG performance status is 0.",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "performance",
+        "node": "ecog",
+        "axis": "terms",
+        "state": "0"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "deterministic_validation"
+      },
+      "fact_id": "fact-250d152c380d72a8"
+    },
+    {
+      "polarity": "positive",
+      "group": "recurrence_risk",
+      "term": "high risk of recurrence",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "high-risk, locally advanced prostate cancer (cT3b cN0 cM0)",
+      "rationale": "“High-risk” describes the prostate cancer risk classification; the quoted assessment does not specifically characterize the risk of recurrence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:prostate_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "unsupported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "high-risk, locally advanced prostate cancer (cT3b cN0\ncM0)",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "recurrence_risk",
+        "node": "recurrence_only_risk",
+        "axis": "risk_level",
+        "state": "high"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "semantic_verification"
+      },
+      "fact_id": "fact-2fa2a3ed19115f14"
+    },
+    {
+      "polarity": "positive",
+      "group": "solid_tumor_extent",
+      "term": "no distant metastases",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "PSMA PET-CT showed no evidence of distant metastatic disease or definitive nodal involvement.",
+      "rationale": "The PSMA PET-CT is reported to show no evidence of distant metastatic disease.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:prostate_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "PSMA PET-CT showed no\nevidence of distant metastatic disease or definitive nodal involvement.",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "solid_tumor_extent",
+        "node": "distant_metastases",
+        "axis": "results",
+        "state": "negative"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "semantic_verification"
+      },
+      "fact_id": "fact-96d30d5eae4ea446"
+    },
+    {
+      "polarity": "positive",
+      "group": "solid_tumor_extent",
+      "term": "regional lymph node(s) negative",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "high-risk, locally advanced prostate cancer (cT3b cN0 cM0)",
+      "rationale": "For this prostate cancer assessment, cN0 denotes clinically negative regional lymph nodes; it does not claim pathologic node negativity.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:prostate_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
+        "evidence": "high-risk, locally advanced prostate cancer (cT3b cN0 cM0)",
+        "reason": "For this prostate cancer assessment, cN0 denotes clinically negative regional lymph nodes; it does not claim pathologic node negativity.",
+        "source_fact_ids": [],
+        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "high-risk, locally advanced prostate cancer (cT3b cN0\ncM0)",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "solid_tumor_extent",
+        "node": "regional_lymph_nodes",
+        "axis": "results",
+        "state": "negative"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "semantic_verification"
+      },
+      "fact_id": "fact-c256396d49370a68"
+    },
+    {
+      "polarity": "positive",
+      "group": "solid_tumor_extent",
+      "term": "locally advanced",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "high-risk, locally advanced prostate cancer (cT3b cN0 cM0)",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:prostate_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "high-risk, locally advanced prostate cancer (cT3b cN0\ncM0)",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "solid_tumor_extent",
+        "node": "locally_advanced",
+        "axis": "terms",
+        "state": "locally_advanced"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "deterministic_validation"
+      },
+      "fact_id": "fact-ca555e78038d8bed"
+    },
+    {
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "biopsy",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "Transrectal biopsy confirmed adenocarcinoma involving 10 out of 12 cores",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:prostate_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "Transrectal biopsy confirmed adenocarcinoma involving 10 out of 12 cores",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "therapies",
+        "node": "biopsy",
+        "axis": "terms",
+        "state": "biopsy"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "deterministic_validation"
+      },
+      "fact_id": "fact-9e14964829540a2c"
+    },
+    {
+      "polarity": "positive",
+      "group": "recurrence_risk",
+      "term": "high risk of recurrence or progression",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "high-risk, locally advanced prostate cancer",
+      "rationale": "High-risk localized prostate cancer implies an elevated risk of recurrence or progression; the source labels the cancer high-risk but does not literally state recurrence or progression.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:prostate_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
+        "evidence": "high-risk, locally advanced prostate cancer",
+        "reason": "High-risk localized prostate cancer implies an elevated risk of recurrence or progression; the source labels the cancer high-risk but does not literally state recurrence or progression.",
+        "source_fact_ids": [],
+        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "high-risk, locally advanced prostate cancer",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "recurrence_risk",
+        "node": "recurrence_risk",
+        "axis": "risk_level",
+        "state": "high"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "extraction_confidence": 0.6,
+        "benchmark_curation": "Accept the broader progression/recurrence risk interpretation of explicitly high-risk prostate cancer; retain derived establishment and the rejected narrower recurrence-only proposal."
+      },
+      "fact_id": "fact-b58cd1812972e115"
+    }
+  ],
+  "cancer_contexts": [
+    {
+      "context_ref": "cancer:prostate_cancer",
+      "cancer_term": "Prostate Cancer",
+      "episode_key": null,
+      "diagnosis_date": null,
+      "evidence": "high-risk, locally advanced prostate cancer (cT3b cN0 cM0)",
+      "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text"
+    }
+  ],
+  "future_treatment_mentions": [
+    {
+      "status": "under consideration",
+      "line_of_therapy": "unknown",
+      "line_number": null,
+      "modality_labels": [
+        "radiation therapy",
+        "endocrine therapy"
+      ],
+      "drug_or_regimen_mentions": [],
+      "intent_labels": [],
+      "evidence": "consideration of radiotherapy combined with long-term androgen deprivation therapy",
+      "confidence": "certain",
+      "date": null,
+      "resource_type": "PlainTextDocument",
+      "resource_id": "test_09",
+      "fhir_path": "PlainTextDocument.text",
+      "cancer_context_ref": "cancer:prostate_cancer",
+      "validation": "supported",
+      "establishment": "derived",
+      "qualifier_verdicts": {
+        "status:under consideration": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "“Consideration of” explicitly places radiotherapy with androgen deprivation therapy under consideration, not as received treatment."
+        },
+        "modality_labels:radiation therapy": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Radiotherapy is radiation therapy; it is a treatment being considered."
+        },
+        "modality_labels:endocrine therapy": {
+          "validation": "supported",
+          "establishment": "derived",
+          "reason": "The quoted androgen deprivation therapy is a form of endocrine therapy; it is being considered, not documented as received."
+        },
+        "concepts:therapies/radiation therapy": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "“Radiotherapy” directly identifies radiation therapy in the considered combination."
+        },
+        "concepts:therapies/endocrine therapy": {
+          "validation": "supported",
+          "establishment": "derived",
+          "reason": "Androgen deprivation therapy in the considered combination is a form of endocrine therapy."
+        },
+        "relationship:combination": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "The quoted proposal explicitly states this treatment relationship.",
+          "action": "deterministic_validation"
+        }
+      },
+      "proposed_labels": {
+        "status": "under consideration",
+        "line_of_therapy": "unknown",
+        "modality_labels": [
+          "radiation therapy",
+          "endocrine therapy"
+        ],
+        "drug_or_regimen_mentions": [],
+        "intent_labels": [
+          "unknown"
+        ],
+        "concepts": [
+          {
+            "group": "therapies",
+            "term": "radiation therapy",
+            "evidence": "consideration of radiotherapy combined\nwith long-term androgen deprivation therapy",
+            "concept_ref": {
+              "category": "therapies",
+              "node": "radiation_therapy",
+              "axis": "terms",
+              "state": "radiation_therapy"
+            },
+            "validation": "unresolved",
+            "establishment": "direct"
+          },
+          {
+            "group": "therapies",
+            "term": "endocrine therapy",
+            "evidence": "radiotherapy combined\nwith long-term androgen deprivation therapy",
+            "concept_ref": {
+              "category": "therapies",
+              "node": "endocrine_therapy",
+              "axis": "terms",
+              "state": "endocrine_therapy"
+            },
+            "validation": "unresolved",
+            "establishment": "derived"
+          }
+        ],
+        "alternatives": [],
+        "relationship": "combination",
+        "steps": []
+      },
+      "concepts": [
+        {
+          "group": "therapies",
+          "term": "radiation therapy",
+          "evidence": "consideration of radiotherapy combined\nwith long-term androgen deprivation therapy",
+          "concept_ref": {
+            "category": "therapies",
+            "node": "radiation_therapy",
+            "axis": "terms",
+            "state": "radiation_therapy"
+          },
+          "validation": "supported",
+          "establishment": "direct",
+          "rationale": "“Radiotherapy” directly identifies radiation therapy in the considered combination.",
+          "derivation": null
+        },
+        {
+          "group": "therapies",
+          "term": "endocrine therapy",
+          "evidence": "radiotherapy combined\nwith long-term androgen deprivation therapy",
+          "concept_ref": {
+            "category": "therapies",
+            "node": "endocrine_therapy",
+            "axis": "terms",
+            "state": "endocrine_therapy"
+          },
+          "validation": "supported",
+          "establishment": "derived",
+          "rationale": "Androgen deprivation therapy in the considered combination is a form of endocrine therapy.",
+          "derivation": null
+        }
+      ],
+      "alternatives": [],
+      "steps": [],
+      "relationship": "combination",
+      "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": null
+    },
+    {
+      "status": "possible option",
+      "line_of_therapy": "unknown",
+      "line_number": null,
+      "modality_labels": [
+        "systemic therapy"
+      ],
+      "drug_or_regimen_mentions": [],
+      "intent_labels": [],
+      "evidence": "potential systemic treatment intensification",
+      "confidence": "certain",
+      "date": null,
+      "resource_type": "PlainTextDocument",
+      "resource_id": "test_09",
+      "fhir_path": "PlainTextDocument.text",
+      "cancer_context_ref": "cancer:prostate_cancer",
+      "validation": "supported",
+      "establishment": "direct",
+      "qualifier_verdicts": {
+        "status:possible option": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "“Potential” explicitly marks systemic treatment intensification as a possible option."
+        },
+        "modality_labels:systemic therapy": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        },
+        "concepts:therapies/systemic therapy": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        },
+        "relationship:single": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "This proposal names one generic treatment concept, systemic treatment intensification; it does not specify components of a combination."
+        }
+      },
+      "proposed_labels": {
+        "status": "possible option",
+        "line_of_therapy": "unknown",
+        "modality_labels": [
+          "systemic therapy"
+        ],
+        "drug_or_regimen_mentions": [],
+        "intent_labels": [
+          "unknown"
+        ],
+        "concepts": [
+          {
+            "group": "therapies",
+            "term": "systemic therapy",
+            "evidence": "potential systemic\ntreatment intensification",
+            "concept_ref": {
+              "category": "therapies",
+              "node": "systemic_therapy",
+              "axis": "terms",
+              "state": "systemic_therapy"
+            },
+            "validation": "unresolved",
+            "establishment": "direct"
+          }
+        ],
+        "alternatives": [],
+        "relationship": "single",
+        "steps": []
+      },
+      "concepts": [
+        {
+          "group": "therapies",
+          "term": "systemic therapy",
+          "evidence": "potential systemic\ntreatment intensification",
+          "concept_ref": {
+            "category": "therapies",
+            "node": "systemic_therapy",
+            "axis": "terms",
+            "state": "systemic_therapy"
+          },
+          "validation": "supported",
+          "establishment": "direct",
+          "rationale": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "derivation": null
+        }
+      ],
+      "alternatives": [],
+      "steps": [],
+      "relationship": "single",
+      "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": null
+    },
+    {
+      "status": "planned",
+      "line_of_therapy": "unknown",
+      "line_number": null,
+      "modality_labels": [],
+      "drug_or_regimen_mentions": [],
+      "intent_labels": [],
+      "evidence": "we are referring him for multidisciplinary evaluation and initiation of definitive therapy",
+      "confidence": "certain",
+      "date": null,
+      "resource_type": "PlainTextDocument",
+      "resource_id": "test_09",
+      "fhir_path": "PlainTextDocument.text",
+      "cancer_context_ref": "cancer:prostate_cancer",
+      "validation": "supported",
+      "establishment": "derived",
+      "qualifier_verdicts": {
+        "status:planned": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Referral for evaluation and initiation of definitive therapy supports a plan to initiate treatment, without establishing that treatment has begun or that a specific modality has been selected."
+        },
+        "concepts:therapies/cancer-directed therapy": {
+          "validation": "supported",
+          "establishment": "derived",
+          "reason": "In the stated prostate-cancer context, “definitive therapy” refers to cancer-directed treatment; the planned treatment is otherwise unspecified."
+        },
+        "relationship:single": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "The planned definitive-therapy mention identifies one unspecified treatment concept; the separately considered combination is not established as the selected plan."
+        }
+      },
+      "proposed_labels": {
+        "status": "planned",
+        "line_of_therapy": "unknown",
+        "modality_labels": [
+          "unknown"
+        ],
+        "drug_or_regimen_mentions": [],
+        "intent_labels": [
+          "unknown"
+        ],
+        "concepts": [
+          {
+            "group": "therapies",
+            "term": "cancer-directed therapy",
+            "evidence": "referring him for multidisciplinary evaluation and initiation\nof definitive therapy",
+            "concept_ref": {
+              "category": "therapies",
+              "node": "cancer_directed_therapy",
+              "axis": "terms",
+              "state": "cancer_directed_therapy"
+            },
+            "validation": "unresolved",
+            "establishment": "derived"
+          }
+        ],
+        "alternatives": [],
+        "relationship": "single",
+        "steps": []
+      },
+      "concepts": [
+        {
+          "group": "therapies",
+          "term": "cancer-directed therapy",
+          "evidence": "referring him for multidisciplinary evaluation and initiation\nof definitive therapy",
+          "concept_ref": {
+            "category": "therapies",
+            "node": "cancer_directed_therapy",
+            "axis": "terms",
+            "state": "cancer_directed_therapy"
+          },
+          "validation": "supported",
+          "establishment": "derived",
+          "rationale": "In the stated prostate-cancer context, “definitive therapy” refers to cancer-directed treatment; the planned treatment is otherwise unspecified.",
+          "derivation": null
+        }
+      ],
+      "alternatives": [],
+      "steps": [],
+      "relationship": "single",
+      "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": null
+    }
+  ],
+  "therapy_course_mentions": [],
+  "treatment_counts": [],
+  "sources": [
+    {
+      "resource_type": "PlainTextDocument",
+      "resource_id": "test_09",
+      "fhir_path": "PlainTextDocument.text",
+      "date": null,
+      "source_order": 0,
+      "encounter_refs": [],
+      "reason_refs": [],
+      "quote_positions": {
+        "72-year-old": [
+          10
+        ],
+        "This is a 72-year-old": [
+          0
+        ],
+        "male": [
+          22
+        ],
+        "This is a 72-year-old male": [
+          0
+        ],
+        "high-risk, locally advanced prostate cancer (cT3b cN0 cM0)": [
+          808
+        ],
+        "Gleason score of 4+5=9 (Grade Group 5)": [
+          439
+        ],
+        "Multiparametric MRI of the prostate demonstrated a large tumor involving both lobes with extracapsular extension and seminal vesicle invasion. Transrectal biopsy confirmed adenocarcinoma involving 10 out of 12 cores": [
+          215
+        ],
+        "Transrectal biopsy confirmed adenocarcinoma involving 10 out of 12 cores": [
+          358
+        ],
+        "Initial laboratory evaluation revealed a PSA level of 48 ng/mL.": [
+          151
+        ],
+        "The patient has not received any prior oncologic treatment.": [
+          737
+        ],
+        "Routine laboratory values, including renal function and testosterone levels, are within normal limits.": [
+          573
+        ],
+        "His ECOG performance status is 0.": [
+          117
+        ],
+        "PSMA PET-CT showed no evidence of distant metastatic disease or definitive nodal involvement.": [
+          479
+        ],
+        "high-risk, locally advanced prostate cancer": [
+          808
+        ],
+        "consideration of radiotherapy combined with long-term androgen deprivation therapy": [
+          970
+        ],
+        "radiotherapy combined with long-term androgen deprivation therapy": [
+          987
+        ],
+        "potential systemic treatment intensification": [
+          1057
+        ],
+        "we are referring him for multidisciplinary evaluation and initiation of definitive therapy": [
+          868
+        ],
+        "referring him for multidisciplinary evaluation and initiation of definitive therapy": [
+          875
+        ]
+      }
+    }
+  ],
+  "source_documents": [
+    {
+      "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
+      "documentation_date": null
+    }
+  ],
+  "warnings": [
+    "Semantic evidence review retained 1 unsupported or unresolved proposals for inspection."
+  ],
+  "errors": [],
+  "debug_artifacts": {
+    "run_config": {
+      "llm_provider": "openai",
+      "openrouter": {
+        "model_name": "deepseek/deepseek-v4.1-flash",
+        "models": {},
+        "reasoning_effort": "max",
+        "max_output_tokens": 128000,
+        "timeout_seconds": 1800.0,
+        "require_parameters": true,
+        "allow_fallbacks": true,
+        "quantizations": [
+          "fp8",
+          "fp16",
+          "bf16",
+          "fp32"
+        ]
+      },
+      "document_model_name": "gpt-6-sol",
+      "document_model_reasoning_effort": "xhigh",
+      "screen_cancer_text_model_name": "gpt-6-luna",
+      "screen_cancer_text_model_reasoning_effort": "xhigh",
+      "screen_cancer_text_batch_max_items": 20,
+      "screen_cancer_text_batch_max_chars": 12000,
+      "structured_model_name": "gpt-6-sol",
+      "structured_model_reasoning_effort": "xhigh",
+      "allow_interpretation": true,
+      "enable_document_llm": true,
+      "enable_semantic_verification": true,
+      "enable_cancer_text_screening": true,
+      "enable_cancer_text_screening_regex": true,
+      "enable_cancer_text_screening_llm": true,
+      "enable_structured_llm": true,
+      "document_llm_workers": 4,
+      "document_batch_max_items": 1,
+      "document_batch_max_chars": 12000,
+      "document_max_chars": 0,
+      "document_chunk_chars": 12000,
+      "document_chunk_overlap_chars": 1000,
+      "llm_timeout_seconds": 240.0,
+      "llm_connect_timeout_seconds": 5.0,
+      "llm_max_retries": 2,
+      "enable_prompt_cache": true,
+      "prompt_cache_key_prefix": "oncoparser"
+    },
+    "benchmark_curation": {
+      "kind": "source_curated_text_benchmark",
+      "curated_at": "2026-11-03T18:35:51.286950+00:00",
+      "basis": "OpenAI GPT-6 Sol/xhigh extraction, independently checked against the original note",
+      "original_extraction_sha256": "3c139ec560c2fb212c96f34ce0b88a7ec1860efbd7034eea7204904eac490bb8",
+      "source_sha256": "dbaee015650e859dea40036180d43217435cd2fd06c9747702814225c787f2f2",
+      "llm_calls_for_curation": 0,
+      "changes": [
+        "Retain the exact source Gleason total 9 (4+5) alongside the >=8 category.",
+        "Accept the broader progression/recurrence risk interpretation of explicitly high-risk prostate cancer; retain derived establishment and the rejected narrower recurrence-only proposal."
+      ],
+      "preserved": "Original run_time, run_config and llm_usage describe the seed extraction, not this curation."
+    }
+  },
+  "llm_usage": {
+    "total": {
+      "calls": 3,
+      "input_tokens": 71422,
+      "cached_input_tokens": 55711,
+      "uncached_input_tokens": 15711,
+      "output_tokens": 11171,
+      "total_tokens": 82593,
+      "time_elapsed": 85.2,
+      "estimated_cost_usd": 0.1619622,
+      "cost_estimate_available": true,
+      "clock_time_elapsed": 86.7
+    }
+  },
+  "allow_interpretation": true
+}

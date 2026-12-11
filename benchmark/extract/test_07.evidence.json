@@ -1,0 +1,1603 @@
+{
+  "schema_version": "onco-source-evidence/1",
+  "patient_id": "test_07",
+  "bundle_path": "textfiles/test_07.txt",
+  "input_type": "plain_text",
+  "run_time": "2026-11-02T20:55:59Z",
+  "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+  "facts": [
+    {
+      "polarity": "positive",
+      "group": "age",
+      "term": "60 <= age < 70",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "64-year-old",
+      "rationale": "Explicit patient demographic mapped deterministically to reviewed terminology.",
+      "confidence": 1.0,
+      "cancer_context_ref": null,
+      "source_concept": null,
+      "source_value": {
+        "type": "Quantity",
+        "value": 64.0,
+        "comparator": null,
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "a",
+          "display": "years"
+        },
+        "codings": [],
+        "text": null,
+        "reference_ranges": []
+      },
+      "derivation": {
+        "action": "deterministic_validation",
+        "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+        "evidence": "64-year-old",
+        "reason": "Explicit patient demographic mapped deterministically to reviewed terminology.",
+        "source_fact_ids": [],
+        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "This is a 64-year-old",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "age",
+        "node": "age",
+        "axis": "value_bucket",
+        "state": "60_age_70"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "deterministic_validation"
+      },
+      "fact_id": "fact-b5d9f8ef205375fc"
+    },
+    {
+      "polarity": "positive",
+      "group": "gender",
+      "term": "male",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "male",
+      "rationale": "Explicit patient demographic mapped deterministically to reviewed terminology.",
+      "confidence": 1.0,
+      "cancer_context_ref": null,
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "This is a 64-year-old male",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "gender",
+        "node": "male",
+        "axis": "terms",
+        "state": "male"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "deterministic_validation"
+      },
+      "fact_id": "fact-b2a4f77c9aa4f906"
+    },
+    {
+      "polarity": "positive",
+      "group": "ajcc_m",
+      "term": "cM0",
+      "date": "2022",
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "initially diagnosed in 2022 as stage IIIB (pT3 pN1b cM0)",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:colon_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "initially diagnosed in 2022 as stage IIIB (pT3 pN1b cM0)",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "ajcc_m",
+        "node": "cm0",
+        "axis": "terms",
+        "state": "cm0"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "deterministic_validation"
+      },
+      "fact_id": "fact-71399ea2497eed62"
+    },
+    {
+      "polarity": "positive",
+      "group": "ajcc_m",
+      "term": "cM1",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "Recent imaging with CT of the chest, abdomen, and pelvis demonstrates multiple bilobar liver metastases",
+      "rationale": "CT demonstrates liver metastases from the documented colon cancer; imaging-established distant spread supports clinical M1.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:colon_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+        "evidence": "Recent imaging with CT of the chest, abdomen, and pelvis demonstrates multiple bilobar liver metastases",
+        "reason": "CT demonstrates liver metastases from the documented colon cancer; imaging-established distant spread supports clinical M1.",
+        "source_fact_ids": [],
+        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "Recent imaging with CT of the chest, abdomen,\nand pelvis demonstrates multiple bilobar liver metastases",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "ajcc_m",
+        "node": "cm1",
+        "axis": "terms",
+        "state": "cm1"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "semantic_verification"
+      },
+      "fact_id": "fact-7eb8a5da95386a38"
+    },
+    {
+      "polarity": "positive",
+      "group": "ajcc_n",
+      "term": "pN1b",
+      "date": "2022",
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "initially diagnosed in 2022 as stage IIIB (pT3 pN1b cM0)",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:colon_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "initially diagnosed in 2022 as stage IIIB (pT3 pN1b cM0)",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "ajcc_n",
+        "node": "pn1b",
+        "axis": "terms",
+        "state": "pn1b"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "deterministic_validation"
+      },
+      "fact_id": "fact-ed01326e3cae6770"
+    },
+    {
+      "polarity": "positive",
+      "group": "ajcc_t",
+      "term": "pT3",
+      "date": "2022",
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "initially diagnosed in 2022 as stage IIIB (pT3 pN1b cM0)",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:colon_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "initially diagnosed in 2022 as stage IIIB (pT3 pN1b cM0)",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "ajcc_t",
+        "node": "pt3",
+        "axis": "terms",
+        "state": "pt3"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "deterministic_validation"
+      },
+      "fact_id": "fact-4ff49d40985e43b3"
+    },
+    {
+      "polarity": "positive",
+      "group": "biomarkers",
+      "term": "KRAS mutation detected",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "Molecular profiling of the primary tumor revealed a KRAS mutation (G12D)",
+      "rationale": "Molecular profiling reports a KRAS G12D mutation in the primary tumor.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:colon_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "Molecular profiling of the primary tumor revealed a KRAS\nmutation (G12D)",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "biomarkers",
+        "node": "kras",
+        "axis": "results",
+        "state": "positive"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "semantic_verification"
+      },
+      "fact_id": "fact-7b8000916082ec0a"
+    },
+    {
+      "polarity": "positive",
+      "group": "biomarkers",
+      "term": "No NRAS mutation detected",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "with NRAS and BRAF wild-type status",
+      "rationale": "NRAS is reported as wild-type, supporting no NRAS mutation detected.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:colon_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "with NRAS and BRAF wild-type status",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "biomarkers",
+        "node": "nras",
+        "axis": "results",
+        "state": "negative"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "semantic_verification"
+      },
+      "fact_id": "fact-f6a053f2abfb94b9"
+    },
+    {
+      "polarity": "positive",
+      "group": "biomarkers",
+      "term": "No BRAF mutation detected",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "with NRAS and BRAF wild-type status",
+      "rationale": "BRAF is reported as wild-type, supporting no BRAF mutation detected.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:colon_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "with NRAS and BRAF wild-type status",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "biomarkers",
+        "node": "braf",
+        "axis": "results",
+        "state": "negative"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "semantic_verification"
+      },
+      "fact_id": "fact-c165829cbfb54e2a"
+    },
+    {
+      "polarity": "positive",
+      "group": "biomarkers",
+      "term": "MSS",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "microsatellite stable disease",
+      "rationale": "The tumor is described as microsatellite stable, or MSS.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:colon_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "microsatellite\nstable disease",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "biomarkers",
+        "node": "msi",
+        "axis": "results",
+        "state": "mss"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "semantic_verification"
+      },
+      "fact_id": "fact-8451e286258ca88f"
+    },
+    {
+      "polarity": "positive",
+      "group": "broad_disease_stage",
+      "term": "advanced stage",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "Recent imaging with CT of the chest, abdomen, and pelvis demonstrates multiple bilobar liver metastases",
+      "rationale": "In the documented colon cancer, CT-confirmed liver metastases establish distant spread and support an advanced-stage assessment, not a late-stage designation.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:colon_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+        "evidence": "Recent imaging with CT of the chest, abdomen, and pelvis demonstrates multiple bilobar liver metastases",
+        "reason": "In the documented colon cancer, CT-confirmed liver metastases establish distant spread and support an advanced-stage assessment, not a late-stage designation.",
+        "source_fact_ids": [],
+        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "Recent imaging with CT of the chest, abdomen,\nand pelvis demonstrates multiple bilobar liver metastases",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "broad_disease_stage",
+        "node": "broad_disease_stage",
+        "axis": "broad_stage",
+        "state": "advanced"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "semantic_verification"
+      },
+      "fact_id": "fact-6acb23a01eb36a0d"
+    },
+    {
+      "polarity": "positive",
+      "group": "cancers",
+      "term": "Colon Cancer",
+      "date": "2022",
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "history of sigmoid colon adenocarcinoma initially diagnosed in 2022",
+      "rationale": "Intrinsic meaning of reviewed composition source:colon adenocarcinoma.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:colon_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": {
+        "action": "deterministic_validation",
+        "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+        "evidence": "history of sigmoid colon adenocarcinoma initially diagnosed in 2022",
+        "reason": "Intrinsic meaning of reviewed composition source:colon adenocarcinoma.",
+        "source_fact_ids": [],
+        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "history of sigmoid colon adenocarcinoma\ninitially diagnosed in 2022",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "cancers",
+        "node": "colon_cancer",
+        "axis": "terms",
+        "state": "colon_cancer"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "deterministic_validation"
+      },
+      "fact_id": "fact-385f41ef584c9167"
+    },
+    {
+      "polarity": "positive",
+      "group": "clinical_conditions",
+      "term": "anemia",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "a mild normocytic anemia",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:colon_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "a mild\nnormocytic anemia",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "clinical_conditions",
+        "node": "anemia",
+        "axis": "severity",
+        "state": "present"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "deterministic_validation"
+      },
+      "fact_id": "fact-78a8e49037f9a4bd"
+    },
+    {
+      "polarity": "positive",
+      "group": "disease_status",
+      "term": "newly diagnosed disease",
+      "date": "2022",
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "history of sigmoid colon adenocarcinoma initially diagnosed in 2022",
+      "rationale": "The cancer was 'initially diagnosed in 2022,' supporting a newly diagnosed state at that historical diagnosis, not at the later metastatic assessment.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:colon_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+        "evidence": "history of sigmoid colon adenocarcinoma initially diagnosed in 2022",
+        "reason": "The cancer was 'initially diagnosed in 2022,' supporting a newly diagnosed state at that historical diagnosis, not at the later metastatic assessment.",
+        "source_fact_ids": [],
+        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "history of sigmoid colon adenocarcinoma\ninitially diagnosed in 2022",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "disease_status",
+        "node": "disease_status",
+        "axis": "results",
+        "state": "newly_diagnosed"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "semantic_verification"
+      },
+      "fact_id": "fact-062c1478dd430ed8"
+    },
+    {
+      "polarity": "positive",
+      "group": "disease_status",
+      "term": "recurrent disease",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "He remained disease-free for approximately 18 months. He now presents with fatigue and mild right upper quadrant discomfort. His performance status is ECOG 1. Recent imaging with CT of the chest, abdomen, and pelvis demonstrates multiple bilobar liver metastases",
+      "rationale": "After resection and chemotherapy, he 'remained disease-free for approximately 18 months'; newly demonstrated liver metastases therefore support distant recurrence. No local recurrence does not negate it.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:colon_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+        "evidence": "He remained disease-free for approximately 18 months. He now presents with fatigue and mild right upper quadrant discomfort. His performance status is ECOG 1. Recent imaging with CT of the chest, abdomen, and pelvis demonstrates multiple bilobar liver metastases",
+        "reason": "After resection and chemotherapy, he 'remained disease-free for approximately 18 months'; newly demonstrated liver metastases therefore support distant recurrence. No local recurrence does not negate it.",
+        "source_fact_ids": [],
+        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "He remained disease-free for approximately 18 months. He now\npresents with fatigue and mild right upper quadrant discomfort. His\nperformance status is ECOG 1. Recent imaging with CT of the chest, abdomen,\nand pelvis demonstrates multiple bilobar liver metastases",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "disease_status",
+        "node": "disease_status",
+        "axis": "results",
+        "state": "recurrent"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "semantic_verification"
+      },
+      "fact_id": "fact-7ca78406e0d37253"
+    },
+    {
+      "polarity": "positive",
+      "group": "histologic_invasiveness",
+      "term": "invasive",
+      "date": "2022",
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "sigmoid colon adenocarcinoma initially diagnosed in 2022 as stage IIIB (pT3 pN1b cM0)",
+      "rationale": "The initial colon adenocarcinoma was staged pT3, which establishes invasion beyond the bowel wall rather than in-situ disease.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:colon_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+        "evidence": "sigmoid colon adenocarcinoma initially diagnosed in 2022 as stage IIIB (pT3 pN1b cM0)",
+        "reason": "The initial colon adenocarcinoma was staged pT3, which establishes invasion beyond the bowel wall rather than in-situ disease.",
+        "source_fact_ids": [],
+        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "sigmoid colon adenocarcinoma\ninitially diagnosed in 2022 as stage IIIB (pT3 pN1b cM0)",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "histologic_invasiveness",
+        "node": "histologic_invasiveness",
+        "axis": "results",
+        "state": "invasive"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "semantic_verification"
+      },
+      "fact_id": "fact-327f1ba17bd4fc51"
+    },
+    {
+      "polarity": "positive",
+      "group": "histologies",
+      "term": "adenocarcinoma",
+      "date": "2022",
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "sigmoid colon adenocarcinoma initially diagnosed in 2022",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:colon_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "sigmoid colon adenocarcinoma\ninitially diagnosed in 2022",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "histologies",
+        "node": "adenocarcinoma",
+        "axis": "terms",
+        "state": "adenocarcinoma"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "deterministic_validation"
+      },
+      "fact_id": "fact-b0403471e989f434"
+    },
+    {
+      "polarity": "positive",
+      "group": "lab_values",
+      "term": "CEA value reported",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "CEA of 145 ng/mL",
+      "rationale": "Reported source measurement; no reference interpretation inferred.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:colon_cancer",
+      "source_concept": null,
+      "source_value": {
+        "type": null,
+        "value": 145.0,
+        "comparator": null,
+        "unit": {
+          "system": null,
+          "code": "ng/mL",
+          "display": "ng/mL"
+        },
+        "codings": [],
+        "text": null,
+        "reference_ranges": []
+      },
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "CEA of 145 ng/mL",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "lab_values",
+        "node": "cea",
+        "axis": "observation",
+        "state": "reported"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "deterministic_validation"
+      },
+      "fact_id": "fact-1b75bd9407cd79c9"
+    },
+    {
+      "polarity": "positive",
+      "group": "metastatic_sites",
+      "term": "liver metastases",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "Recent imaging with CT of the chest, abdomen, and pelvis demonstrates multiple bilobar liver metastases",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:colon_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "Recent imaging with CT of the chest, abdomen,\nand pelvis demonstrates multiple bilobar liver metastases",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "metastatic_sites",
+        "node": "liver_metastases",
+        "axis": "results",
+        "state": "positive"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "deterministic_validation"
+      },
+      "fact_id": "fact-15a9d120c7ac6bff"
+    },
+    {
+      "polarity": "positive",
+      "group": "performance",
+      "term": "ECOG 1",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "His performance status is ECOG 1.",
+      "rationale": "Explicit score.ecog == 1 satisfies the reviewed interval.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:colon_cancer",
+      "source_concept": null,
+      "source_value": {
+        "type": "Quantity",
+        "value": 1.0,
+        "comparator": null,
+        "unit": null,
+        "codings": [],
+        "text": null,
+        "reference_ranges": []
+      },
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "His\nperformance status is ECOG 1.",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "performance",
+        "node": "ecog",
+        "axis": "terms",
+        "state": "1"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "deterministic_validation"
+      },
+      "fact_id": "fact-af11d10be5787f09"
+    },
+    {
+      "polarity": "positive",
+      "group": "residual_disease",
+      "term": "no residual disease",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "He underwent curative-intent resection with negative margins followed by adjuvant FOLFOX chemotherapy. He remained disease-free for approximately 18 months.",
+      "rationale": "Following resection and chemotherapy, he 'remained disease-free for approximately 18 months,' supporting no clinically detected remaining disease during that historical post-treatment interval, not at the current metastatic assessment.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:colon_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+        "evidence": "He underwent curative-intent resection with negative margins followed by adjuvant FOLFOX chemotherapy. He remained disease-free for approximately 18 months.",
+        "reason": "Following resection and chemotherapy, he 'remained disease-free for approximately 18 months,' supporting no clinically detected remaining disease during that historical post-treatment interval, not at the current metastatic assessment.",
+        "source_fact_ids": [],
+        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "He underwent\ncurative-intent resection with negative margins followed by adjuvant FOLFOX\nchemotherapy. He remained disease-free for approximately 18 months.",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "residual_disease",
+        "node": "residual_disease",
+        "axis": "results",
+        "state": "negative"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "semantic_verification"
+      },
+      "fact_id": "fact-161ddeaf2a2e2a9b"
+    },
+    {
+      "polarity": "positive",
+      "group": "solid_tumor_extent",
+      "term": "regional lymph node(s) positive",
+      "date": "2022",
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "initially diagnosed in 2022 as stage IIIB (pT3 pN1b cM0)",
+      "rationale": "The initial colon cancer stage includes pN1b, which denotes positive regional lymph nodes.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:colon_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+        "evidence": "initially diagnosed in 2022 as stage IIIB (pT3 pN1b cM0)",
+        "reason": "The initial colon cancer stage includes pN1b, which denotes positive regional lymph nodes.",
+        "source_fact_ids": [],
+        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "initially diagnosed in 2022 as stage IIIB (pT3 pN1b cM0)",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "solid_tumor_extent",
+        "node": "regional_lymph_nodes",
+        "axis": "results",
+        "state": "positive"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "semantic_verification"
+      },
+      "fact_id": "fact-4b88e0d2ed41ae7a"
+    },
+    {
+      "polarity": "positive",
+      "group": "solid_tumor_extent",
+      "term": "no distant metastases",
+      "date": "2022",
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "initially diagnosed in 2022 as stage IIIB (pT3 pN1b cM0)",
+      "rationale": "The initial 2022 stage includes cM0, denoting no clinically identified distant metastases at that time; later metastases do not change that historical assessment.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:colon_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+        "evidence": "initially diagnosed in 2022 as stage IIIB (pT3 pN1b cM0)",
+        "reason": "The initial 2022 stage includes cM0, denoting no clinically identified distant metastases at that time; later metastases do not change that historical assessment.",
+        "source_fact_ids": [],
+        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "initially diagnosed in 2022 as stage IIIB (pT3 pN1b cM0)",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "solid_tumor_extent",
+        "node": "distant_metastases",
+        "axis": "results",
+        "state": "negative"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "semantic_verification"
+      },
+      "fact_id": "fact-7134b410c9c61a7c"
+    },
+    {
+      "polarity": "positive",
+      "group": "solid_tumor_extent",
+      "term": "distant metastases",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "Recent imaging with CT of the chest, abdomen, and pelvis demonstrates multiple bilobar liver metastases",
+      "rationale": "The documented colon cancer now has liver metastases, which are distant metastases from a sigmoid-colon primary.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:colon_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+        "evidence": "Recent imaging with CT of the chest, abdomen, and pelvis demonstrates multiple bilobar liver metastases",
+        "reason": "The documented colon cancer now has liver metastases, which are distant metastases from a sigmoid-colon primary.",
+        "source_fact_ids": [],
+        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "Recent imaging with CT of the chest, abdomen,\nand pelvis demonstrates multiple bilobar liver metastases",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "solid_tumor_extent",
+        "node": "distant_metastases",
+        "axis": "results",
+        "state": "positive"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "semantic_verification"
+      },
+      "fact_id": "fact-e7beb2462cdb797c"
+    },
+    {
+      "polarity": "positive",
+      "group": "stages",
+      "term": "Stage IIIB",
+      "date": "2022",
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "initially diagnosed in 2022 as stage IIIB (pT3 pN1b cM0)",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:colon_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "initially diagnosed in 2022 as stage IIIB (pT3 pN1b cM0)",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "stages",
+        "node": "stage_iiib",
+        "axis": "terms",
+        "state": "stage_iiib"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "deterministic_validation"
+      },
+      "fact_id": "fact-05ab476071462714"
+    },
+    {
+      "polarity": "positive",
+      "group": "stages",
+      "term": "Stage IV",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "Recent imaging with CT of the chest, abdomen, and pelvis demonstrates multiple bilobar liver metastases",
+      "rationale": "CT-demonstrated liver metastases in colon cancer support Stage IV at the later metastatic assessment, separate from the initial Stage IIIB.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:colon_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+        "evidence": "Recent imaging with CT of the chest, abdomen, and pelvis demonstrates multiple bilobar liver metastases",
+        "reason": "CT-demonstrated liver metastases in colon cancer support Stage IV at the later metastatic assessment, separate from the initial Stage IIIB.",
+        "source_fact_ids": [],
+        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "Recent imaging with CT of the chest, abdomen,\nand pelvis demonstrates multiple bilobar liver metastases",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "stages",
+        "node": "stage_iv",
+        "axis": "terms",
+        "state": "stage_iv"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "semantic_verification"
+      },
+      "fact_id": "fact-59b5a7ba43185013"
+    },
+    {
+      "polarity": "positive",
+      "group": "treatment_intent",
+      "term": "curative intent",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "He underwent curative-intent resection with negative margins",
+      "rationale": "The completed resection is explicitly described as 'curative-intent.'",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:colon_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "He underwent\ncurative-intent resection with negative margins",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "treatment_intent",
+        "node": "curative_intent",
+        "axis": "terms",
+        "state": "curative_intent"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "semantic_verification"
+      },
+      "fact_id": "fact-d664ed63e095ecbf"
+    },
+    {
+      "polarity": "positive",
+      "group": "treatment_setting",
+      "term": "adjuvant setting",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "He underwent curative-intent resection with negative margins followed by adjuvant FOLFOX chemotherapy.",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:colon_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "He underwent\ncurative-intent resection with negative margins followed by adjuvant FOLFOX\nchemotherapy.",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "treatment_setting",
+        "node": "adjuvant_setting",
+        "axis": "terms",
+        "state": "adjuvant"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "deterministic_validation"
+      },
+      "fact_id": "fact-df24ab93e312009a"
+    },
+    {
+      "polarity": "positive",
+      "group": "regimens",
+      "term": "FOLFOX",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "He underwent curative-intent resection with negative margins followed by adjuvant FOLFOX chemotherapy.",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:colon_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": "received",
+      "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "He underwent\ncurative-intent resection with negative margins followed by adjuvant FOLFOX\nchemotherapy.",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "regimens",
+        "node": "folfox",
+        "axis": "terms",
+        "state": "folfox"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "deterministic_validation"
+      },
+      "fact_id": "fact-dfd2ce48c6e0698c"
+    },
+    {
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "R0 resection",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "He underwent curative-intent resection with negative margins",
+      "rationale": "He underwent resection 'with negative margins,' supporting a margin-negative, R0 resection.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:colon_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+        "evidence": "He underwent curative-intent resection with negative margins",
+        "reason": "He underwent resection 'with negative margins,' supporting a margin-negative, R0 resection.",
+        "source_fact_ids": [],
+        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "He underwent\ncurative-intent resection with negative margins",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "therapies",
+        "node": "r0_resection",
+        "axis": "terms",
+        "state": "r0_resection"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "semantic_verification"
+      },
+      "fact_id": "fact-6a62c2347823c6fa"
+    },
+    {
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "chemotherapy",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "He underwent curative-intent resection with negative margins followed by adjuvant FOLFOX chemotherapy.",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:colon_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": "received",
+      "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "He underwent\ncurative-intent resection with negative margins followed by adjuvant FOLFOX\nchemotherapy.",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "therapies",
+        "node": "chemotherapy",
+        "axis": "terms",
+        "state": "chemotherapy"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "deterministic_validation"
+      },
+      "fact_id": "fact-6774a1a7a468dc0f"
+    }
+  ],
+  "cancer_contexts": [
+    {
+      "context_ref": "cancer:colon_cancer",
+      "cancer_term": "Colon Cancer",
+      "episode_key": null,
+      "diagnosis_date": "2022",
+      "evidence": "history of sigmoid colon adenocarcinoma initially diagnosed in 2022",
+      "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text"
+    }
+  ],
+  "future_treatment_mentions": [],
+  "therapy_course_mentions": [
+    {
+      "course_id": "course-b6f8272396d8a147",
+      "status": "received",
+      "episode_ref": null,
+      "cancer_context_ref": "cancer:colon_cancer",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "concepts": [
+        {
+          "kind": "tx_ref",
+          "category": "regimens",
+          "term": "FOLFOX"
+        },
+        {
+          "kind": "tx_ref",
+          "category": "therapies",
+          "term": "R0 resection"
+        },
+        {
+          "kind": "tx_ref",
+          "category": "therapies",
+          "term": "chemotherapy"
+        },
+        {
+          "kind": "tx_ref",
+          "category": "therapies",
+          "term": "cancer-directed therapy"
+        }
+      ],
+      "delivery_pattern": "sequential",
+      "delivery_ids": [],
+      "outcomes": [],
+      "evidence": "He underwent curative-intent resection with negative margins followed by adjuvant FOLFOX chemotherapy.",
+      "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+      "source_fact_ids": [],
+      "components": [
+        {
+          "component_id": "component-c1cacf8b5fb1d878",
+          "concepts": [
+            {
+              "kind": "tx_ref",
+              "category": "therapies",
+              "term": "R0 resection"
+            },
+            {
+              "kind": "tx_ref",
+              "category": "therapies",
+              "term": "cancer-directed therapy"
+            }
+          ],
+          "evidence": "He underwent curative-intent resection with negative margins",
+          "effective": {
+            "start": null,
+            "end": null,
+            "precision": "unknown",
+            "start_date": null,
+            "end_date": null
+          },
+          "delivery_pattern": null,
+          "source_fact_ids": []
+        },
+        {
+          "component_id": "component-78a857bdbd4e11de",
+          "concepts": [
+            {
+              "kind": "tx_ref",
+              "category": "regimens",
+              "term": "FOLFOX"
+            },
+            {
+              "kind": "tx_ref",
+              "category": "therapies",
+              "term": "chemotherapy"
+            },
+            {
+              "kind": "tx_ref",
+              "category": "therapies",
+              "term": "cancer-directed therapy"
+            }
+          ],
+          "evidence": "He underwent curative-intent resection with negative margins followed by adjuvant FOLFOX chemotherapy.",
+          "effective": {
+            "start": null,
+            "end": null,
+            "precision": "unknown",
+            "start_date": null,
+            "end_date": null
+          },
+          "delivery_pattern": null,
+          "source_fact_ids": []
+        }
+      ]
+    }
+  ],
+  "treatment_counts": [],
+  "sources": [
+    {
+      "resource_type": "PlainTextDocument",
+      "resource_id": "test_07",
+      "fhir_path": "PlainTextDocument.text",
+      "date": null,
+      "source_order": 0,
+      "encounter_refs": [],
+      "reason_refs": [],
+      "quote_positions": {
+        "64-year-old": [
+          10
+        ],
+        "This is a 64-year-old": [
+          0
+        ],
+        "male": [
+          22
+        ],
+        "This is a 64-year-old male": [
+          0
+        ],
+        "initially diagnosed in 2022 as stage IIIB (pT3 pN1b cM0)": [
+          74
+        ],
+        "Recent imaging with CT of the chest, abdomen, and pelvis demonstrates multiple bilobar liver metastases": [
+          394
+        ],
+        "Molecular profiling of the primary tumor revealed a KRAS mutation (G12D)": [
+          894
+        ],
+        "with NRAS and BRAF wild-type status": [
+          968
+        ],
+        "microsatellite stable disease": [
+          1008
+        ],
+        "history of sigmoid colon adenocarcinoma initially diagnosed in 2022": [
+          34
+        ],
+        "a mild normocytic anemia": [
+          868
+        ],
+        "He remained disease-free for approximately 18 months. He now presents with fatigue and mild right upper quadrant discomfort. His performance status is ECOG 1. Recent imaging with CT of the chest, abdomen, and pelvis demonstrates multiple bilobar liver metastases": [
+          235
+        ],
+        "sigmoid colon adenocarcinoma initially diagnosed in 2022 as stage IIIB (pT3 pN1b cM0)": [
+          45
+        ],
+        "sigmoid colon adenocarcinoma initially diagnosed in 2022": [
+          45
+        ],
+        "CEA of 145 ng/mL": [
+          808
+        ],
+        "His performance status is ECOG 1.": [
+          360
+        ],
+        "He underwent curative-intent resection with negative margins followed by adjuvant FOLFOX chemotherapy. He remained disease-free for approximately 18 months.": [
+          132
+        ],
+        "He underwent curative-intent resection with negative margins": [
+          132
+        ],
+        "He underwent curative-intent resection with negative margins followed by adjuvant FOLFOX chemotherapy.": [
+          132
+        ]
+      }
+    }
+  ],
+  "source_documents": [
+    {
+      "source_ref": "PlainTextDocument/test_07:PlainTextDocument.text",
+      "documentation_date": null
+    }
+  ],
+  "warnings": [],
+  "errors": [],
+  "debug_artifacts": {
+    "run_config": {
+      "llm_provider": "openai",
+      "openrouter": {
+        "model_name": "deepseek/deepseek-v4.1-flash",
+        "models": {},
+        "reasoning_effort": "max",
+        "max_output_tokens": 128000,
+        "timeout_seconds": 1800.0,
+        "require_parameters": true,
+        "allow_fallbacks": true,
+        "quantizations": [
+          "fp8",
+          "fp16",
+          "bf16",
+          "fp32"
+        ]
+      },
+      "document_model_name": "gpt-6-sol",
+      "document_model_reasoning_effort": "xhigh",
+      "screen_cancer_text_model_name": "gpt-6-luna",
+      "screen_cancer_text_model_reasoning_effort": "xhigh",
+      "screen_cancer_text_batch_max_items": 20,
+      "screen_cancer_text_batch_max_chars": 12000,
+      "structured_model_name": "gpt-6-sol",
+      "structured_model_reasoning_effort": "xhigh",
+      "allow_interpretation": true,
+      "enable_document_llm": true,
+      "enable_semantic_verification": true,
+      "enable_cancer_text_screening": true,
+      "enable_cancer_text_screening_regex": true,
+      "enable_cancer_text_screening_llm": true,
+      "enable_structured_llm": true,
+      "document_llm_workers": 4,
+      "document_batch_max_items": 1,
+      "document_batch_max_chars": 12000,
+      "document_max_chars": 0,
+      "document_chunk_chars": 12000,
+      "document_chunk_overlap_chars": 1000,
+      "llm_timeout_seconds": 240.0,
+      "llm_connect_timeout_seconds": 5.0,
+      "llm_max_retries": 2,
+      "enable_prompt_cache": true,
+      "prompt_cache_key_prefix": "oncoparser"
+    },
+    "benchmark_curation": {
+      "kind": "source_curated_text_benchmark",
+      "curated_at": "2026-11-03T18:35:51.286950+00:00",
+      "basis": "OpenAI GPT-6 Sol/xhigh extraction, independently checked against the original note",
+      "original_extraction_sha256": "afd015d771f6dd8a60ec6c29d93113746a74a2c7f072d8e2687f1158b7e9bfdd",
+      "source_sha256": "9ff7c9be0b0a9de7a56b4263fb621096a40b195a544f59d42edc6bf5476a720c",
+      "llm_calls_for_curation": 0,
+      "changes": [],
+      "preserved": "Original run_time, run_config and llm_usage describe the seed extraction, not this curation."
+    }
+  },
+  "llm_usage": {
+    "total": {
+      "calls": 2,
+      "input_tokens": 67848,
+      "cached_input_tokens": 55711,
+      "uncached_input_tokens": 12137,
+      "output_tokens": 14244,
+      "total_tokens": 82092,
+      "time_elapsed": 96.6,
+      "estimated_cost_usd": 0.1837537,
+      "cost_estimate_available": true,
+      "clock_time_elapsed": 98.2
+    }
+  },
+  "allow_interpretation": true
+}
