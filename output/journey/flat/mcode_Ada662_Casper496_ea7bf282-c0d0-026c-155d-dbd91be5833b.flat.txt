@@ -1,0 +1,58 @@
+age	50 <= age < 60
+ajcc_m	M0
+ajcc_n	N0
+broad_disease_stage	early stage
+cancers	Lung Cancer
+cancers	Non-Small Cell Lung Cancer
+cancers	Solid Tumor
+clinical_conditions	BMI high
+drug_classes	microtubule inhibitors
+drug_classes	platinum agents
+drug_classes	taxanes
+drugs	cisplatin
+drugs	paclitaxel
+gender	female
+histologic_invasiveness	invasive
+histologies	non-small cell
+lab_values	albumin high
+lab_values	albumin normal
+lab_values	alkaline phosphatase value reported
+lab_values	ALT high
+lab_values	ALT normal
+lab_values	AST normal
+lab_values	AST value reported
+lab_values	bilirubin normal
+lab_values	bilirubin value reported
+lab_values	creatinine high
+lab_values	Hb normal
+lab_values	Hb value reported
+lab_values	HCT low
+lab_values	HCT normal
+lab_values	inadequate GFR
+lab_values	platelet count normal
+lab_values	RBC low
+lab_values	RBC normal
+lab_values	urine protein high
+lab_values	WBC low
+lab_values	WBC normal
+performance	deceased
+solid_tumor_extent	localized
+solid_tumor_extent	no distant metastases
+solid_tumor_extent	regional lymph node(s) negative
+stages	Stage I
+therapies	biopsy
+therapies	cancer-directed therapy
+therapies	chemotherapy
+therapies	hospice care
+therapies	radiation therapy
+therapies	systemic therapy
+proposed_therapies:
+proposed_therapies/therapies	hospice care
+proposed_therapies/drugs	cisplatin
+proposed_therapies/drugs	paclitaxel
+proposed_therapies/drug_classes	platinum agents
+proposed_therapies/therapies	chemotherapy
+proposed_therapies/therapies	cancer-directed therapy
+proposed_therapies/therapies	systemic therapy
+proposed_therapies/drug_classes	microtubule inhibitors
+proposed_therapies/drug_classes	taxanes

@@ -1,0 +1,217 @@
+patient_id:	a14e3767-53d9-17db-0259-6e88dfcabd2f
+bundle_path:	mcode/Abby752_Fisher429_a14e3767-53d9-17db-0259-6e88dfcabd2f.json
+input_type:	fhir_bundle
+run_time:	2026-12-11T19:46:14Z
+matched_terms:
+date	documentation_date	cancer	status	category	term	sequence	value	source_key
+1996-02-29	1996-02-29	unknown	fact	clinical_conditions	BMI high	#?		http://snomed.info/sct|162864005
+unknown	1996-02-29	unknown	fact	clinical_conditions	BMI high	#?		
+2013-04-11	2013-04-11	unknown	fact	clinical_conditions	BMI high	#?	32.37 kg/m2	http://loinc.org|39156-5
+2016-04-14	2016-04-14	unknown	fact	clinical_conditions	BMI high	#?	32.37 kg/m2	http://loinc.org|39156-5
+2016-04-14	2016-04-14	unknown	fact	lab_values	HCT normal		37.103 %	http://loinc.org|4544-3
+2016-04-14	2016-04-14	unknown	fact	lab_values	Hb value reported		17.123 g/dL	http://loinc.org|718-7
+2016-04-14	2016-04-14	unknown	fact	lab_values	RBC normal		4.7091 10*6/uL	http://loinc.org|789-8
+2016-04-14	2016-04-14	unknown	fact	lab_values	WBC normal		9.5624 10*3/uL	http://loinc.org|6690-2
+2016-04-14	2016-04-14	unknown	fact	lab_values	platelet count normal		237.49 10*3/uL	http://loinc.org|777-3
+2018-04-22	2018-04-22	Colon Cancer	fact	cancers	Colon Cancer			http://snomed.info/sct|363406005
+2018-04-22	2018-04-22	Colon Cancer	fact	cancers	Colorectal Cancer			http://snomed.info/sct|363406005
+2018-04-22	2018-04-22	Colon Cancer	fact	cancers	Solid Tumor			http://snomed.info/sct|363406005
+unknown	2018-04-22	Colon Cancer	fact	cancers	Colon Cancer			
+unknown	2018-04-22	Colon Cancer	fact	cancers	Colorectal Cancer			
+unknown	2018-04-22	Colon Cancer	fact	cancers	Solid Tumor			
+unknown	2018-05-03	Colon Cancer	fact	cancers	Colon Cancer			
+unknown	2018-05-03	Colon Cancer	fact	cancers	Colorectal Cancer			
+unknown	2018-05-03	Colon Cancer	fact	cancers	Solid Tumor			
+unknown	2018-05-03	Colon Cancer	fact	therapies	cancer surgery			
+unknown	2018-05-03	Colon Cancer	fact	therapies	cancer-directed therapy			
+2018-05-17	2018-05-17	Colon Cancer	fact	lab_values	ALT high		49.209 U/L	http://loinc.org|1742-6
+2018-05-17	2018-05-17	Colon Cancer	fact	lab_values	AST normal		36.977 U/L	http://loinc.org|1920-8
+2018-05-17	2018-05-17	Colon Cancer	fact	lab_values	HCT low		34.455 %	http://loinc.org|4544-3
+2018-05-17	2018-05-17	Colon Cancer	fact	lab_values	Hb normal		12.687 g/dL	http://loinc.org|718-7
+2018-05-17	2018-05-17	Colon Cancer	fact	lab_values	RBC normal		4.186 10*6/uL	http://loinc.org|789-8
+2018-05-17	2018-05-17	Colon Cancer	fact	lab_values	WBC low		1.8639 10*3/uL	http://loinc.org|6690-2
+2018-05-17	2018-05-17	Colon Cancer	fact	lab_values	albumin normal		4.974 g/dL	http://loinc.org|1751-7
+2018-05-17	2018-05-17	Colon Cancer	fact	lab_values	alkaline phosphatase value reported		60.051 U/L	http://loinc.org|6768-6
+2018-05-17	2018-05-17	Colon Cancer	fact	lab_values	bilirubin normal		0.50459 mg/dL	http://loinc.org|1975-2
+2018-05-17	2018-05-17	Colon Cancer	fact	lab_values	creatinine high		3.2651 mg/dL	http://loinc.org|38483-4
+2018-05-17	2018-05-17	Colon Cancer	fact	lab_values	inadequate GFR		23.147 mL/min	http://loinc.org|33914-3
+2018-05-17	2018-05-17	Colon Cancer	fact	lab_values	platelet count normal		314.86 10*3/uL	http://loinc.org|777-3
+2018-05-17	unknown	Colon Cancer	fact	therapies	cancer-directed therapy			http://snomed.info/sct|703423002
+2018-05-17	unknown	Colon Cancer	fact	therapies	chemotherapy			http://snomed.info/sct|703423002
+2018-05-17	unknown	Colon Cancer	fact	therapies	radiation therapy			http://snomed.info/sct|703423002
+unknown	2018-05-17	Colon Cancer	fact	cancers	Colon Cancer			
+unknown	2018-05-17	Colon Cancer	fact	cancers	Colorectal Cancer			
+unknown	2018-05-17	Colon Cancer	fact	cancers	Solid Tumor			
+unknown	2018-05-17	Colon Cancer	fact	therapies	cancer-directed therapy			
+unknown	2018-05-17	Colon Cancer	fact	therapies	chemotherapy			
+unknown	2018-05-17	Colon Cancer	fact	therapies	radiation therapy			
+unknown	2018-05-17	Colon Cancer	planned	drugs	leucovorin			
+unknown	2018-05-17	Colon Cancer	planned	drug_classes	folate analogs			
+unknown	2018-05-17	Colon Cancer	planned	therapies	cancer-directed therapy			
+unknown	2018-05-17	Colon Cancer	planned	drug_classes	antimetabolites			
+unknown	2018-05-17	Colon Cancer	planned	therapies	chemotherapy			
+unknown	2018-05-17	Colon Cancer	planned	drugs	oxaliplatin			
+unknown	2018-05-17	Colon Cancer	planned	drug_classes	platinum agents			
+unknown	2018-05-17	Colon Cancer	planned	therapies	chemotherapy			
+unknown	2018-05-17	Colon Cancer	planned	therapies	cancer-directed therapy			
+unknown	2018-05-17	Colon Cancer	planned	therapies	systemic therapy			
+unknown	2018-05-17	Colon Cancer	planned	drugs	leucovorin			
+unknown	2018-05-17	Colon Cancer	planned	drug_classes	folate analogs			
+unknown	2018-05-17	Colon Cancer	planned	therapies	cancer-directed therapy			
+unknown	2018-05-17	Colon Cancer	planned	drug_classes	antimetabolites			
+unknown	2018-05-17	Colon Cancer	planned	therapies	chemotherapy			
+unknown	2018-05-17	Colon Cancer	planned	drugs	oxaliplatin			
+unknown	2018-05-17	Colon Cancer	planned	drug_classes	platinum agents			
+unknown	2018-05-17	Colon Cancer	planned	therapies	chemotherapy			
+unknown	2018-05-17	Colon Cancer	planned	therapies	cancer-directed therapy			
+unknown	2018-05-17	Colon Cancer	planned	therapies	systemic therapy			
+2018-06-18	2018-06-18	Colon Cancer	fact	lab_values	ALT high		58.405 U/L	http://loinc.org|1742-6
+2018-06-18	2018-06-18	Colon Cancer	fact	lab_values	AST normal		37.406 U/L	http://loinc.org|1920-8
+2018-06-18	2018-06-18	Colon Cancer	fact	lab_values	HCT low		30.493 %	http://loinc.org|4544-3
+2018-06-18	2018-06-18	Colon Cancer	fact	lab_values	Hb low		8.353 g/dL	http://loinc.org|718-7
+2018-06-18	2018-06-18	Colon Cancer	fact	lab_values	RBC normal		4.8538 10*6/uL	http://loinc.org|789-8
+2018-06-18	2018-06-18	Colon Cancer	fact	lab_values	WBC low		3.1841 10*3/uL	http://loinc.org|6690-2
+2018-06-18	2018-06-18	Colon Cancer	fact	lab_values	albumin normal		4.6425 g/dL	http://loinc.org|1751-7
+2018-06-18	2018-06-18	Colon Cancer	fact	lab_values	alkaline phosphatase value reported		59.097 U/L	http://loinc.org|6768-6
+2018-06-18	2018-06-18	Colon Cancer	fact	lab_values	bilirubin normal		1.0303 mg/dL	http://loinc.org|1975-2
+2018-06-18	2018-06-18	Colon Cancer	fact	lab_values	creatinine high		3.3225 mg/dL	http://loinc.org|38483-4
+2018-06-18	2018-06-18	Colon Cancer	fact	lab_values	inadequate GFR		23.561 mL/min	http://loinc.org|33914-3
+2018-06-18	2018-06-18	Colon Cancer	fact	lab_values	platelet count normal		163.3 10*3/uL	http://loinc.org|777-3
+2018-06-18	unknown	Colon Cancer	fact	therapies	cancer-directed therapy			http://snomed.info/sct|703423002
+2018-06-18	unknown	Colon Cancer	fact	therapies	chemotherapy			http://snomed.info/sct|703423002
+2018-06-18	unknown	Colon Cancer	fact	therapies	radiation therapy			http://snomed.info/sct|703423002
+unknown	2018-06-18	Colon Cancer	fact	cancers	Colon Cancer			
+unknown	2018-06-18	Colon Cancer	fact	cancers	Colorectal Cancer			
+unknown	2018-06-18	Colon Cancer	fact	cancers	Solid Tumor			
+unknown	2018-06-18	Colon Cancer	fact	therapies	cancer-directed therapy			
+unknown	2018-06-18	Colon Cancer	fact	therapies	chemotherapy			
+unknown	2018-06-18	Colon Cancer	fact	therapies	radiation therapy			
+2018-07-22	2018-07-22	Colon Cancer	fact	lab_values	ALT normal		23.287 U/L	http://loinc.org|1742-6
+2018-07-22	2018-07-22	Colon Cancer	fact	lab_values	AST normal		18.599 U/L	http://loinc.org|1920-8
+2018-07-22	2018-07-22	Colon Cancer	fact	lab_values	HCT low		32.164 %	http://loinc.org|4544-3
+2018-07-22	2018-07-22	Colon Cancer	fact	lab_values	Hb normal		13.421 g/dL	http://loinc.org|718-7
+2018-07-22	2018-07-22	Colon Cancer	fact	lab_values	RBC normal		4.0566 10*6/uL	http://loinc.org|789-8
+2018-07-22	2018-07-22	Colon Cancer	fact	lab_values	WBC low		3.2999 10*3/uL	http://loinc.org|6690-2
+2018-07-22	2018-07-22	Colon Cancer	fact	lab_values	albumin normal		4.5999 g/dL	http://loinc.org|1751-7
+2018-07-22	2018-07-22	Colon Cancer	fact	lab_values	alkaline phosphatase value reported		31.485 U/L	http://loinc.org|6768-6
+2018-07-22	2018-07-22	Colon Cancer	fact	lab_values	bilirubin normal		1.0028 mg/dL	http://loinc.org|1975-2
+2018-07-22	2018-07-22	Colon Cancer	fact	lab_values	creatinine high		2.8116 mg/dL	http://loinc.org|38483-4
+2018-07-22	2018-07-22	Colon Cancer	fact	lab_values	inadequate GFR		24.08 mL/min	http://loinc.org|33914-3
+2018-07-22	2018-07-22	Colon Cancer	fact	lab_values	platelet count normal		366.04 10*3/uL	http://loinc.org|777-3
+2018-07-22	unknown	Colon Cancer	fact	therapies	cancer-directed therapy			http://snomed.info/sct|703423002
+2018-07-22	unknown	Colon Cancer	fact	therapies	chemotherapy			http://snomed.info/sct|703423002
+2018-07-22	unknown	Colon Cancer	fact	therapies	radiation therapy			http://snomed.info/sct|703423002
+unknown	2018-07-22	Colon Cancer	fact	cancers	Colon Cancer			
+unknown	2018-07-22	Colon Cancer	fact	cancers	Colorectal Cancer			
+unknown	2018-07-22	Colon Cancer	fact	cancers	Solid Tumor			
+unknown	2018-07-22	Colon Cancer	fact	therapies	cancer-directed therapy			
+unknown	2018-07-22	Colon Cancer	fact	therapies	chemotherapy			
+unknown	2018-07-22	Colon Cancer	fact	therapies	radiation therapy			
+2018-08-20	2018-08-20	Colon Cancer	fact	lab_values	ALT normal		31.359 U/L	http://loinc.org|1742-6
+2018-08-20	2018-08-20	Colon Cancer	fact	lab_values	AST normal		25.677 U/L	http://loinc.org|1920-8
+2018-08-20	2018-08-20	Colon Cancer	fact	lab_values	HCT low		26.64 %	http://loinc.org|4544-3
+2018-08-20	2018-08-20	Colon Cancer	fact	lab_values	Hb low		8.8913 g/dL	http://loinc.org|718-7
+2018-08-20	2018-08-20	Colon Cancer	fact	lab_values	RBC normal		5.4535 10*6/uL	http://loinc.org|789-8
+2018-08-20	2018-08-20	Colon Cancer	fact	lab_values	WBC normal		4.3479 10*3/uL	http://loinc.org|6690-2
+2018-08-20	2018-08-20	Colon Cancer	fact	lab_values	albumin normal		4.181 g/dL	http://loinc.org|1751-7
+2018-08-20	2018-08-20	Colon Cancer	fact	lab_values	alkaline phosphatase value reported		74.599 U/L	http://loinc.org|6768-6
+2018-08-20	2018-08-20	Colon Cancer	fact	lab_values	bilirubin normal		0.47307 mg/dL	http://loinc.org|1975-2
+2018-08-20	2018-08-20	Colon Cancer	fact	lab_values	creatinine high		2.9565 mg/dL	http://loinc.org|38483-4
+2018-08-20	2018-08-20	Colon Cancer	fact	lab_values	inadequate GFR		23.404 mL/min	http://loinc.org|33914-3
+2018-08-20	2018-08-20	Colon Cancer	fact	lab_values	platelet count normal		439.6 10*3/uL	http://loinc.org|777-3
+2018-08-20	unknown	Colon Cancer	fact	therapies	cancer-directed therapy			http://snomed.info/sct|703423002
+2018-08-20	unknown	Colon Cancer	fact	therapies	chemotherapy			http://snomed.info/sct|703423002
+2018-08-20	unknown	Colon Cancer	fact	therapies	radiation therapy			http://snomed.info/sct|703423002
+unknown	2018-08-20	Colon Cancer	fact	cancers	Colon Cancer			
+unknown	2018-08-20	Colon Cancer	fact	cancers	Colorectal Cancer			
+unknown	2018-08-20	Colon Cancer	fact	cancers	Solid Tumor			
+unknown	2018-08-20	Colon Cancer	fact	therapies	cancer-directed therapy			
+unknown	2018-08-20	Colon Cancer	fact	therapies	chemotherapy			
+unknown	2018-08-20	Colon Cancer	fact	therapies	radiation therapy			
+2018-09-19	2018-09-19	Colon Cancer	fact	lab_values	ALT normal		33.183 U/L	http://loinc.org|1742-6
+2018-09-19	2018-09-19	Colon Cancer	fact	lab_values	AST normal		37.831 U/L	http://loinc.org|1920-8
+2018-09-19	2018-09-19	Colon Cancer	fact	lab_values	HCT low		31.891 %	http://loinc.org|4544-3
+2018-09-19	2018-09-19	Colon Cancer	fact	lab_values	Hb low		8.2443 g/dL	http://loinc.org|718-7
+2018-09-19	2018-09-19	Colon Cancer	fact	lab_values	RBC normal		5.4508 10*6/uL	http://loinc.org|789-8
+2018-09-19	2018-09-19	Colon Cancer	fact	lab_values	WBC normal		4.613 10*3/uL	http://loinc.org|6690-2
+2018-09-19	2018-09-19	Colon Cancer	fact	lab_values	albumin normal		4.3307 g/dL	http://loinc.org|1751-7
+2018-09-19	2018-09-19	Colon Cancer	fact	lab_values	alkaline phosphatase value reported		111.02 U/L	http://loinc.org|6768-6
+2018-09-19	2018-09-19	Colon Cancer	fact	lab_values	bilirubin normal		0.25198 mg/dL	http://loinc.org|1975-2
+2018-09-19	2018-09-19	Colon Cancer	fact	lab_values	creatinine high		3.3755 mg/dL	http://loinc.org|38483-4
+2018-09-19	2018-09-19	Colon Cancer	fact	lab_values	inadequate GFR		16.593 mL/min	http://loinc.org|33914-3
+2018-09-19	2018-09-19	Colon Cancer	fact	lab_values	platelet count normal		166.33 10*3/uL	http://loinc.org|777-3
+2018-09-19	unknown	Colon Cancer	fact	therapies	cancer-directed therapy			http://snomed.info/sct|703423002
+2018-09-19	unknown	Colon Cancer	fact	therapies	chemotherapy			http://snomed.info/sct|703423002
+2018-09-19	unknown	Colon Cancer	fact	therapies	radiation therapy			http://snomed.info/sct|703423002
+unknown	2018-09-19	Colon Cancer	fact	cancers	Colon Cancer			
+unknown	2018-09-19	Colon Cancer	fact	cancers	Colorectal Cancer			
+unknown	2018-09-19	Colon Cancer	fact	cancers	Solid Tumor			
+unknown	2018-09-19	Colon Cancer	fact	therapies	cancer-directed therapy			
+unknown	2018-09-19	Colon Cancer	fact	therapies	chemotherapy			
+unknown	2018-09-19	Colon Cancer	fact	therapies	radiation therapy			
+2018-10-18	2018-10-18	Colon Cancer	fact	lab_values	ALT normal		27.42 U/L	http://loinc.org|1742-6
+2018-10-18	2018-10-18	Colon Cancer	fact	lab_values	AST normal		29.888 U/L	http://loinc.org|1920-8
+2018-10-18	2018-10-18	Colon Cancer	fact	lab_values	HCT low		29.207 %	http://loinc.org|4544-3
+2018-10-18	2018-10-18	Colon Cancer	fact	lab_values	Hb normal		14.272 g/dL	http://loinc.org|718-7
+2018-10-18	2018-10-18	Colon Cancer	fact	lab_values	RBC normal		4.946 10*6/uL	http://loinc.org|789-8
+2018-10-18	2018-10-18	Colon Cancer	fact	lab_values	WBC normal		4.3273 10*3/uL	http://loinc.org|6690-2
+2018-10-18	2018-10-18	Colon Cancer	fact	lab_values	albumin normal		4.0884 g/dL	http://loinc.org|1751-7
+2018-10-18	2018-10-18	Colon Cancer	fact	lab_values	alkaline phosphatase value reported		43.689 U/L	http://loinc.org|6768-6
+2018-10-18	2018-10-18	Colon Cancer	fact	lab_values	bilirubin normal		0.49302 mg/dL	http://loinc.org|1975-2
+2018-10-18	2018-10-18	Colon Cancer	fact	lab_values	creatinine high		2.5104 mg/dL	http://loinc.org|38483-4
+2018-10-18	2018-10-18	Colon Cancer	fact	lab_values	inadequate GFR		8.9347 mL/min	http://loinc.org|33914-3
+2018-10-18	2018-10-18	Colon Cancer	fact	lab_values	platelet count normal		448.45 10*3/uL	http://loinc.org|777-3
+2018-10-18	unknown	Colon Cancer	fact	therapies	cancer-directed therapy			http://snomed.info/sct|703423002
+2018-10-18	unknown	Colon Cancer	fact	therapies	chemotherapy			http://snomed.info/sct|703423002
+2018-10-18	unknown	Colon Cancer	fact	therapies	radiation therapy			http://snomed.info/sct|703423002
+unknown	2018-10-18	Colon Cancer	fact	cancers	Colon Cancer			
+unknown	2018-10-18	Colon Cancer	fact	cancers	Colorectal Cancer			
+unknown	2018-10-18	Colon Cancer	fact	cancers	Solid Tumor			
+unknown	2018-10-18	Colon Cancer	fact	therapies	cancer-directed therapy			
+unknown	2018-10-18	Colon Cancer	fact	therapies	chemotherapy			
+unknown	2018-10-18	Colon Cancer	fact	therapies	radiation therapy			
+unknown	2018-10-26	Colon Cancer	fact	cancers	Colon Cancer			
+unknown	2018-10-26	Colon Cancer	fact	cancers	Colorectal Cancer			
+unknown	2018-10-26	Colon Cancer	fact	cancers	Solid Tumor			
+2019-04-18	2019-04-18	Colon Cancer	fact	clinical_conditions	BMI high	#?	30.32 kg/m2	http://loinc.org|39156-5
+unknown	2019-04-18	Colon Cancer	fact	cancers	Colon Cancer			
+unknown	2019-04-18	Colon Cancer	fact	cancers	Colorectal Cancer			
+unknown	2019-04-18	Colon Cancer	fact	cancers	Solid Tumor			
+unknown	2019-09-09	Colon Cancer	fact	cancers	Colon Cancer			
+unknown	2019-09-09	Colon Cancer	fact	cancers	Colorectal Cancer			
+unknown	2019-09-09	Colon Cancer	fact	cancers	Solid Tumor			
+unknown	2019-09-19	Colon Cancer	fact	cancers	Colon Cancer			
+unknown	2019-09-19	Colon Cancer	fact	cancers	Colorectal Cancer			
+unknown	2019-09-19	Colon Cancer	fact	cancers	Solid Tumor			
+unknown	2019-10-21	Colon Cancer	fact	cancers	Colon Cancer			
+unknown	2019-10-21	Colon Cancer	fact	cancers	Colorectal Cancer			
+unknown	2019-10-21	Colon Cancer	fact	cancers	Solid Tumor			
+unknown	2020-06-22	Colon Cancer	fact	cancers	Colon Cancer			
+unknown	2020-06-22	Colon Cancer	fact	cancers	Colorectal Cancer			
+unknown	2020-06-22	Colon Cancer	fact	cancers	Solid Tumor			
+unknown	2020-10-15	Colon Cancer	fact	cancers	Colon Cancer			
+unknown	2020-10-15	Colon Cancer	fact	cancers	Colorectal Cancer			
+unknown	2020-10-15	Colon Cancer	fact	cancers	Solid Tumor			
+unknown	2021-04-01	Colon Cancer	fact	cancers	Colon Cancer			
+unknown	2021-04-01	Colon Cancer	fact	cancers	Colorectal Cancer			
+unknown	2021-04-01	Colon Cancer	fact	cancers	Solid Tumor			
+unknown	2021-04-22	Colon Cancer	fact	cancers	Colon Cancer			
+unknown	2021-04-22	Colon Cancer	fact	cancers	Colorectal Cancer			
+unknown	2021-04-22	Colon Cancer	fact	cancers	Solid Tumor			
+unknown	2021-10-10	Colon Cancer	fact	cancers	Colon Cancer			
+unknown	2021-10-10	Colon Cancer	fact	cancers	Colorectal Cancer			
+unknown	2021-10-10	Colon Cancer	fact	cancers	Solid Tumor			
+unknown	2021-12-09	Colon Cancer	fact	cancers	Colon Cancer			
+unknown	2021-12-09	Colon Cancer	fact	cancers	Colorectal Cancer			
+unknown	2021-12-09	Colon Cancer	fact	cancers	Solid Tumor			
+2022-02-03	unknown	Colon Cancer	fact	age	age < 50			http://hl7.org/fhir/StructureDefinition/Patient|birthDate
+2022-02-03	unknown	Colon Cancer	fact	gender	female		female	http://hl7.org/fhir/administrative-gender|female
+2022-02-03	2022-02-03	Colon Cancer	fact	clinical_conditions	BMI high	#?	32.17 kg/m2	http://loinc.org|39156-5
+2022-02-03	2022-02-03	Colon Cancer	fact	lab_values	HCT normal		48.536 %	http://loinc.org|4544-3
+2022-02-03	2022-02-03	Colon Cancer	fact	lab_values	Hb normal		14.376 g/dL	http://loinc.org|718-7
+2022-02-03	2022-02-03	Colon Cancer	fact	lab_values	RBC normal		4.8661 10*6/uL	http://loinc.org|789-8
+2022-02-03	2022-02-03	Colon Cancer	fact	lab_values	WBC normal		8.7764 10*3/uL	http://loinc.org|6690-2
+2022-02-03	2022-02-03	Colon Cancer	fact	lab_values	platelet count normal		254.58 10*3/uL	http://loinc.org|777-3
+unknown	2022-02-03	Colon Cancer	fact	cancers	Colon Cancer			
+unknown	2022-02-03	Colon Cancer	fact	cancers	Colorectal Cancer			
+unknown	2022-02-03	Colon Cancer	fact	cancers	Solid Tumor			

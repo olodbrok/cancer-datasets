@@ -59,6 +59,14 @@ inventories of unmatched source concepts. See [NOTICE](NOTICE) for upstream
 terminology terms. The [3.0.0 snapshot](https://github.com/olodbrok/cancer-datasets/tree/c8df00ce6e58c5b8e012f5715e289fa34c712a53/output/extract)
 is available in Git history.
 
+### Latest OncoParser run
+
+[`output/extract/`](output/extract/) and [`output/journey/`](output/journey/)
+contain the December 11, 2026 run for all 22 synthetic cases, with flat and
+minimal exports for both stages. Use the curated files under `benchmark/` as
+the comparison reference. This publication retains the run settings and LLM
+usage and uses repository-relative paths to the source files.
+
 ## Dataset Catalog
 
 | Name | Category | Description | Access | Link |

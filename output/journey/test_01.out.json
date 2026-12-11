@@ -1,0 +1,3687 @@
+{
+  "patient_id": "test_01",
+  "bundle_path": "textfiles/test_01.txt",
+  "input_type": "plain_text",
+  "run_time": "2026-12-11T18:37:03Z",
+  "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+  "journey_schema_version": "oncojourney/2",
+  "journey_rules": {
+    "temporal_object_literal": "An authenticated temporal object owns the literal date and role.",
+    "temporal_object": "Resolve one source-connected anchor; preserve unknown calendar time.",
+    "direct_calendar_offset": "Derive conservative bounds from one literal anchor and a stated non-approximate offset.",
+    "explicit_relative_time": "Preserve supported order without manufacturing a calendar date.",
+    "transitive_order": "Compose whole-event before/after order with all supporting source facts; no offset or boundary arithmetic.",
+    "calendar_units": "Month/year windows use anchored calendar arithmetic, with target month-end clamping.",
+    "structured_time": "Retain structured clinical time, independently of documentation time.",
+    "literal_time": "Use a single dated source observation; keep explicit start/end roles.",
+    "adjacent_header": "A pure date heading may date the observation immediately after it.",
+    "dated_event_heading": "A clinical heading dates its explicitly named event, not all findings below it.",
+    "event_continuation": "An explicit treatment start dates its immediately identified regimen.",
+    "unknown_time": "Otherwise leave clinical time unknown; retain the source fact.",
+    "source_group": "Group treatment only inside the same quoted course/component.",
+    "source_member_time": "A group can reuse the identical explicit time of all its members.",
+    "source_observation": "Separate dated observations never merge through a repeated drug name.",
+    "receipt": "Only explicit started, received or completed treatment establishes drug receipt.",
+    "procedure_qualification": "An unbound margin or completeness qualifier is a fact, not another operation.",
+    "response_link": "Attach a response only to one source-connected treatment occurrence.",
+    "catalog_identity": "Expand reviewed identities without adding chronology or treatment lines."
+  },
+  "journey_decisions": [
+    {
+      "rule": "unknown_time",
+      "source_fact_ids": [
+        "fact-2a9eadfdccf1fbe3"
+      ],
+      "reason": "No established source time.",
+      "result": "unknown"
+    },
+    {
+      "rule": "unknown_time",
+      "source_fact_ids": [
+        "fact-0430e0c1d5fc16f1"
+      ],
+      "reason": "No established source time.",
+      "result": "unknown"
+    },
+    {
+      "rule": "unknown_time",
+      "source_fact_ids": [
+        "fact-e86424ffa298ebc6"
+      ],
+      "reason": "No established source time.",
+      "result": "unknown"
+    },
+    {
+      "rule": "unknown_time",
+      "source_fact_ids": [
+        "fact-20d051e88877e871"
+      ],
+      "reason": "No established source time.",
+      "result": "unknown"
+    },
+    {
+      "rule": "unknown_time",
+      "source_fact_ids": [
+        "fact-b165a024d81737de"
+      ],
+      "reason": "No established source time.",
+      "result": "unknown"
+    },
+    {
+      "rule": "unknown_time",
+      "source_fact_ids": [
+        "fact-55566faaaec81595"
+      ],
+      "reason": "No established source time.",
+      "result": "unknown"
+    },
+    {
+      "rule": "unknown_time",
+      "source_fact_ids": [
+        "fact-60ddc476db06ad42"
+      ],
+      "reason": "No established source time.",
+      "result": "unknown"
+    },
+    {
+      "rule": "unknown_time",
+      "source_fact_ids": [
+        "fact-65bf821a1fdff099"
+      ],
+      "reason": "No established source time.",
+      "result": "unknown"
+    },
+    {
+      "rule": "unknown_time",
+      "source_fact_ids": [
+        "fact-69226560e4305fba"
+      ],
+      "reason": "No established source time.",
+      "result": "unknown"
+    },
+    {
+      "rule": "unknown_time",
+      "source_fact_ids": [
+        "fact-034b7f3311f93aa5"
+      ],
+      "reason": "No established source time.",
+      "result": "unknown"
+    },
+    {
+      "rule": "unknown_time",
+      "source_fact_ids": [
+        "fact-576224a6a19404ae"
+      ],
+      "reason": "No established source time.",
+      "result": "unknown"
+    },
+    {
+      "rule": "unknown_time",
+      "source_fact_ids": [
+        "fact-d3520a6becf67dd4"
+      ],
+      "reason": "No established source time.",
+      "result": "unknown"
+    },
+    {
+      "rule": "unknown_time",
+      "source_fact_ids": [
+        "fact-2de0239d96b94e64"
+      ],
+      "reason": "No established source time.",
+      "result": "unknown"
+    },
+    {
+      "rule": "unknown_time",
+      "source_fact_ids": [
+        "fact-ba6886562289cd33"
+      ],
+      "reason": "No established source time.",
+      "result": "unknown"
+    },
+    {
+      "rule": "unknown_time",
+      "source_fact_ids": [
+        "fact-8551882ddb8fa6d9"
+      ],
+      "reason": "No established source time.",
+      "result": "unknown"
+    },
+    {
+      "rule": "unknown_time",
+      "source_fact_ids": [
+        "fact-8c3fed944a157f5e"
+      ],
+      "reason": "No established source time.",
+      "result": "unknown"
+    },
+    {
+      "rule": "unknown_time",
+      "source_fact_ids": [
+        "fact-6c367faca8e0eb60"
+      ],
+      "reason": "No established source time.",
+      "result": "unknown"
+    },
+    {
+      "rule": "unknown_time",
+      "source_fact_ids": [
+        "fact-d39e34a4817492d4"
+      ],
+      "reason": "No established source time.",
+      "result": "unknown"
+    },
+    {
+      "rule": "unknown_time",
+      "source_fact_ids": [
+        "fact-cf0cbbe766a4d456"
+      ],
+      "reason": "No established source time.",
+      "result": "unknown"
+    },
+    {
+      "rule": "unknown_time",
+      "source_fact_ids": [
+        "fact-ab92d7c4ed40e0c0"
+      ],
+      "reason": "No established source time.",
+      "result": "unknown"
+    },
+    {
+      "rule": "temporal_object",
+      "source_fact_ids": [
+        "fact-8551882ddb8fa6d9"
+      ],
+      "result": "unresolved",
+      "reason": "Unique source-connected anchor required."
+    }
+  ],
+  "journey_relations": [],
+  "temporal_relations": [
+    {
+      "source_fact_ids": [
+        "fact-8551882ddb8fa6d9"
+      ],
+      "target_source_fact_ids": [],
+      "supporting_fact_ids": [],
+      "relation": "before",
+      "subject_boundary": "occurrence",
+      "anchor_boundary": "occurrence",
+      "approximate": false,
+      "evidence": "Pre- and postoperative imaging, including CT chest and PET-CT prior to\nsurgery, demonstrated no evidence of distant metastatic disease.",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "status": "unresolved",
+      "rule": "explicit_temporal_evidence"
+    }
+  ],
+  "source_documents": [
+    {
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "documentation_date": null
+    }
+  ],
+  "source_frames": [
+    {
+      "frame_id": "frame-d86ed685601422030c",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 0,
+      "end_offset": 258,
+      "evidence": "This patient is a 70 year old male with a recent diagnosis of non–small cell lung cancer (NSCLC), squamous cell subtype, stage IIB disease, who has undergone complete surgical resection with curative intent and is now being evaluated in the adjuvant setting.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-80a4f512bad98c5baa",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 259,
+      "end_offset": 462,
+      "evidence": "The patient is recovering well postoperatively, with mild residual fatigue and occasional incisional discomfort but no significant respiratory complaints such as dyspnea, hemoptysis, or persistent cough.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-b5c56bb8d0eba4e6a5",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 463,
+      "end_offset": 543,
+      "evidence": "There are no constitutional symptoms such as weight loss or fevers at this time.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-31ba4ca8eae9d45d53",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 544,
+      "end_offset": 705,
+      "evidence": "Histopathologic evaluation of the resected specimen confirms squamous cell carcinoma of the lung, with features such as keratinization and intercellular bridges.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-fc3d151a11d31fa5ef",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 706,
+      "end_offset": 784,
+      "evidence": "Pathologic staging demonstrates involvement consistent with stage IIB disease.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-0d08e83034304b7537",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 785,
+      "end_offset": 830,
+      "evidence": "Surgical margins are negative (R0 resection).",
+      "effective": {
+        "precision": "unknown"
+      },
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-1a3ec3cdb530032d63",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 831,
+      "end_offset": 912,
+      "evidence": "Molecular testing is typically limited in squamous histology but may be performed",
+      "effective": {
+        "precision": "unknown"
+      },
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-e0fdebfd8439085617",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 914,
+      "end_offset": 1053,
+      "evidence": "actionable driver mutations are less common, and PD-L1 expression may be assessed to guide potential adjuvant immunotherapy considerations.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-b9316f5930f4e49739",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1054,
+      "end_offset": 1115,
+      "evidence": "Pre- and postoperative imaging, including CT chest and PET-CT",
+      "effective": {
+        "precision": "unknown"
+      },
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-8f9c442dc265efae17",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1116,
+      "end_offset": 1189,
+      "evidence": "prior to surgery, demonstrated no evidence of distant metastatic disease.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-b9fa95a954b2c94cd6",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1190,
+      "end_offset": 1241,
+      "evidence": "Postoperative imaging confirms no residual disease.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-671f768f7d64e09933",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1242,
+      "end_offset": 1302,
+      "evidence": "Brain imaging (MRI) is negative for intracranial metastases.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-21f28f0fe159a436f3",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1303,
+      "end_offset": 1511,
+      "evidence": "Baseline laboratory studies show adequate organ function, with hemoglobin typically slightly reduced postoperatively but stable (~11–13 g/dL), normal white blood cell count, and platelets within normal range.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-de55bfeae975ab592e",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1512,
+      "end_offset": 1607,
+      "evidence": "Renal and hepatic function are within normal limits, supporting candidacy for systemic therapy.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-a66c76daf6843eec9d",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1608,
+      "end_offset": 1632,
+      "evidence": "Pulmonary function tests",
+      "effective": {
+        "precision": "unknown"
+      },
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-a96a4994c6172d3c01",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1633,
+      "end_offset": 1732,
+      "evidence": "prior to surgery demonstrated sufficient reserve, and the patient remains functionally independent.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "validation": "unresolved",
+      "basis": "unknown"
+    }
+  ],
+  "facts": [
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "age",
+      "term": "70 <= age < 80",
+      "source": "document",
+      "evidence": "70 year old",
+      "rationale": "Explicit patient demographic mapped deterministically to reviewed terminology.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "source_value": {
+        "type": "Quantity",
+        "value": 70.0,
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "a",
+          "display": "a"
+        },
+        "codings": [],
+        "reference_ranges": []
+      },
+      "derivation": {
+        "action": "deterministic_validation",
+        "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+        "evidence": "70 year old",
+        "reason": "Explicit patient demographic mapped deterministically to reviewed terminology.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "date_evidence": "This patient is a 70 year old",
+      "concept_ref": {
+        "category": "age",
+        "node": "age",
+        "axis": "value_bucket",
+        "state": "70_age_80"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "cancer_binding_basis": "explicit_source_context"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-3a6eb9fc938a6a55"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "relative",
+          "role": "assessment",
+          "relation": "before",
+          "anchor_kind": "event",
+          "anchor_evidence": "surgery",
+          "anchor_boundary": "occurrence",
+          "approximate": false,
+          "evidence": "Pre- and postoperative imaging, including CT chest and PET-CT prior to\nsurgery, demonstrated no evidence of distant metastatic disease."
+        }
+      ],
+      "polarity": "positive",
+      "group": "ajcc_m",
+      "term": "M0",
+      "source": "document",
+      "evidence": "Pre- and postoperative imaging, including CT chest and PET-CT prior to surgery, demonstrated no evidence of distant metastatic disease.",
+      "rationale": "established by scoped catalog relationships",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "extent-to-m-stage:0"
+        ],
+        "source_fact_ids": [
+          "fact-8551882ddb8fa6d9"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "temporal_role": "unknown",
+      "concept_ref": {
+        "category": "ajcc_m",
+        "node": "m0",
+        "axis": "terms",
+        "state": "m0"
+      },
+      "qualifiers": {
+        "proposed_temporal": {},
+        "validation_method": "semantic_verification",
+        "journey_time": {
+          "rule": "unknown_time"
+        },
+        "temporal_resolution": {
+          "status": "unresolved",
+          "rule": "explicit_relative_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-67a317cb1017e23e"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "broad_disease_stage",
+      "term": "early stage",
+      "source": "document",
+      "evidence": "non–small cell lung cancer (NSCLC), squamous cell subtype, stage IIB disease, who has undergone complete surgical resection",
+      "rationale": "The documented cancer is stage IIB NSCLC, with complete resection and no distant metastases. Stage II falls within the early-stage grouping for NSCLC; this does not assert that disease remains after surgery.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+        "evidence": "non–small cell lung cancer (NSCLC), squamous cell subtype, stage IIB disease, who has undergone complete surgical resection",
+        "reason": "The documented cancer is stage IIB NSCLC, with complete resection and no distant metastases. Stage II falls within the early-stage grouping for NSCLC; this does not assert that disease remains after surgery.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "temporal_role": "unknown",
+      "source_frame_ref": "frame-d86ed685601422030c",
+      "concept_ref": {
+        "category": "broad_disease_stage",
+        "node": "broad_disease_stage",
+        "axis": "broad_stage",
+        "state": "early"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-d86ed685601422030c"
+        },
+        "validation_method": "semantic_verification",
+        "journey_time": {
+          "rule": "unknown_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-2a9eadfdccf1fbe3"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "unknown",
+          "role": "diagnosis",
+          "approximate": false,
+          "evidence": "recent diagnosis of non–small\ncell lung cancer (NSCLC)"
+        }
+      ],
+      "polarity": "positive",
+      "group": "cancers",
+      "term": "Lung Cancer",
+      "source": "document",
+      "evidence": "recent diagnosis of non–small cell lung cancer (NSCLC)",
+      "rationale": "established by scoped catalog relationships",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "9658c0a03145183c"
+        ],
+        "source_fact_ids": [
+          "fact-0430e0c1d5fc16f1"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "temporal_role": "unknown",
+      "source_frame_ref": "frame-d86ed685601422030c",
+      "concept_ref": {
+        "category": "cancers",
+        "node": "lung_cancer",
+        "axis": "terms",
+        "state": "lung_cancer"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-d86ed685601422030c"
+        },
+        "validation_method": "deterministic_validation",
+        "journey_time": {
+          "rule": "unknown_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-663fc174536fdbe7"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "unknown",
+          "role": "diagnosis",
+          "approximate": false,
+          "evidence": "recent diagnosis of non–small\ncell lung cancer (NSCLC)"
+        }
+      ],
+      "polarity": "positive",
+      "group": "cancers",
+      "term": "Non-Small Cell Lung Cancer",
+      "source": "document",
+      "evidence": "recent diagnosis of non–small cell lung cancer (NSCLC)",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "temporal_role": "unknown",
+      "source_frame_ref": "frame-d86ed685601422030c",
+      "concept_ref": {
+        "category": "cancers",
+        "node": "non_small_cell_lung_cancer",
+        "axis": "terms",
+        "state": "non_small_cell_lung_cancer"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-d86ed685601422030c"
+        },
+        "validation_method": "deterministic_validation",
+        "journey_time": {
+          "rule": "unknown_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-0430e0c1d5fc16f1"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "unknown",
+          "role": "diagnosis",
+          "approximate": false,
+          "evidence": "recent diagnosis of non–small\ncell lung cancer (NSCLC)"
+        }
+      ],
+      "polarity": "positive",
+      "group": "cancers",
+      "term": "Solid Tumor",
+      "source": "document",
+      "evidence": "recent diagnosis of non–small cell lung cancer (NSCLC)",
+      "rationale": "established by scoped catalog relationships",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "68c757b68dcadec9",
+          "9658c0a03145183c"
+        ],
+        "source_fact_ids": [
+          "fact-0430e0c1d5fc16f1"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "temporal_role": "unknown",
+      "source_frame_ref": "frame-d86ed685601422030c",
+      "concept_ref": {
+        "category": "cancers",
+        "node": "solid_tumor",
+        "axis": "terms",
+        "state": "solid_tumor"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-d86ed685601422030c"
+        },
+        "validation_method": "deterministic_validation",
+        "journey_time": {
+          "rule": "unknown_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-7c7b06cc411b8da2"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "unknown",
+          "role": "diagnosis",
+          "approximate": false,
+          "evidence": "recent diagnosis of non–small\ncell lung cancer (NSCLC)"
+        }
+      ],
+      "polarity": "positive",
+      "group": "disease_status",
+      "term": "newly diagnosed disease",
+      "source": "document",
+      "evidence": "recent diagnosis of non–small cell lung cancer (NSCLC)",
+      "rationale": "“Recent diagnosis of non–small cell lung cancer” supports newly diagnosed disease.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "temporal_role": "unknown",
+      "source_frame_ref": "frame-d86ed685601422030c",
+      "concept_ref": {
+        "category": "disease_status",
+        "node": "disease_status",
+        "axis": "results",
+        "state": "newly_diagnosed"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-d86ed685601422030c"
+        },
+        "validation_method": "semantic_verification",
+        "journey_time": {
+          "rule": "unknown_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-e86424ffa298ebc6"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "gender",
+      "term": "male",
+      "source": "document",
+      "evidence": "male",
+      "rationale": "Explicit patient demographic mapped deterministically to reviewed terminology.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "date_evidence": "This patient is a 70 year old male",
+      "concept_ref": {
+        "category": "gender",
+        "node": "male",
+        "axis": "terms",
+        "state": "male"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "cancer_binding_basis": "explicit_source_context"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-0aaedb83563f2681"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "histologic_invasiveness",
+      "term": "invasive",
+      "source": "document",
+      "evidence": "Histopathologic evaluation of the resected specimen confirms squamous cell carcinoma of the lung, with features such as keratinization and intercellular bridges. Pathologic staging demonstrates involvement consistent with stage IIB disease.",
+      "rationale": "The resected lung squamous cell carcinoma has pathologic stage IIB disease; that stage implies invasive rather than in-situ carcinoma.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+        "evidence": "Histopathologic evaluation of the resected specimen confirms squamous cell carcinoma of the lung, with features such as keratinization and intercellular bridges. Pathologic staging demonstrates involvement consistent with stage IIB disease.",
+        "reason": "The resected lung squamous cell carcinoma has pathologic stage IIB disease; that stage implies invasive rather than in-situ carcinoma.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "temporal_role": "unknown",
+      "concept_ref": {
+        "category": "histologic_invasiveness",
+        "node": "histologic_invasiveness",
+        "axis": "results",
+        "state": "invasive"
+      },
+      "qualifiers": {
+        "proposed_temporal": {},
+        "validation_method": "semantic_verification",
+        "journey_time": {
+          "rule": "unknown_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-20d051e88877e871"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "histologies",
+      "term": "carcinoma",
+      "source": "document",
+      "evidence": "Histopathologic evaluation of the resected specimen confirms squamous cell carcinoma of the lung",
+      "rationale": "established by scoped catalog relationships",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "rule-6c925055a826d173"
+        ],
+        "source_fact_ids": [
+          "fact-b165a024d81737de"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "temporal_role": "unknown",
+      "source_frame_ref": "frame-31ba4ca8eae9d45d53",
+      "concept_ref": {
+        "category": "histologies",
+        "node": "carcinoma",
+        "axis": "terms",
+        "state": "carcinoma"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-31ba4ca8eae9d45d53"
+        },
+        "validation_method": "deterministic_validation",
+        "journey_time": {
+          "rule": "unknown_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-9c186c263770bd3d"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "histologies",
+      "term": "epithelial",
+      "source": "document",
+      "evidence": "Histopathologic evaluation of the resected specimen confirms squamous cell carcinoma of the lung",
+      "rationale": "established by scoped catalog relationships",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "rule-6c925055a826d173",
+          "rule-eea37d36c45acf3b"
+        ],
+        "source_fact_ids": [
+          "fact-b165a024d81737de"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "temporal_role": "unknown",
+      "source_frame_ref": "frame-31ba4ca8eae9d45d53",
+      "concept_ref": {
+        "category": "histologies",
+        "node": "epithelial",
+        "axis": "terms",
+        "state": "epithelial"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-31ba4ca8eae9d45d53"
+        },
+        "validation_method": "deterministic_validation",
+        "journey_time": {
+          "rule": "unknown_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-e0eb0ab96ea6f0c7"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "unknown",
+          "role": "diagnosis",
+          "approximate": false,
+          "evidence": "recent diagnosis of non–small\ncell lung cancer (NSCLC)"
+        }
+      ],
+      "polarity": "positive",
+      "group": "histologies",
+      "term": "non-small cell",
+      "source": "document",
+      "evidence": "recent diagnosis of non–small cell lung cancer (NSCLC)",
+      "rationale": "established by scoped catalog relationships",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "495a19e952cc2714"
+        ],
+        "source_fact_ids": [
+          "fact-0430e0c1d5fc16f1"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "temporal_role": "unknown",
+      "source_frame_ref": "frame-d86ed685601422030c",
+      "concept_ref": {
+        "category": "histologies",
+        "node": "non_small_cell",
+        "axis": "terms",
+        "state": "non_small_cell"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-d86ed685601422030c"
+        },
+        "validation_method": "deterministic_validation",
+        "journey_time": {
+          "rule": "unknown_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-e7188961ea222f7b"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "histologies",
+      "term": "squamous",
+      "source": "document",
+      "evidence": "Histopathologic evaluation of the resected specimen confirms squamous cell carcinoma of the lung",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "temporal_role": "unknown",
+      "source_frame_ref": "frame-31ba4ca8eae9d45d53",
+      "concept_ref": {
+        "category": "histologies",
+        "node": "squamous",
+        "axis": "terms",
+        "state": "squamous"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-31ba4ca8eae9d45d53"
+        },
+        "validation_method": "deterministic_validation",
+        "journey_time": {
+          "rule": "unknown_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-b165a024d81737de"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "lab_values",
+      "term": "Hb low",
+      "source": "document",
+      "evidence": "hemoglobin typically slightly reduced postoperatively but stable (~11–13 g/dL)",
+      "rationale": "Hemoglobin is described as “slightly reduced postoperatively.”",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "temporal_role": "unknown",
+      "source_frame_ref": "frame-21f28f0fe159a436f3",
+      "concept_ref": {
+        "category": "lab_values",
+        "node": "hb",
+        "axis": "results",
+        "state": "low"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-21f28f0fe159a436f3"
+        },
+        "validation_method": "semantic_verification",
+        "journey_time": {
+          "rule": "unknown_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-55566faaaec81595"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "lab_values",
+      "term": "WBC normal",
+      "source": "document",
+      "evidence": "normal white blood cell count",
+      "rationale": "The source explicitly reports a “normal white blood cell count.”",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "temporal_role": "unknown",
+      "source_frame_ref": "frame-21f28f0fe159a436f3",
+      "concept_ref": {
+        "category": "lab_values",
+        "node": "wbc",
+        "axis": "results",
+        "state": "normal"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-21f28f0fe159a436f3"
+        },
+        "validation_method": "semantic_verification",
+        "journey_time": {
+          "rule": "unknown_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-60ddc476db06ad42"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "lab_values",
+      "term": "platelet count normal",
+      "source": "document",
+      "evidence": "platelets within normal range",
+      "rationale": "“Platelets within normal range” supports a normal platelet count.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "temporal_role": "unknown",
+      "source_frame_ref": "frame-21f28f0fe159a436f3",
+      "concept_ref": {
+        "category": "lab_values",
+        "node": "platelet_count",
+        "axis": "results",
+        "state": "normal"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-21f28f0fe159a436f3"
+        },
+        "validation_method": "semantic_verification",
+        "journey_time": {
+          "rule": "unknown_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-65bf821a1fdff099"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "metastatic_sites",
+      "term": "no brain metastases",
+      "source": "document",
+      "evidence": "Brain imaging (MRI) is negative for intracranial metastases.",
+      "rationale": "Brain MRI is explicitly negative for intracranial metastases.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "temporal_role": "unknown",
+      "source_frame_ref": "frame-671f768f7d64e09933",
+      "concept_ref": {
+        "category": "metastatic_sites",
+        "node": "brain_metastases",
+        "axis": "results",
+        "state": "negative"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-671f768f7d64e09933"
+        },
+        "validation_method": "semantic_verification",
+        "journey_time": {
+          "rule": "unknown_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-69226560e4305fba"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "organ_function",
+      "term": "adequate hepatic function",
+      "source": "document",
+      "evidence": "Renal and hepatic function are within normal limits",
+      "rationale": "Hepatic function is explicitly stated to be within normal limits.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "temporal_role": "unknown",
+      "source_frame_ref": "frame-de55bfeae975ab592e",
+      "concept_ref": {
+        "category": "organ_function",
+        "node": "hepatic_function",
+        "axis": "results",
+        "state": "adequate"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-de55bfeae975ab592e"
+        },
+        "validation_method": "semantic_verification",
+        "journey_time": {
+          "rule": "unknown_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-034b7f3311f93aa5"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "organ_function",
+      "term": "adequate organ function",
+      "source": "document",
+      "evidence": "Baseline laboratory studies show adequate organ function",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "temporal_role": "unknown",
+      "source_frame_ref": "frame-21f28f0fe159a436f3",
+      "concept_ref": {
+        "category": "organ_function",
+        "node": "organ_function",
+        "axis": "results",
+        "state": "adequate"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-21f28f0fe159a436f3"
+        },
+        "validation_method": "deterministic_validation",
+        "journey_time": {
+          "rule": "unknown_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-576224a6a19404ae"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "organ_function",
+      "term": "adequate pulmonary function",
+      "source": "document",
+      "evidence": "Pulmonary function tests prior to surgery demonstrated sufficient reserve",
+      "rationale": "Preoperative pulmonary function tests demonstrated “sufficient reserve,” supporting adequate pulmonary function at that assessment.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "temporal_role": "unknown",
+      "concept_ref": {
+        "category": "organ_function",
+        "node": "pulmonary_function",
+        "axis": "results",
+        "state": "adequate"
+      },
+      "qualifiers": {
+        "proposed_temporal": {},
+        "validation_method": "semantic_verification",
+        "journey_time": {
+          "rule": "unknown_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-d3520a6becf67dd4"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "organ_function",
+      "term": "adequate renal function",
+      "source": "document",
+      "evidence": "Renal and hepatic function are within normal limits",
+      "rationale": "Renal function is explicitly stated to be within normal limits.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "temporal_role": "unknown",
+      "source_frame_ref": "frame-de55bfeae975ab592e",
+      "concept_ref": {
+        "category": "organ_function",
+        "node": "renal_function",
+        "axis": "results",
+        "state": "adequate"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-de55bfeae975ab592e"
+        },
+        "validation_method": "semantic_verification",
+        "journey_time": {
+          "rule": "unknown_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-2de0239d96b94e64"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "residual_disease",
+      "term": "no residual disease",
+      "source": "document",
+      "evidence": "Postoperative imaging confirms no residual disease.",
+      "rationale": "Explicit negative-result term or reviewed alias.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "temporal_role": "unknown",
+      "source_frame_ref": "frame-b9fa95a954b2c94cd6",
+      "concept_ref": {
+        "category": "residual_disease",
+        "node": "residual_disease",
+        "axis": "results",
+        "state": "negative"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-b9fa95a954b2c94cd6"
+        },
+        "validation_method": "deterministic_validation",
+        "journey_time": {
+          "rule": "unknown_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-ba6886562289cd33"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "relative",
+          "role": "assessment",
+          "relation": "before",
+          "anchor_kind": "event",
+          "anchor_evidence": "surgery",
+          "anchor_boundary": "occurrence",
+          "approximate": false,
+          "evidence": "Pre- and postoperative imaging, including CT chest and PET-CT prior to\nsurgery, demonstrated no evidence of distant metastatic disease."
+        }
+      ],
+      "polarity": "positive",
+      "group": "solid_tumor_extent",
+      "term": "no distant metastases",
+      "source": "document",
+      "evidence": "Pre- and postoperative imaging, including CT chest and PET-CT prior to surgery, demonstrated no evidence of distant metastatic disease.",
+      "rationale": "Pre- and postoperative imaging is reported to show no evidence of distant metastatic disease.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "temporal_role": "unknown",
+      "concept_ref": {
+        "category": "solid_tumor_extent",
+        "node": "distant_metastases",
+        "axis": "results",
+        "state": "negative"
+      },
+      "qualifiers": {
+        "proposed_temporal": {},
+        "validation_method": "semantic_verification",
+        "journey_time": {
+          "rule": "unknown_time"
+        },
+        "temporal_resolution": {
+          "status": "unresolved",
+          "rule": "explicit_relative_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-8551882ddb8fa6d9"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "stages",
+      "term": "Stage II",
+      "source": "document",
+      "evidence": "Pathologic staging demonstrates involvement consistent with stage IIB disease.",
+      "rationale": "established by scoped catalog relationships",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "rule-817f4fb6d86161e2"
+        ],
+        "source_fact_ids": [
+          "fact-8c3fed944a157f5e"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "temporal_role": "unknown",
+      "source_frame_ref": "frame-fc3d151a11d31fa5ef",
+      "concept_ref": {
+        "category": "stages",
+        "node": "stage_ii",
+        "axis": "terms",
+        "state": "stage_ii"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-fc3d151a11d31fa5ef"
+        },
+        "validation_method": "deterministic_validation",
+        "journey_time": {
+          "rule": "unknown_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-21b1ca830afb6a2a"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "stages",
+      "term": "Stage IIB",
+      "source": "document",
+      "evidence": "Pathologic staging demonstrates involvement consistent with stage IIB disease.",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "temporal_role": "unknown",
+      "source_frame_ref": "frame-fc3d151a11d31fa5ef",
+      "concept_ref": {
+        "category": "stages",
+        "node": "stage_iib",
+        "axis": "terms",
+        "state": "stage_iib"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-fc3d151a11d31fa5ef"
+        },
+        "validation_method": "deterministic_validation",
+        "journey_time": {
+          "rule": "unknown_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-8c3fed944a157f5e"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "R0 resection",
+      "source": "document",
+      "evidence": "Surgical margins are negative (R0 resection).",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "temporal_role": "unknown",
+      "source_frame_ref": "frame-0d08e83034304b7537",
+      "concept_ref": {
+        "category": "therapies",
+        "node": "r0_resection",
+        "axis": "terms",
+        "state": "r0_resection"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-0d08e83034304b7537"
+        },
+        "validation_method": "deterministic_validation",
+        "journey_time": {
+          "rule": "unknown_time"
+        },
+        "unbound_procedure_qualification": true
+      },
+      "relative_timing": [],
+      "fact_id": "fact-6c367faca8e0eb60"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "cancer surgery",
+      "source": "document",
+      "evidence": "Surgical margins are negative (R0 resection).",
+      "rationale": "established by scoped catalog relationships",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "44925570d51e7ad3",
+          "8e1b6428da1ad55f"
+        ],
+        "source_fact_ids": [
+          "fact-6c367faca8e0eb60"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "temporal_role": "unknown",
+      "source_frame_ref": "frame-0d08e83034304b7537",
+      "concept_ref": {
+        "category": "therapies",
+        "node": "cancer_surgery",
+        "axis": "terms",
+        "state": "cancer_surgery"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-0d08e83034304b7537"
+        },
+        "validation_method": "deterministic_validation",
+        "journey_time": {
+          "rule": "unknown_time"
+        },
+        "unbound_procedure_qualification": true
+      },
+      "relative_timing": [],
+      "fact_id": "fact-c4240d22578f2191"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "cancer surgery",
+      "source": "document",
+      "evidence": "has undergone complete surgical resection with curative intent",
+      "rationale": "established by scoped catalog relationships",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "8e1b6428da1ad55f",
+          "9840cfa88a25c754"
+        ],
+        "source_fact_ids": [
+          "fact-d39e34a4817492d4"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "temporal_role": "unknown",
+      "source_frame_ref": "frame-d86ed685601422030c",
+      "concept_ref": {
+        "category": "therapies",
+        "node": "cancer_surgery",
+        "axis": "terms",
+        "state": "cancer_surgery"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-d86ed685601422030c"
+        },
+        "validation_method": "semantic_verification",
+        "journey_time": {
+          "rule": "unknown_time"
+        },
+        "unbound_procedure_qualification": true
+      },
+      "relative_timing": [],
+      "fact_id": "fact-f71c47c2006b8ce0"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "cancer-directed therapy",
+      "source": "document",
+      "evidence": "Surgical margins are negative (R0 resection).",
+      "rationale": "established by scoped catalog relationships",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "2c598ba5d9abad65"
+        ],
+        "source_fact_ids": [
+          "fact-6c367faca8e0eb60"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "temporal_role": "unknown",
+      "source_frame_ref": "frame-0d08e83034304b7537",
+      "concept_ref": {
+        "category": "therapies",
+        "node": "cancer_directed_therapy",
+        "axis": "terms",
+        "state": "cancer_directed_therapy"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-0d08e83034304b7537"
+        },
+        "validation_method": "deterministic_validation",
+        "journey_time": {
+          "rule": "unknown_time"
+        },
+        "unbound_procedure_qualification": true
+      },
+      "relative_timing": [],
+      "fact_id": "fact-258d31913570dcc1"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "cancer-directed therapy",
+      "source": "document",
+      "evidence": "has undergone complete surgical resection with curative intent",
+      "rationale": "established by scoped catalog relationships",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "625e4c7240b31616",
+          "9840cfa88a25c754"
+        ],
+        "source_fact_ids": [
+          "fact-d39e34a4817492d4"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "temporal_role": "unknown",
+      "source_frame_ref": "frame-d86ed685601422030c",
+      "concept_ref": {
+        "category": "therapies",
+        "node": "cancer_directed_therapy",
+        "axis": "terms",
+        "state": "cancer_directed_therapy"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-d86ed685601422030c"
+        },
+        "validation_method": "semantic_verification",
+        "journey_time": {
+          "rule": "unknown_time"
+        },
+        "unbound_procedure_qualification": true
+      },
+      "relative_timing": [],
+      "fact_id": "fact-b7a3d737b67845fb"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "complete resection",
+      "source": "document",
+      "evidence": "has undergone complete surgical resection with curative intent",
+      "rationale": "The patient “has undergone complete surgical resection,” establishing receipt of the procedure.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "temporal_role": "unknown",
+      "source_frame_ref": "frame-d86ed685601422030c",
+      "concept_ref": {
+        "category": "therapies",
+        "node": "complete_resection",
+        "axis": "terms",
+        "state": "complete_resection"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-d86ed685601422030c"
+        },
+        "validation_method": "semantic_verification",
+        "journey_time": {
+          "rule": "unknown_time"
+        },
+        "unbound_procedure_qualification": true
+      },
+      "relative_timing": [],
+      "fact_id": "fact-d39e34a4817492d4"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "complete resection",
+      "source": "document",
+      "evidence": "Surgical margins are negative (R0 resection).",
+      "rationale": "established by scoped catalog relationships",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "23e5a7a9ea9acac3"
+        ],
+        "source_fact_ids": [
+          "fact-6c367faca8e0eb60"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "temporal_role": "unknown",
+      "source_frame_ref": "frame-0d08e83034304b7537",
+      "concept_ref": {
+        "category": "therapies",
+        "node": "complete_resection",
+        "axis": "terms",
+        "state": "complete_resection"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-0d08e83034304b7537"
+        },
+        "validation_method": "deterministic_validation",
+        "journey_time": {
+          "rule": "unknown_time"
+        },
+        "unbound_procedure_qualification": true
+      },
+      "relative_timing": [],
+      "fact_id": "fact-eb7438a738e6fd38"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "tumor resection",
+      "source": "document",
+      "evidence": "Surgical margins are negative (R0 resection).",
+      "rationale": "established by scoped catalog relationships",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "44925570d51e7ad3"
+        ],
+        "source_fact_ids": [
+          "fact-6c367faca8e0eb60"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "temporal_role": "unknown",
+      "source_frame_ref": "frame-0d08e83034304b7537",
+      "concept_ref": {
+        "category": "therapies",
+        "node": "tumor_resection",
+        "axis": "terms",
+        "state": "tumor_resection"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-0d08e83034304b7537"
+        },
+        "validation_method": "deterministic_validation",
+        "journey_time": {
+          "rule": "unknown_time"
+        },
+        "unbound_procedure_qualification": true
+      },
+      "relative_timing": [],
+      "fact_id": "fact-313bee91c6f14498"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "tumor resection",
+      "source": "document",
+      "evidence": "has undergone complete surgical resection with curative intent",
+      "rationale": "established by scoped catalog relationships",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "9840cfa88a25c754"
+        ],
+        "source_fact_ids": [
+          "fact-d39e34a4817492d4"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "temporal_role": "unknown",
+      "source_frame_ref": "frame-d86ed685601422030c",
+      "concept_ref": {
+        "category": "therapies",
+        "node": "tumor_resection",
+        "axis": "terms",
+        "state": "tumor_resection"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-d86ed685601422030c"
+        },
+        "validation_method": "semantic_verification",
+        "journey_time": {
+          "rule": "unknown_time"
+        },
+        "unbound_procedure_qualification": true
+      },
+      "relative_timing": [],
+      "fact_id": "fact-ee06d79823542e16"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "treatment_intent",
+      "term": "curative intent",
+      "source": "document",
+      "evidence": "has undergone complete surgical resection with curative intent",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "temporal_role": "unknown",
+      "source_frame_ref": "frame-d86ed685601422030c",
+      "concept_ref": {
+        "category": "treatment_intent",
+        "node": "curative_intent",
+        "axis": "terms",
+        "state": "curative_intent"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-d86ed685601422030c"
+        },
+        "validation_method": "deterministic_validation",
+        "journey_time": {
+          "rule": "unknown_time"
+        }
+      },
+      "relative_timing": [],
+      "therapy_evidence": "has\nundergone complete surgical resection with curative intent",
+      "fact_id": "fact-cf0cbbe766a4d456"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "treatment_setting",
+      "term": "adjuvant setting",
+      "source": "document",
+      "evidence": "is now being evaluated in the adjuvant setting",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "temporal_role": "unknown",
+      "source_frame_ref": "frame-d86ed685601422030c",
+      "concept_ref": {
+        "category": "treatment_setting",
+        "node": "adjuvant_setting",
+        "axis": "terms",
+        "state": "adjuvant"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-d86ed685601422030c"
+        },
+        "validation_method": "deterministic_validation",
+        "journey_time": {
+          "rule": "unknown_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-ab92d7c4ed40e0c0"
+    }
+  ],
+  "final_terms": {
+    "age": [
+      "70 <= age < 80"
+    ],
+    "ajcc_m": [
+      "M0"
+    ],
+    "ajcc_n": [],
+    "ajcc_t": [],
+    "biomarkers": [],
+    "broad_disease_stage": [
+      "early stage"
+    ],
+    "cancers": [
+      "Lung Cancer",
+      "Non-Small Cell Lung Cancer",
+      "Solid Tumor"
+    ],
+    "clinical_conditions": [],
+    "disease_status": [
+      "newly diagnosed disease"
+    ],
+    "drug_classes": [],
+    "drugs": [],
+    "gender": [
+      "male"
+    ],
+    "gleason": [],
+    "hematologic_extent": [],
+    "histologic_invasiveness": [
+      "invasive"
+    ],
+    "histologies": [
+      "carcinoma",
+      "epithelial",
+      "non-small cell",
+      "squamous"
+    ],
+    "lab_values": [
+      "Hb low",
+      "WBC normal",
+      "platelet count normal"
+    ],
+    "lines_of_therapy": [],
+    "metastatic_sites": [
+      "no brain metastases"
+    ],
+    "myeloma_extent": [],
+    "organ_function": [
+      "adequate hepatic function",
+      "adequate organ function",
+      "adequate pulmonary function",
+      "adequate renal function"
+    ],
+    "performance": [],
+    "recurrence_risk": [],
+    "regimens": [],
+    "residual_disease": [
+      "no residual disease"
+    ],
+    "solid_tumor_extent": [
+      "no distant metastases"
+    ],
+    "stages": [
+      "Stage II",
+      "Stage IIB"
+    ],
+    "surgical_feasibility": [],
+    "therapeutic_response": [],
+    "therapies": [
+      "R0 resection",
+      "cancer surgery",
+      "cancer-directed therapy",
+      "complete resection",
+      "tumor resection"
+    ],
+    "treatment_intent": [
+      "curative intent"
+    ],
+    "treatment_setting": [
+      "adjuvant setting"
+    ],
+    "tumor_bulk": [],
+    "tumor_burden": []
+  },
+  "final_term_evidence": {
+    "age": {
+      "70 <= age < 80": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 1,
+        "source_counts": {
+          "document": 1
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          0
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 0,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "70 year old",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      }
+    },
+    "ajcc_m": {
+      "M0": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 1,
+        "source_counts": {
+          "document": 1
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          1
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 1,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "Pre- and postoperative imaging, including CT chest and PET-CT prior to surgery, demonstrated no evidence of distant metastatic disease.",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      }
+    },
+    "ajcc_n": {},
+    "ajcc_t": {},
+    "biomarkers": {},
+    "broad_disease_stage": {
+      "early stage": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 1,
+        "source_counts": {
+          "document": 1
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          2
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 2,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "non–small cell lung cancer (NSCLC), squamous cell subtype, stage IIB disease, who has undergone complete surgical resection",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      }
+    },
+    "cancers": {
+      "Lung Cancer": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 1,
+        "source_counts": {
+          "document": 1
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          3
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 3,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "recent diagnosis of non–small cell lung cancer (NSCLC)",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      },
+      "Non-Small Cell Lung Cancer": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 1,
+        "source_counts": {
+          "document": 1
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          4
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 4,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "recent diagnosis of non–small cell lung cancer (NSCLC)",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      },
+      "Solid Tumor": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 1,
+        "source_counts": {
+          "document": 1
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          5
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 5,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "recent diagnosis of non–small cell lung cancer (NSCLC)",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      }
+    },
+    "clinical_conditions": {},
+    "disease_status": {
+      "newly diagnosed disease": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 1,
+        "source_counts": {
+          "document": 1
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          6
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 6,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "recent diagnosis of non–small cell lung cancer (NSCLC)",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      }
+    },
+    "drug_classes": {},
+    "drugs": {},
+    "gender": {
+      "male": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 1,
+        "source_counts": {
+          "document": 1
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          7
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 7,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "male",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      }
+    },
+    "gleason": {},
+    "hematologic_extent": {},
+    "histologic_invasiveness": {
+      "invasive": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 1,
+        "source_counts": {
+          "document": 1
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          8
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 8,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "Histopathologic evaluation of the resected specimen confirms squamous cell carcinoma of the lung, with features such as keratinization and intercellular bridges. Pathologic staging demonstrates involvement consistent with stage IIB disease.",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      }
+    },
+    "histologies": {
+      "carcinoma": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 1,
+        "source_counts": {
+          "document": 1
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          9
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 9,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "Histopathologic evaluation of the resected specimen confirms squamous cell carcinoma of the lung",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      },
+      "epithelial": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 1,
+        "source_counts": {
+          "document": 1
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          10
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 10,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "Histopathologic evaluation of the resected specimen confirms squamous cell carcinoma of the lung",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      },
+      "non-small cell": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 1,
+        "source_counts": {
+          "document": 1
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          11
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 11,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "recent diagnosis of non–small cell lung cancer (NSCLC)",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      },
+      "squamous": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 1,
+        "source_counts": {
+          "document": 1
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          12
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 12,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "Histopathologic evaluation of the resected specimen confirms squamous cell carcinoma of the lung",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      }
+    },
+    "lab_values": {
+      "Hb low": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 1,
+        "source_counts": {
+          "document": 1
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          13
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 13,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "hemoglobin typically slightly reduced postoperatively but stable (~11–13 g/dL)",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      },
+      "WBC normal": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 1,
+        "source_counts": {
+          "document": 1
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          14
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 14,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "normal white blood cell count",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      },
+      "platelet count normal": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 1,
+        "source_counts": {
+          "document": 1
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          15
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 15,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "platelets within normal range",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      }
+    },
+    "lines_of_therapy": {},
+    "metastatic_sites": {
+      "no brain metastases": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 1,
+        "source_counts": {
+          "document": 1
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          16
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 16,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "Brain imaging (MRI) is negative for intracranial metastases.",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      }
+    },
+    "myeloma_extent": {},
+    "organ_function": {
+      "adequate hepatic function": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 1,
+        "source_counts": {
+          "document": 1
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          17
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 17,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "Renal and hepatic function are within normal limits",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      },
+      "adequate organ function": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 1,
+        "source_counts": {
+          "document": 1
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          18
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 18,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "Baseline laboratory studies show adequate organ function",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      },
+      "adequate pulmonary function": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 1,
+        "source_counts": {
+          "document": 1
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          19
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 19,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "Pulmonary function tests prior to surgery demonstrated sufficient reserve",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      },
+      "adequate renal function": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 1,
+        "source_counts": {
+          "document": 1
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          20
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 20,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "Renal and hepatic function are within normal limits",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      }
+    },
+    "performance": {},
+    "recurrence_risk": {},
+    "regimens": {},
+    "residual_disease": {
+      "no residual disease": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 1,
+        "source_counts": {
+          "document": 1
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          21
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 21,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "Postoperative imaging confirms no residual disease.",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      }
+    },
+    "solid_tumor_extent": {
+      "no distant metastases": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 1,
+        "source_counts": {
+          "document": 1
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          22
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 22,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "Pre- and postoperative imaging, including CT chest and PET-CT prior to surgery, demonstrated no evidence of distant metastatic disease.",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      }
+    },
+    "stages": {
+      "Stage II": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 1,
+        "source_counts": {
+          "document": 1
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          23
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 23,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "Pathologic staging demonstrates involvement consistent with stage IIB disease.",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      },
+      "Stage IIB": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 1,
+        "source_counts": {
+          "document": 1
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          24
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 24,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "Pathologic staging demonstrates involvement consistent with stage IIB disease.",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      }
+    },
+    "surgical_feasibility": {},
+    "therapeutic_response": {},
+    "therapies": {
+      "R0 resection": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 1,
+        "source_counts": {
+          "document": 1
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          25
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 25,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "Surgical margins are negative (R0 resection).",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      },
+      "cancer surgery": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 2,
+        "source_counts": {
+          "document": 2
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          26,
+          27
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 26,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "Surgical margins are negative (R0 resection).",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          },
+          {
+            "matched_term_index": 27,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "has undergone complete surgical resection with curative intent",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      },
+      "cancer-directed therapy": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 2,
+        "source_counts": {
+          "document": 2
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          28,
+          29
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 28,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "Surgical margins are negative (R0 resection).",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          },
+          {
+            "matched_term_index": 29,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "has undergone complete surgical resection with curative intent",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      },
+      "complete resection": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 2,
+        "source_counts": {
+          "document": 2
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          30,
+          31
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 30,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "has undergone complete surgical resection with curative intent",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          },
+          {
+            "matched_term_index": 31,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "Surgical margins are negative (R0 resection).",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      },
+      "tumor resection": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 2,
+        "source_counts": {
+          "document": 2
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          32,
+          33
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 32,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "Surgical margins are negative (R0 resection).",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          },
+          {
+            "matched_term_index": 33,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "has undergone complete surgical resection with curative intent",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      }
+    },
+    "treatment_intent": {
+      "curative intent": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 1,
+        "source_counts": {
+          "document": 1
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          34
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 34,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "has undergone complete surgical resection with curative intent",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      }
+    },
+    "treatment_setting": {
+      "adjuvant setting": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 1,
+        "source_counts": {
+          "document": 1
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          35
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 35,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "is now being evaluated in the adjuvant setting",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      }
+    },
+    "tumor_bulk": {},
+    "tumor_burden": {}
+  },
+  "cancer_contexts": [
+    {
+      "temporal_evidence": [
+        {
+          "kind": "unknown",
+          "role": "diagnosis",
+          "approximate": false,
+          "evidence": "recent diagnosis of non–small\ncell lung cancer (NSCLC)"
+        }
+      ],
+      "context_ref": "cancer:non_small_cell_lung_cancer",
+      "cancer_term": "Non-Small Cell Lung Cancer",
+      "evidence": "recent diagnosis of non–small cell lung cancer (NSCLC)",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text"
+    }
+  ],
+  "future_treatment_mentions": [
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "status": "possible option",
+      "line_of_therapy": "unknown",
+      "modality_labels": [
+        "immunotherapy"
+      ],
+      "drug_or_regimen_mentions": [],
+      "intent_labels": [],
+      "evidence": "PD-L1 expression may be assessed to guide potential adjuvant immunotherapy considerations.",
+      "confidence": "certain",
+      "resource_type": "PlainTextDocument",
+      "resource_id": "test_01",
+      "fhir_path": "PlainTextDocument.text",
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "validation": "supported",
+      "establishment": "direct",
+      "qualifier_verdicts": {
+        "status:possible option": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "The patient-specific statement explicitly raises potential adjuvant immunotherapy guided by possible PD-L1 assessment. This is a conditional future option, not received therapy.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "modality_labels:immunotherapy": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        },
+        "concepts:therapies/immunotherapy": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        },
+        "concepts:treatment_setting/adjuvant setting": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        },
+        "relationship:single": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Immunotherapy is the sole treatment option named; adjuvant describes its setting, and PD-L1 assessment is testing, not another treatment.",
+          "date_validation": null,
+          "source_value_validation": null
+        }
+      },
+      "proposed_labels": {
+        "extracted_conditions": [],
+        "status": "possible option",
+        "line_of_therapy": "unknown",
+        "modality_labels": [
+          "immunotherapy"
+        ],
+        "drug_or_regimen_mentions": [],
+        "intent_labels": [],
+        "concepts": [
+          {
+            "group": "therapies",
+            "term": "immunotherapy",
+            "evidence": "potential adjuvant immunotherapy\nconsiderations",
+            "concept_ref": {
+              "category": "therapies",
+              "node": "immunotherapy",
+              "axis": "terms",
+              "state": "immunotherapy"
+            },
+            "validation": "unresolved",
+            "establishment": "direct"
+          },
+          {
+            "group": "treatment_setting",
+            "term": "adjuvant setting",
+            "evidence": "potential adjuvant immunotherapy\nconsiderations",
+            "concept_ref": {
+              "category": "treatment_setting",
+              "node": "adjuvant_setting",
+              "axis": "terms",
+              "state": "adjuvant"
+            },
+            "validation": "unresolved",
+            "establishment": "direct"
+          }
+        ],
+        "alternatives": [],
+        "relationship": "single",
+        "steps": []
+      },
+      "concepts": [
+        {
+          "group": "therapies",
+          "term": "immunotherapy",
+          "evidence": "potential adjuvant immunotherapy\nconsiderations",
+          "concept_ref": {
+            "category": "therapies",
+            "node": "immunotherapy",
+            "axis": "terms",
+            "state": "immunotherapy"
+          },
+          "validation": "supported",
+          "establishment": "direct",
+          "rationale": "Future option or qualifier stated explicitly or by a reviewed alias."
+        },
+        {
+          "group": "treatment_setting",
+          "term": "adjuvant setting",
+          "evidence": "potential adjuvant immunotherapy\nconsiderations",
+          "concept_ref": {
+            "category": "treatment_setting",
+            "node": "adjuvant_setting",
+            "axis": "terms",
+            "state": "adjuvant"
+          },
+          "validation": "supported",
+          "establishment": "direct",
+          "rationale": "Future option or qualifier stated explicitly or by a reviewed alias."
+        },
+        {
+          "group": "therapies",
+          "term": "cancer-directed therapy",
+          "evidence": "potential adjuvant immunotherapy\nconsiderations",
+          "concept_ref": {
+            "category": "therapies",
+            "node": "cancer_directed_therapy",
+            "axis": "terms",
+            "state": "cancer_directed_therapy"
+          },
+          "validation": "supported",
+          "establishment": "derived",
+          "rationale": "Reviewed catalog expansion of a supported proposed identity in the same option/step.",
+          "derivation": {
+            "action": "catalog_implication",
+            "source_concepts": [
+              {
+                "category": "therapies",
+                "node": "immunotherapy",
+                "axis": "terms",
+                "state": "immunotherapy"
+              }
+            ],
+            "rule_ids": [
+              "4fd77e69004bb3c3"
+            ],
+            "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+            "group_path": ""
+          }
+        }
+      ],
+      "alternatives": [],
+      "steps": [],
+      "relationship": "single",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "context_evidence": []
+    },
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "status": "candidate",
+      "line_of_therapy": "unknown",
+      "modality_labels": [
+        "systemic therapy"
+      ],
+      "drug_or_regimen_mentions": [],
+      "intent_labels": [],
+      "evidence": "Renal and hepatic function are within normal limits, supporting candidacy for systemic therapy.",
+      "confidence": "certain",
+      "resource_type": "PlainTextDocument",
+      "resource_id": "test_01",
+      "fhir_path": "PlainTextDocument.text",
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "validation": "supported",
+      "establishment": "direct",
+      "qualifier_verdicts": {
+        "status:candidate": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "The statement explicitly says normal renal and hepatic function supports candidacy for systemic therapy. It does not establish a treatment plan or receipt.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "modality_labels:systemic therapy": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        },
+        "concepts:therapies/systemic therapy": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        },
+        "relationship:single": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Systemic therapy is the only treatment identified in the candidacy statement; the organ-function assessment is not another treatment.",
+          "date_validation": null,
+          "source_value_validation": null
+        }
+      },
+      "proposed_labels": {
+        "extracted_conditions": [],
+        "status": "candidate",
+        "line_of_therapy": "unknown",
+        "modality_labels": [
+          "systemic therapy"
+        ],
+        "drug_or_regimen_mentions": [],
+        "intent_labels": [],
+        "concepts": [
+          {
+            "group": "therapies",
+            "term": "systemic therapy",
+            "evidence": "supporting candidacy for\nsystemic therapy",
+            "concept_ref": {
+              "category": "therapies",
+              "node": "systemic_therapy",
+              "axis": "terms",
+              "state": "systemic_therapy"
+            },
+            "validation": "unresolved",
+            "establishment": "direct"
+          }
+        ],
+        "alternatives": [],
+        "relationship": "single",
+        "steps": []
+      },
+      "concepts": [
+        {
+          "group": "therapies",
+          "term": "systemic therapy",
+          "evidence": "supporting candidacy for\nsystemic therapy",
+          "concept_ref": {
+            "category": "therapies",
+            "node": "systemic_therapy",
+            "axis": "terms",
+            "state": "systemic_therapy"
+          },
+          "validation": "supported",
+          "establishment": "direct",
+          "rationale": "Future option or qualifier stated explicitly or by a reviewed alias."
+        },
+        {
+          "group": "therapies",
+          "term": "cancer-directed therapy",
+          "evidence": "supporting candidacy for\nsystemic therapy",
+          "concept_ref": {
+            "category": "therapies",
+            "node": "cancer_directed_therapy",
+            "axis": "terms",
+            "state": "cancer_directed_therapy"
+          },
+          "validation": "supported",
+          "establishment": "derived",
+          "rationale": "Reviewed catalog expansion of a supported proposed identity in the same option/step.",
+          "derivation": {
+            "action": "catalog_implication",
+            "source_concepts": [
+              {
+                "category": "therapies",
+                "node": "systemic_therapy",
+                "axis": "terms",
+                "state": "systemic_therapy"
+              }
+            ],
+            "rule_ids": [
+              "d7307723cc35560f"
+            ],
+            "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+            "group_path": ""
+          }
+        }
+      ],
+      "alternatives": [],
+      "steps": [],
+      "relationship": "single",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "context_evidence": []
+    }
+  ],
+  "proposed_therapies": [
+    {
+      "proposal_id": "proposal-ee15971bbe39a9c0b7fa",
+      "status": "possible option",
+      "relationship": "single",
+      "concepts": [
+        {
+          "group": "therapies",
+          "term": "immunotherapy",
+          "evidence": "potential adjuvant immunotherapy\nconsiderations",
+          "concept_ref": {
+            "category": "therapies",
+            "node": "immunotherapy",
+            "axis": "terms",
+            "state": "immunotherapy"
+          },
+          "validation": "supported",
+          "establishment": "direct",
+          "rationale": "Future option or qualifier stated explicitly or by a reviewed alias."
+        },
+        {
+          "group": "treatment_setting",
+          "term": "adjuvant setting",
+          "evidence": "potential adjuvant immunotherapy\nconsiderations",
+          "concept_ref": {
+            "category": "treatment_setting",
+            "node": "adjuvant_setting",
+            "axis": "terms",
+            "state": "adjuvant"
+          },
+          "validation": "supported",
+          "establishment": "direct",
+          "rationale": "Future option or qualifier stated explicitly or by a reviewed alias."
+        },
+        {
+          "group": "therapies",
+          "term": "cancer-directed therapy",
+          "evidence": "potential adjuvant immunotherapy\nconsiderations",
+          "concept_ref": {
+            "category": "therapies",
+            "node": "cancer_directed_therapy",
+            "axis": "terms",
+            "state": "cancer_directed_therapy"
+          },
+          "validation": "supported",
+          "establishment": "derived",
+          "rationale": "Reviewed catalog expansion of a supported proposed identity in the same option/step.",
+          "derivation": {
+            "action": "catalog_implication",
+            "source_concepts": [
+              {
+                "category": "therapies",
+                "node": "immunotherapy",
+                "axis": "terms",
+                "state": "immunotherapy"
+              }
+            ],
+            "rule_ids": [
+              "4fd77e69004bb3c3"
+            ],
+            "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+            "group_path": ""
+          }
+        }
+      ],
+      "alternatives": [],
+      "steps": [],
+      "evidence": "PD-L1 expression may be assessed to guide potential adjuvant immunotherapy considerations.",
+      "validation": "supported",
+      "establishment": "direct",
+      "confidence": "certain",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "source_mentions": [],
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "context_evidence": [],
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "qualifier_verdicts": {
+        "status:possible option": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "The patient-specific statement explicitly raises potential adjuvant immunotherapy guided by possible PD-L1 assessment. This is a conditional future option, not received therapy.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "modality_labels:immunotherapy": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        },
+        "concepts:therapies/immunotherapy": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        },
+        "concepts:treatment_setting/adjuvant setting": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        },
+        "relationship:single": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Immunotherapy is the sole treatment option named; adjuvant describes its setting, and PD-L1 assessment is testing, not another treatment.",
+          "date_validation": null,
+          "source_value_validation": null
+        }
+      },
+      "proposed_labels": {
+        "extracted_conditions": [],
+        "status": "possible option",
+        "line_of_therapy": "unknown",
+        "modality_labels": [
+          "immunotherapy"
+        ],
+        "drug_or_regimen_mentions": [],
+        "intent_labels": [],
+        "concepts": [
+          {
+            "group": "therapies",
+            "term": "immunotherapy",
+            "evidence": "potential adjuvant immunotherapy\nconsiderations",
+            "concept_ref": {
+              "category": "therapies",
+              "node": "immunotherapy",
+              "axis": "terms",
+              "state": "immunotherapy"
+            },
+            "validation": "unresolved",
+            "establishment": "direct"
+          },
+          {
+            "group": "treatment_setting",
+            "term": "adjuvant setting",
+            "evidence": "potential adjuvant immunotherapy\nconsiderations",
+            "concept_ref": {
+              "category": "treatment_setting",
+              "node": "adjuvant_setting",
+              "axis": "terms",
+              "state": "adjuvant"
+            },
+            "validation": "unresolved",
+            "establishment": "direct"
+          }
+        ],
+        "alternatives": [],
+        "relationship": "single",
+        "steps": []
+      },
+      "relationship_validation": "supported",
+      "applicability_validation": "supported"
+    },
+    {
+      "proposal_id": "proposal-5995e8ff6ae0ea513106",
+      "status": "candidate",
+      "relationship": "single",
+      "concepts": [
+        {
+          "group": "therapies",
+          "term": "systemic therapy",
+          "evidence": "supporting candidacy for\nsystemic therapy",
+          "concept_ref": {
+            "category": "therapies",
+            "node": "systemic_therapy",
+            "axis": "terms",
+            "state": "systemic_therapy"
+          },
+          "validation": "supported",
+          "establishment": "direct",
+          "rationale": "Future option or qualifier stated explicitly or by a reviewed alias."
+        },
+        {
+          "group": "therapies",
+          "term": "cancer-directed therapy",
+          "evidence": "supporting candidacy for\nsystemic therapy",
+          "concept_ref": {
+            "category": "therapies",
+            "node": "cancer_directed_therapy",
+            "axis": "terms",
+            "state": "cancer_directed_therapy"
+          },
+          "validation": "supported",
+          "establishment": "derived",
+          "rationale": "Reviewed catalog expansion of a supported proposed identity in the same option/step.",
+          "derivation": {
+            "action": "catalog_implication",
+            "source_concepts": [
+              {
+                "category": "therapies",
+                "node": "systemic_therapy",
+                "axis": "terms",
+                "state": "systemic_therapy"
+              }
+            ],
+            "rule_ids": [
+              "d7307723cc35560f"
+            ],
+            "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+            "group_path": ""
+          }
+        }
+      ],
+      "alternatives": [],
+      "steps": [],
+      "evidence": "Renal and hepatic function are within normal limits, supporting candidacy for systemic therapy.",
+      "validation": "supported",
+      "establishment": "direct",
+      "confidence": "certain",
+      "source_ref": "PlainTextDocument/test_01:PlainTextDocument.text",
+      "source_mentions": [],
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "context_evidence": [],
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "qualifier_verdicts": {
+        "status:candidate": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "The statement explicitly says normal renal and hepatic function supports candidacy for systemic therapy. It does not establish a treatment plan or receipt.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "modality_labels:systemic therapy": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        },
+        "concepts:therapies/systemic therapy": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        },
+        "relationship:single": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Systemic therapy is the only treatment identified in the candidacy statement; the organ-function assessment is not another treatment.",
+          "date_validation": null,
+          "source_value_validation": null
+        }
+      },
+      "proposed_labels": {
+        "extracted_conditions": [],
+        "status": "candidate",
+        "line_of_therapy": "unknown",
+        "modality_labels": [
+          "systemic therapy"
+        ],
+        "drug_or_regimen_mentions": [],
+        "intent_labels": [],
+        "concepts": [
+          {
+            "group": "therapies",
+            "term": "systemic therapy",
+            "evidence": "supporting candidacy for\nsystemic therapy",
+            "concept_ref": {
+              "category": "therapies",
+              "node": "systemic_therapy",
+              "axis": "terms",
+              "state": "systemic_therapy"
+            },
+            "validation": "unresolved",
+            "establishment": "direct"
+          }
+        ],
+        "alternatives": [],
+        "relationship": "single",
+        "steps": []
+      },
+      "relationship_validation": "supported",
+      "applicability_validation": "supported"
+    }
+  ],
+  "therapy_courses": [],
+  "treatment_counts": [],
+  "measurements": [],
+  "therapy_deliveries": [],
+  "therapy_history": [],
+  "procedure_events": [],
+  "disease_assessments": [
+    {
+      "assessment_id": "assessment-98e64e0bcf0524",
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "effective": {
+        "precision": "unknown"
+      },
+      "concepts": [
+        {
+          "kind": "tx_ref",
+          "category": "disease_status",
+          "term": "newly diagnosed disease"
+        }
+      ],
+      "explicit_therapy_delivery_refs": [],
+      "source_fact_ids": [
+        "fact-e86424ffa298ebc6"
+      ]
+    }
+  ],
+  "disease_states": [],
+  "warnings": [],
+  "errors": [],
+  "drug_expansions": [
+    {
+      "source_category": "therapies",
+      "source_term": "R0 resection",
+      "source_fact_id": "fact-6c367faca8e0eb60",
+      "inferred_therapies": [
+        "R0 resection",
+        "cancer surgery",
+        "cancer-directed therapy",
+        "complete resection",
+        "tumor resection"
+      ],
+      "evidence": "Surgical margins are negative (R0 resection).",
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer"
+    },
+    {
+      "source_category": "therapies",
+      "source_term": "complete resection",
+      "source_fact_id": "fact-d39e34a4817492d4",
+      "inferred_therapies": [
+        "cancer surgery",
+        "cancer-directed therapy",
+        "complete resection",
+        "tumor resection"
+      ],
+      "evidence": "has undergone complete surgical resection with curative intent",
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer"
+    }
+  ],
+  "debug_artifacts": {
+    "run_config": {
+      "llm_provider": "openai",
+      "openrouter": {
+        "model_name": "deepseek/deepseek-v4.1-flash",
+        "models": {},
+        "reasoning_effort": "max",
+        "max_output_tokens": 128000,
+        "timeout_seconds": 1800.0,
+        "require_parameters": true,
+        "allow_fallbacks": true,
+        "quantizations": [
+          "fp8",
+          "fp16",
+          "bf16",
+          "fp32"
+        ]
+      },
+      "document_model_name": "gpt-6-sol",
+      "document_model_reasoning_effort": "xhigh",
+      "screen_cancer_text_model_name": "gpt-6-luna",
+      "screen_cancer_text_model_reasoning_effort": "xhigh",
+      "screen_cancer_text_batch_max_items": 20,
+      "screen_cancer_text_batch_max_chars": 12000,
+      "structured_model_name": "gpt-6-sol",
+      "structured_model_reasoning_effort": "xhigh",
+      "allow_interpretation": true,
+      "enable_document_llm": true,
+      "enable_semantic_verification": true,
+      "enable_cancer_text_screening": true,
+      "enable_cancer_text_screening_regex": true,
+      "enable_cancer_text_screening_llm": true,
+      "enable_structured_llm": true,
+      "document_llm_workers": 4,
+      "document_batch_max_items": 1,
+      "document_batch_max_chars": 12000,
+      "document_max_chars": 0,
+      "document_chunk_chars": 12000,
+      "document_chunk_overlap_chars": 1000,
+      "llm_timeout_seconds": 240.0,
+      "llm_connect_timeout_seconds": 5.0,
+      "llm_max_retries": 2,
+      "enable_prompt_cache": true,
+      "prompt_cache_key_prefix": "oncoparser"
+    }
+  },
+  "llm_usage": {
+    "total": {
+      "calls": 3,
+      "input_tokens": 81665,
+      "cached_input_tokens": 60369,
+      "uncached_input_tokens": 21296,
+      "output_tokens": 13709,
+      "total_tokens": 95374,
+      "time_elapsed": 106.9,
+      "estimated_cost_usd": 0.2014123,
+      "cost_estimate_available": true,
+      "known_cost_usd": 0.2014123,
+      "unpriced_calls": 0,
+      "clock_time_elapsed": 109.0
+    },
+    "by_model": {
+      "gpt-6-sol": {
+        "calls": 3,
+        "input_tokens": 81665,
+        "cached_input_tokens": 60369,
+        "uncached_input_tokens": 21296,
+        "output_tokens": 13709,
+        "total_tokens": 95374,
+        "time_elapsed": 106.9,
+        "estimated_cost_usd": 0.2014123,
+        "cost_estimate_available": true,
+        "known_cost_usd": 0.2014123,
+        "unpriced_calls": 0
+      }
+    },
+    "provider": "openai",
+    "this_run": {
+      "calls": 3,
+      "input_tokens": 81665,
+      "cached_input_tokens": 60369,
+      "uncached_input_tokens": 21296,
+      "output_tokens": 13709,
+      "total_tokens": 95374,
+      "time_elapsed": 106.9,
+      "estimated_cost_usd": 0.2014123,
+      "cost_estimate_available": true,
+      "known_cost_usd": 0.2014123,
+      "unpriced_calls": 0
+    },
+    "checkpoint_reuse": {
+      "calls": 0,
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "uncached_input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "time_elapsed": 0.0,
+      "estimated_cost_usd": 0.0,
+      "cost_estimate_available": true,
+      "known_cost_usd": 0.0,
+      "unpriced_calls": 0
+    }
+  },
+  "episodes": [
+    {
+      "episode_ref": "episode-1c6f1a0445b18c",
+      "primary_concepts": [
+        {
+          "kind": "tx_ref",
+          "category": "cancers",
+          "term": "Lung Cancer"
+        },
+        {
+          "kind": "tx_ref",
+          "category": "cancers",
+          "term": "Non-Small Cell Lung Cancer"
+        },
+        {
+          "kind": "tx_ref",
+          "category": "cancers",
+          "term": "Solid Tumor"
+        }
+      ],
+      "primary_anchor_refs": [
+        "cancer:non_small_cell_lung_cancer"
+      ],
+      "secondary_condition_refs": [],
+      "member_fact_ids": [
+        "fact-3a6eb9fc938a6a55",
+        "fact-67a317cb1017e23e",
+        "fact-2a9eadfdccf1fbe3",
+        "fact-663fc174536fdbe7",
+        "fact-0430e0c1d5fc16f1",
+        "fact-7c7b06cc411b8da2",
+        "fact-e86424ffa298ebc6",
+        "fact-0aaedb83563f2681",
+        "fact-20d051e88877e871",
+        "fact-9c186c263770bd3d",
+        "fact-e0eb0ab96ea6f0c7",
+        "fact-e7188961ea222f7b",
+        "fact-b165a024d81737de",
+        "fact-55566faaaec81595",
+        "fact-60ddc476db06ad42",
+        "fact-65bf821a1fdff099",
+        "fact-69226560e4305fba",
+        "fact-034b7f3311f93aa5",
+        "fact-576224a6a19404ae",
+        "fact-d3520a6becf67dd4",
+        "fact-2de0239d96b94e64",
+        "fact-ba6886562289cd33",
+        "fact-8551882ddb8fa6d9",
+        "fact-21b1ca830afb6a2a",
+        "fact-8c3fed944a157f5e",
+        "fact-6c367faca8e0eb60",
+        "fact-c4240d22578f2191",
+        "fact-f71c47c2006b8ce0",
+        "fact-258d31913570dcc1",
+        "fact-b7a3d737b67845fb",
+        "fact-d39e34a4817492d4",
+        "fact-eb7438a738e6fd38",
+        "fact-313bee91c6f14498",
+        "fact-ee06d79823542e16",
+        "fact-cf0cbbe766a4d456",
+        "fact-ab92d7c4ed40e0c0"
+      ],
+      "therapy_delivery_ids": [],
+      "therapy_course_ids": [],
+      "procedure_event_ids": [],
+      "disease_assessment_ids": [
+        "assessment-98e64e0bcf0524"
+      ],
+      "disease_state_ids": [],
+      "derivation_method": "explicit_context",
+      "derivation_version": "cancer-episode/1",
+      "confidence": 1.0,
+      "evidence_refs": [
+        "fact-663fc174536fdbe7",
+        "fact-0430e0c1d5fc16f1",
+        "fact-7c7b06cc411b8da2"
+      ],
+      "ambiguities": []
+    }
+  ],
+  "observation_sequences": [],
+  "source_evidence_path": "output/extract/test_01.evidence.json"
+}

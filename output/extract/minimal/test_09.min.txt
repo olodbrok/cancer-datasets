@@ -1,0 +1,31 @@
+patient_id:	test_09
+bundle_path:	textfiles/test_09.txt
+input_type:	plain_text
+run_time:	2026-12-11T18:58:27Z
+matched_terms:
+date	documentation_date	cancer	status	category	term	value	source_key
+unknown	unknown	unknown	fact	age	70 <= age < 80		
+unknown	unknown	unknown	fact	gender	male		
+unknown	unknown	Prostate Cancer	fact	ajcc_m	cM0		
+unknown	unknown	Prostate Cancer	fact	ajcc_n	cN0		
+unknown	unknown	Prostate Cancer	fact	ajcc_t	cT3b		
+unknown	unknown	Prostate Cancer	fact	broad_disease_stage	advanced stage		
+unknown	unknown	Prostate Cancer	fact	cancers	Prostate Cancer		
+unknown	unknown	Prostate Cancer	fact	gleason	total Gleason score >=8	9.0	
+unknown	unknown	Prostate Cancer	fact	histologic_invasiveness	invasive		
+unknown	unknown	Prostate Cancer	fact	histologies	adenocarcinoma		
+unknown	unknown	Prostate Cancer	fact	lab_values	PSA value reported	48.0 ng/mL	
+unknown	unknown	Prostate Cancer	fact	lines_of_therapy	untreated		
+unknown	unknown	Prostate Cancer	fact	organ_function	adequate renal function		
+unknown	unknown	Prostate Cancer	fact	performance	ECOG 0	0.0	
+unknown	unknown	Prostate Cancer	fact	solid_tumor_extent	no distant metastases		
+unknown	unknown	Prostate Cancer	fact	solid_tumor_extent	regional lymph node(s) negative		
+unknown	unknown	Prostate Cancer	fact	solid_tumor_extent	locally advanced		
+unknown	unknown	Prostate Cancer	fact	therapies	biopsy		
+unknown	unknown	Prostate Cancer	fact	ajcc_m	M0		
+unknown	unknown	Prostate Cancer	fact	ajcc_n	N0		
+unknown	unknown	Prostate Cancer	fact	ajcc_t	T3b		
+unknown	unknown	Prostate Cancer	planned	therapies	cancer-directed therapy		
+unknown	unknown	Prostate Cancer	option	therapies	radiation therapy		
+unknown	unknown	Prostate Cancer	option	therapies	endocrine therapy		
+unknown	unknown	Prostate Cancer	option	therapies	systemic therapy		

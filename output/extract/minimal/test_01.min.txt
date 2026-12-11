@@ -1,0 +1,31 @@
+patient_id:	test_01
+bundle_path:	textfiles/test_01.txt
+input_type:	plain_text
+run_time:	2026-12-11T18:37:03Z
+matched_terms:
+date	documentation_date	cancer	status	category	term	value	source_key
+unknown	unknown	unknown	fact	age	70 <= age < 80		
+unknown	unknown	unknown	fact	gender	male		
+unknown	unknown	Non-Small Cell Lung Cancer	fact	broad_disease_stage	early stage		
+unknown	unknown	Non-Small Cell Lung Cancer	fact	cancers	Non-Small Cell Lung Cancer		
+unknown	unknown	Non-Small Cell Lung Cancer	fact	disease_status	newly diagnosed disease		
+unknown	unknown	Non-Small Cell Lung Cancer	fact	histologic_invasiveness	invasive		
+unknown	unknown	Non-Small Cell Lung Cancer	fact	histologies	squamous		
+unknown	unknown	Non-Small Cell Lung Cancer	fact	lab_values	Hb low	~11–13 g/dL	
+unknown	unknown	Non-Small Cell Lung Cancer	fact	lab_values	WBC normal		
+unknown	unknown	Non-Small Cell Lung Cancer	fact	lab_values	platelet count normal		
+unknown	unknown	Non-Small Cell Lung Cancer	fact	metastatic_sites	no brain metastases		
+unknown	unknown	Non-Small Cell Lung Cancer	fact	organ_function	adequate organ function		
+unknown	unknown	Non-Small Cell Lung Cancer	fact	organ_function	adequate renal function		
+unknown	unknown	Non-Small Cell Lung Cancer	fact	organ_function	adequate hepatic function		
+unknown	unknown	Non-Small Cell Lung Cancer	fact	organ_function	adequate pulmonary function		
+unknown	unknown	Non-Small Cell Lung Cancer	fact	residual_disease	no residual disease		
+unknown	unknown	Non-Small Cell Lung Cancer	fact	solid_tumor_extent	no distant metastases		
+unknown	unknown	Non-Small Cell Lung Cancer	fact	stages	Stage IIB		
+unknown	unknown	Non-Small Cell Lung Cancer	fact	treatment_intent	curative intent		
+unknown	unknown	Non-Small Cell Lung Cancer	fact	treatment_setting	adjuvant setting		
+unknown	unknown	Non-Small Cell Lung Cancer	fact	therapies	complete resection		
+unknown	unknown	Non-Small Cell Lung Cancer	fact	therapies	R0 resection		
+unknown	unknown	Non-Small Cell Lung Cancer	option	therapies	immunotherapy		
+unknown	unknown	Non-Small Cell Lung Cancer	option	treatment_setting	adjuvant setting		
+unknown	unknown	Non-Small Cell Lung Cancer	option	therapies	systemic therapy		
