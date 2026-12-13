@@ -15,9 +15,9 @@ of medical history. The [synthetic clinical notes](textfiles/) are plain text.
 [mCODE Test Data](https://confluence.hl7.org/spaces/COD/pages/80119851/mCODE+Test+Data) ·
 [Original mCODE download](https://mitre.box.com/shared/static/7k7lk7wmza4m17916xnvc2uszidyv6vm.zip)
 
-### OncoParser 3.1.0 benchmark
+### OncoParser benchmark
 
-The published benchmark covers 11 synthetic mCODE bundles and 11 synthetic
+The published benchmark covers 11 synthetic mCODE bundles and 16 synthetic
 clinical notes. It comes from OncoParser's curated `benchmark/` and includes
 both source evidence and the patient journeys derived from it.
 
@@ -47,6 +47,12 @@ for `test_03`, `test_04`, and `test_05`. The breast diagnosis in `test_05` is da
 2023. The other dates are unknown. This copy also includes the December 10
 OncoParser benchmark additions for qualitative low hemoglobin in the journeys.
 
+The December 13 publication adds five synthetic notes, `test_12` through
+`test_16`, and their reviewed extraction and journey benchmarks from
+[OncoParser v3.4.0](https://github.com/olodbrok/oncoparser/tree/v3.4.0/benchmark).
+Their saved catalog hash identifies the catalog used. The existing benchmarks
+for the first 11 notes and the mCODE cohort retain their original provenance.
+
 ```bash
 oncojourney build benchmark/extract/test_01.evidence.json \
   --catalog /path/to/oncoparser/tx_support/tx_metadata.json \
@@ -62,7 +68,7 @@ is available in Git history.
 ### Latest OncoParser run
 
 [`output/extract/`](output/extract/) and [`output/journey/`](output/journey/)
-contain the December 11, 2026 run for all 22 synthetic cases, with flat and
+contain the December 11, 2026 run for the original 22 synthetic cases, with flat and
 minimal exports for both stages. Use the curated files under `benchmark/` as
 the comparison reference. This publication retains the run settings and LLM
 usage and uses repository-relative paths to the source files.

@@ -1,0 +1,4227 @@
+{
+  "schema_version": "onco-source-evidence/1",
+  "patient_id": "test_13",
+  "bundle_path": "textfiles/test_13.txt",
+  "input_type": "plain_text",
+  "run_time": "2026-12-12T06:25:10Z",
+  "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+  "facts": [
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-04-17",
+          "approximate": false,
+          "evidence": "04/17/24 - Resection of a new mass at the left trigone. High-grade urothelial carcinoma now invading muscularis propria. Staging CT showed no enlarged nodes or distant disease. Clinical stage cT2N0M0."
+        }
+      ],
+      "polarity": "positive",
+      "group": "ajcc_m",
+      "term": "cM0",
+      "date": "2024-04-17",
+      "source": "document",
+      "evidence": "Clinical stage cT2N0M0.",
+      "rationale": "The documented clinical stage cT2N0M0 includes cM0.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "04/17/24 - Resection of a new mass at the left trigone. High-grade urothelial carcinoma now invading muscularis propria. Staging CT showed no enlarged nodes or distant disease. Clinical stage cT2N0M0.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "ajcc_m",
+        "node": "cm0",
+        "axis": "terms",
+        "state": "cm0"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-58bb32a81323a3d8"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-04-17",
+          "approximate": false,
+          "evidence": "04/17/24 - Resection of a new mass at the left trigone. High-grade urothelial carcinoma now invading muscularis propria. Staging CT showed no enlarged nodes or distant disease. Clinical stage cT2N0M0."
+        }
+      ],
+      "polarity": "positive",
+      "group": "ajcc_n",
+      "term": "cN0",
+      "date": "2024-04-17",
+      "source": "document",
+      "evidence": "Clinical stage cT2N0M0.",
+      "rationale": "The documented clinical stage cT2N0M0 includes cN0.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "04/17/24 - Resection of a new mass at the left trigone. High-grade urothelial carcinoma now invading muscularis propria. Staging CT showed no enlarged nodes or distant disease. Clinical stage cT2N0M0.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "ajcc_n",
+        "node": "cn0",
+        "axis": "terms",
+        "state": "cn0"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-7a2ab25f782217ae"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-09-06",
+          "approximate": false,
+          "evidence": "09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion. Residual tumor extended microscopically into perivesical fat. Margins negative, 0 of 21 nodes involved, ypT3aN0."
+        }
+      ],
+      "polarity": "positive",
+      "group": "ajcc_n",
+      "term": "ypN0",
+      "date": "2024-09-06",
+      "source": "document",
+      "evidence": "Margins negative, 0 of 21 nodes involved, ypT3aN0.",
+      "rationale": "The postoperative stage ypT3aN0 explicitly includes ypN0; 0 of 21 nodes were involved.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion. Residual tumor extended microscopically into perivesical fat. Margins negative, 0 of 21 nodes involved, ypT3aN0.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "ajcc_n",
+        "node": "ypn0",
+        "axis": "terms",
+        "state": "ypn0"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-efc45bc95dad739a"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2022-06",
+          "approximate": false,
+          "evidence": "June 2022 - Gross hematuria. TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved."
+        }
+      ],
+      "polarity": "positive",
+      "group": "ajcc_t",
+      "term": "pT1",
+      "date": "2022-06",
+      "source": "document",
+      "evidence": "TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved.",
+      "rationale": "The TURBT found bladder carcinoma invading lamina propria, with muscularis propria present and uninvolved. That pathological extent corresponds to pT1.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+        "evidence": "TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved.",
+        "reason": "The TURBT found bladder carcinoma invading lamina propria, with muscularis propria present and uninvolved. That pathological extent corresponds to pT1.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "June 2022 - Gross hematuria. TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-12a0fffee4cc590318",
+      "concept_ref": {
+        "category": "ajcc_t",
+        "node": "pt1",
+        "axis": "terms",
+        "state": "pt1"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-83f8f71693feb1a3"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "relative",
+          "role": "assessment",
+          "relation": "after",
+          "anchor_kind": "event",
+          "anchor_evidence": "TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS",
+          "anchor_boundary": "occurrence",
+          "offset": {
+            "minimum": 6.0,
+            "maximum": 6.0,
+            "unit": "weeks",
+            "minimum_inclusive": true,
+            "maximum_inclusive": true,
+            "approximate": false
+          },
+          "approximate": false,
+          "evidence": "TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved. Repeat resection six weeks later showed CIS only."
+        }
+      ],
+      "polarity": "positive",
+      "group": "ajcc_t",
+      "term": "pTis",
+      "source": "document",
+      "evidence": "Repeat resection six weeks later showed CIS only.",
+      "rationale": "The repeat resection showed CIS only, corresponding to pathological Tis. Its stated timing is six weeks after the earlier TURBT; no absolute day is asserted.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+        "evidence": "Repeat resection six weeks later showed CIS only.",
+        "reason": "The repeat resection showed CIS only, corresponding to pathological Tis. Its stated timing is six weeks after the earlier TURBT; no absolute day is asserted.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved. Repeat resection six weeks later showed CIS only.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-b3be5b6e28efac30b8",
+      "concept_ref": {
+        "category": "ajcc_t",
+        "node": "ptis",
+        "axis": "terms",
+        "state": "ptis"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-b3be5b6e28efac30b8"
+        },
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-0965b39f4a0cb56f"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-04-17",
+          "approximate": false,
+          "evidence": "04/17/24 - Resection of a new mass at the left trigone. High-grade urothelial carcinoma now invading muscularis propria. Staging CT showed no enlarged nodes or distant disease. Clinical stage cT2N0M0."
+        }
+      ],
+      "polarity": "positive",
+      "group": "ajcc_t",
+      "term": "cT2",
+      "date": "2024-04-17",
+      "source": "document",
+      "evidence": "Clinical stage cT2N0M0.",
+      "rationale": "The documented clinical stage cT2N0M0 explicitly includes cT2.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "04/17/24 - Resection of a new mass at the left trigone. High-grade urothelial carcinoma now invading muscularis propria. Staging CT showed no enlarged nodes or distant disease. Clinical stage cT2N0M0.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "ajcc_t",
+        "node": "ct2",
+        "axis": "terms",
+        "state": "ct2"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-e66ced77339264ec"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-09-06",
+          "approximate": false,
+          "evidence": "09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion. Residual tumor extended microscopically into perivesical fat. Margins negative, 0 of 21 nodes involved, ypT3aN0."
+        }
+      ],
+      "polarity": "positive",
+      "group": "ajcc_t",
+      "term": "ypT3a",
+      "date": "2024-09-06",
+      "source": "document",
+      "evidence": "Residual tumor extended microscopically into perivesical fat. Margins negative, 0 of 21 nodes involved, ypT3aN0.",
+      "rationale": "The surgical pathology explicitly reports ypT3aN0, including ypT3a.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion. Residual tumor extended microscopically into perivesical fat. Margins negative, 0 of 21 nodes involved, ypT3aN0.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "ajcc_t",
+        "node": "ypt3a",
+        "axis": "terms",
+        "state": "ypt3a"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-109407dfe4057dc3"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2022-06",
+          "approximate": false,
+          "evidence": "June 2022 - Gross hematuria. TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved."
+        }
+      ],
+      "polarity": "positive",
+      "group": "broad_disease_stage",
+      "term": "early stage",
+      "date": "2022-06",
+      "source": "document",
+      "evidence": "TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved.",
+      "rationale": "For the bladder cancer assessment, invasion of lamina propria with uninvolved muscularis propria establishes non–muscle-invasive T1 disease, an early-stage presentation.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+        "evidence": "TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved.",
+        "reason": "For the bladder cancer assessment, invasion of lamina propria with uninvolved muscularis propria establishes non–muscle-invasive T1 disease, an early-stage presentation.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "June 2022 - Gross hematuria. TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-12a0fffee4cc590318",
+      "concept_ref": {
+        "category": "broad_disease_stage",
+        "node": "broad_disease_stage",
+        "axis": "broad_stage",
+        "state": "early"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-e2aea76f7f1dc701"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-09-06",
+          "approximate": false,
+          "evidence": "09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion. Residual tumor extended microscopically into perivesical fat. Margins negative, 0 of 21 nodes involved, ypT3aN0."
+        }
+      ],
+      "polarity": "positive",
+      "group": "broad_disease_stage",
+      "term": "advanced stage",
+      "date": "2024-09-06",
+      "source": "document",
+      "evidence": "Residual tumor extended microscopically into perivesical fat. Margins negative, 0 of 21 nodes involved, ypT3aN0.",
+      "rationale": "At surgery, tumor extended into perivesical fat and was staged ypT3aN0. T3 extension is locally advanced bladder cancer; this does not assert distant metastasis.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+        "evidence": "Residual tumor extended microscopically into perivesical fat. Margins negative, 0 of 21 nodes involved, ypT3aN0.",
+        "reason": "At surgery, tumor extended into perivesical fat and was staged ypT3aN0. T3 extension is locally advanced bladder cancer; this does not assert distant metastasis.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion. Residual tumor extended microscopically into perivesical fat. Margins negative, 0 of 21 nodes involved, ypT3aN0.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "broad_disease_stage",
+        "node": "broad_disease_stage",
+        "axis": "broad_stage",
+        "state": "advanced"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-bbd2bf8f06b81177"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2022-06",
+          "approximate": false,
+          "evidence": "June 2022 - Gross hematuria. TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved."
+        }
+      ],
+      "polarity": "positive",
+      "group": "cancers",
+      "term": "Bladder Cancer",
+      "date": "2022-06",
+      "source": "document",
+      "evidence": "June 2022 - Gross hematuria. TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS.",
+      "rationale": "The June 2022 TURBT identified urothelial carcinoma, and the supplied cancer context binds that diagnosis to the bladder. June 2022 is stated.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+        "evidence": "June 2022 - Gross hematuria. TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS.",
+        "reason": "The June 2022 TURBT identified urothelial carcinoma, and the supplied cancer context binds that diagnosis to the bladder. June 2022 is stated.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "June 2022 - Gross hematuria. TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-12a0fffee4cc590318",
+      "concept_ref": {
+        "category": "cancers",
+        "node": "bladder_cancer",
+        "axis": "terms",
+        "state": "bladder_cancer"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-26d25ed7950c2365"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2022-06",
+          "approximate": false,
+          "evidence": "June 2022 - Gross hematuria. TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved."
+        }
+      ],
+      "polarity": "positive",
+      "group": "clinical_conditions",
+      "term": "non-muscle-invasive disease",
+      "date": "2022-06",
+      "source": "document",
+      "evidence": "TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved.",
+      "rationale": "The 2022 tumor invaded lamina propria, while muscularis propria was present and uninvolved; it was non–muscle-invasive at that assessment.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+        "evidence": "TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved.",
+        "reason": "The 2022 tumor invaded lamina propria, while muscularis propria was present and uninvolved; it was non–muscle-invasive at that assessment.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "June 2022 - Gross hematuria. TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-12a0fffee4cc590318",
+      "concept_ref": {
+        "category": "clinical_conditions",
+        "node": "bladder_muscle_invasion",
+        "axis": "results",
+        "state": "negative"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-c9644620da496cd6"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-04-17",
+          "approximate": false,
+          "evidence": "04/17/24 - Resection of a new mass at the left trigone. High-grade urothelial carcinoma now invading muscularis propria. Staging CT showed no enlarged nodes or distant disease. Clinical stage cT2N0M0."
+        }
+      ],
+      "polarity": "positive",
+      "group": "clinical_conditions",
+      "term": "muscle-invasive disease",
+      "date": "2024-04-17",
+      "source": "document",
+      "evidence": "High-grade urothelial carcinoma now invading muscularis propria.",
+      "rationale": "Urothelial carcinoma invading muscularis propria is muscle-invasive bladder disease.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "04/17/24 - Resection of a new mass at the left trigone. High-grade urothelial carcinoma now invading muscularis propria. Staging CT showed no enlarged nodes or distant disease. Clinical stage cT2N0M0.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "clinical_conditions",
+        "node": "bladder_muscle_invasion",
+        "axis": "results",
+        "state": "positive"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-f23e1aa76684ca88"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2022-06",
+          "approximate": false,
+          "evidence": "June 2022 - Gross hematuria. TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved."
+        }
+      ],
+      "polarity": "positive",
+      "group": "disease_status",
+      "term": "newly diagnosed disease",
+      "date": "2022-06",
+      "source": "document",
+      "evidence": "June 2022 - Gross hematuria. TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS.",
+      "rationale": "The initial June 2022 TURBT established the bladder cancer diagnosis, supporting newly diagnosed disease at that historical assessment.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+        "evidence": "June 2022 - Gross hematuria. TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS.",
+        "reason": "The initial June 2022 TURBT established the bladder cancer diagnosis, supporting newly diagnosed disease at that historical assessment.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "June 2022 - Gross hematuria. TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-12a0fffee4cc590318",
+      "concept_ref": {
+        "category": "disease_status",
+        "node": "disease_status",
+        "axis": "results",
+        "state": "newly_diagnosed"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-40b93f4238d43793"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2022-06",
+          "approximate": false,
+          "evidence": "June 2022 - Gross hematuria. TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved."
+        }
+      ],
+      "polarity": "positive",
+      "group": "histologic_invasiveness",
+      "term": "invasive",
+      "date": "2022-06",
+      "source": "document",
+      "evidence": "TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS.",
+      "rationale": "Carcinoma invading lamina propria is histologically invasive, notwithstanding adjacent CIS.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "June 2022 - Gross hematuria. TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-12a0fffee4cc590318",
+      "concept_ref": {
+        "category": "histologic_invasiveness",
+        "node": "histologic_invasiveness",
+        "axis": "results",
+        "state": "invasive"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review",
+        "adjacent_finding": "adjacent CIS"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-7ed854c440bb07c7"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "relative",
+          "role": "assessment",
+          "relation": "after",
+          "anchor_kind": "event",
+          "anchor_evidence": "TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS",
+          "anchor_boundary": "occurrence",
+          "offset": {
+            "minimum": 6.0,
+            "maximum": 6.0,
+            "unit": "weeks",
+            "minimum_inclusive": true,
+            "maximum_inclusive": true,
+            "approximate": false
+          },
+          "approximate": false,
+          "evidence": "TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved. Repeat resection six weeks later showed CIS only."
+        }
+      ],
+      "polarity": "positive",
+      "group": "histologic_invasiveness",
+      "term": "in situ",
+      "source": "document",
+      "evidence": "Repeat resection six weeks later showed CIS only.",
+      "rationale": "CIS only means carcinoma in situ in the repeat resection, a separate assessment from the earlier invasive tumor.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved. Repeat resection six weeks later showed CIS only.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "histologic_invasiveness",
+        "node": "histologic_invasiveness",
+        "axis": "results",
+        "state": "in_situ"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-2a4205ed5cc7737b"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2022-06",
+          "approximate": false,
+          "evidence": "June 2022 - Gross hematuria. TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved."
+        }
+      ],
+      "polarity": "positive",
+      "group": "histologies",
+      "term": "papillary",
+      "date": "2022-06",
+      "source": "document",
+      "evidence": "TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS.",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "June 2022 - Gross hematuria. TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-12a0fffee4cc590318",
+      "concept_ref": {
+        "category": "histologies",
+        "node": "papillary",
+        "axis": "terms",
+        "state": "papillary"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-9fc19999a1f2fbf9"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2022-06",
+          "approximate": false,
+          "evidence": "June 2022 - Gross hematuria. TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved."
+        }
+      ],
+      "polarity": "positive",
+      "group": "histologies",
+      "term": "transitional cell",
+      "date": "2022-06",
+      "source": "document",
+      "evidence": "TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS.",
+      "rationale": "Urothelial carcinoma is also termed transitional cell carcinoma.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "June 2022 - Gross hematuria. TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-12a0fffee4cc590318",
+      "concept_ref": {
+        "category": "histologies",
+        "node": "transitional_cell",
+        "axis": "terms",
+        "state": "transitional_cell"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-ed781a632fd7d9bd"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "lab_values",
+      "term": "creatinine value reported",
+      "source": "document",
+      "evidence": "Baseline creatinine 0.96 mg/dL.",
+      "rationale": "Reported source measurement; no reference interpretation inferred.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "source_value": {
+        "type": "Quantity",
+        "value": 0.96,
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL",
+          "display": "mg/dL"
+        },
+        "codings": [],
+        "reference_ranges": []
+      },
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "Baseline creatinine 0.96 mg/dL.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-09f5c0f9113a170b67",
+      "concept_ref": {
+        "category": "lab_values",
+        "node": "creatinine",
+        "axis": "observation",
+        "state": "reported"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-09f5c0f9113a170b67"
+        },
+        "validation_method": "deterministic_validation",
+        "date_basis": "Baseline in the April workup. Collection date unstated."
+      },
+      "relative_timing": [],
+      "fact_id": "fact-842e379bb82c2c3d"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "lab_values",
+      "term": "platelet count low",
+      "source": "document",
+      "evidence": "Day 8 gemcitabine in cycle 3 was omitted for thrombocytopenia.",
+      "rationale": "The stated thrombocytopenia means a low platelet count; no numerical count is asserted.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "Day 8 gemcitabine in cycle 3 was omitted for thrombocytopenia.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-1b27fb1ad0320cef03",
+      "concept_ref": {
+        "category": "lab_values",
+        "node": "platelet_count",
+        "axis": "results",
+        "state": "low"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-1b27fb1ad0320cef03"
+        },
+        "validation_method": "semantic_verification",
+        "inference_context": "May through July 2024 - Four cycles of neoadjuvant gemcitabine and cisplatin. Day 8 gemcitabine in cycle 3 was omitted for thrombocytopenia."
+      },
+      "relative_timing": [],
+      "fact_id": "fact-169e9715aa3f0ea2"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2025-03-03",
+          "approximate": false,
+          "evidence": "Admission 03/03/2025 Discharge 03/08/2025 72M with an ileal conduit, admitted from the infusion center for a rise in creatinine and two days of chills and dull left flank pain. His wife had noticed less urine in the overnight bag. He had been eating poorly since the weekend. His scheduled nivolumab was held in clinic. Relevant GU history June 2022 - Gross hematuria. TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved. Repeat resection six weeks later showed CIS only. He received six weekly intravesical BCG instillations followed by two maintenance courses. Further maintenance was stopped because of severe urinary frequency. 04/17/24 - Resection of a new mass at the left trigone. High-grade urothelial carcinoma now invading muscularis propria. Staging CT showed no enlarged nodes or distant disease. Clinical stage cT2N0M0. Baseline creatinine 0.96 mg/dL. May through July 2024 - Four cycles of neoadjuvant gemcitabine and cisplatin. Day 8 gemcitabine in cycle 3 was omitted for thrombocytopenia. Persistent tinnitus since treatment. 09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion. Residual tumor extended microscopically into perivesical fat. Margins negative, 0 of 21 nodes involved, ypT3aN0. Prostate benign. He started adjuvant nivolumab locally on 11/11/24. The last infusion was 02/03/25. Hospital course Febrile to 38.6 C in the ED. WBC 15.1 K/uL and creatinine 2.58 mg/dL, up from 1.23 four weeks earlier."
+        }
+      ],
+      "polarity": "positive",
+      "group": "lab_values",
+      "term": "WBC value reported",
+      "date": "2025-03-03",
+      "source": "document",
+      "evidence": "WBC 15.1 K/uL and creatinine 2.58 mg/dL, up from 1.23 four weeks earlier.",
+      "rationale": "Reported source measurement; no reference interpretation inferred.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "source_value": {
+        "type": "Quantity",
+        "value": 15.1,
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "10*3/uL",
+          "display": "K/uL"
+        },
+        "codings": [],
+        "text": "WBC 15.1 K/uL",
+        "reference_ranges": []
+      },
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "Admission 03/03/2025 Discharge 03/08/2025 72M with an ileal conduit, admitted from the infusion center for a rise in creatinine and two days of chills and dull left flank pain. His wife had noticed less urine in the overnight bag. He had been eating poorly since the weekend. His scheduled nivolumab was held in clinic. Relevant GU history June 2022 - Gross hematuria. TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved. Repeat resection six weeks later showed CIS only. He received six weekly intravesical BCG instillations followed by two maintenance courses. Further maintenance was stopped because of severe urinary frequency. 04/17/24 - Resection of a new mass at the left trigone. High-grade urothelial carcinoma now invading muscularis propria. Staging CT showed no enlarged nodes or distant disease. Clinical stage cT2N0M0. Baseline creatinine 0.96 mg/dL. May through July 2024 - Four cycles of neoadjuvant gemcitabine and cisplatin. Day 8 gemcitabine in cycle 3 was omitted for thrombocytopenia. Persistent tinnitus since treatment. 09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion. Residual tumor extended microscopically into perivesical fat. Margins negative, 0 of 21 nodes involved, ypT3aN0. Prostate benign. He started adjuvant nivolumab locally on 11/11/24. The last infusion was 02/03/25. Hospital course Febrile to 38.6 C in the ED. WBC 15.1 K/uL and creatinine 2.58 mg/dL, up from 1.23 four weeks earlier.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "lab_values",
+        "node": "wbc",
+        "axis": "observation",
+        "state": "reported"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-feaa89e3645aeea3"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2025-03-03",
+          "approximate": false,
+          "evidence": "Admission 03/03/2025 Discharge 03/08/2025 72M with an ileal conduit, admitted from the infusion center for a rise in creatinine and two days of chills and dull left flank pain. His wife had noticed less urine in the overnight bag. He had been eating poorly since the weekend. His scheduled nivolumab was held in clinic. Relevant GU history June 2022 - Gross hematuria. TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved. Repeat resection six weeks later showed CIS only. He received six weekly intravesical BCG instillations followed by two maintenance courses. Further maintenance was stopped because of severe urinary frequency. 04/17/24 - Resection of a new mass at the left trigone. High-grade urothelial carcinoma now invading muscularis propria. Staging CT showed no enlarged nodes or distant disease. Clinical stage cT2N0M0. Baseline creatinine 0.96 mg/dL. May through July 2024 - Four cycles of neoadjuvant gemcitabine and cisplatin. Day 8 gemcitabine in cycle 3 was omitted for thrombocytopenia. Persistent tinnitus since treatment. 09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion. Residual tumor extended microscopically into perivesical fat. Margins negative, 0 of 21 nodes involved, ypT3aN0. Prostate benign. He started adjuvant nivolumab locally on 11/11/24. The last infusion was 02/03/25. Hospital course Febrile to 38.6 C in the ED. WBC 15.1 K/uL and creatinine 2.58 mg/dL, up from 1.23 four weeks earlier."
+        }
+      ],
+      "polarity": "positive",
+      "group": "lab_values",
+      "term": "creatinine value reported",
+      "date": "2025-03-03",
+      "source": "document",
+      "evidence": "creatinine 2.58 mg/dL",
+      "rationale": "Reported source measurement; no reference interpretation inferred.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "source_value": {
+        "type": "Quantity",
+        "value": 2.58,
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL",
+          "display": "mg/dL"
+        },
+        "codings": [],
+        "reference_ranges": []
+      },
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "Admission 03/03/2025 Discharge 03/08/2025 72M with an ileal conduit, admitted from the infusion center for a rise in creatinine and two days of chills and dull left flank pain. His wife had noticed less urine in the overnight bag. He had been eating poorly since the weekend. His scheduled nivolumab was held in clinic. Relevant GU history June 2022 - Gross hematuria. TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved. Repeat resection six weeks later showed CIS only. He received six weekly intravesical BCG instillations followed by two maintenance courses. Further maintenance was stopped because of severe urinary frequency. 04/17/24 - Resection of a new mass at the left trigone. High-grade urothelial carcinoma now invading muscularis propria. Staging CT showed no enlarged nodes or distant disease. Clinical stage cT2N0M0. Baseline creatinine 0.96 mg/dL. May through July 2024 - Four cycles of neoadjuvant gemcitabine and cisplatin. Day 8 gemcitabine in cycle 3 was omitted for thrombocytopenia. Persistent tinnitus since treatment. 09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion. Residual tumor extended microscopically into perivesical fat. Margins negative, 0 of 21 nodes involved, ypT3aN0. Prostate benign. He started adjuvant nivolumab locally on 11/11/24. The last infusion was 02/03/25. Hospital course Febrile to 38.6 C in the ED. WBC 15.1 K/uL and creatinine 2.58 mg/dL, up from 1.23 four weeks earlier.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "lab_values",
+        "node": "creatinine",
+        "axis": "observation",
+        "state": "reported"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "source_mentions": [
+          {
+            "evidence": "creatinine 2.58 mg/dL, up from 1.23 four weeks earlier.",
+            "date": null,
+            "original_fact_id": "fact-f5fdb33c551cdf17",
+            "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text"
+          }
+        ],
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-cce60287f66339d2"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "unknown",
+          "role": "assessment",
+          "approximate": false,
+          "evidence": "Creatinine fell to 1.34 by discharge without steroids."
+        }
+      ],
+      "polarity": "positive",
+      "group": "lab_values",
+      "term": "creatinine value reported",
+      "date": "2025-03-08",
+      "source": "document",
+      "evidence": "Creatinine fell to 1.34 by discharge without steroids.",
+      "rationale": "The text reports creatinine of 1.34 by discharge. The selected raw value matches, and no unit is supplied or inferred.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "source_value": {
+        "type": "Quantity",
+        "value": 1.34,
+        "codings": [],
+        "text": "1.34",
+        "reference_ranges": []
+      },
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "Creatinine fell to 1.34 by discharge without steroids.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "lab_values",
+        "node": "creatinine",
+        "axis": "observation",
+        "state": "reported"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review",
+        "date_basis": "By discharge supplies an upper bound only. No collection day is stated.",
+        "reported_by": "2025-03-08"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-74800e3d4743a516"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-09-06",
+          "approximate": false,
+          "evidence": "09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion. Residual tumor extended microscopically into perivesical fat. Margins negative, 0 of 21 nodes involved, ypT3aN0."
+        }
+      ],
+      "polarity": "positive",
+      "group": "residual_disease",
+      "term": "residual disease",
+      "date": "2024-09-06",
+      "source": "document",
+      "evidence": "09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion. Residual tumor extended microscopically into perivesical fat.",
+      "rationale": "Residual tumor was found at cystoprostatectomy.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion. Residual tumor extended microscopically into perivesical fat. Margins negative, 0 of 21 nodes involved, ypT3aN0.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "residual_disease",
+        "node": "residual_disease",
+        "axis": "results",
+        "state": "positive"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-9695360ab7bcc4bf"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-04-17",
+          "approximate": false,
+          "evidence": "04/17/24 - Resection of a new mass at the left trigone. High-grade urothelial carcinoma now invading muscularis propria. Staging CT showed no enlarged nodes or distant disease. Clinical stage cT2N0M0."
+        }
+      ],
+      "polarity": "positive",
+      "group": "solid_tumor_extent",
+      "term": "no distant metastases",
+      "date": "2024-04-17",
+      "source": "document",
+      "evidence": "Staging CT showed no enlarged nodes or distant disease.",
+      "rationale": "The staging CT reported no distant disease, supporting no distant metastases at that assessment.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "04/17/24 - Resection of a new mass at the left trigone. High-grade urothelial carcinoma now invading muscularis propria. Staging CT showed no enlarged nodes or distant disease. Clinical stage cT2N0M0.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "solid_tumor_extent",
+        "node": "distant_metastases",
+        "axis": "results",
+        "state": "negative"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-67b884d4ee104e3f"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-04-17",
+          "approximate": false,
+          "evidence": "04/17/24 - Resection of a new mass at the left trigone. High-grade urothelial carcinoma now invading muscularis propria. Staging CT showed no enlarged nodes or distant disease. Clinical stage cT2N0M0."
+        }
+      ],
+      "polarity": "positive",
+      "group": "solid_tumor_extent",
+      "term": "regional lymph node(s) negative",
+      "date": "2024-04-17",
+      "source": "document",
+      "evidence": "Clinical stage cT2N0M0.",
+      "rationale": "The clinical stage cT2N0M0 includes N0, indicating no clinical regional lymph-node involvement at that staging assessment.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+        "evidence": "Clinical stage cT2N0M0.",
+        "reason": "The clinical stage cT2N0M0 includes N0, indicating no clinical regional lymph-node involvement at that staging assessment.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "04/17/24 - Resection of a new mass at the left trigone. High-grade urothelial carcinoma now invading muscularis propria. Staging CT showed no enlarged nodes or distant disease. Clinical stage cT2N0M0.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "solid_tumor_extent",
+        "node": "regional_lymph_nodes",
+        "axis": "results",
+        "state": "negative"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-6f3acaff2fcaab0e"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-04-17",
+          "approximate": false,
+          "evidence": "04/17/24 - Resection of a new mass at the left trigone. High-grade urothelial carcinoma now invading muscularis propria. Staging CT showed no enlarged nodes or distant disease. Clinical stage cT2N0M0."
+        }
+      ],
+      "polarity": "positive",
+      "group": "solid_tumor_extent",
+      "term": "localized",
+      "date": "2024-04-17",
+      "source": "document",
+      "evidence": "Clinical stage cT2N0M0.",
+      "rationale": "Clinical cT2N0M0 describes bladder muscle invasion without regional nodal or distant spread, supporting localized extent at that assessment.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+        "evidence": "Clinical stage cT2N0M0.",
+        "reason": "Clinical cT2N0M0 describes bladder muscle invasion without regional nodal or distant spread, supporting localized extent at that assessment.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "04/17/24 - Resection of a new mass at the left trigone. High-grade urothelial carcinoma now invading muscularis propria. Staging CT showed no enlarged nodes or distant disease. Clinical stage cT2N0M0.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "solid_tumor_extent",
+        "node": "localized",
+        "axis": "terms",
+        "state": "localized"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-2c64fedb08b519de"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-09-06",
+          "approximate": false,
+          "evidence": "09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion. Residual tumor extended microscopically into perivesical fat. Margins negative, 0 of 21 nodes involved, ypT3aN0."
+        }
+      ],
+      "polarity": "positive",
+      "group": "solid_tumor_extent",
+      "term": "regional lymph node(s) negative",
+      "date": "2024-09-06",
+      "source": "document",
+      "evidence": "09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion. Residual tumor extended microscopically into perivesical fat. Margins negative, 0 of 21 nodes involved, ypT3aN0.",
+      "rationale": "The bilateral pelvic node dissection found 0 of 21 nodes involved; pelvic nodes are regional nodes for bladder cancer, so the surgical regional-node assessment was negative.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+        "evidence": "09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion. Residual tumor extended microscopically into perivesical fat. Margins negative, 0 of 21 nodes involved, ypT3aN0.",
+        "reason": "The bilateral pelvic node dissection found 0 of 21 nodes involved; pelvic nodes are regional nodes for bladder cancer, so the surgical regional-node assessment was negative.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion. Residual tumor extended microscopically into perivesical fat. Margins negative, 0 of 21 nodes involved, ypT3aN0.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "solid_tumor_extent",
+        "node": "regional_lymph_nodes",
+        "axis": "results",
+        "state": "negative"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-da659cfb4e0405f3"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-09-06",
+          "approximate": false,
+          "evidence": "09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion. Residual tumor extended microscopically into perivesical fat. Margins negative, 0 of 21 nodes involved, ypT3aN0."
+        }
+      ],
+      "polarity": "positive",
+      "group": "solid_tumor_extent",
+      "term": "locally advanced",
+      "date": "2024-09-06",
+      "source": "document",
+      "evidence": "Residual tumor extended microscopically into perivesical fat.",
+      "rationale": "For bladder cancer, microscopic extension into perivesical fat (ypT3a) establishes locally advanced tumor extent at the surgical assessment. This does not assert disease remained after surgery.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+        "evidence": "Residual tumor extended microscopically into perivesical fat.",
+        "reason": "For bladder cancer, microscopic extension into perivesical fat (ypT3a) establishes locally advanced tumor extent at the surgical assessment. This does not assert disease remained after surgery.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion. Residual tumor extended microscopically into perivesical fat. Margins negative, 0 of 21 nodes involved, ypT3aN0.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "solid_tumor_extent",
+        "node": "locally_advanced",
+        "axis": "terms",
+        "state": "locally_advanced"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-214db481dd578ab2"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-04-17",
+          "approximate": false,
+          "evidence": "04/17/24 - Resection of a new mass at the left trigone. High-grade urothelial carcinoma now invading muscularis propria. Staging CT showed no enlarged nodes or distant disease. Clinical stage cT2N0M0."
+        }
+      ],
+      "polarity": "positive",
+      "group": "stages",
+      "term": "Stage II",
+      "date": "2024-04-17",
+      "source": "document",
+      "evidence": "Clinical stage cT2N0M0.",
+      "rationale": "Clinical cT2N0M0 bladder cancer corresponds to Stage II.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+        "evidence": "Clinical stage cT2N0M0.",
+        "reason": "Clinical cT2N0M0 bladder cancer corresponds to Stage II.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "04/17/24 - Resection of a new mass at the left trigone. High-grade urothelial carcinoma now invading muscularis propria. Staging CT showed no enlarged nodes or distant disease. Clinical stage cT2N0M0.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "stages",
+        "node": "stage_ii",
+        "axis": "terms",
+        "state": "stage_ii"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-e080799b2d9b0706"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "treatment_setting",
+      "term": "maintenance",
+      "source": "document",
+      "evidence": "He received six weekly intravesical BCG instillations followed by two maintenance courses.",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "He received six weekly intravesical BCG instillations followed by two maintenance courses.",
+      "concept_ref": {
+        "category": "treatment_setting",
+        "node": "maintenance",
+        "axis": "terms",
+        "state": "maintenance"
+      },
+      "qualifiers": {
+        "proposed_temporal": {},
+        "validation_method": "deterministic_validation"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-ed86cfe04070080d"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "period",
+          "role": "therapy_occurrence",
+          "start": "2024-05",
+          "end": "2024-07",
+          "approximate": false,
+          "evidence": "May through July 2024 - Four cycles of neoadjuvant gemcitabine and cisplatin."
+        }
+      ],
+      "polarity": "positive",
+      "group": "treatment_setting",
+      "term": "neoadjuvant setting",
+      "date": "2024-05",
+      "source": "document",
+      "evidence": "May through July 2024 - Four cycles of neoadjuvant gemcitabine and cisplatin.",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "May through July 2024 - Four cycles of neoadjuvant gemcitabine and cisplatin.",
+      "temporal_role": "treatment_period",
+      "treatment_period": {
+        "start": "2024-05-01",
+        "end": "2024-07-31",
+        "precision": "month",
+        "start_date": "2024-05",
+        "end_date": "2024-07"
+      },
+      "concept_ref": {
+        "category": "treatment_setting",
+        "node": "neoadjuvant_setting",
+        "axis": "terms",
+        "state": "neoadjuvant"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-e1566873fb951100"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "therapy_occurrence",
+          "value": "2024-11-11",
+          "approximate": false,
+          "evidence": "He started adjuvant nivolumab locally on 11/11/24."
+        }
+      ],
+      "polarity": "positive",
+      "group": "treatment_setting",
+      "term": "adjuvant setting",
+      "date": "2024-11-11",
+      "source": "document",
+      "evidence": "He started adjuvant nivolumab locally on 11/11/24.",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "He started adjuvant nivolumab locally on 11/11/24.",
+      "temporal_role": "therapy_occurrence",
+      "concept_ref": {
+        "category": "treatment_setting",
+        "node": "adjuvant_setting",
+        "axis": "terms",
+        "state": "adjuvant"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-e2a7284865941db0"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "drugs",
+      "term": "bacillus calmette-guerin",
+      "source": "document",
+      "evidence": "He received six weekly intravesical BCG instillations followed by two maintenance courses.",
+      "rationale": "BCG is bacillus Calmette–Guérin, and the instillations are documented as received.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": "received",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "He received six weekly intravesical BCG instillations followed by two maintenance courses.",
+      "temporal_role": "unknown",
+      "concept_ref": {
+        "category": "drugs",
+        "node": "bacillus_calmette_guerin",
+        "axis": "terms",
+        "state": "bacillus_calmette_guerin"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-d79c4adeb376b49af7"
+        },
+        "rejected_source_frame_ref": "frame-d79c4adeb376b49af7",
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-b5cd86820f45f750"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "period",
+          "role": "therapy_occurrence",
+          "start": "2024-05",
+          "end": "2024-07",
+          "approximate": false,
+          "evidence": "May through July 2024 - Four cycles of neoadjuvant gemcitabine and cisplatin."
+        }
+      ],
+      "polarity": "positive",
+      "group": "drugs",
+      "term": "gemcitabine",
+      "date": "2024-05",
+      "source": "document",
+      "evidence": "May through July 2024 - Four cycles of neoadjuvant gemcitabine and cisplatin.",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": "received",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "May through July 2024 - Four cycles of neoadjuvant gemcitabine and cisplatin.",
+      "temporal_role": "treatment_period",
+      "treatment_period": {
+        "start": "2024-05-01",
+        "end": "2024-07-31",
+        "precision": "month",
+        "start_date": "2024-05",
+        "end_date": "2024-07"
+      },
+      "concept_ref": {
+        "category": "drugs",
+        "node": "gemcitabine",
+        "axis": "terms",
+        "state": "gemcitabine"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-182c4e77d3fbf68a"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "period",
+          "role": "therapy_occurrence",
+          "start": "2024-05",
+          "end": "2024-07",
+          "approximate": false,
+          "evidence": "May through July 2024 - Four cycles of neoadjuvant gemcitabine and cisplatin."
+        }
+      ],
+      "polarity": "positive",
+      "group": "drugs",
+      "term": "cisplatin",
+      "date": "2024-05",
+      "source": "document",
+      "evidence": "May through July 2024 - Four cycles of neoadjuvant gemcitabine and cisplatin.",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": "received",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "May through July 2024 - Four cycles of neoadjuvant gemcitabine and cisplatin.",
+      "temporal_role": "treatment_period",
+      "treatment_period": {
+        "start": "2024-05-01",
+        "end": "2024-07-31",
+        "precision": "month",
+        "start_date": "2024-05",
+        "end_date": "2024-07"
+      },
+      "concept_ref": {
+        "category": "drugs",
+        "node": "cisplatin",
+        "axis": "terms",
+        "state": "cisplatin"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-de98e381c3db59b4"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "therapy_occurrence",
+          "value": "2024-11-11",
+          "approximate": false,
+          "evidence": "He started adjuvant nivolumab locally on 11/11/24."
+        }
+      ],
+      "polarity": "positive",
+      "group": "drugs",
+      "term": "nivolumab",
+      "date": "2024-11-11",
+      "source": "document",
+      "evidence": "He started adjuvant nivolumab locally on 11/11/24.",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": "started",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "He started adjuvant nivolumab locally on 11/11/24.",
+      "temporal_role": "therapy_occurrence",
+      "concept_ref": {
+        "category": "drugs",
+        "node": "nivolumab",
+        "axis": "terms",
+        "state": "nivolumab"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-b80e8d55f4fcea89"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "therapy_occurrence",
+          "value": "2025-02-03",
+          "approximate": false,
+          "evidence": "The last infusion was 02/03/25."
+        }
+      ],
+      "polarity": "positive",
+      "group": "drugs",
+      "term": "nivolumab",
+      "date": "2025-02-03",
+      "source": "document",
+      "evidence": "The last infusion was 02/03/25.",
+      "rationale": "The last documented infusion of nivolumab preceded the admission hold.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": "received",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "The last infusion was 02/03/25.",
+      "temporal_role": "therapy_occurrence",
+      "concept_ref": {
+        "category": "drugs",
+        "node": "nivolumab",
+        "axis": "terms",
+        "state": "nivolumab"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "inference_context": "He started adjuvant nivolumab locally on 11/11/24. The last infusion was 02/03/25.",
+        "timing_review": "benchmark_source_review",
+        "treatment_status_evidence": "He started adjuvant nivolumab locally on 11/11/24. The last infusion was 02/03/25."
+      },
+      "relative_timing": [],
+      "fact_id": "fact-136e58ff351bea33"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "procedure",
+          "value": "2022-06",
+          "approximate": false,
+          "evidence": "June 2022 - Gross hematuria. TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved."
+        }
+      ],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "tumor resection",
+      "date": "2022-06",
+      "source": "document",
+      "evidence": "June 2022 - Gross hematuria. TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS.",
+      "rationale": "TURBT is transurethral resection of a bladder tumor. The history places it in June 2022.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "June 2022 - Gross hematuria. TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved.",
+      "temporal_role": "procedure",
+      "concept_ref": {
+        "category": "therapies",
+        "node": "tumor_resection",
+        "axis": "terms",
+        "state": "tumor_resection"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-9200d721a20248f7"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "relative",
+          "role": "procedure",
+          "relation": "after",
+          "anchor_kind": "event",
+          "anchor_evidence": "TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS.",
+          "anchor_source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+          "offset": {
+            "minimum": 6.0,
+            "maximum": 6.0,
+            "unit": "weeks",
+            "minimum_inclusive": true,
+            "maximum_inclusive": true,
+            "approximate": false
+          },
+          "approximate": false,
+          "evidence": "TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved. Repeat resection six weeks later showed CIS only."
+        }
+      ],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "tumor resection",
+      "source": "document",
+      "evidence": "Repeat resection six weeks later showed CIS only.",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved. Repeat resection six weeks later showed CIS only.",
+      "temporal_role": "procedure",
+      "source_frame_ref": "frame-b3be5b6e28efac30b8",
+      "concept_ref": {
+        "category": "therapies",
+        "node": "tumor_resection",
+        "axis": "terms",
+        "state": "tumor_resection"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-b3be5b6e28efac30b8"
+        },
+        "validation_method": "deterministic_validation"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-d53e72f2ae72b728"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "procedure",
+          "value": "2024-04-17",
+          "approximate": false,
+          "evidence": "04/17/24 - Resection of a new mass at the left trigone."
+        }
+      ],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "tumor resection",
+      "date": "2024-04-17",
+      "source": "document",
+      "evidence": "04/17/24 - Resection of a new mass at the left trigone.",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "04/17/24 - Resection of a new mass at the left trigone.",
+      "temporal_role": "procedure",
+      "concept_ref": {
+        "category": "therapies",
+        "node": "tumor_resection",
+        "axis": "terms",
+        "state": "tumor_resection"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-b8064c50dc1ab293"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "procedure",
+          "value": "2024-09-06",
+          "approximate": false,
+          "evidence": "09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion."
+        }
+      ],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "cystectomy",
+      "date": "2024-09-06",
+      "source": "document",
+      "evidence": "09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion.",
+      "rationale": "Radical cystoprostatectomy includes removal of the bladder and is documented as performed.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion.",
+      "temporal_role": "procedure",
+      "concept_ref": {
+        "category": "therapies",
+        "node": "cystectomy",
+        "axis": "terms",
+        "state": "cystectomy"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-eec9e7ea2451fcb4"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "procedure",
+          "value": "2024-09-06",
+          "approximate": false,
+          "evidence": "09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion."
+        }
+      ],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "lymphadenectomy",
+      "date": "2024-09-06",
+      "source": "document",
+      "evidence": "09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion.",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion.",
+      "temporal_role": "procedure",
+      "concept_ref": {
+        "category": "therapies",
+        "node": "lymphadenectomy",
+        "axis": "terms",
+        "state": "lymphadenectomy"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-12cbb06fc72152da"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "age",
+      "term": "70 <= age < 80",
+      "date": "2025-03-08",
+      "source": "document",
+      "evidence": "72M with an ileal conduit",
+      "rationale": "The patient is 72 at admission.",
+      "confidence": 1.0,
+      "source_value": {
+        "type": "Quantity",
+        "value": 72,
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "a",
+          "display": "a"
+        },
+        "codings": [],
+        "reference_ranges": []
+      },
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "Discharge 03/08/2025 72M with an ileal conduit",
+      "concept_ref": {
+        "category": "age",
+        "node": "age",
+        "axis": "value_bucket",
+        "state": "70_age_80"
+      },
+      "qualifiers": {
+        "validation_method": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-93f27cb2aaa34525"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "gender",
+      "term": "male",
+      "date": "2025-03-08",
+      "source": "document",
+      "evidence": "72M with an ileal conduit",
+      "rationale": "The summary identifies the patient as male.",
+      "confidence": 1.0,
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "Discharge 03/08/2025 72M with an ileal conduit",
+      "concept_ref": {
+        "category": "gender",
+        "node": "male",
+        "axis": "terms",
+        "state": "male"
+      },
+      "qualifiers": {
+        "validation_method": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-9e4f907ec844ad96"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-04-17",
+          "approximate": false,
+          "evidence": "04/17/24 - Resection of a new mass at the left trigone. High-grade urothelial carcinoma now invading muscularis propria. Staging CT showed no enlarged nodes or distant disease. Clinical stage cT2N0M0."
+        }
+      ],
+      "polarity": "positive",
+      "group": "histologic_invasiveness",
+      "term": "invasive",
+      "date": "2024-04-17",
+      "source": "document",
+      "evidence": "High-grade urothelial carcinoma now invading muscularis propria.",
+      "rationale": "Muscle invasion is documented at the 2024 resection.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "04/17/24 - Resection of a new mass at the left trigone. High-grade urothelial carcinoma now invading muscularis propria. Staging CT showed no enlarged nodes or distant disease. Clinical stage cT2N0M0.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "histologic_invasiveness",
+        "node": "histologic_invasiveness",
+        "axis": "results",
+        "state": "invasive"
+      },
+      "qualifiers": {
+        "validation_method": "benchmark_source_review",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-3d76978f4ed5a241"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-04-17",
+          "approximate": false,
+          "evidence": "04/17/24 - Resection of a new mass at the left trigone. High-grade urothelial carcinoma now invading muscularis propria. Staging CT showed no enlarged nodes or distant disease. Clinical stage cT2N0M0."
+        }
+      ],
+      "polarity": "positive",
+      "group": "histologies",
+      "term": "transitional cell",
+      "date": "2024-04-17",
+      "source": "document",
+      "evidence": "High-grade urothelial carcinoma now invading muscularis propria.",
+      "rationale": "The 2024 resection again describes urothelial carcinoma.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "04/17/24 - Resection of a new mass at the left trigone. High-grade urothelial carcinoma now invading muscularis propria. Staging CT showed no enlarged nodes or distant disease. Clinical stage cT2N0M0.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "histologies",
+        "node": "transitional_cell",
+        "axis": "terms",
+        "state": "transitional_cell"
+      },
+      "qualifiers": {
+        "validation_method": "benchmark_source_review",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-e772241a6c518ce2"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "relative",
+          "role": "assessment",
+          "relation": "before",
+          "anchor_kind": "unknown",
+          "offset": {
+            "minimum": 4.0,
+            "maximum": 4.0,
+            "unit": "weeks",
+            "minimum_inclusive": true,
+            "maximum_inclusive": true,
+            "approximate": false
+          },
+          "approximate": false,
+          "evidence": "creatinine 2.58 mg/dL, up from 1.23 four weeks earlier."
+        }
+      ],
+      "polarity": "positive",
+      "group": "lab_values",
+      "term": "creatinine value reported",
+      "source": "document",
+      "evidence": "WBC 15.1 K/uL and creatinine 2.58 mg/dL, up from 1.23 four weeks earlier.",
+      "rationale": "The comparison gives a separate earlier creatinine value.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "source_value": {
+        "type": "Quantity",
+        "value": 1.23,
+        "codings": [],
+        "reference_ranges": []
+      },
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "WBC 15.1 K/uL and creatinine 2.58 mg/dL, up from 1.23 four weeks earlier.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "lab_values",
+        "node": "creatinine",
+        "axis": "observation",
+        "state": "reported"
+      },
+      "qualifiers": {
+        "validation_method": "benchmark_source_review",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-567d593f8811b099"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-04-17",
+          "approximate": false,
+          "evidence": "04/17/24 - Resection of a new mass at the left trigone. High-grade urothelial carcinoma now invading muscularis propria."
+        }
+      ],
+      "polarity": "positive",
+      "group": "disease_status",
+      "term": "recurrent disease",
+      "date": "2024-04-17",
+      "source": "document",
+      "evidence": "04/17/24 - Resection of a new mass at the left trigone. High-grade urothelial carcinoma now invading muscularis propria.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "derivation": {
+        "action": "benchmark_source_review"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "04/17/24 - Resection of a new mass at the left trigone. High-grade urothelial carcinoma now invading muscularis propria.",
+      "concept_ref": {
+        "category": "disease_status",
+        "node": "disease_status",
+        "axis": "results",
+        "state": "recurrent"
+      },
+      "qualifiers": {},
+      "relative_timing": [],
+      "fact_id": "fact-c141d0d2ee95a851"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "procedure",
+          "value": "2024-09-06",
+          "approximate": false,
+          "evidence": "09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion. Residual tumor extended microscopically into perivesical fat. Margins negative, 0 of 21 nodes involved, ypT3aN0."
+        }
+      ],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "R0 resection",
+      "date": "2024-09-06",
+      "source": "document",
+      "evidence": "09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion. Residual tumor extended microscopically into perivesical fat. Margins negative, 0 of 21 nodes involved, ypT3aN0.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "derivation": {
+        "action": "benchmark_source_review"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion. Residual tumor extended microscopically into perivesical fat. Margins negative, 0 of 21 nodes involved, ypT3aN0.",
+      "concept_ref": {
+        "category": "therapies",
+        "node": "r0_resection",
+        "axis": "terms",
+        "state": "r0_resection"
+      },
+      "qualifiers": {},
+      "relative_timing": [],
+      "fact_id": "fact-4d6c888b347c796e"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-04-17",
+          "approximate": false,
+          "evidence": "04/17/24 - Resection of a new mass at the left trigone. High-grade urothelial carcinoma now invading muscularis propria. Staging CT showed no enlarged nodes or distant disease. Clinical stage cT2N0M0."
+        }
+      ],
+      "polarity": "positive",
+      "group": "ajcc_m",
+      "term": "M0",
+      "date": "2024-04-17",
+      "source": "document",
+      "evidence": "Clinical stage cT2N0M0.",
+      "rationale": "Unprefixed classification established by the reviewed AJCC TNM hierarchy.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "a8d979bc7d816485"
+        ],
+        "source_fact_ids": [
+          "fact-58bb32a81323a3d8"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "04/17/24 - Resection of a new mass at the left trigone. High-grade urothelial carcinoma now invading muscularis propria. Staging CT showed no enlarged nodes or distant disease. Clinical stage cT2N0M0.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "ajcc_m",
+        "node": "m0",
+        "axis": "terms",
+        "state": "m0"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-ffbbe34c357bd939"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-04-17",
+          "approximate": false,
+          "evidence": "04/17/24 - Resection of a new mass at the left trigone. High-grade urothelial carcinoma now invading muscularis propria. Staging CT showed no enlarged nodes or distant disease. Clinical stage cT2N0M0."
+        }
+      ],
+      "polarity": "positive",
+      "group": "ajcc_n",
+      "term": "N0",
+      "date": "2024-04-17",
+      "source": "document",
+      "evidence": "Clinical stage cT2N0M0.",
+      "rationale": "Unprefixed classification established by the reviewed AJCC TNM hierarchy.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "e4793b3c58b43116"
+        ],
+        "source_fact_ids": [
+          "fact-7a2ab25f782217ae"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "04/17/24 - Resection of a new mass at the left trigone. High-grade urothelial carcinoma now invading muscularis propria. Staging CT showed no enlarged nodes or distant disease. Clinical stage cT2N0M0.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "ajcc_n",
+        "node": "n0",
+        "axis": "terms",
+        "state": "n0"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-093ff6d2d534afb1"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-09-06",
+          "approximate": false,
+          "evidence": "09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion. Residual tumor extended microscopically into perivesical fat. Margins negative, 0 of 21 nodes involved, ypT3aN0."
+        }
+      ],
+      "polarity": "positive",
+      "group": "ajcc_n",
+      "term": "N0",
+      "date": "2024-09-06",
+      "source": "document",
+      "evidence": "Margins negative, 0 of 21 nodes involved, ypT3aN0.",
+      "rationale": "Unprefixed classification established by the reviewed AJCC TNM hierarchy.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "049c2ded88cbecc6"
+        ],
+        "source_fact_ids": [
+          "fact-efc45bc95dad739a"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion. Residual tumor extended microscopically into perivesical fat. Margins negative, 0 of 21 nodes involved, ypT3aN0.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "ajcc_n",
+        "node": "n0",
+        "axis": "terms",
+        "state": "n0"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-5ba9c026537f4958"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2022-06",
+          "approximate": false,
+          "evidence": "June 2022 - Gross hematuria. TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved."
+        }
+      ],
+      "polarity": "positive",
+      "group": "ajcc_t",
+      "term": "T1",
+      "date": "2022-06",
+      "source": "document",
+      "evidence": "TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved.",
+      "rationale": "Unprefixed classification established by the reviewed AJCC TNM hierarchy.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "c7b7350845257e47"
+        ],
+        "source_fact_ids": [
+          "fact-83f8f71693feb1a3"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "June 2022 - Gross hematuria. TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-12a0fffee4cc590318",
+      "concept_ref": {
+        "category": "ajcc_t",
+        "node": "t1",
+        "axis": "terms",
+        "state": "t1"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-9e89243f03e6b0e8"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "relative",
+          "role": "assessment",
+          "relation": "after",
+          "anchor_kind": "event",
+          "anchor_evidence": "TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS",
+          "anchor_boundary": "occurrence",
+          "offset": {
+            "minimum": 6.0,
+            "maximum": 6.0,
+            "unit": "weeks",
+            "minimum_inclusive": true,
+            "maximum_inclusive": true,
+            "approximate": false
+          },
+          "approximate": false,
+          "evidence": "TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved. Repeat resection six weeks later showed CIS only."
+        }
+      ],
+      "polarity": "positive",
+      "group": "ajcc_t",
+      "term": "Tis",
+      "source": "document",
+      "evidence": "Repeat resection six weeks later showed CIS only.",
+      "rationale": "Unprefixed classification established by the reviewed AJCC TNM hierarchy.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "d3fc0470e68572aa"
+        ],
+        "source_fact_ids": [
+          "fact-0965b39f4a0cb56f"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved. Repeat resection six weeks later showed CIS only.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-b3be5b6e28efac30b8",
+      "concept_ref": {
+        "category": "ajcc_t",
+        "node": "tis",
+        "axis": "terms",
+        "state": "tis"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-b3be5b6e28efac30b8"
+        },
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-37281b4c7a814018"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-04-17",
+          "approximate": false,
+          "evidence": "04/17/24 - Resection of a new mass at the left trigone. High-grade urothelial carcinoma now invading muscularis propria. Staging CT showed no enlarged nodes or distant disease. Clinical stage cT2N0M0."
+        }
+      ],
+      "polarity": "positive",
+      "group": "ajcc_t",
+      "term": "T2",
+      "date": "2024-04-17",
+      "source": "document",
+      "evidence": "Clinical stage cT2N0M0.",
+      "rationale": "Unprefixed classification established by the reviewed AJCC TNM hierarchy.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "95f5b847af3889ba"
+        ],
+        "source_fact_ids": [
+          "fact-e66ced77339264ec"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "04/17/24 - Resection of a new mass at the left trigone. High-grade urothelial carcinoma now invading muscularis propria. Staging CT showed no enlarged nodes or distant disease. Clinical stage cT2N0M0.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "ajcc_t",
+        "node": "t2",
+        "axis": "terms",
+        "state": "t2"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-a53a48d26a83b0df"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-09-06",
+          "approximate": false,
+          "evidence": "09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion. Residual tumor extended microscopically into perivesical fat. Margins negative, 0 of 21 nodes involved, ypT3aN0."
+        }
+      ],
+      "polarity": "positive",
+      "group": "ajcc_t",
+      "term": "T3a",
+      "date": "2024-09-06",
+      "source": "document",
+      "evidence": "Residual tumor extended microscopically into perivesical fat. Margins negative, 0 of 21 nodes involved, ypT3aN0.",
+      "rationale": "Unprefixed classification established by the reviewed AJCC TNM hierarchy.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "cae260d1a6fb986d"
+        ],
+        "source_fact_ids": [
+          "fact-109407dfe4057dc3"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "date_evidence": "09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion. Residual tumor extended microscopically into perivesical fat. Margins negative, 0 of 21 nodes involved, ypT3aN0.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "ajcc_t",
+        "node": "t3a",
+        "axis": "terms",
+        "state": "t3a"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-4b94e3a24da4695d"
+    }
+  ],
+  "cancer_contexts": [
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "diagnosis",
+          "value": "2022-06",
+          "approximate": false,
+          "evidence": "June 2022 - Gross hematuria. TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved."
+        }
+      ],
+      "context_ref": "cancer:bladder_cancer",
+      "cancer_term": "Bladder Cancer",
+      "diagnosis_date": "2022-06",
+      "evidence": "June 2022 - Gross hematuria. TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS.",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text"
+    }
+  ],
+  "future_treatment_mentions": [
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "status": "not planned",
+      "line_of_therapy": "unknown",
+      "modality_labels": [],
+      "drug_or_regimen_mentions": [
+        "BCG"
+      ],
+      "intent_labels": [],
+      "evidence": "He received six weekly intravesical BCG instillations followed by two maintenance courses. Further maintenance was stopped because of severe urinary frequency.",
+      "confidence": "certain",
+      "resource_type": "PlainTextDocument",
+      "resource_id": "test_13",
+      "fhir_path": "PlainTextDocument.text",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "validation": "supported",
+      "establishment": "direct",
+      "qualifier_verdicts": {
+        "status:not planned": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Further BCG maintenance was explicitly stopped; this does not recast the earlier courses as unreceived.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "drug_or_regimen_mentions:BCG": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        },
+        "concepts:drugs/bacillus calmette-guerin": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "BCG is the abbreviation for bacillus Calmette-Guérin, which is explicitly named in the maintenance history.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "concepts:treatment_setting/maintenance": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        },
+        "relationship:single": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Further maintenance concerns one named drug, BCG. Maintenance is a setting, not a second treatment option.",
+          "date_validation": null,
+          "source_value_validation": null
+        }
+      },
+      "proposed_labels": {
+        "extracted_conditions": [],
+        "status": "not planned",
+        "line_of_therapy": "unknown",
+        "modality_labels": [],
+        "drug_or_regimen_mentions": [
+          "BCG"
+        ],
+        "intent_labels": [],
+        "concepts": [
+          {
+            "group": "drugs",
+            "term": "bacillus calmette-guerin",
+            "evidence": "He received six weekly intravesical BCG instillations followed by two maintenance courses. Further maintenance was stopped because of severe urinary frequency.",
+            "concept_ref": {
+              "category": "drugs",
+              "node": "bacillus_calmette_guerin",
+              "axis": "terms",
+              "state": "bacillus_calmette_guerin"
+            },
+            "validation": "unresolved",
+            "establishment": "derived"
+          },
+          {
+            "group": "treatment_setting",
+            "term": "maintenance",
+            "evidence": "Further maintenance was stopped because of severe urinary frequency.",
+            "concept_ref": {
+              "category": "treatment_setting",
+              "node": "maintenance",
+              "axis": "terms",
+              "state": "maintenance"
+            },
+            "validation": "unresolved",
+            "establishment": "direct"
+          }
+        ],
+        "alternatives": [],
+        "relationship": "single",
+        "steps": []
+      },
+      "concepts": [
+        {
+          "group": "drugs",
+          "term": "bacillus calmette-guerin",
+          "evidence": "He received six weekly intravesical BCG instillations followed by two maintenance courses. Further maintenance was stopped because of severe urinary frequency.",
+          "concept_ref": {
+            "category": "drugs",
+            "node": "bacillus_calmette_guerin",
+            "axis": "terms",
+            "state": "bacillus_calmette_guerin"
+          },
+          "validation": "supported",
+          "establishment": "direct",
+          "rationale": "BCG is the abbreviation for bacillus Calmette-Guérin, which is explicitly named in the maintenance history."
+        },
+        {
+          "group": "treatment_setting",
+          "term": "maintenance",
+          "evidence": "Further maintenance was stopped because of severe urinary frequency.",
+          "concept_ref": {
+            "category": "treatment_setting",
+            "node": "maintenance",
+            "axis": "terms",
+            "state": "maintenance"
+          },
+          "validation": "supported",
+          "establishment": "direct",
+          "rationale": "Future option or qualifier stated explicitly or by a reviewed alias."
+        }
+      ],
+      "alternatives": [],
+      "steps": [],
+      "relationship": "single",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "context_evidence": []
+    },
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "status": "not planned",
+      "line_of_therapy": "unknown",
+      "modality_labels": [],
+      "drug_or_regimen_mentions": [
+        "Nivolumab"
+      ],
+      "intent_labels": [],
+      "evidence": "Nivolumab remains on hold until he sees medical oncology. No dose was given during this admission.",
+      "confidence": "certain",
+      "resource_type": "PlainTextDocument",
+      "resource_id": "test_13",
+      "fhir_path": "PlainTextDocument.text",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "validation": "supported",
+      "establishment": "derived",
+      "qualifier_verdicts": {
+        "status:not planned": {
+          "validation": "supported",
+          "establishment": "derived",
+          "reason": "Nivolumab is on hold pending medical oncology review, with no dose during this admission. This supports not planned at present, not permanent discontinuation.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "drug_or_regimen_mentions:Nivolumab": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Nivolumab is explicitly named, although it remains on hold.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "concepts:drugs/nivolumab": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        },
+        "relationship:single": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "The held option names only nivolumab; no combination or alternative is stated.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "condition:until he sees medical oncology": {
+          "validation": "supported",
+          "establishment": "direct",
+          "action": "benchmark_source_review"
+        }
+      },
+      "proposed_labels": {
+        "extracted_conditions": [],
+        "status": "not planned",
+        "line_of_therapy": "unknown",
+        "modality_labels": [],
+        "drug_or_regimen_mentions": [
+          "Nivolumab"
+        ],
+        "intent_labels": [],
+        "concepts": [
+          {
+            "group": "drugs",
+            "term": "nivolumab",
+            "evidence": "Nivolumab remains on hold until he sees medical oncology.",
+            "concept_ref": {
+              "category": "drugs",
+              "node": "nivolumab",
+              "axis": "terms",
+              "state": "nivolumab"
+            },
+            "validation": "unresolved",
+            "establishment": "direct"
+          }
+        ],
+        "alternatives": [],
+        "relationship": "single",
+        "steps": []
+      },
+      "concepts": [
+        {
+          "group": "drugs",
+          "term": "nivolumab",
+          "evidence": "Nivolumab remains on hold until he sees medical oncology.",
+          "concept_ref": {
+            "category": "drugs",
+            "node": "nivolumab",
+            "axis": "terms",
+            "state": "nivolumab"
+          },
+          "validation": "supported",
+          "establishment": "direct",
+          "rationale": "Future option or qualifier stated explicitly or by a reviewed alias."
+        }
+      ],
+      "alternatives": [],
+      "steps": [],
+      "relationship": "single",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "condition_evidence": "until he sees medical oncology",
+      "context_evidence": []
+    },
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [
+        {
+          "kind": "relative",
+          "role": "intended",
+          "relation": "after",
+          "anchor_kind": "event",
+          "anchor_evidence": "the infection clears",
+          "anchor_boundary": "occurrence",
+          "approximate": false,
+          "evidence": "Urology will arrange antegrade ureteroscopy and biopsy after the infection clears."
+        }
+      ],
+      "status": "planned",
+      "line_of_therapy": "unknown",
+      "modality_labels": [],
+      "drug_or_regimen_mentions": [],
+      "intent_labels": [],
+      "evidence": "Urology will arrange antegrade ureteroscopy and biopsy after the infection clears.",
+      "confidence": "certain",
+      "resource_type": "PlainTextDocument",
+      "resource_id": "test_13",
+      "fhir_path": "PlainTextDocument.text",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "validation": "supported",
+      "establishment": "direct",
+      "qualifier_verdicts": {
+        "status:planned": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Urology will arrange a biopsy after the infection clears. The plan is conditional, not completed.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "concepts:therapies/biopsy": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        },
+        "relationship:single": {
+          "validation": "supported",
+          "establishment": "direct",
+          "action": "benchmark_source_review"
+        },
+        "condition:after the infection clears": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        }
+      },
+      "proposed_labels": {},
+      "concepts": [
+        {
+          "group": "therapies",
+          "term": "biopsy",
+          "evidence": "Urology will arrange antegrade ureteroscopy and biopsy after the infection clears.",
+          "concept_ref": {
+            "category": "therapies",
+            "node": "biopsy",
+            "axis": "terms",
+            "state": "biopsy"
+          },
+          "validation": "supported",
+          "establishment": "direct",
+          "rationale": "Future option or qualifier stated explicitly or by a reviewed alias."
+        }
+      ],
+      "alternatives": [],
+      "steps": [],
+      "relationship": "single",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "condition_evidence": "after the infection clears",
+      "context_evidence": []
+    }
+  ],
+  "therapy_course_mentions": [
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "procedure",
+          "value": "2024-09-06",
+          "approximate": false,
+          "evidence": "09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion."
+        }
+      ],
+      "course_id": "course-3b050f204970b27e",
+      "status": "received",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "effective": {
+        "start": "2024-09-06",
+        "end": "2024-09-06",
+        "precision": "day"
+      },
+      "concepts": [
+        {
+          "kind": "tx_ref",
+          "category": "therapies",
+          "term": "cystectomy"
+        },
+        {
+          "kind": "tx_ref",
+          "category": "therapies",
+          "term": "lymphadenectomy"
+        },
+        {
+          "kind": "tx_ref",
+          "category": "therapies",
+          "term": "cancer-directed therapy"
+        }
+      ],
+      "delivery_pattern": "concurrent",
+      "delivery_ids": [],
+      "outcomes": [],
+      "evidence": "09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion.",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "temporal_role": "procedure",
+      "proposed_temporal": {},
+      "source_fact_ids": [],
+      "components": []
+    },
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "therapy_occurrence",
+          "value": "2024-11-11",
+          "approximate": false,
+          "evidence": "He started adjuvant nivolumab locally on 11/11/24. The last infusion was 02/03/25."
+        }
+      ],
+      "course_id": "course-5785fa1900ca8c3c",
+      "status": "started",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "effective": {
+        "start": "2024-11-11",
+        "end": "2024-11-11",
+        "precision": "day"
+      },
+      "concepts": [
+        {
+          "kind": "tx_ref",
+          "category": "drugs",
+          "term": "nivolumab"
+        },
+        {
+          "kind": "tx_ref",
+          "category": "therapies",
+          "term": "cancer-directed therapy"
+        }
+      ],
+      "delivery_ids": [],
+      "outcomes": [],
+      "evidence": "He started adjuvant nivolumab locally on 11/11/24. The last infusion was 02/03/25.",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "temporal_role": "therapy_occurrence",
+      "proposed_temporal": {},
+      "source_fact_ids": [],
+      "components": []
+    },
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "course_id": "course-59b4fb4550677220",
+      "status": "received",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "effective": {
+        "precision": "unknown"
+      },
+      "concepts": [
+        {
+          "kind": "tx_ref",
+          "category": "drugs",
+          "term": "bacillus calmette-guerin"
+        },
+        {
+          "kind": "tx_ref",
+          "category": "therapies",
+          "term": "cancer-directed therapy"
+        }
+      ],
+      "delivery_pattern": "sequential",
+      "delivery_ids": [],
+      "outcomes": [],
+      "evidence": "He received six weekly intravesical BCG instillations followed by two maintenance courses.",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "proposed_temporal": {},
+      "source_fact_ids": [],
+      "components": [
+        {
+          "temporal_resolution": {},
+          "temporal_evidence": [],
+          "component_id": "component-a43b783a7a1c898a",
+          "concepts": [
+            {
+              "kind": "tx_ref",
+              "category": "drugs",
+              "term": "bacillus calmette-guerin"
+            },
+            {
+              "kind": "tx_ref",
+              "category": "therapies",
+              "term": "cancer-directed therapy"
+            }
+          ],
+          "evidence": "He received six weekly intravesical BCG instillations",
+          "effective": {
+            "precision": "unknown"
+          },
+          "source_fact_ids": []
+        },
+        {
+          "temporal_resolution": {},
+          "temporal_evidence": [],
+          "component_id": "component-4d1ef719744a34df",
+          "concepts": [
+            {
+              "kind": "tx_ref",
+              "category": "drugs",
+              "term": "bacillus calmette-guerin"
+            },
+            {
+              "kind": "tx_ref",
+              "category": "therapies",
+              "term": "cancer-directed therapy"
+            }
+          ],
+          "evidence": "BCG instillations followed by two maintenance courses.",
+          "effective": {
+            "precision": "unknown"
+          },
+          "source_fact_ids": []
+        }
+      ]
+    },
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [
+        {
+          "kind": "period",
+          "role": "therapy_occurrence",
+          "start": "2024-05",
+          "end": "2024-07",
+          "approximate": false,
+          "evidence": "May through July 2024 - Four cycles of neoadjuvant gemcitabine and cisplatin."
+        }
+      ],
+      "course_id": "course-1308c0096bb6dbcd",
+      "status": "received",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "effective": {
+        "start": "2024-05-01",
+        "end": "2024-07-31",
+        "precision": "month",
+        "start_date": "2024-05",
+        "end_date": "2024-07"
+      },
+      "concepts": [
+        {
+          "kind": "tx_ref",
+          "category": "drugs",
+          "term": "gemcitabine"
+        },
+        {
+          "kind": "tx_ref",
+          "category": "drugs",
+          "term": "cisplatin"
+        },
+        {
+          "kind": "tx_ref",
+          "category": "therapies",
+          "term": "cancer-directed therapy"
+        }
+      ],
+      "delivery_pattern": "concurrent",
+      "delivery_ids": [],
+      "outcomes": [],
+      "evidence": "May through July 2024 - Four cycles of neoadjuvant gemcitabine and cisplatin.",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "temporal_role": "treatment_period",
+      "proposed_temporal": {},
+      "source_fact_ids": [],
+      "components": []
+    }
+  ],
+  "treatment_counts": [],
+  "measurements": [
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "name": "left para-aortic node",
+      "value": {
+        "type": "Quantity",
+        "value": 12.0,
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "mm",
+          "display": "mm"
+        },
+        "codings": [],
+        "text": "12 mm",
+        "reference_ranges": []
+      },
+      "evidence": "Noncontrast CT showed new left hydroureteronephrosis to the ureteroenteric anastomosis and a 12 mm left para-aortic node, previously 7 mm.",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "site": "left para-aortic",
+      "approximate": false,
+      "validation": "supported",
+      "source_fact_ids": [],
+      "measurement_id": "measurement-eb0a5fc4cffe3ee9"
+    },
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "name": "prior left para-aortic node",
+      "value": {
+        "type": "Quantity",
+        "value": 7.0,
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "mm",
+          "display": "mm"
+        },
+        "codings": [],
+        "text": "7 mm",
+        "reference_ranges": []
+      },
+      "evidence": "Noncontrast CT showed new left hydroureteronephrosis to the ureteroenteric anastomosis and a 12 mm left para-aortic node, previously 7 mm.",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "site": "left para-aortic",
+      "approximate": false,
+      "validation": "supported",
+      "source_fact_ids": [],
+      "measurement_id": "measurement-e8a17c7c944967a3"
+    },
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-09-06",
+          "approximate": false,
+          "evidence": "09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion. Residual tumor extended microscopically into perivesical fat. Margins negative, 0 of 21 nodes involved, ypT3aN0."
+        }
+      ],
+      "name": "nodes examined",
+      "value": {
+        "type": "Quantity",
+        "value": 21,
+        "codings": [],
+        "text": "21",
+        "reference_ranges": []
+      },
+      "evidence": "Margins negative, 0 of 21 nodes involved, ypT3aN0.",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "date": "2024-09-06",
+      "documentation_date": "2025-03-08",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "approximate": false,
+      "validation": "supported",
+      "source_fact_ids": [],
+      "measurement_id": "measurement-7cbd3db44981b892"
+    },
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-09-06",
+          "approximate": false,
+          "evidence": "09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion. Residual tumor extended microscopically into perivesical fat. Margins negative, 0 of 21 nodes involved, ypT3aN0."
+        }
+      ],
+      "name": "positive nodes",
+      "value": {
+        "type": "Quantity",
+        "value": 0,
+        "codings": [],
+        "text": "0",
+        "reference_ranges": []
+      },
+      "evidence": "Margins negative, 0 of 21 nodes involved, ypT3aN0.",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "date": "2024-09-06",
+      "documentation_date": "2025-03-08",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "approximate": false,
+      "validation": "supported",
+      "source_fact_ids": [],
+      "measurement_id": "measurement-385f0b656e5fc382"
+    },
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "name": "intravesical BCG induction doses",
+      "value": {
+        "type": "Quantity",
+        "value": 6.0,
+        "codings": [],
+        "reference_ranges": []
+      },
+      "evidence": "six weekly intravesical BCG instillations",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "approximate": false,
+      "validation": "supported",
+      "source_fact_ids": [],
+      "measurement_id": "measurement-04290982ba02a4e2"
+    },
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "name": "intravesical BCG maintenance courses",
+      "value": {
+        "type": "Quantity",
+        "value": 2.0,
+        "codings": [],
+        "reference_ranges": []
+      },
+      "evidence": "followed by two maintenance courses",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "approximate": false,
+      "validation": "supported",
+      "source_fact_ids": [],
+      "measurement_id": "measurement-05b2662f5bd4b13c"
+    },
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "name": "neoadjuvant gemcitabine and cisplatin cycles",
+      "value": {
+        "type": "Quantity",
+        "value": 4.0,
+        "codings": [],
+        "reference_ranges": []
+      },
+      "evidence": "Four cycles of neoadjuvant gemcitabine and cisplatin.",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "approximate": false,
+      "validation": "supported",
+      "source_fact_ids": [],
+      "measurement_id": "measurement-41bf093692814ea7"
+    },
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "name": "temperature on admission",
+      "value": {
+        "type": "Quantity",
+        "value": 38.6,
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel",
+          "display": "Cel"
+        },
+        "codings": [],
+        "reference_ranges": []
+      },
+      "evidence": "Febrile to 38.6 C in the ED.",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "date": "2025-03-03",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "approximate": false,
+      "validation": "supported",
+      "source_fact_ids": [],
+      "measurement_id": "measurement-0cd4708c85586abe"
+    }
+  ],
+  "sources": [
+    {
+      "resource_type": "PlainTextDocument",
+      "resource_id": "test_13",
+      "fhir_path": "PlainTextDocument.text",
+      "date": "2025-03-08",
+      "source_order": 0,
+      "encounter_refs": [],
+      "reason_refs": [],
+      "resource_links": {},
+      "quote_positions": {
+        "Clinical stage cT2N0M0.": [
+          927
+        ],
+        "04/17/24 - Resection of a new mass at the left trigone. High-grade urothelial carcinoma now invading muscularis propria. Staging CT showed no enlarged nodes or distant disease. Clinical stage cT2N0M0.": [
+          750
+        ],
+        "Margins negative, 0 of 21 nodes involved, ypT3aN0.": [
+          1330
+        ],
+        "09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion. Residual tumor extended microscopically into perivesical fat. Margins negative, 0 of 21 nodes involved, ypT3aN0.": [
+          1161
+        ],
+        "TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved.": [
+          395
+        ],
+        "June 2022 - Gross hematuria. TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved.": [
+          366
+        ],
+        "Repeat resection six weeks later showed CIS only.": [
+          540
+        ],
+        "TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved. Repeat resection six weeks later showed CIS only.": [
+          395
+        ],
+        "TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS": [
+          395
+        ],
+        "Residual tumor extended microscopically into perivesical fat. Margins negative, 0 of 21 nodes involved, ypT3aN0.": [
+          1268
+        ],
+        "June 2022 - Gross hematuria. TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS.": [
+          366
+        ],
+        "High-grade urothelial carcinoma now invading muscularis propria.": [
+          806
+        ],
+        "TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS.": [
+          395
+        ],
+        "Baseline creatinine 0.96 mg/dL.": [
+          951
+        ],
+        "Day 8 gemcitabine in cycle 3 was omitted for thrombocytopenia.": [
+          1061
+        ],
+        "May through July 2024 - Four cycles of neoadjuvant gemcitabine and cisplatin. Day 8 gemcitabine in cycle 3 was omitted for thrombocytopenia.": [
+          983
+        ],
+        "WBC 15.1 K/uL and creatinine 2.58 mg/dL, up from 1.23 four weeks earlier.": [
+          1526
+        ],
+        "Admission 03/03/2025 Discharge 03/08/2025 72M with an ileal conduit, admitted from the infusion center for a rise in creatinine and two days of chills and dull left flank pain. His wife had noticed less urine in the overnight bag. He had been eating poorly since the weekend. His scheduled nivolumab was held in clinic. Relevant GU history June 2022 - Gross hematuria. TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved. Repeat resection six weeks later showed CIS only. He received six weekly intravesical BCG instillations followed by two maintenance courses. Further maintenance was stopped because of severe urinary frequency. 04/17/24 - Resection of a new mass at the left trigone. High-grade urothelial carcinoma now invading muscularis propria. Staging CT showed no enlarged nodes or distant disease. Clinical stage cT2N0M0. Baseline creatinine 0.96 mg/dL. May through July 2024 - Four cycles of neoadjuvant gemcitabine and cisplatin. Day 8 gemcitabine in cycle 3 was omitted for thrombocytopenia. Persistent tinnitus since treatment. 09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion. Residual tumor extended microscopically into perivesical fat. Margins negative, 0 of 21 nodes involved, ypT3aN0. Prostate benign. He started adjuvant nivolumab locally on 11/11/24. The last infusion was 02/03/25. Hospital course Febrile to 38.6 C in the ED. WBC 15.1 K/uL and creatinine 2.58 mg/dL, up from 1.23 four weeks earlier.": [
+          26
+        ],
+        "creatinine 2.58 mg/dL": [
+          1544
+        ],
+        "Creatinine fell to 1.34 by discharge without steroids.": [
+          2029
+        ],
+        "09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion. Residual tumor extended microscopically into perivesical fat.": [
+          1161
+        ],
+        "Staging CT showed no enlarged nodes or distant disease.": [
+          871
+        ],
+        "Residual tumor extended microscopically into perivesical fat.": [
+          1268
+        ],
+        "He received six weekly intravesical BCG instillations followed by two maintenance courses.": [
+          590
+        ],
+        "May through July 2024 - Four cycles of neoadjuvant gemcitabine and cisplatin.": [
+          983
+        ],
+        "He started adjuvant nivolumab locally on 11/11/24.": [
+          1398
+        ],
+        "The last infusion was 02/03/25.": [
+          1449
+        ],
+        "He started adjuvant nivolumab locally on 11/11/24. The last infusion was 02/03/25.": [
+          1398
+        ],
+        "04/17/24 - Resection of a new mass at the left trigone.": [
+          750
+        ],
+        "09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion.": [
+          1161
+        ],
+        "72M with an ileal conduit": [
+          68
+        ],
+        "Discharge 03/08/2025 72M with an ileal conduit": [
+          47
+        ],
+        "creatinine 2.58 mg/dL, up from 1.23 four weeks earlier.": [
+          1544
+        ],
+        "04/17/24 - Resection of a new mass at the left trigone. High-grade urothelial carcinoma now invading muscularis propria.": [
+          750
+        ],
+        "He received six weekly intravesical BCG instillations followed by two maintenance courses. Further maintenance was stopped because of severe urinary frequency.": [
+          590
+        ],
+        "Further maintenance was stopped because of severe urinary frequency.": [
+          681
+        ],
+        "Nivolumab remains on hold until he sees medical oncology. No dose was given during this admission.": [
+          2649
+        ],
+        "until he sees medical oncology": [
+          2675
+        ],
+        "Nivolumab remains on hold until he sees medical oncology.": [
+          2649
+        ],
+        "Urology will arrange antegrade ureteroscopy and biopsy after the infection clears.": [
+          2516
+        ],
+        "the infection clears": [
+          2577
+        ],
+        "after the infection clears": [
+          2571
+        ],
+        "He received six weekly intravesical BCG instillations": [
+          590
+        ],
+        "BCG instillations followed by two maintenance courses.": [
+          626
+        ],
+        "Noncontrast CT showed new left hydroureteronephrosis to the ureteroenteric anastomosis and a 12 mm left para-aortic node, previously 7 mm.": [
+          1600
+        ],
+        "six weekly intravesical BCG instillations": [
+          602
+        ],
+        "followed by two maintenance courses": [
+          644
+        ],
+        "Four cycles of neoadjuvant gemcitabine and cisplatin.": [
+          1007
+        ],
+        "Febrile to 38.6 C in the ED.": [
+          1497
+        ],
+        "Urology discharge summary Admission 03/03/2025 Discharge 03/08/2025": [
+          0
+        ],
+        "72M with an ileal conduit, admitted from the infusion center for a rise in creatinine and two days of chills and dull left flank pain.": [
+          68
+        ],
+        "His wife had noticed less urine in the overnight bag.": [
+          203
+        ],
+        "He had been eating poorly since the weekend.": [
+          257
+        ],
+        "His scheduled nivolumab was held in clinic.": [
+          302
+        ],
+        "Relevant GU history": [
+          346
+        ],
+        "June 2022 - Gross hematuria.": [
+          366
+        ],
+        "Muscularis propria was present and uninvolved.": [
+          493
+        ],
+        "followed by two maintenance courses.": [
+          644
+        ],
+        "Persistent tinnitus since treatment.": [
+          1124
+        ],
+        "Prostate benign.": [
+          1381
+        ],
+        "Hospital course": [
+          1481
+        ],
+        "Right kidney unobstructed.": [
+          1739
+        ],
+        "A left percutaneous nephrostomy was placed the evening of admission.": [
+          1766
+        ],
+        "Blood and renal pelvis cultures grew the same E. coli.": [
+          1835
+        ],
+        "He improved promptly with drainage, fluids and antibiotics.": [
+          1890
+        ],
+        "Oncology and renal were consulted for possible checkpoint inhibitor nephritis.": [
+          1950
+        ],
+        "Renal felt the AKI was predominantly obstructive in the setting of pyelonephritis.": [
+          2084
+        ],
+        "No renal biopsy was performed.": [
+          2167
+        ],
+        "Antegrade study on 03/07 showed a short tight distal ureteral stricture.": [
+          2198
+        ],
+        "Brush cytology from the narrowing is pending.": [
+          2271
+        ],
+        "The node could be reactive.": [
+          2317
+        ],
+        "There is no definite recurrence on this study.": [
+          2345
+        ],
+        "Home today with the tube to gravity and oral antibiotics to complete the course.": [
+          2392
+        ],
+        "His wife demonstrated the dressing change.": [
+          2473
+        ],
+        "Urology will arrange antegrade ureteroscopy and biopsy": [
+          2516
+        ],
+        "after the infection clears.": [
+          2571
+        ],
+        "Repeat imaging in six weeks to reassess the node.": [
+          2599
+        ],
+        "No dose was given during this admission.": [
+          2707
+        ]
+      }
+    }
+  ],
+  "source_frames": [
+    {
+      "frame_id": "frame-8502e0702a1c34235a",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 0,
+      "end_offset": 67,
+      "evidence": "Urology discharge summary Admission 03/03/2025 Discharge 03/08/2025",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-c2b756469e841c7e03",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 68,
+      "end_offset": 202,
+      "evidence": "72M with an ileal conduit, admitted from the infusion center for a rise in creatinine and two days of chills and dull left flank pain.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-8a87773eea4465ede2",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 203,
+      "end_offset": 256,
+      "evidence": "His wife had noticed less urine in the overnight bag.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-d695f7fa17f04a6025",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 257,
+      "end_offset": 301,
+      "evidence": "He had been eating poorly since the weekend.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-85d3f507a936d91abe",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 302,
+      "end_offset": 345,
+      "evidence": "His scheduled nivolumab was held in clinic.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-c0dd400de16c5bcb98",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 346,
+      "end_offset": 365,
+      "evidence": "Relevant GU history",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-fa3ff3091724b7383c",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "assessment",
+      "temporal_role": "assessment",
+      "start_offset": 366,
+      "end_offset": 394,
+      "evidence": "June 2022 - Gross hematuria.",
+      "effective": {
+        "start": "2022-06-01",
+        "end": "2022-06-30",
+        "precision": "month"
+      },
+      "date_evidence": "June 2022 - Gross hematuria.",
+      "documentation_date": "2025-03-08",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "validation": "supported",
+      "basis": "explicit_event"
+    },
+    {
+      "frame_id": "frame-a917fe6574c86a6c7f",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 395,
+      "end_offset": 492,
+      "evidence": "TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-42f0de818e0e3efcb1",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 493,
+      "end_offset": 539,
+      "evidence": "Muscularis propria was present and uninvolved.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-b3be5b6e28efac30b8",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 540,
+      "end_offset": 589,
+      "evidence": "Repeat resection six weeks later showed CIS only.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-d79c4adeb376b49af7",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 590,
+      "end_offset": 643,
+      "evidence": "He received six weekly intravesical BCG instillations",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-6a13df02bd3a7a0ae2",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 644,
+      "end_offset": 680,
+      "evidence": "followed by two maintenance courses.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-6e8a359c7334596f95",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 681,
+      "end_offset": 749,
+      "evidence": "Further maintenance was stopped because of severe urinary frequency.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-90108f25117651c88a",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 750,
+      "end_offset": 805,
+      "evidence": "04/17/24 - Resection of a new mass at the left trigone.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-d7cf6238c94698deaa",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 806,
+      "end_offset": 870,
+      "evidence": "High-grade urothelial carcinoma now invading muscularis propria.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-5e7de1ad925d04b5be",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 871,
+      "end_offset": 926,
+      "evidence": "Staging CT showed no enlarged nodes or distant disease.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-a0c6cd3e0921683fe4",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 927,
+      "end_offset": 950,
+      "evidence": "Clinical stage cT2N0M0.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-09f5c0f9113a170b67",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 951,
+      "end_offset": 982,
+      "evidence": "Baseline creatinine 0.96 mg/dL.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-cd89b2e2fca698469a",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "therapy",
+      "temporal_role": "therapy_occurrence",
+      "start_offset": 983,
+      "end_offset": 1060,
+      "evidence": "May through July 2024 - Four cycles of neoadjuvant gemcitabine and cisplatin.",
+      "effective": {
+        "start": "2024-05-01",
+        "end": "2024-07-31",
+        "precision": "month",
+        "start_date": "2024-05",
+        "end_date": "2024-07"
+      },
+      "date_evidence": "May through July 2024 - Four cycles of neoadjuvant gemcitabine and cisplatin.",
+      "documentation_date": "2025-03-08",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "validation": "supported",
+      "basis": "explicit_event"
+    },
+    {
+      "frame_id": "frame-1b27fb1ad0320cef03",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1061,
+      "end_offset": 1123,
+      "evidence": "Day 8 gemcitabine in cycle 3 was omitted for thrombocytopenia.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-552ff68aa95a23e229",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1124,
+      "end_offset": 1160,
+      "evidence": "Persistent tinnitus since treatment.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-ee01a08e03b9bc873b",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1161,
+      "end_offset": 1267,
+      "evidence": "09/06/24 - Radical cystoprostatectomy, bilateral pelvic lymph node dissection and ileal conduit diversion.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-97e9e067c76bce49a9",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1268,
+      "end_offset": 1329,
+      "evidence": "Residual tumor extended microscopically into perivesical fat.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-9ce0b11cea00da619e",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1330,
+      "end_offset": 1380,
+      "evidence": "Margins negative, 0 of 21 nodes involved, ypT3aN0.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-49f36b85da96c9ffe6",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1381,
+      "end_offset": 1397,
+      "evidence": "Prostate benign.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-90c56f64ed1d6d2f88",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1398,
+      "end_offset": 1448,
+      "evidence": "He started adjuvant nivolumab locally on 11/11/24.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-aa5e077b43d07cbceb",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1449,
+      "end_offset": 1480,
+      "evidence": "The last infusion was 02/03/25.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-97cac080e7e50908e1",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1481,
+      "end_offset": 1496,
+      "evidence": "Hospital course",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-bc596ed20b6a78a91b",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1497,
+      "end_offset": 1525,
+      "evidence": "Febrile to 38.6 C in the ED.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-98a46254fcf4c5cc22",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1526,
+      "end_offset": 1599,
+      "evidence": "WBC 15.1 K/uL and creatinine 2.58 mg/dL, up from 1.23 four weeks earlier.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-fc137eb639d777f890",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1600,
+      "end_offset": 1738,
+      "evidence": "Noncontrast CT showed new left hydroureteronephrosis to the ureteroenteric anastomosis and a 12 mm left para-aortic node, previously 7 mm.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-3521c4a02546ad5d8b",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1739,
+      "end_offset": 1765,
+      "evidence": "Right kidney unobstructed.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-a69fafbf963692be3d",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1766,
+      "end_offset": 1834,
+      "evidence": "A left percutaneous nephrostomy was placed the evening of admission.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-d9898cceaa38dd21e5",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1835,
+      "end_offset": 1889,
+      "evidence": "Blood and renal pelvis cultures grew the same E. coli.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-482f4936c9579b2461",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1890,
+      "end_offset": 1949,
+      "evidence": "He improved promptly with drainage, fluids and antibiotics.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-5916b81b6d4c1c4a7e",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1950,
+      "end_offset": 2028,
+      "evidence": "Oncology and renal were consulted for possible checkpoint inhibitor nephritis.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-a0e5456977024faa25",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2029,
+      "end_offset": 2083,
+      "evidence": "Creatinine fell to 1.34 by discharge without steroids.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-297a635d1a962645d7",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2084,
+      "end_offset": 2166,
+      "evidence": "Renal felt the AKI was predominantly obstructive in the setting of pyelonephritis.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-52ebd03b12723ae137",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2167,
+      "end_offset": 2197,
+      "evidence": "No renal biopsy was performed.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-be863306e1b5b6f0ef",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2198,
+      "end_offset": 2270,
+      "evidence": "Antegrade study on 03/07 showed a short tight distal ureteral stricture.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-8efacf7e20c0dd9132",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2271,
+      "end_offset": 2316,
+      "evidence": "Brush cytology from the narrowing is pending.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-5b7fa013bcb8bb62e5",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2317,
+      "end_offset": 2344,
+      "evidence": "The node could be reactive.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-46b81616ce4b91905f",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2345,
+      "end_offset": 2391,
+      "evidence": "There is no definite recurrence on this study.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-b1260678e03c6f8e41",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2392,
+      "end_offset": 2472,
+      "evidence": "Home today with the tube to gravity and oral antibiotics to complete the course.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-d858d01bb32726452d",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2473,
+      "end_offset": 2515,
+      "evidence": "His wife demonstrated the dressing change.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-0ef9d61e9697bb6004",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2516,
+      "end_offset": 2570,
+      "evidence": "Urology will arrange antegrade ureteroscopy and biopsy",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-a8580702f78b4a9a0d",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2571,
+      "end_offset": 2598,
+      "evidence": "after the infection clears.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-531eb7a70a4da73df9",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2599,
+      "end_offset": 2648,
+      "evidence": "Repeat imaging in six weeks to reassess the node.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-efab3461e367a92b8e",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2649,
+      "end_offset": 2706,
+      "evidence": "Nivolumab remains on hold until he sees medical oncology.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-d6fec53777b5dc6917",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2707,
+      "end_offset": 2747,
+      "evidence": "No dose was given during this admission.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-03-08",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-12a0fffee4cc590318",
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "kind": "assessment",
+      "temporal_role": "assessment",
+      "start_offset": 366,
+      "end_offset": 539,
+      "evidence": "June 2022 - Gross hematuria. TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved.",
+      "effective": {
+        "start": "2022-06-01",
+        "end": "2022-06-30",
+        "precision": "month"
+      },
+      "date_evidence": "June 2022 - Gross hematuria. TURBT showed high-grade papillary urothelial carcinoma invading lamina propria with adjacent CIS. Muscularis propria was present and uninvolved.",
+      "documentation_date": "2025-03-08",
+      "cancer_context_ref": "cancer:bladder_cancer",
+      "validation": "supported",
+      "basis": "dated_paragraph"
+    }
+  ],
+  "source_documents": [
+    {
+      "source_ref": "PlainTextDocument/test_13:PlainTextDocument.text",
+      "documentation_date": "2025-03-08"
+    }
+  ],
+  "cancer_related_unmatched_terms": [],
+  "warnings": [],
+  "errors": [],
+  "debug_artifacts": {
+    "benchmark_curation": {
+      "kind": "source_curated_text_benchmark",
+      "curated_at": "2026-12-12T15:38:04+00:00",
+      "source_sha256": "8ea36734e44a52585afcf6b8a179b760cc458b21d39edd6d334a4c65d2cca6bc",
+      "prior_reference_sha256": "abd9a4913bcb6064430339a0772a844db01a2ebd880b876335aaf4e4d69f5329",
+      "prior_reference": "local curated holdout",
+      "extraction_sha256": "057b9063764402c84f24eab25749cae0a99d55b3b0d18d400179eb33891d36a5",
+      "review": "Kept recurrence at the April 2024 resection, neoadjuvant chemotherapy, September cystoprostatectomy and the February 2025 last infusion separate. The 1.23 creatinine has no explicit unit and is four weeks earlier. The para-aortic node is indeterminate. Nivolumab was held with no dose during admission.",
+      "removed_records": [
+        "Removed disease_status/recurrent disease"
+      ]
+    }
+  },
+  "llm_usage": {},
+  "allow_interpretation": true
+}

@@ -1,0 +1,4690 @@
+{
+  "schema_version": "onco-source-evidence/1",
+  "patient_id": "test_12",
+  "bundle_path": "textfiles/test_12.txt",
+  "input_type": "plain_text",
+  "run_time": "2026-12-12T06:21:48Z",
+  "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+  "facts": [
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "age",
+      "term": "60 <= age < 70",
+      "date": "2025-09-18",
+      "source": "document",
+      "evidence": "68-year-old",
+      "rationale": "Explicit patient demographic mapped deterministically to reviewed terminology.",
+      "confidence": 1.0,
+      "source_value": {
+        "type": "Quantity",
+        "value": 68.0,
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "a",
+          "display": "a"
+        },
+        "codings": [],
+        "reference_ranges": []
+      },
+      "derivation": {
+        "action": "deterministic_validation",
+        "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+        "evidence": "68-year-old",
+        "reason": "Explicit patient demographic mapped deterministically to reviewed terminology.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "I saw this 68-year-old",
+      "concept_ref": {
+        "category": "age",
+        "node": "age",
+        "axis": "value_bucket",
+        "state": "60_age_70"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-7c4640681c778969"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "gender",
+      "term": "female",
+      "date": "2025-09-18",
+      "source": "document",
+      "evidence": "woman",
+      "rationale": "Explicit patient demographic mapped deterministically to reviewed terminology.",
+      "confidence": 1.0,
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "I saw this 68-year-old woman",
+      "concept_ref": {
+        "category": "gender",
+        "node": "female",
+        "axis": "terms",
+        "state": "female"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-28383d2be3fe85ae"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2025-09-05",
+          "approximate": false,
+          "evidence": "On 09/05/25 she underwent thoracoscopy with pleural biopsies. The cells grow in single files and stain for GATA3 and ER, with loss of E-cadherin. TTF-1 and napsin A are negative. Comparison with her lumpectomy confirms metastatic lobular breast carcinoma."
+        }
+      ],
+      "polarity": "positive",
+      "group": "ajcc_m",
+      "term": "pM1",
+      "date": "2025-09-05",
+      "source": "document",
+      "evidence": "On 09/05/25 she underwent thoracoscopy with pleural biopsies. The cells grow in single files and stain for GATA3 and ER, with loss of E-cadherin. TTF-1 and napsin A are negative. Comparison with her lumpectomy confirms metastatic lobular breast carcinoma.",
+      "rationale": "Pleural biopsy confirms distant metastatic breast carcinoma, establishing pathologically confirmed M1 disease.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+        "evidence": "On 09/05/25 she underwent thoracoscopy with pleural biopsies. The cells grow in single files and stain for GATA3 and ER, with loss of E-cadherin. TTF-1 and napsin A are negative. Comparison with her lumpectomy confirms metastatic lobular breast carcinoma.",
+        "reason": "Pleural biopsy confirms distant metastatic breast carcinoma, establishing pathologically confirmed M1 disease.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "On 09/05/25 she underwent thoracoscopy with pleural biopsies. The cells grow in single files and stain for GATA3 and ER, with loss of E-cadherin. TTF-1 and napsin A are negative. Comparison with her lumpectomy confirms metastatic lobular breast carcinoma.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "ajcc_m",
+        "node": "pm1",
+        "axis": "terms",
+        "state": "pm1"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-43d1133c7c90d807"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2015",
+          "approximate": false,
+          "evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes."
+        }
+      ],
+      "polarity": "positive",
+      "group": "ajcc_n",
+      "term": "pN0",
+      "date": "2015",
+      "source": "document",
+      "evidence": "Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes.",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-2c778595575330595b",
+      "concept_ref": {
+        "category": "ajcc_n",
+        "node": "pn0",
+        "axis": "terms",
+        "state": "pn0"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-2c778595575330595b"
+        },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-2c778595575330595b",
+          "basis": "dated_paragraph",
+          "temporal_role": "assessment"
+        },
+        "validation_method": "deterministic_validation"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-407b1d63d291926c"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2022-11-09",
+          "approximate": false,
+          "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2."
+        }
+      ],
+      "polarity": "positive",
+      "group": "ajcc_n",
+      "term": "pN0",
+      "date": "2022-11-09",
+      "source": "document",
+      "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2.",
+      "rationale": "The postoperative lung pathology records pT1bN0; its pathologic N0 component establishes pN0.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+        "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2.",
+        "reason": "The postoperative lung pathology records pT1bN0; its pathologic N0 component establishes pN0.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "ajcc_n",
+        "node": "pn0",
+        "axis": "terms",
+        "state": "pn0"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-ef0e26865de630ed"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2015",
+          "approximate": false,
+          "evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes."
+        }
+      ],
+      "polarity": "positive",
+      "group": "ajcc_t",
+      "term": "pT2",
+      "date": "2015",
+      "source": "document",
+      "evidence": "Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes.",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-2c778595575330595b",
+      "concept_ref": {
+        "category": "ajcc_t",
+        "node": "pt2",
+        "axis": "terms",
+        "state": "pt2"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-2c778595575330595b"
+        },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-2c778595575330595b",
+          "basis": "dated_paragraph",
+          "temporal_role": "assessment"
+        },
+        "validation_method": "deterministic_validation"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-cb60312f64cfdd48"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2022-11-09",
+          "approximate": false,
+          "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2."
+        }
+      ],
+      "polarity": "positive",
+      "group": "ajcc_t",
+      "term": "pT1b",
+      "date": "2022-11-09",
+      "source": "document",
+      "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2.",
+      "rationale": "The lung resection pathology explicitly records pT1bN0, including pT1b.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "ajcc_t",
+        "node": "pt1b",
+        "axis": "terms",
+        "state": "pt1b"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-a8ed244e388cf22d"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2015",
+          "approximate": false,
+          "evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes. ER 95%, PR 70%, HER2 0 by IHC."
+        }
+      ],
+      "polarity": "positive",
+      "group": "biomarkers",
+      "term": "ER positive",
+      "date": "2015",
+      "source": "document",
+      "evidence": "ER 95%",
+      "rationale": "ER expression of 95% in the 2015 breast specimen establishes ER positivity.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "source_value": {
+        "type": "Quantity",
+        "value": 95.0,
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "%",
+          "display": "%"
+        },
+        "codings": [],
+        "text": "ER 95%",
+        "reference_ranges": []
+      },
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+        "evidence": "ER 95%",
+        "reason": "ER expression of 95% in the 2015 breast specimen establishes ER positivity.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes. ER 95%, PR 70%, HER2 0 by IHC.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-ae3fae182fbc147525",
+      "specimen_ref": "PlainTextDocument/test_12:PlainTextDocument.text#specimen-f2500efda2cc6a7f",
+      "concept_ref": {
+        "category": "biomarkers",
+        "node": "er",
+        "axis": "results",
+        "state": "positive"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-ae3fae182fbc147525"
+        },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-ae3fae182fbc147525",
+          "basis": "dated_paragraph",
+          "temporal_role": "assessment"
+        },
+        "validation_method": "semantic_verification",
+        "specimen_binding_basis": "unique_named_biopsy_in_local_scope",
+        "specimen_evidence": "Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes. ER 95%, PR 70%, HER2 0 by IHC."
+      },
+      "relative_timing": [],
+      "fact_id": "fact-82e580fc95e1263a"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2015",
+          "approximate": false,
+          "evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes. ER 95%, PR 70%, HER2 0 by IHC."
+        }
+      ],
+      "polarity": "positive",
+      "group": "biomarkers",
+      "term": "PR positive",
+      "date": "2015",
+      "source": "document",
+      "evidence": "PR 70%",
+      "rationale": "PR expression of 70% in the 2015 breast specimen establishes PR positivity.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "source_value": {
+        "type": "Quantity",
+        "value": 70.0,
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "%",
+          "display": "%"
+        },
+        "codings": [],
+        "text": "PR 70%",
+        "reference_ranges": []
+      },
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+        "evidence": "PR 70%",
+        "reason": "PR expression of 70% in the 2015 breast specimen establishes PR positivity.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes. ER 95%, PR 70%, HER2 0 by IHC.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-ae3fae182fbc147525",
+      "specimen_ref": "PlainTextDocument/test_12:PlainTextDocument.text#specimen-f2500efda2cc6a7f",
+      "concept_ref": {
+        "category": "biomarkers",
+        "node": "pr",
+        "axis": "results",
+        "state": "positive"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-ae3fae182fbc147525"
+        },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-ae3fae182fbc147525",
+          "basis": "dated_paragraph",
+          "temporal_role": "assessment"
+        },
+        "validation_method": "semantic_verification",
+        "specimen_binding_basis": "unique_named_biopsy_in_local_scope",
+        "specimen_evidence": "Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes. ER 95%, PR 70%, HER2 0 by IHC."
+      },
+      "relative_timing": [],
+      "fact_id": "fact-8cb370a80bafa89e"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2015",
+          "approximate": false,
+          "evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes. ER 95%, PR 70%, HER2 0 by IHC."
+        }
+      ],
+      "polarity": "positive",
+      "group": "biomarkers",
+      "term": "HR positive",
+      "date": "2015",
+      "source": "document",
+      "evidence": "ER 95%, PR 70%",
+      "rationale": "The 2015 breast specimen has ER 95% and PR 70%; receptor positivity establishes HR-positive status.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+        "evidence": "ER 95%, PR 70%",
+        "reason": "The 2015 breast specimen has ER 95% and PR 70%; receptor positivity establishes HR-positive status.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes. ER 95%, PR 70%, HER2 0 by IHC.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-ae3fae182fbc147525",
+      "specimen_ref": "PlainTextDocument/test_12:PlainTextDocument.text#specimen-f2500efda2cc6a7f",
+      "concept_ref": {
+        "category": "biomarkers",
+        "node": "hr",
+        "axis": "results",
+        "state": "positive"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-ae3fae182fbc147525"
+        },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-ae3fae182fbc147525",
+          "basis": "dated_paragraph",
+          "temporal_role": "assessment"
+        },
+        "validation_method": "semantic_verification",
+        "specimen_binding_basis": "unique_named_biopsy_in_local_scope",
+        "specimen_evidence": "Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes. ER 95%, PR 70%, HER2 0 by IHC."
+      },
+      "relative_timing": [],
+      "fact_id": "fact-ee0e35c238f04edc"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2015",
+          "approximate": false,
+          "evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes. ER 95%, PR 70%, HER2 0 by IHC."
+        }
+      ],
+      "polarity": "positive",
+      "group": "biomarkers",
+      "term": "HER2 expression zero",
+      "date": "2015",
+      "source": "document",
+      "evidence": "HER2 0 by IHC",
+      "rationale": "The 2015 breast specimen explicitly has HER2 IHC 0.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "source_value": {
+        "type": "String",
+        "value": "0",
+        "codings": [],
+        "text": "0",
+        "reference_ranges": []
+      },
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes. ER 95%, PR 70%, HER2 0 by IHC.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-ae3fae182fbc147525",
+      "specimen_ref": "breast-lumpectomy-2015",
+      "concept_ref": {
+        "category": "biomarkers",
+        "node": "her2_expression",
+        "axis": "value_bucket",
+        "state": "zero"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-ae3fae182fbc147525"
+        },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-ae3fae182fbc147525",
+          "basis": "dated_paragraph",
+          "temporal_role": "assessment"
+        },
+        "validation_method": "semantic_verification",
+        "specimen_binding_basis": "unique_named_biopsy_in_local_scope",
+        "specimen_evidence": "Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes. ER 95%, PR 70%, HER2 0 by IHC."
+      },
+      "relative_timing": [],
+      "fact_id": "fact-c00e0d899ea5c187"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2015",
+          "approximate": false,
+          "evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes. ER 95%, PR 70%, HER2 0 by IHC."
+        }
+      ],
+      "polarity": "positive",
+      "group": "biomarkers",
+      "term": "HER2 status negative",
+      "date": "2015",
+      "source": "document",
+      "evidence": "HER2 0 by IHC",
+      "rationale": "HER2 IHC 0 on the 2015 breast specimen establishes negative HER2 status.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "source_value": {
+        "type": "String",
+        "value": "0",
+        "codings": [],
+        "text": "0",
+        "reference_ranges": []
+      },
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+        "evidence": "HER2 0 by IHC",
+        "reason": "HER2 IHC 0 on the 2015 breast specimen establishes negative HER2 status.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes. ER 95%, PR 70%, HER2 0 by IHC.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-ae3fae182fbc147525",
+      "specimen_ref": "breast-lumpectomy-2015",
+      "concept_ref": {
+        "category": "biomarkers",
+        "node": "her2_status",
+        "axis": "results",
+        "state": "negative"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-ae3fae182fbc147525"
+        },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-ae3fae182fbc147525",
+          "basis": "dated_paragraph",
+          "temporal_role": "assessment"
+        },
+        "validation_method": "semantic_verification",
+        "specimen_binding_basis": "unique_named_biopsy_in_local_scope",
+        "specimen_evidence": "Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes. ER 95%, PR 70%, HER2 0 by IHC."
+      },
+      "relative_timing": [],
+      "fact_id": "fact-be37d597e121dafe"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "biomarkers",
+      "term": "EGFR L858R mutation detected",
+      "source": "document",
+      "evidence": "The lung specimen carried EGFR L858R.",
+      "rationale": "The separate primary lung specimen is explicitly reported to carry EGFR L858R.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "The lung specimen carried EGFR L858R.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-8509fc7e03e3249b36",
+      "specimen_ref": "lung-resection-2022-11-09",
+      "concept_ref": {
+        "category": "biomarkers",
+        "node": "egfr_exon_21",
+        "axis": "results",
+        "state": "positive"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-8509fc7e03e3249b36"
+        },
+        "validation_method": "semantic_verification",
+        "specimen_evidence": "The lung specimen carried EGFR L858R."
+      },
+      "relative_timing": [],
+      "fact_id": "fact-f1c8fd66c695f7d9"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "biomarkers",
+      "term": "ER positive",
+      "source": "document",
+      "evidence": "On this biopsy ER is 80%",
+      "rationale": "ER expression of 80% on the metastatic breast biopsy establishes ER positivity.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "source_value": {
+        "type": "Quantity",
+        "value": 80.0,
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "%",
+          "display": "%"
+        },
+        "codings": [],
+        "text": "ER is 80%",
+        "reference_ranges": []
+      },
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+        "evidence": "On this biopsy ER is 80%",
+        "reason": "ER expression of 80% on the metastatic breast biopsy establishes ER positivity.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "On this biopsy ER is 80%",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-eb48e2595d39753338",
+      "specimen_ref": "pleural-biopsy-2025-09-05",
+      "concept_ref": {
+        "category": "biomarkers",
+        "node": "er",
+        "axis": "results",
+        "state": "positive"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-eb48e2595d39753338"
+        },
+        "validation_method": "semantic_verification",
+        "specimen_evidence": "On 09/05/25 she underwent thoracoscopy with pleural biopsies. The cells grow in single files and stain for GATA3 and ER, with loss of E-cadherin. TTF-1 and napsin A are negative. Comparison with her lumpectomy confirms metastatic lobular breast carcinoma. On this biopsy ER is 80%, PR <1%, HER2 IHC 2+. The ISH addendum received this morning shows no amplification.",
+        "specimen_collection_date": "2025-09-05"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-8662a0ad2d731c86"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "biomarkers",
+      "term": "HR positive",
+      "source": "document",
+      "evidence": "On this biopsy ER is 80%, PR <1%",
+      "rationale": "ER expression of 80% on this biopsy establishes HR positivity despite PR being <1%.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+        "evidence": "On this biopsy ER is 80%, PR <1%",
+        "reason": "ER expression of 80% on this biopsy establishes HR positivity despite PR being <1%.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "On this biopsy ER is 80%, PR <1%",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-eb48e2595d39753338",
+      "specimen_ref": "pleural-biopsy-2025-09-05",
+      "concept_ref": {
+        "category": "biomarkers",
+        "node": "hr",
+        "axis": "results",
+        "state": "positive"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-eb48e2595d39753338"
+        },
+        "validation_method": "semantic_verification",
+        "specimen_evidence": "On 09/05/25 she underwent thoracoscopy with pleural biopsies. The cells grow in single files and stain for GATA3 and ER, with loss of E-cadherin. TTF-1 and napsin A are negative. Comparison with her lumpectomy confirms metastatic lobular breast carcinoma. On this biopsy ER is 80%, PR <1%, HER2 IHC 2+. The ISH addendum received this morning shows no amplification.",
+        "specimen_collection_date": "2025-09-05"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-e8af36ce863991d4"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "biomarkers",
+      "term": "PR negative",
+      "source": "document",
+      "evidence": "On this biopsy ER is 80%, PR <1%",
+      "rationale": "PR expression below 1% on this biopsy establishes PR negativity.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "source_value": {
+        "type": "Quantity",
+        "value": 1.0,
+        "comparator": "<",
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "%",
+          "display": "%"
+        },
+        "codings": [],
+        "reference_ranges": []
+      },
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+        "evidence": "On this biopsy ER is 80%, PR <1%",
+        "reason": "PR expression below 1% on this biopsy establishes PR negativity.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "On this biopsy ER is 80%, PR <1%",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-eb48e2595d39753338",
+      "specimen_ref": "pleural-biopsy-2025-09-05",
+      "concept_ref": {
+        "category": "biomarkers",
+        "node": "pr",
+        "axis": "results",
+        "state": "negative"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-eb48e2595d39753338"
+        },
+        "validation_method": "semantic_verification",
+        "specimen_evidence": "On 09/05/25 she underwent thoracoscopy with pleural biopsies. The cells grow in single files and stain for GATA3 and ER, with loss of E-cadherin. TTF-1 and napsin A are negative. Comparison with her lumpectomy confirms metastatic lobular breast carcinoma. On this biopsy ER is 80%, PR <1%, HER2 IHC 2+. The ISH addendum received this morning shows no amplification.",
+        "specimen_collection_date": "2025-09-05"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-1a85ecd7b1f0c1e9"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "biomarkers",
+      "term": "HER2 expression low",
+      "source": "document",
+      "evidence": "On this biopsy ER is 80%, PR <1%, HER2 IHC 2+. The ISH addendum received this morning shows no amplification.",
+      "rationale": "HER2 IHC 2+ together with no ISH amplification on this biopsy meets the HER2-low definition.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "source_value": {
+        "type": "String",
+        "value": "2+",
+        "codings": [],
+        "text": "2+",
+        "reference_ranges": []
+      },
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+        "evidence": "On this biopsy ER is 80%, PR <1%, HER2 IHC 2+. The ISH addendum received this morning shows no amplification.",
+        "reason": "HER2 IHC 2+ together with no ISH amplification on this biopsy meets the HER2-low definition.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "On this biopsy ER is 80%, PR <1%, HER2 IHC 2+. The ISH addendum received this morning shows no amplification.",
+      "specimen_ref": "pleural-biopsy-2025-09-05",
+      "concept_ref": {
+        "category": "biomarkers",
+        "node": "her2_expression",
+        "axis": "value_bucket",
+        "state": "low"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-6047dde32671393ce5"
+        },
+        "rejected_source_frame_ref": "frame-6047dde32671393ce5",
+        "validation_method": "semantic_verification",
+        "specimen_evidence": "On 09/05/25 she underwent thoracoscopy with pleural biopsies. The cells grow in single files and stain for GATA3 and ER, with loss of E-cadherin. TTF-1 and napsin A are negative. Comparison with her lumpectomy confirms metastatic lobular breast carcinoma. On this biopsy ER is 80%, PR <1%, HER2 IHC 2+. The ISH addendum received this morning shows no amplification.",
+        "specimen_collection_date": "2025-09-05",
+        "addendum_received": "2025-09-18"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-b64709355107a04f"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "biomarkers",
+      "term": "HER2 status negative",
+      "source": "document",
+      "evidence": "On this biopsy ER is 80%, PR <1%, HER2 IHC 2+. The ISH addendum received this morning shows no amplification.",
+      "rationale": "HER2 IHC 2+ with no ISH amplification establishes negative HER2 status for this biopsy.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "source_value": {
+        "type": "String",
+        "value": "2+",
+        "codings": [],
+        "text": "2+",
+        "reference_ranges": []
+      },
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+        "evidence": "On this biopsy ER is 80%, PR <1%, HER2 IHC 2+. The ISH addendum received this morning shows no amplification.",
+        "reason": "HER2 IHC 2+ with no ISH amplification establishes negative HER2 status for this biopsy.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "On this biopsy ER is 80%, PR <1%, HER2 IHC 2+. The ISH addendum received this morning shows no amplification.",
+      "specimen_ref": "pleural-biopsy-2025-09-05",
+      "concept_ref": {
+        "category": "biomarkers",
+        "node": "her2_status",
+        "axis": "results",
+        "state": "negative"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-6047dde32671393ce5"
+        },
+        "rejected_source_frame_ref": "frame-6047dde32671393ce5",
+        "validation_method": "semantic_verification",
+        "specimen_evidence": "On 09/05/25 she underwent thoracoscopy with pleural biopsies. The cells grow in single files and stain for GATA3 and ER, with loss of E-cadherin. TTF-1 and napsin A are negative. Comparison with her lumpectomy confirms metastatic lobular breast carcinoma. On this biopsy ER is 80%, PR <1%, HER2 IHC 2+. The ISH addendum received this morning shows no amplification.",
+        "specimen_collection_date": "2025-09-05",
+        "addendum_received": "2025-09-18"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-bbe7b21459e9a129"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "biomarkers",
+      "term": "No HER2 amplification detected",
+      "source": "document",
+      "evidence": "On this biopsy ER is 80%, PR <1%, HER2 IHC 2+. The ISH addendum received this morning shows no amplification.",
+      "rationale": "The HER2 ISH addendum for this biopsy explicitly shows no amplification.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "specimen_ref": "pleural-biopsy-2025-09-05",
+      "concept_ref": {
+        "category": "biomarkers",
+        "node": "erbb2_amplification",
+        "axis": "results",
+        "state": "negative"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-6047dde32671393ce5"
+        },
+        "rejected_source_frame_ref": "frame-6047dde32671393ce5",
+        "validation_method": "semantic_verification",
+        "specimen_evidence": "On 09/05/25 she underwent thoracoscopy with pleural biopsies. The cells grow in single files and stain for GATA3 and ER, with loss of E-cadherin. TTF-1 and napsin A are negative. Comparison with her lumpectomy confirms metastatic lobular breast carcinoma. On this biopsy ER is 80%, PR <1%, HER2 IHC 2+. The ISH addendum received this morning shows no amplification.",
+        "specimen_collection_date": "2025-09-05",
+        "addendum_received": "2025-09-18"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-bbbb24b07f228cf0"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2015",
+          "approximate": false,
+          "evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes."
+        }
+      ],
+      "polarity": "positive",
+      "group": "broad_disease_stage",
+      "term": "early stage",
+      "date": "2015",
+      "source": "document",
+      "evidence": "Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes.",
+      "rationale": "The initial 2015 breast carcinoma was pT2 pN0(sn), with 0/3 nodes, and was treated with lumpectomy and breast radiation; this supports an early-stage breast assessment in that historical scope.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+        "evidence": "Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes.",
+        "reason": "The initial 2015 breast carcinoma was pT2 pN0(sn), with 0/3 nodes, and was treated with lumpectomy and breast radiation; this supports an early-stage breast assessment in that historical scope.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-2c778595575330595b",
+      "concept_ref": {
+        "category": "broad_disease_stage",
+        "node": "broad_disease_stage",
+        "axis": "broad_stage",
+        "state": "early"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-2c778595575330595b"
+        },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-2c778595575330595b",
+          "basis": "dated_paragraph",
+          "temporal_role": "assessment"
+        },
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-575f6fd591fd894c"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2022-11-09",
+          "approximate": false,
+          "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2."
+        }
+      ],
+      "polarity": "positive",
+      "group": "broad_disease_stage",
+      "term": "early stage",
+      "date": "2022-11-09",
+      "source": "document",
+      "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2.",
+      "rationale": "The separate lung adenocarcinoma was pathologically staged IA2 (pT1bN0), an early-stage lung cancer assessment.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+        "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2.",
+        "reason": "The separate lung adenocarcinoma was pathologically staged IA2 (pT1bN0), an early-stage lung cancer assessment.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "broad_disease_stage",
+        "node": "broad_disease_stage",
+        "axis": "broad_stage",
+        "state": "early"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-4ff549f7e07b2818"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2025-09-05",
+          "approximate": false,
+          "evidence": "On 09/05/25 she underwent thoracoscopy with pleural biopsies. The cells grow in single files and stain for GATA3 and ER, with loss of E-cadherin. TTF-1 and napsin A are negative. Comparison with her lumpectomy confirms metastatic lobular breast carcinoma."
+        }
+      ],
+      "polarity": "positive",
+      "group": "broad_disease_stage",
+      "term": "advanced stage",
+      "date": "2025-09-05",
+      "source": "document",
+      "evidence": "Comparison with her lumpectomy confirms metastatic lobular breast carcinoma.",
+      "rationale": "Biopsy-confirmed metastatic lobular breast carcinoma establishes an advanced-stage breast cancer assessment, distinct from the 2015 assessment.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+        "evidence": "Comparison with her lumpectomy confirms metastatic lobular breast carcinoma.",
+        "reason": "Biopsy-confirmed metastatic lobular breast carcinoma establishes an advanced-stage breast cancer assessment, distinct from the 2015 assessment.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "On 09/05/25 she underwent thoracoscopy with pleural biopsies. The cells grow in single files and stain for GATA3 and ER, with loss of E-cadherin. TTF-1 and napsin A are negative. Comparison with her lumpectomy confirms metastatic lobular breast carcinoma.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "broad_disease_stage",
+        "node": "broad_disease_stage",
+        "axis": "broad_stage",
+        "state": "advanced"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-cf7a013d14e2c19c"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2015",
+          "approximate": false,
+          "evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes."
+        }
+      ],
+      "polarity": "positive",
+      "group": "cancers",
+      "term": "Breast Cancer",
+      "date": "2015",
+      "source": "document",
+      "evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma",
+      "rationale": "The 2015 lumpectomy showed invasive lobular carcinoma of the breast.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "cancers",
+        "node": "breast_cancer",
+        "axis": "terms",
+        "state": "breast_cancer"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-1a29aba6c9dbd6d4"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2022-11-09",
+          "approximate": false,
+          "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2."
+        }
+      ],
+      "polarity": "positive",
+      "group": "cancers",
+      "term": "Non-Small Cell Lung Cancer",
+      "date": "2022-11-09",
+      "source": "document",
+      "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma",
+      "rationale": "The resection showed a separate primary lung adenocarcinoma; lung adenocarcinoma is a non-small cell lung cancer histology.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+        "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma",
+        "reason": "The resection showed a separate primary lung adenocarcinoma; lung adenocarcinoma is a non-small cell lung cancer histology.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "cancers",
+        "node": "non_small_cell_lung_cancer",
+        "axis": "terms",
+        "state": "non_small_cell_lung_cancer"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-6bd051820bc52ec9"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2015",
+          "approximate": false,
+          "evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes."
+        }
+      ],
+      "polarity": "positive",
+      "group": "disease_status",
+      "term": "newly diagnosed disease",
+      "date": "2015",
+      "source": "document",
+      "evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma",
+      "rationale": "The newly noticed breast lump and initial lumpectomy pathology showing carcinoma support newly diagnosed breast disease in the 2015 assessment, not at the current visit.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+        "evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma",
+        "reason": "The newly noticed breast lump and initial lumpectomy pathology showing carcinoma support newly diagnosed breast disease in the 2015 assessment, not at the current visit.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "disease_status",
+        "node": "disease_status",
+        "axis": "results",
+        "state": "newly_diagnosed"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-c442b565a62d17c5"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2022-11-09",
+          "approximate": false,
+          "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2."
+        }
+      ],
+      "polarity": "positive",
+      "group": "disease_status",
+      "term": "newly diagnosed disease",
+      "date": "2022-11-09",
+      "source": "document",
+      "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma",
+      "rationale": "A lesion first found in 2022 was shown by lobectomy to be a separate primary lung adenocarcinoma, supporting newly diagnosed lung disease in that historical assessment.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+        "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma",
+        "reason": "A lesion first found in 2022 was shown by lobectomy to be a separate primary lung adenocarcinoma, supporting newly diagnosed lung disease in that historical assessment.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "disease_status",
+        "node": "disease_status",
+        "axis": "results",
+        "state": "newly_diagnosed"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-78b1dcb5d6269a77"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2015",
+          "approximate": false,
+          "evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes."
+        }
+      ],
+      "polarity": "positive",
+      "group": "histologic_invasiveness",
+      "term": "invasive",
+      "date": "2015",
+      "source": "document",
+      "evidence": "Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-2c778595575330595b",
+      "concept_ref": {
+        "category": "histologic_invasiveness",
+        "node": "histologic_invasiveness",
+        "axis": "results",
+        "state": "invasive"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-2c778595575330595b"
+        },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-2c778595575330595b",
+          "basis": "dated_paragraph",
+          "temporal_role": "assessment"
+        },
+        "validation_method": "deterministic_validation"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-da872e7f6922d14b"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2022-11-09",
+          "approximate": false,
+          "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2."
+        }
+      ],
+      "polarity": "positive",
+      "group": "histologic_invasiveness",
+      "term": "invasive",
+      "date": "2022-11-09",
+      "source": "document",
+      "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "histologic_invasiveness",
+        "node": "histologic_invasiveness",
+        "axis": "results",
+        "state": "invasive"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-6734c9c754037c99"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2015",
+          "approximate": false,
+          "evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes."
+        }
+      ],
+      "polarity": "positive",
+      "group": "histologies",
+      "term": "carcinoma",
+      "date": "2015",
+      "source": "document",
+      "evidence": "Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-2c778595575330595b",
+      "concept_ref": {
+        "category": "histologies",
+        "node": "carcinoma",
+        "axis": "terms",
+        "state": "carcinoma"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-2c778595575330595b"
+        },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-2c778595575330595b",
+          "basis": "dated_paragraph",
+          "temporal_role": "assessment"
+        },
+        "validation_method": "deterministic_validation"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-5698192bacc5b8b6"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2022-11-09",
+          "approximate": false,
+          "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2."
+        }
+      ],
+      "polarity": "positive",
+      "group": "histologies",
+      "term": "adenocarcinoma",
+      "date": "2022-11-09",
+      "source": "document",
+      "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "histologies",
+        "node": "adenocarcinoma",
+        "axis": "terms",
+        "state": "adenocarcinoma"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-9900e5c47414c59d"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2025-09-05",
+          "approximate": false,
+          "evidence": "On 09/05/25 she underwent thoracoscopy with pleural biopsies. The cells grow in single files and stain for GATA3 and ER, with loss of E-cadherin. TTF-1 and napsin A are negative. Comparison with her lumpectomy confirms metastatic lobular breast carcinoma."
+        }
+      ],
+      "polarity": "positive",
+      "group": "histologies",
+      "term": "carcinoma",
+      "date": "2025-09-05",
+      "source": "document",
+      "evidence": "Comparison with her lumpectomy confirms metastatic lobular breast carcinoma.",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "On 09/05/25 she underwent thoracoscopy with pleural biopsies. The cells grow in single files and stain for GATA3 and ER, with loss of E-cadherin. TTF-1 and napsin A are negative. Comparison with her lumpectomy confirms metastatic lobular breast carcinoma.",
+      "temporal_role": "assessment",
+      "specimen_ref": "PlainTextDocument/test_12:PlainTextDocument.text#5e1e573756940e4f",
+      "concept_ref": {
+        "category": "histologies",
+        "node": "carcinoma",
+        "axis": "terms",
+        "state": "carcinoma"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-9b068fb952720a79"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "lab_values",
+      "term": "ANC value reported",
+      "source": "document",
+      "evidence": "ANC 3.2 x 10^9/L",
+      "rationale": "Reported source measurement; no reference interpretation inferred.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "source_value": {
+        "type": "Quantity",
+        "value": 3.2,
+        "unit": {
+          "code": "x 10^9/L",
+          "display": "x 10^9/L"
+        },
+        "codings": [],
+        "reference_ranges": []
+      },
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "ANC 3.2 x 10^9/L",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-f3cbebb4ad63909fcd",
+      "concept_ref": {
+        "category": "lab_values",
+        "node": "anc",
+        "axis": "observation",
+        "state": "reported"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-f3cbebb4ad63909fcd"
+        },
+        "validation_method": "deterministic_validation"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-cbf3399e3a2ac1f7"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "lab_values",
+      "term": "bilirubin value reported",
+      "source": "document",
+      "evidence": "bilirubin 0.6 mg/dL",
+      "rationale": "Reported source measurement; no reference interpretation inferred.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "source_value": {
+        "type": "Quantity",
+        "value": 0.6,
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL",
+          "display": "mg/dL"
+        },
+        "codings": [],
+        "reference_ranges": []
+      },
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "bilirubin 0.6 mg/dL",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-f3cbebb4ad63909fcd",
+      "concept_ref": {
+        "category": "lab_values",
+        "node": "bilirubin",
+        "axis": "observation",
+        "state": "reported"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-f3cbebb4ad63909fcd"
+        },
+        "validation_method": "deterministic_validation"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-d19c115f6389802b"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "lab_values",
+      "term": "AST value reported",
+      "source": "document",
+      "evidence": "AST 24 U/L",
+      "rationale": "Reported source measurement; no reference interpretation inferred.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "source_value": {
+        "type": "Quantity",
+        "value": 24.0,
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "U/L",
+          "display": "U/L"
+        },
+        "codings": [],
+        "reference_ranges": []
+      },
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "AST 24 U/L",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-f3cbebb4ad63909fcd",
+      "concept_ref": {
+        "category": "lab_values",
+        "node": "ast",
+        "axis": "observation",
+        "state": "reported"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-f3cbebb4ad63909fcd"
+        },
+        "validation_method": "deterministic_validation"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-bdbacde9417be934"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "metastatic_sites",
+      "term": "no bone metastases",
+      "source": "document",
+      "evidence": "CT abdomen/pelvis and bone scan showed no other convincing metastases.",
+      "rationale": "The bone scan showed no other convincing metastases, supporting a negative bone-metastasis assessment on that scan, not an absolute lifetime exclusion.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+        "evidence": "CT abdomen/pelvis and bone scan showed no other convincing metastases.",
+        "reason": "The bone scan showed no other convincing metastases, supporting a negative bone-metastasis assessment on that scan, not an absolute lifetime exclusion.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "CT abdomen/pelvis and bone scan showed no other convincing metastases.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-03a392b49c12b3a8e4",
+      "concept_ref": {
+        "category": "metastatic_sites",
+        "node": "bone_metastases",
+        "axis": "results",
+        "state": "negative"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-03a392b49c12b3a8e4"
+        },
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-06ce7effed9598e4"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2025-09-18",
+          "approximate": false,
+          "evidence": "Date of service 09/18/2025 I saw this 68-year-old woman with her daughter after a second right thoracentesis. She was able to walk up from the parking garage today. A week ago she had to stop twice going from the kitchen to the bedroom. Still sleeping on two pillows. No headache or focal bone pain. ECOG 1."
+        }
+      ],
+      "polarity": "positive",
+      "group": "performance",
+      "term": "ECOG 1",
+      "date": "2025-09-18",
+      "source": "document",
+      "evidence": "ECOG 1.",
+      "rationale": "Explicit score.ecog == 1 satisfies the reviewed interval.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "source_value": {
+        "type": "Quantity",
+        "value": 1.0,
+        "codings": [],
+        "text": "ECOG 1",
+        "reference_ranges": []
+      },
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "Date of service 09/18/2025 I saw this 68-year-old woman with her daughter after a second right thoracentesis. She was able to walk up from the parking garage today. A week ago she had to stop twice going from the kitchen to the bedroom. Still sleeping on two pillows. No headache or focal bone pain. ECOG 1.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "performance",
+        "node": "ecog",
+        "axis": "terms",
+        "state": "1"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-a16ce703ea77c98e"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2015",
+          "approximate": false,
+          "evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes."
+        }
+      ],
+      "polarity": "positive",
+      "group": "solid_tumor_extent",
+      "term": "regional lymph node(s) negative",
+      "date": "2015",
+      "source": "document",
+      "evidence": "Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes.",
+      "rationale": "The 2015 breast sentinel-node pathology states pN0(sn) and 0/3 nodes, directly documenting negative regional nodes.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-2c778595575330595b",
+      "concept_ref": {
+        "category": "solid_tumor_extent",
+        "node": "regional_lymph_nodes",
+        "axis": "results",
+        "state": "negative"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-2c778595575330595b"
+        },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-2c778595575330595b",
+          "basis": "dated_paragraph",
+          "temporal_role": "assessment"
+        },
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-025cc7db796b720a"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2022-11-09",
+          "approximate": false,
+          "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2."
+        }
+      ],
+      "polarity": "positive",
+      "group": "solid_tumor_extent",
+      "term": "regional lymph node(s) negative",
+      "date": "2022-11-09",
+      "source": "document",
+      "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2.",
+      "rationale": "The lung primary was staged pT1bN0; N0 indicates no regional lymph node metastasis at that assessment.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+        "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2.",
+        "reason": "The lung primary was staged pT1bN0; N0 indicates no regional lymph node metastasis at that assessment.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "solid_tumor_extent",
+        "node": "regional_lymph_nodes",
+        "axis": "results",
+        "state": "negative"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-e9bd6e2cb9473ad1"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2025-09-05",
+          "approximate": false,
+          "evidence": "On 09/05/25 she underwent thoracoscopy with pleural biopsies. The cells grow in single files and stain for GATA3 and ER, with loss of E-cadherin. TTF-1 and napsin A are negative. Comparison with her lumpectomy confirms metastatic lobular breast carcinoma."
+        }
+      ],
+      "polarity": "positive",
+      "group": "solid_tumor_extent",
+      "term": "distant metastases",
+      "date": "2025-09-05",
+      "source": "document",
+      "evidence": "On 09/05/25 she underwent thoracoscopy with pleural biopsies. The cells grow in single files and stain for GATA3 and ER, with loss of E-cadherin. TTF-1 and napsin A are negative. Comparison with her lumpectomy confirms metastatic lobular breast carcinoma.",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "On 09/05/25 she underwent thoracoscopy with pleural biopsies. The cells grow in single files and stain for GATA3 and ER, with loss of E-cadherin. TTF-1 and napsin A are negative. Comparison with her lumpectomy confirms metastatic lobular breast carcinoma.",
+      "temporal_role": "assessment",
+      "specimen_ref": "PlainTextDocument/test_12:PlainTextDocument.text#5e1e573756940e4f",
+      "concept_ref": {
+        "category": "solid_tumor_extent",
+        "node": "distant_metastases",
+        "axis": "results",
+        "state": "positive"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-02a1eca636bc11be"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2022-11-09",
+          "approximate": false,
+          "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2."
+        }
+      ],
+      "polarity": "positive",
+      "group": "stages",
+      "term": "Stage IA2",
+      "date": "2022-11-09",
+      "source": "document",
+      "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2.",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "stages",
+        "node": "stage_ia2",
+        "axis": "terms",
+        "state": "stage_ia2"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-34d5053c69f62355"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2025-09-05",
+          "approximate": false,
+          "evidence": "On 09/05/25 she underwent thoracoscopy with pleural biopsies. The cells grow in single files and stain for GATA3 and ER, with loss of E-cadherin. TTF-1 and napsin A are negative. Comparison with her lumpectomy confirms metastatic lobular breast carcinoma."
+        }
+      ],
+      "polarity": "positive",
+      "group": "stages",
+      "term": "Stage IV",
+      "date": "2025-09-05",
+      "source": "document",
+      "evidence": "On 09/05/25 she underwent thoracoscopy with pleural biopsies. The cells grow in single files and stain for GATA3 and ER, with loss of E-cadherin. TTF-1 and napsin A are negative. Comparison with her lumpectomy confirms metastatic lobular breast carcinoma.",
+      "rationale": "The pleural biopsy confirms metastatic breast carcinoma. Distant pleural metastasis establishes Stage IV breast cancer at this assessment.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+        "evidence": "On 09/05/25 she underwent thoracoscopy with pleural biopsies. The cells grow in single files and stain for GATA3 and ER, with loss of E-cadherin. TTF-1 and napsin A are negative. Comparison with her lumpectomy confirms metastatic lobular breast carcinoma.",
+        "reason": "The pleural biopsy confirms metastatic breast carcinoma. Distant pleural metastasis establishes Stage IV breast cancer at this assessment.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "On 09/05/25 she underwent thoracoscopy with pleural biopsies. The cells grow in single files and stain for GATA3 and ER, with loss of E-cadherin. TTF-1 and napsin A are negative. Comparison with her lumpectomy confirms metastatic lobular breast carcinoma.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "stages",
+        "node": "stage_iv",
+        "axis": "terms",
+        "state": "stage_iv"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-9ee98b3bb2326034"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "period",
+          "role": "therapy_occurrence",
+          "start": "2015-08",
+          "end": "2020-10",
+          "approximate": false,
+          "evidence": "took anastrozole from August 2015 to October 2020, with a break of about six weeks for hand stiffness."
+        }
+      ],
+      "polarity": "positive",
+      "group": "drugs",
+      "term": "anastrozole",
+      "date": "2015-08",
+      "source": "document",
+      "evidence": "took anastrozole from August 2015 to October 2020, with a break of about six weeks for hand stiffness.",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": "received",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "took anastrozole from August 2015 to October 2020, with a break of about six weeks for hand stiffness.",
+      "temporal_role": "treatment_period",
+      "treatment_period": {
+        "start": "2015-08-01",
+        "end": "2020-10-31",
+        "precision": "month",
+        "start_date": "2015-08",
+        "end_date": "2020-10"
+      },
+      "concept_ref": {
+        "category": "drugs",
+        "node": "anastrozole",
+        "axis": "terms",
+        "state": "anastrozole"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-a9704b31f515a51a"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "therapy_occurrence",
+          "value": "2025-09-12",
+          "approximate": false,
+          "evidence": "She started letrozole on 09/12 and is taking it daily."
+        }
+      ],
+      "polarity": "positive",
+      "group": "drugs",
+      "term": "letrozole",
+      "date": "2025-09-12",
+      "source": "document",
+      "evidence": "She started letrozole on 09/12 and is taking it daily.",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": "started",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "She started letrozole on 09/12 and is taking it daily.",
+      "temporal_role": "therapy_occurrence",
+      "concept_ref": {
+        "category": "drugs",
+        "node": "letrozole",
+        "axis": "terms",
+        "state": "letrozole"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "timing_review": "benchmark_source_review",
+        "date_basis": "09/12 in the September 2025 recurrence and treatment plan."
+      },
+      "relative_timing": [],
+      "fact_id": "fact-32ff7158e9fef78c"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "procedure",
+          "value": "2015",
+          "approximate": false,
+          "evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma"
+        }
+      ],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "cancer surgery",
+      "date": "2015",
+      "source": "document",
+      "evidence": "Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma",
+      "rationale": "Lumpectomy of the documented breast carcinoma is cancer surgery.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+        "evidence": "Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma",
+        "reason": "Lumpectomy of the documented breast carcinoma is cancer surgery.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes.",
+      "temporal_role": "procedure",
+      "source_frame_ref": "frame-2c778595575330595b",
+      "concept_ref": {
+        "category": "therapies",
+        "node": "cancer_surgery",
+        "axis": "terms",
+        "state": "cancer_surgery"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-2c778595575330595b"
+        },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-2c778595575330595b",
+          "basis": "dated_paragraph",
+          "temporal_role": "procedure"
+        },
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-0308d6cdc37d9c62"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "procedure",
+          "value": "2015",
+          "approximate": false,
+          "evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes."
+        }
+      ],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "tumor resection",
+      "date": "2015",
+      "source": "document",
+      "evidence": "Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma",
+      "rationale": "Lumpectomy removed the documented breast tumor and therefore constitutes tumor resection.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+        "evidence": "Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma",
+        "reason": "Lumpectomy removed the documented breast tumor and therefore constitutes tumor resection.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes.",
+      "temporal_role": "procedure",
+      "source_frame_ref": "frame-2c778595575330595b",
+      "concept_ref": {
+        "category": "therapies",
+        "node": "tumor_resection",
+        "axis": "terms",
+        "state": "tumor_resection"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-2c778595575330595b"
+        },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-2c778595575330595b",
+          "basis": "dated_paragraph",
+          "temporal_role": "procedure"
+        },
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-1403cc2fba632a4d"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "procedure",
+          "value": "2015",
+          "approximate": false,
+          "evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes."
+        }
+      ],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "biopsy",
+      "date": "2015",
+      "source": "document",
+      "evidence": "Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes.",
+      "temporal_role": "procedure",
+      "source_frame_ref": "frame-2c778595575330595b",
+      "concept_ref": {
+        "category": "therapies",
+        "node": "biopsy",
+        "axis": "terms",
+        "state": "biopsy"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-2c778595575330595b"
+        },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-2c778595575330595b",
+          "basis": "dated_paragraph",
+          "temporal_role": "procedure"
+        },
+        "validation_method": "deterministic_validation"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-9565b01c86955365"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "procedure",
+          "value": "2015",
+          "approximate": false,
+          "evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes. ER 95%, PR 70%, HER2 0 by IHC. Margins were clear on re-excision."
+        }
+      ],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "R0 resection",
+      "date": "2015",
+      "source": "document",
+      "evidence": "Margins were clear on re-excision.",
+      "rationale": "Clear margins after re-excision support a margin-negative, R0 resection of the breast tumor.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+        "evidence": "Margins were clear on re-excision.",
+        "reason": "Clear margins after re-excision support a margin-negative, R0 resection of the breast tumor.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes. ER 95%, PR 70%, HER2 0 by IHC. Margins were clear on re-excision.",
+      "temporal_role": "procedure",
+      "source_frame_ref": "frame-211b10e793e5889dba",
+      "concept_ref": {
+        "category": "therapies",
+        "node": "r0_resection",
+        "axis": "terms",
+        "state": "r0_resection"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-211b10e793e5889dba"
+        },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-211b10e793e5889dba",
+          "basis": "dated_paragraph",
+          "temporal_role": "procedure"
+        },
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-fe07369a388c035b"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "radiation therapy",
+      "source": "document",
+      "evidence": "She completed whole breast radiation",
+      "rationale": "She completed whole-breast radiation. August 2015 dates the start of anastrozole, not the start of radiation.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": "completed",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "temporal_role": "unknown",
+      "concept_ref": {
+        "category": "therapies",
+        "node": "radiation_therapy",
+        "axis": "terms",
+        "state": "radiation_therapy"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-de7fdc8adc03d601"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "procedure",
+          "value": "2022-11-09",
+          "approximate": false,
+          "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2."
+        }
+      ],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "cancer surgery",
+      "date": "2022-11-09",
+      "source": "document",
+      "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma",
+      "rationale": "The performed lobectomy for the separate primary lung adenocarcinoma is cancer surgery.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+        "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma",
+        "reason": "The performed lobectomy for the separate primary lung adenocarcinoma is cancer surgery.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2.",
+      "temporal_role": "procedure",
+      "concept_ref": {
+        "category": "therapies",
+        "node": "cancer_surgery",
+        "axis": "terms",
+        "state": "cancer_surgery"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-5120441c7d6d52d3"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "procedure",
+          "value": "2022-11-09",
+          "approximate": false,
+          "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2."
+        }
+      ],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "tumor resection",
+      "date": "2022-11-09",
+      "source": "document",
+      "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma",
+      "rationale": "The lobectomy removed the lung lobe containing the primary adenocarcinoma and therefore constitutes tumor resection.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+        "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma",
+        "reason": "The lobectomy removed the lung lobe containing the primary adenocarcinoma and therefore constitutes tumor resection.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2.",
+      "temporal_role": "procedure",
+      "concept_ref": {
+        "category": "therapies",
+        "node": "tumor_resection",
+        "axis": "terms",
+        "state": "tumor_resection"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-400380173d223c90"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "procedure",
+          "value": "2022-11-09",
+          "approximate": false,
+          "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2."
+        }
+      ],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "lymphadenectomy",
+      "date": "2022-11-09",
+      "source": "document",
+      "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma",
+      "rationale": "The performed mediastinal node dissection is lymphadenectomy.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2.",
+      "temporal_role": "procedure",
+      "concept_ref": {
+        "category": "therapies",
+        "node": "lymphadenectomy",
+        "axis": "terms",
+        "state": "lymphadenectomy"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-68a68b29a651e64f"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "procedure",
+          "value": "2025-09-05",
+          "approximate": false,
+          "evidence": "On 09/05/25 she underwent thoracoscopy with pleural biopsies."
+        }
+      ],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "biopsy",
+      "date": "2025-09-05",
+      "source": "document",
+      "evidence": "On 09/05/25 she underwent thoracoscopy with pleural biopsies.",
+      "rationale": "The source explicitly states that she underwent pleural biopsies; the catalog identifies biopsy as a nontherapeutic procedure.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "On 09/05/25 she underwent thoracoscopy with pleural biopsies.",
+      "temporal_role": "procedure",
+      "specimen_ref": "pleural-biopsy-2025-09-05",
+      "concept_ref": {
+        "category": "therapies",
+        "node": "biopsy",
+        "axis": "terms",
+        "state": "biopsy"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-317184b6cd2a5cec"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "procedure",
+          "value": "2015",
+          "approximate": false,
+          "evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes. ER 95%, PR 70%, HER2 0 by IHC. Margins were clear on re-excision."
+        }
+      ],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "tumor resection",
+      "date": "2015",
+      "source": "document",
+      "evidence": "Margins were clear on re-excision.",
+      "rationale": "The subsequent re-excision is distinct from the original lumpectomy.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "derivation": {
+        "action": "benchmark_source_review",
+        "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+        "evidence": "Margins were clear on re-excision.",
+        "reason": "The subsequent re-excision is distinct from the original lumpectomy.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes. ER 95%, PR 70%, HER2 0 by IHC. Margins were clear on re-excision.",
+      "temporal_role": "procedure",
+      "concept_ref": {
+        "category": "therapies",
+        "node": "tumor_resection",
+        "axis": "terms",
+        "state": "tumor_resection"
+      },
+      "qualifiers": {
+        "validation_method": "benchmark_source_review",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-485e531506b26d5f"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2022-11-09",
+          "approximate": false,
+          "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2."
+        }
+      ],
+      "polarity": "positive",
+      "group": "solid_tumor_extent",
+      "term": "localized",
+      "date": "2022-11-09",
+      "source": "document",
+      "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2.",
+      "rationale": "Stage IA2, pT1bN0 lung adenocarcinoma supports localized extent at the 2022 surgical assessment, without asserting the same extent in 2025.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+        "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2.",
+        "reason": "Stage IA2, pT1bN0 lung adenocarcinoma supports localized extent at the 2022 surgical assessment, without asserting the same extent in 2025.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-54e01101f7185446ae",
+      "concept_ref": {
+        "category": "solid_tumor_extent",
+        "node": "localized",
+        "axis": "terms",
+        "state": "localized"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-54e01101f7185446ae"
+        },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-54e01101f7185446ae",
+          "basis": "explicit_event",
+          "temporal_role": "assessment"
+        },
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-36656449a4551ec2"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "disease_status",
+      "term": "recurrent disease",
+      "source": "document",
+      "evidence": "We discussed the late breast recurrence and the change in the pathology interpretation since her ED visit.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "derivation": {
+        "action": "benchmark_source_review"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "concept_ref": {
+        "category": "disease_status",
+        "node": "disease_status",
+        "axis": "results",
+        "state": "recurrent"
+      },
+      "qualifiers": {},
+      "relative_timing": [],
+      "fact_id": "fact-aaece2675c82e380"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "negative",
+      "group": "disease_status",
+      "term": "recurrent disease",
+      "source": "document",
+      "evidence": "There is no evidence of relapse of her lung primary.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "benchmark_source_review"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "concept_ref": {
+        "category": "disease_status",
+        "node": "disease_status",
+        "axis": "results",
+        "state": "recurrent"
+      },
+      "qualifiers": {},
+      "relative_timing": [],
+      "fact_id": "fact-71b3dd70a1129f86"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "active surveillance",
+      "source": "document",
+      "evidence": "She has been followed with scans alone.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "benchmark_source_review"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "concept_ref": {
+        "category": "therapies",
+        "node": "active_surveillance",
+        "axis": "terms",
+        "state": "active_surveillance"
+      },
+      "qualifiers": {},
+      "relative_timing": [],
+      "fact_id": "fact-d3168f960d6fd0e8"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "treatment_setting",
+      "term": "adjuvant setting",
+      "source": "document",
+      "evidence": "She completed whole breast radiation and took anastrozole from August 2015 to October 2020",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "derivation": {
+        "action": "benchmark_source_review"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "concept_ref": {
+        "category": "treatment_setting",
+        "node": "adjuvant_setting",
+        "axis": "terms",
+        "state": "adjuvant"
+      },
+      "qualifiers": {},
+      "relative_timing": [],
+      "fact_id": "fact-f7b441cf667630fa"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "negative",
+      "group": "therapies",
+      "term": "chemotherapy",
+      "source": "document",
+      "evidence": "She never received chemotherapy for the breast primary.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "derivation": {
+        "action": "benchmark_source_review"
+      },
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "concept_ref": {
+        "category": "therapies",
+        "node": "chemotherapy",
+        "axis": "terms",
+        "state": "chemotherapy"
+      },
+      "qualifiers": {},
+      "relative_timing": [],
+      "fact_id": "fact-d380baf200a2bf82"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2025-09-05",
+          "approximate": false,
+          "evidence": "On 09/05/25 she underwent thoracoscopy with pleural biopsies. The cells grow in single files and stain for GATA3 and ER, with loss of E-cadherin. TTF-1 and napsin A are negative. Comparison with her lumpectomy confirms metastatic lobular breast carcinoma."
+        }
+      ],
+      "polarity": "positive",
+      "group": "ajcc_m",
+      "term": "M1",
+      "date": "2025-09-05",
+      "source": "document",
+      "evidence": "On 09/05/25 she underwent thoracoscopy with pleural biopsies. The cells grow in single files and stain for GATA3 and ER, with loss of E-cadherin. TTF-1 and napsin A are negative. Comparison with her lumpectomy confirms metastatic lobular breast carcinoma.",
+      "rationale": "Unprefixed classification established by the reviewed AJCC TNM hierarchy.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "6183c356f1188b8a"
+        ],
+        "source_fact_ids": [
+          "fact-43d1133c7c90d807"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "On 09/05/25 she underwent thoracoscopy with pleural biopsies. The cells grow in single files and stain for GATA3 and ER, with loss of E-cadherin. TTF-1 and napsin A are negative. Comparison with her lumpectomy confirms metastatic lobular breast carcinoma.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "ajcc_m",
+        "node": "m1",
+        "axis": "terms",
+        "state": "m1"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-823500530ebd0738"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2015",
+          "approximate": false,
+          "evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes."
+        }
+      ],
+      "polarity": "positive",
+      "group": "ajcc_n",
+      "term": "N0",
+      "date": "2015",
+      "source": "document",
+      "evidence": "Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes.",
+      "rationale": "Unprefixed classification established by the reviewed AJCC TNM hierarchy.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "a091aa72a0fba1c7"
+        ],
+        "source_fact_ids": [
+          "fact-407b1d63d291926c"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-2c778595575330595b",
+      "concept_ref": {
+        "category": "ajcc_n",
+        "node": "n0",
+        "axis": "terms",
+        "state": "n0"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-2c778595575330595b"
+        },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-2c778595575330595b",
+          "basis": "dated_paragraph",
+          "temporal_role": "assessment"
+        },
+        "validation_method": "deterministic_validation"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-af238b84acda683c"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2022-11-09",
+          "approximate": false,
+          "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2."
+        }
+      ],
+      "polarity": "positive",
+      "group": "ajcc_n",
+      "term": "N0",
+      "date": "2022-11-09",
+      "source": "document",
+      "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2.",
+      "rationale": "Unprefixed classification established by the reviewed AJCC TNM hierarchy.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "a091aa72a0fba1c7"
+        ],
+        "source_fact_ids": [
+          "fact-ef0e26865de630ed"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "ajcc_n",
+        "node": "n0",
+        "axis": "terms",
+        "state": "n0"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-0dc43544f612a25d"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2015",
+          "approximate": false,
+          "evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes."
+        }
+      ],
+      "polarity": "positive",
+      "group": "ajcc_t",
+      "term": "T2",
+      "date": "2015",
+      "source": "document",
+      "evidence": "Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes.",
+      "rationale": "Unprefixed classification established by the reviewed AJCC TNM hierarchy.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "f0d0b98483462f1a"
+        ],
+        "source_fact_ids": [
+          "fact-cb60312f64cfdd48"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-2c778595575330595b",
+      "concept_ref": {
+        "category": "ajcc_t",
+        "node": "t2",
+        "axis": "terms",
+        "state": "t2"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-2c778595575330595b"
+        },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-2c778595575330595b",
+          "basis": "dated_paragraph",
+          "temporal_role": "assessment"
+        },
+        "validation_method": "deterministic_validation"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-f2644b11ed7f1a10"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2022-11-09",
+          "approximate": false,
+          "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2."
+        }
+      ],
+      "polarity": "positive",
+      "group": "ajcc_t",
+      "term": "T1b",
+      "date": "2022-11-09",
+      "source": "document",
+      "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2.",
+      "rationale": "Unprefixed classification established by the reviewed AJCC TNM hierarchy.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "f7e36d14ad034968"
+        ],
+        "source_fact_ids": [
+          "fact-a8ed244e388cf22d"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "date_evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "ajcc_t",
+        "node": "t1b",
+        "axis": "terms",
+        "state": "t1b"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-9e4afa284f74f63b"
+    }
+  ],
+  "cancer_contexts": [
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "diagnosis",
+          "value": "2015",
+          "approximate": false,
+          "evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes."
+        }
+      ],
+      "context_ref": "cancer:breast_cancer",
+      "cancer_term": "Breast Cancer",
+      "diagnosis_date": "2015",
+      "evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "diagnosis",
+          "value": "2022-11-09",
+          "approximate": false,
+          "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2."
+        }
+      ],
+      "context_ref": "cancer:non_small_cell_lung_cancer",
+      "cancer_term": "Non-Small Cell Lung Cancer",
+      "diagnosis_date": "2022-11-09",
+      "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text"
+    }
+  ],
+  "future_treatment_mentions": [
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "status": "planned",
+      "line_of_therapy": "unknown",
+      "modality_labels": [
+        "systemic therapy",
+        "targeted therapy"
+      ],
+      "drug_or_regimen_mentions": [
+        "ribociclib"
+      ],
+      "intent_labels": [],
+      "evidence": "I sent the prescription for ribociclib today. She will wait for our call after the baseline ECG and pharmacy review before taking the first dose.",
+      "confidence": "certain",
+      "resource_type": "PlainTextDocument",
+      "resource_id": "test_12",
+      "fhir_path": "PlainTextDocument.text",
+      "cancer_context_ref": "cancer:breast_cancer",
+      "validation": "supported",
+      "establishment": "derived",
+      "qualifier_verdicts": {
+        "status:planned": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Prescribed treatment without delivery evidence is planned.",
+          "action": "deterministic_validation"
+        },
+        "modality_labels:systemic therapy": {
+          "validation": "supported",
+          "establishment": "derived",
+          "reason": "Ribociclib is a systemic anticancer drug. Its prescription and the instruction to wait before the first dose support planned systemic therapy, not receipt.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "modality_labels:targeted therapy": {
+          "validation": "supported",
+          "establishment": "derived",
+          "reason": "Ribociclib is a CDK4/6 inhibitor, a targeted therapy. The prescription supports a planned option; the first dose has not been taken.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "drug_or_regimen_mentions:ribociclib": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        },
+        "concepts:drugs/ribociclib": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        },
+        "concepts:therapies/systemic therapy": {
+          "validation": "supported",
+          "establishment": "derived",
+          "reason": "The prescribed ribociclib is systemic anticancer treatment. The quote supports this treatment concept without establishing administration.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "concepts:therapies/targeted therapy": {
+          "validation": "supported",
+          "establishment": "derived",
+          "reason": "The prescribed ribociclib is a targeted CDK4/6 inhibitor; the quote supports it as a planned treatment concept.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "relationship:single": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "The prospective mention names ribociclib alone. Letrozole is described separately as already started, not as another component of this proposed option.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "condition:after the baseline ECG and pharmacy review": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        }
+      },
+      "proposed_labels": {
+        "extracted_conditions": [
+          {
+            "group": "",
+            "evidence": "after the baseline ECG and pharmacy review"
+          }
+        ],
+        "status": "planned",
+        "line_of_therapy": "unknown",
+        "modality_labels": [
+          "systemic therapy",
+          "targeted therapy"
+        ],
+        "drug_or_regimen_mentions": [
+          "ribociclib"
+        ],
+        "intent_labels": [],
+        "concepts": [
+          {
+            "group": "drugs",
+            "term": "ribociclib",
+            "evidence": "I sent the prescription for ribociclib today.",
+            "concept_ref": {
+              "category": "drugs",
+              "node": "ribociclib",
+              "axis": "terms",
+              "state": "ribociclib"
+            },
+            "validation": "unresolved",
+            "establishment": "direct"
+          },
+          {
+            "group": "therapies",
+            "term": "systemic therapy",
+            "evidence": "I sent the prescription for ribociclib today. She will wait for our call after the baseline ECG and pharmacy review before taking the first dose.",
+            "concept_ref": {
+              "category": "therapies",
+              "node": "systemic_therapy",
+              "axis": "terms",
+              "state": "systemic_therapy"
+            },
+            "validation": "unresolved",
+            "establishment": "direct"
+          },
+          {
+            "group": "therapies",
+            "term": "targeted therapy",
+            "evidence": "I sent the prescription for ribociclib today. She will wait for our call after the baseline ECG and pharmacy review before taking the first dose.",
+            "concept_ref": {
+              "category": "therapies",
+              "node": "targeted_therapy",
+              "axis": "terms",
+              "state": "targeted_therapy"
+            },
+            "validation": "unresolved",
+            "establishment": "direct"
+          }
+        ],
+        "alternatives": [],
+        "relationship": "single",
+        "steps": []
+      },
+      "concepts": [
+        {
+          "group": "drugs",
+          "term": "ribociclib",
+          "evidence": "I sent the prescription for ribociclib today.",
+          "concept_ref": {
+            "category": "drugs",
+            "node": "ribociclib",
+            "axis": "terms",
+            "state": "ribociclib"
+          },
+          "validation": "supported",
+          "establishment": "direct",
+          "rationale": "Future option or qualifier stated explicitly or by a reviewed alias."
+        },
+        {
+          "group": "therapies",
+          "term": "systemic therapy",
+          "evidence": "I sent the prescription for ribociclib today. She will wait for our call after the baseline ECG and pharmacy review before taking the first dose.",
+          "concept_ref": {
+            "category": "therapies",
+            "node": "systemic_therapy",
+            "axis": "terms",
+            "state": "systemic_therapy"
+          },
+          "validation": "supported",
+          "establishment": "derived",
+          "rationale": "The prescribed ribociclib is systemic anticancer treatment. The quote supports this treatment concept without establishing administration."
+        },
+        {
+          "group": "therapies",
+          "term": "targeted therapy",
+          "evidence": "I sent the prescription for ribociclib today. She will wait for our call after the baseline ECG and pharmacy review before taking the first dose.",
+          "concept_ref": {
+            "category": "therapies",
+            "node": "targeted_therapy",
+            "axis": "terms",
+            "state": "targeted_therapy"
+          },
+          "validation": "supported",
+          "establishment": "derived",
+          "rationale": "The prescribed ribociclib is a targeted CDK4/6 inhibitor; the quote supports it as a planned treatment concept."
+        }
+      ],
+      "alternatives": [],
+      "steps": [],
+      "relationship": "single",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "condition_evidence": "after the baseline ECG and pharmacy review",
+      "context_evidence": []
+    },
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "status": "possible option",
+      "line_of_therapy": "unknown",
+      "modality_labels": [
+        "supportive care"
+      ],
+      "drug_or_regimen_mentions": [],
+      "intent_labels": [],
+      "evidence": "If the fluid reaccumulates quickly she would consider a tunneled pleural catheter.",
+      "confidence": "certain",
+      "resource_type": "PlainTextDocument",
+      "resource_id": "test_12",
+      "fhir_path": "PlainTextDocument.text",
+      "cancer_context_ref": "cancer:breast_cancer",
+      "validation": "supported",
+      "establishment": "derived",
+      "qualifier_verdicts": {
+        "status:possible option": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "She would consider the catheter if fluid reaccumulates quickly, explicitly making it a conditional possible option.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "modality_labels:supportive care": {
+          "validation": "supported",
+          "establishment": "derived",
+          "reason": "A tunneled pleural catheter for reaccumulating fluid is a supportive intervention to manage the effusion; its consideration remains conditional.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "relationship:single": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "The conditional option names one intervention: a tunneled pleural catheter.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "condition:If the fluid reaccumulates quickly": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        }
+      },
+      "proposed_labels": {
+        "extracted_conditions": [
+          {
+            "group": "",
+            "evidence": "If the fluid reaccumulates quickly"
+          }
+        ],
+        "status": "possible option",
+        "line_of_therapy": "unknown",
+        "modality_labels": [
+          "supportive care"
+        ],
+        "drug_or_regimen_mentions": [],
+        "intent_labels": [],
+        "concepts": [],
+        "alternatives": [],
+        "relationship": "single",
+        "steps": []
+      },
+      "concepts": [],
+      "alternatives": [],
+      "steps": [],
+      "relationship": "single",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "condition_evidence": "If the fluid reaccumulates quickly",
+      "context_evidence": []
+    }
+  ],
+  "therapy_course_mentions": [
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "therapy_occurrence",
+          "value": "2025-09-12",
+          "approximate": false,
+          "evidence": "She started letrozole on 09/12 and is taking it daily."
+        }
+      ],
+      "course_id": "course-5505ab21b5fdf6a0",
+      "status": "started",
+      "cancer_context_ref": "cancer:breast_cancer",
+      "effective": {
+        "start": "2025-09-12",
+        "end": "2025-09-12",
+        "precision": "day"
+      },
+      "concepts": [
+        {
+          "kind": "tx_ref",
+          "category": "drugs",
+          "term": "letrozole"
+        },
+        {
+          "kind": "tx_ref",
+          "category": "therapies",
+          "term": "cancer-directed therapy"
+        }
+      ],
+      "delivery_ids": [],
+      "outcomes": [],
+      "evidence": "She started letrozole on 09/12 and is taking it daily.",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "temporal_role": "therapy_occurrence",
+      "proposed_temporal": {},
+      "source_fact_ids": [],
+      "components": []
+    },
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "course_id": "course-9f2ba63c815122de",
+      "status": "completed",
+      "cancer_context_ref": "cancer:breast_cancer",
+      "effective": {
+        "precision": "unknown"
+      },
+      "concepts": [
+        {
+          "kind": "tx_ref",
+          "category": "therapies",
+          "term": "radiation therapy"
+        },
+        {
+          "kind": "tx_ref",
+          "category": "therapies",
+          "term": "cancer-directed therapy"
+        }
+      ],
+      "delivery_ids": [],
+      "outcomes": [],
+      "evidence": "She completed whole breast radiation",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "temporal_role": "unknown",
+      "proposed_temporal": {},
+      "source_fact_ids": [],
+      "components": []
+    },
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "procedure",
+          "value": "2022-11-09",
+          "approximate": false,
+          "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2."
+        }
+      ],
+      "course_id": "course-b407a48cba612e26",
+      "status": "received",
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "effective": {
+        "start": "2022-11-09",
+        "end": "2022-11-09",
+        "precision": "day"
+      },
+      "concepts": [
+        {
+          "kind": "tx_ref",
+          "category": "therapies",
+          "term": "cancer surgery"
+        },
+        {
+          "kind": "tx_ref",
+          "category": "therapies",
+          "term": "tumor resection"
+        },
+        {
+          "kind": "tx_ref",
+          "category": "therapies",
+          "term": "lymphadenectomy"
+        },
+        {
+          "kind": "tx_ref",
+          "category": "therapies",
+          "term": "cancer-directed therapy"
+        }
+      ],
+      "delivery_ids": [],
+      "outcomes": [],
+      "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "temporal_role": "procedure",
+      "proposed_temporal": {},
+      "source_fact_ids": [],
+      "components": []
+    },
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "procedure",
+          "value": "2015",
+          "approximate": false,
+          "evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes."
+        }
+      ],
+      "course_id": "course-e938c0b65506c691",
+      "status": "received",
+      "cancer_context_ref": "cancer:breast_cancer",
+      "effective": {
+        "start": "2015-01-01",
+        "end": "2015-12-31",
+        "precision": "year"
+      },
+      "concepts": [
+        {
+          "kind": "tx_ref",
+          "category": "therapies",
+          "term": "cancer surgery"
+        },
+        {
+          "kind": "tx_ref",
+          "category": "therapies",
+          "term": "tumor resection"
+        },
+        {
+          "kind": "tx_ref",
+          "category": "therapies",
+          "term": "biopsy"
+        },
+        {
+          "kind": "tx_ref",
+          "category": "therapies",
+          "term": "cancer-directed therapy"
+        }
+      ],
+      "delivery_ids": [],
+      "outcomes": [],
+      "evidence": "Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "temporal_role": "procedure",
+      "proposed_temporal": {},
+      "source_fact_ids": [],
+      "components": []
+    },
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [
+        {
+          "kind": "period",
+          "role": "therapy_occurrence",
+          "start": "2015-08",
+          "end": "2020-10",
+          "approximate": false,
+          "evidence": "took anastrozole from August 2015 to October 2020, with a break of about six weeks for hand stiffness."
+        }
+      ],
+      "course_id": "course-f79bfe48566dc32d",
+      "status": "received",
+      "cancer_context_ref": "cancer:breast_cancer",
+      "effective": {
+        "start": "2015-08-01",
+        "end": "2020-10-31",
+        "precision": "month",
+        "start_date": "2015-08",
+        "end_date": "2020-10"
+      },
+      "concepts": [
+        {
+          "kind": "tx_ref",
+          "category": "drugs",
+          "term": "anastrozole"
+        },
+        {
+          "kind": "tx_ref",
+          "category": "therapies",
+          "term": "cancer-directed therapy"
+        }
+      ],
+      "delivery_ids": [],
+      "outcomes": [],
+      "evidence": "took anastrozole from August 2015 to October 2020, with a break of about six weeks for hand stiffness.",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "temporal_role": "treatment_period",
+      "proposed_temporal": {},
+      "source_fact_ids": [],
+      "components": []
+    }
+  ],
+  "treatment_counts": [],
+  "measurements": [
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2015",
+          "approximate": false,
+          "evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma"
+        }
+      ],
+      "name": "invasive lobular carcinoma",
+      "value": {
+        "type": "Quantity",
+        "value": 2.4,
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "cm",
+          "display": "cm"
+        },
+        "codings": [],
+        "text": "2.4 cm",
+        "reference_ranges": []
+      },
+      "evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "date": "2015",
+      "documentation_date": "2025-09-18",
+      "cancer_context_ref": "cancer:breast_cancer",
+      "site": "outer left breast",
+      "approximate": false,
+      "validation": "supported",
+      "source_fact_ids": [],
+      "measurement_id": "measurement-7dcecc7ae8d8eebe"
+    },
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2015",
+          "approximate": false,
+          "evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes."
+        }
+      ],
+      "name": "positive sentinel nodes",
+      "value": {
+        "type": "Quantity",
+        "value": 0.0,
+        "codings": [],
+        "text": " 0",
+        "reference_ranges": []
+      },
+      "evidence": "Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes.",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "date": "2015",
+      "documentation_date": "2025-09-18",
+      "cancer_context_ref": "cancer:breast_cancer",
+      "approximate": false,
+      "validation": "supported",
+      "source_fact_ids": [],
+      "measurement_id": "measurement-0d21e3b19c2aef34"
+    },
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2015",
+          "approximate": false,
+          "evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes."
+        }
+      ],
+      "name": "sentinel nodes examined",
+      "value": {
+        "type": "Quantity",
+        "value": 3.0,
+        "codings": [],
+        "text": "3",
+        "reference_ranges": []
+      },
+      "evidence": "Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes.",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "date": "2015",
+      "documentation_date": "2025-09-18",
+      "cancer_context_ref": "cancer:breast_cancer",
+      "approximate": false,
+      "validation": "supported",
+      "source_fact_ids": [],
+      "measurement_id": "measurement-bd49a77fd891eb53"
+    },
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2022-11-09",
+          "approximate": false,
+          "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2."
+        }
+      ],
+      "name": "invasive component",
+      "value": {
+        "type": "Quantity",
+        "value": 1.7,
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "cm",
+          "display": "cm"
+        },
+        "codings": [],
+        "text": " 1.7 cm",
+        "reference_ranges": []
+      },
+      "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "date": "2022-11-09",
+      "documentation_date": "2025-09-18",
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "approximate": false,
+      "validation": "supported",
+      "source_fact_ids": [],
+      "measurement_id": "measurement-23e855ae68ba2a7e"
+    },
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "name": "first tap",
+      "value": {
+        "type": "Quantity",
+        "value": 900.0,
+        "unit": {
+          "code": "mL",
+          "display": "mL"
+        },
+        "codings": [],
+        "text": "900 mL",
+        "reference_ranges": []
+      },
+      "evidence": "The first tap yielded 900 mL.",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "cancer_context_ref": "cancer:breast_cancer",
+      "approximate": false,
+      "validation": "supported",
+      "source_fact_ids": [],
+      "measurement_id": "measurement-1f76aa19c89810f6"
+    },
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "name": "O2 sat",
+      "value": {
+        "type": "Quantity",
+        "value": 96.0,
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "%",
+          "display": "%"
+        },
+        "codings": [],
+        "text": "96%",
+        "reference_ranges": []
+      },
+      "evidence": "O2 sat 96% on room air.",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18",
+      "approximate": false,
+      "validation": "supported",
+      "source_fact_ids": [],
+      "measurement_id": "measurement-b3e646be07a33f93"
+    }
+  ],
+  "sources": [
+    {
+      "resource_type": "PlainTextDocument",
+      "resource_id": "test_12",
+      "fhir_path": "PlainTextDocument.text",
+      "date": "2025-09-18",
+      "source_order": 0,
+      "encounter_refs": [],
+      "reason_refs": [],
+      "resource_links": {},
+      "quote_positions": {
+        "68-year-old": [
+          67
+        ],
+        "I saw this 68-year-old": [
+          56
+        ],
+        "woman": [
+          79
+        ],
+        "I saw this 68-year-old woman": [
+          56
+        ],
+        "On 09/05/25 she underwent thoracoscopy with pleural biopsies. The cells grow in single files and stain for GATA3 and ER, with loss of E-cadherin. TTF-1 and napsin A are negative. Comparison with her lumpectomy confirms metastatic lobular breast carcinoma.": [
+          1626
+        ],
+        "Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes.": [
+          520
+        ],
+        "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes.": [
+          470
+        ],
+        "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2.": [
+          1025
+        ],
+        "ER 95%": [
+          644
+        ],
+        "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes. ER 95%, PR 70%, HER2 0 by IHC.": [
+          470
+        ],
+        "Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes. ER 95%, PR 70%, HER2 0 by IHC.": [
+          520
+        ],
+        "PR 70%": [
+          652
+        ],
+        "ER 95%, PR 70%": [
+          644
+        ],
+        "HER2 0 by IHC": [
+          660
+        ],
+        "The lung specimen carried EGFR L858R.": [
+          1214
+        ],
+        "On this biopsy ER is 80%": [
+          1882
+        ],
+        "On 09/05/25 she underwent thoracoscopy with pleural biopsies. The cells grow in single files and stain for GATA3 and ER, with loss of E-cadherin. TTF-1 and napsin A are negative. Comparison with her lumpectomy confirms metastatic lobular breast carcinoma. On this biopsy ER is 80%, PR <1%, HER2 IHC 2+. The ISH addendum received this morning shows no amplification.": [
+          1626
+        ],
+        "On this biopsy ER is 80%, PR <1%": [
+          1882
+        ],
+        "On this biopsy ER is 80%, PR <1%, HER2 IHC 2+. The ISH addendum received this morning shows no amplification.": [
+          1882
+        ],
+        "Comparison with her lumpectomy confirms metastatic lobular breast carcinoma.": [
+          1805
+        ],
+        "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma": [
+          470
+        ],
+        "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma": [
+          1025
+        ],
+        "Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma": [
+          520
+        ],
+        "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component": [
+          1025
+        ],
+        "ANC 3.2 x 10^9/L": [
+          2176
+        ],
+        "bilirubin 0.6 mg/dL": [
+          2194
+        ],
+        "AST 24 U/L": [
+          2215
+        ],
+        "CT abdomen/pelvis and bone scan showed no other convincing metastases.": [
+          1992
+        ],
+        "ECOG 1.": [
+          329
+        ],
+        "Date of service 09/18/2025 I saw this 68-year-old woman with her daughter after a second right thoracentesis. She was able to walk up from the parking garage today. A week ago she had to stop twice going from the kitchen to the bedroom. Still sleeping on two pillows. No headache or focal bone pain. ECOG 1.": [
+          29
+        ],
+        "took anastrozole from August 2015 to October 2020, with a break of about six weeks for hand stiffness.": [
+          751
+        ],
+        "She started letrozole on 09/12 and is taking it daily.": [
+          2444
+        ],
+        "Margins were clear on re-excision.": [
+          675
+        ],
+        "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes. ER 95%, PR 70%, HER2 0 by IHC. Margins were clear on re-excision.": [
+          470
+        ],
+        "She completed whole breast radiation": [
+          710
+        ],
+        "On 09/05/25 she underwent thoracoscopy with pleural biopsies.": [
+          1626
+        ],
+        "We discussed the late breast recurrence and the change in the pathology interpretation since her ED visit.": [
+          2284
+        ],
+        "There is no evidence of relapse of her lung primary.": [
+          2391
+        ],
+        "She has been followed with scans alone.": [
+          1252
+        ],
+        "She completed whole breast radiation and took anastrozole from August 2015 to October 2020": [
+          710
+        ],
+        "She never received chemotherapy for the breast primary.": [
+          854
+        ],
+        "I sent the prescription for ribociclib today. She will wait for our call after the baseline ECG and pharmacy review before taking the first dose.": [
+          2499
+        ],
+        "after the baseline ECG and pharmacy review": [
+          2572
+        ],
+        "I sent the prescription for ribociclib today.": [
+          2499
+        ],
+        "If the fluid reaccumulates quickly she would consider a tunneled pleural catheter.": [
+          2645
+        ],
+        "If the fluid reaccumulates quickly": [
+          2645
+        ],
+        "The first tap yielded 900 mL.": [
+          1442
+        ],
+        "O2 sat 96% on room air.": [
+          2104
+        ],
+        "Breast oncology return visit Date of service 09/18/2025": [
+          0
+        ],
+        "I saw this 68-year-old woman with her daughter": [
+          56
+        ],
+        "after a second right thoracentesis.": [
+          103
+        ],
+        "She was able to walk up from the parking garage today.": [
+          139
+        ],
+        "A week ago she had to stop twice going from the kitchen to the bedroom.": [
+          194
+        ],
+        "Still sleeping on two pillows.": [
+          266
+        ],
+        "No headache or focal bone pain.": [
+          297
+        ],
+        "She was referred back to us by thoracic oncology.": [
+          337
+        ],
+        "I went through the old slides and the new pleural biopsy with pathology yesterday.": [
+          387
+        ],
+        "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes. ER 95%, PR 70%, HER2 0 by IHC. Margins were clear on re-excision. She completed whole breast radiation and took anastrozole from August 2015 to October 2020, with a break of about six weeks for hand stiffness. She never received chemotherapy for the breast primary. Her last mammogram in February was benign.": [
+          470
+        ],
+        "In 2015 she felt a lump in the outer left breast.": [
+          470
+        ],
+        "ER 95%, PR 70%, HER2 0 by IHC.": [
+          644
+        ],
+        "She completed whole breast radiation and took anastrozole from August 2015 to October 2020, with a break of about six weeks for hand stiffness.": [
+          710
+        ],
+        "Her last mammogram in February was benign.": [
+          910
+        ],
+        "The right upper lobe lesion came to light on a CT": [
+          953
+        ],
+        "after a fall in 2022.": [
+          1003
+        ],
+        "TTF-1 and napsin A positive.": [
+          1185
+        ],
+        "She quit smoking in 2008.": [
+          1292
+        ],
+        "CT chest 08/19/25 showed a new moderate right effusion and fine nodularity along the diaphragm.": [
+          1318
+        ],
+        "No mass at the staple line.": [
+          1414
+        ],
+        "Cytology was positive for adenocarcinoma but there were too few cells left in the block for stains.": [
+          1472
+        ],
+        "The ED discharge summary lists recurrent lung cancer.": [
+          1572
+        ],
+        "The cells grow in single files and stain for GATA3 and ER, with loss of E-cadherin.": [
+          1688
+        ],
+        "TTF-1 and napsin A are negative.": [
+          1772
+        ],
+        "On this biopsy ER is 80%, PR <1%, HER2 IHC 2+.": [
+          1882
+        ],
+        "The ISH addendum received this morning shows no amplification.": [
+          1929
+        ],
+        "Breath sounds reduced at the right base.": [
+          2063
+        ],
+        "No palpable breast mass or axillary adenopathy.": [
+          2128
+        ],
+        "ANC 3.2 x 10^9/L, bilirubin 0.6 mg/dL, AST 24 U/L.": [
+          2176
+        ],
+        "She lives alone and is concerned about managing a drain.": [
+          2227
+        ],
+        "She will wait for our call": [
+          2545
+        ],
+        "before taking the first dose.": [
+          2615
+        ],
+        "Pulmonary will see her next week.": [
+          2728
+        ]
+      }
+    }
+  ],
+  "source_frames": [
+    {
+      "frame_id": "frame-274590d937ff5111e0",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "assessment",
+      "temporal_role": "assessment",
+      "start_offset": 0,
+      "end_offset": 55,
+      "evidence": "Breast oncology return visit Date of service 09/18/2025",
+      "effective": {
+        "start": "2025-09-18",
+        "end": "2025-09-18",
+        "precision": "day"
+      },
+      "date_evidence": "Breast oncology return visit Date of service 09/18/2025",
+      "documentation_date": "2025-09-18",
+      "validation": "supported",
+      "basis": "explicit_event"
+    },
+    {
+      "frame_id": "frame-210d98fe9608d54c4d",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 56,
+      "end_offset": 102,
+      "evidence": "I saw this 68-year-old woman with her daughter",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-a83e892bf481210116",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 103,
+      "end_offset": 138,
+      "evidence": "after a second right thoracentesis.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-0db976e6f4ee834445",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 139,
+      "end_offset": 193,
+      "evidence": "She was able to walk up from the parking garage today.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-543e833605cd471bc5",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 194,
+      "end_offset": 265,
+      "evidence": "A week ago she had to stop twice going from the kitchen to the bedroom.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-9a147f8355999d7249",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 266,
+      "end_offset": 296,
+      "evidence": "Still sleeping on two pillows.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-f2c902d1fdda2b88f7",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 297,
+      "end_offset": 328,
+      "evidence": "No headache or focal bone pain.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-cca4dfef759f199298",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 329,
+      "end_offset": 336,
+      "evidence": "ECOG 1.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "cancer_context_ref": "cancer:breast_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-e8d22d5adea9c27cde",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 337,
+      "end_offset": 386,
+      "evidence": "She was referred back to us by thoracic oncology.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-73cbc496f09566d669",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 387,
+      "end_offset": 469,
+      "evidence": "I went through the old slides and the new pleural biopsy with pathology yesterday.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-c59ad6d38bc3be4c67",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "assessment",
+      "start_offset": 470,
+      "end_offset": 952,
+      "evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes. ER 95%, PR 70%, HER2 0 by IHC. Margins were clear on re-excision. She completed whole breast radiation and took anastrozole from August 2015 to October 2020, with a break of about six weeks for hand stiffness. She never received chemotherapy for the breast primary. Her last mammogram in February was benign.",
+      "effective": {
+        "start": "2015-01-01",
+        "end": "2015-12-31",
+        "precision": "year"
+      },
+      "date_evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes. ER 95%, PR 70%, HER2 0 by IHC. Margins were clear on re-excision. She completed whole breast radiation and took anastrozole from August 2015 to October 2020, with a break of about six weeks for hand stiffness. She never received chemotherapy for the breast primary. Her last mammogram in February was benign.",
+      "documentation_date": "2025-09-18",
+      "cancer_context_ref": "cancer:breast_cancer",
+      "validation": "supported",
+      "basis": "dated_paragraph"
+    },
+    {
+      "frame_id": "frame-7fb4b0163d27fa17fb",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "assessment",
+      "temporal_role": "assessment",
+      "start_offset": 470,
+      "end_offset": 519,
+      "evidence": "In 2015 she felt a lump in the outer left breast.",
+      "effective": {
+        "start": "2015-01-01",
+        "end": "2015-12-31",
+        "precision": "year"
+      },
+      "date_evidence": "In 2015 she felt a lump in the outer left breast.",
+      "documentation_date": "2025-09-18",
+      "cancer_context_ref": "cancer:breast_cancer",
+      "validation": "supported",
+      "basis": "explicit_event"
+    },
+    {
+      "frame_id": "frame-2c778595575330595b",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "assessment",
+      "start_offset": 520,
+      "end_offset": 643,
+      "evidence": "Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes.",
+      "effective": {
+        "start": "2015-01-01",
+        "end": "2015-12-31",
+        "precision": "year"
+      },
+      "date_evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes.",
+      "documentation_date": "2025-09-18",
+      "cancer_context_ref": "cancer:breast_cancer",
+      "parent_frame_ref": "frame-c59ad6d38bc3be4c67",
+      "validation": "supported",
+      "basis": "dated_paragraph"
+    },
+    {
+      "frame_id": "frame-ae3fae182fbc147525",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "assessment",
+      "start_offset": 644,
+      "end_offset": 674,
+      "evidence": "ER 95%, PR 70%, HER2 0 by IHC.",
+      "effective": {
+        "start": "2015-01-01",
+        "end": "2015-12-31",
+        "precision": "year"
+      },
+      "date_evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes. ER 95%, PR 70%, HER2 0 by IHC.",
+      "documentation_date": "2025-09-18",
+      "cancer_context_ref": "cancer:breast_cancer",
+      "parent_frame_ref": "frame-c59ad6d38bc3be4c67",
+      "validation": "supported",
+      "basis": "dated_paragraph"
+    },
+    {
+      "frame_id": "frame-211b10e793e5889dba",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "assessment",
+      "start_offset": 675,
+      "end_offset": 709,
+      "evidence": "Margins were clear on re-excision.",
+      "effective": {
+        "start": "2015-01-01",
+        "end": "2015-12-31",
+        "precision": "year"
+      },
+      "date_evidence": "In 2015 she felt a lump in the outer left breast. Lumpectomy and sentinel node biopsy that spring showed a 2.4 cm grade 2 invasive lobular carcinoma, pT2 pN0(sn), 0/3 nodes. ER 95%, PR 70%, HER2 0 by IHC. Margins were clear on re-excision.",
+      "documentation_date": "2025-09-18",
+      "cancer_context_ref": "cancer:breast_cancer",
+      "parent_frame_ref": "frame-c59ad6d38bc3be4c67",
+      "validation": "supported",
+      "basis": "dated_paragraph"
+    },
+    {
+      "frame_id": "frame-a12ddb5a134dad5493",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "therapy",
+      "temporal_role": "treatment_period",
+      "start_offset": 710,
+      "end_offset": 853,
+      "evidence": "She completed whole breast radiation and took anastrozole from August 2015 to October 2020, with a break of about six weeks for hand stiffness.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "cancer_context_ref": "cancer:breast_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-72d1c189e740c87a7d",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 854,
+      "end_offset": 909,
+      "evidence": "She never received chemotherapy for the breast primary.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-ac076b2ca1c6f68e50",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 910,
+      "end_offset": 952,
+      "evidence": "Her last mammogram in February was benign.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-3e4a2206f0adbd8c22",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 953,
+      "end_offset": 1002,
+      "evidence": "The right upper lobe lesion came to light on a CT",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-1fcfb03fd8a6bbf6e4",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "assessment",
+      "temporal_role": "assessment",
+      "start_offset": 1003,
+      "end_offset": 1024,
+      "evidence": "after a fall in 2022.",
+      "effective": {
+        "start": "2022-01-01",
+        "end": "2022-12-31",
+        "precision": "year"
+      },
+      "date_evidence": "after a fall in 2022.",
+      "documentation_date": "2025-09-18",
+      "validation": "supported",
+      "basis": "explicit_event"
+    },
+    {
+      "frame_id": "frame-54e01101f7185446ae",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1025,
+      "end_offset": 1184,
+      "evidence": "Right upper lobectomy with mediastinal node dissection on 11/09/22 showed a separate primary lung adenocarcinoma, 1.7 cm invasive component, pT1bN0, stage IA2.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-a15ffca62907b6b2df",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1185,
+      "end_offset": 1213,
+      "evidence": "TTF-1 and napsin A positive.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-8509fc7e03e3249b36",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1214,
+      "end_offset": 1251,
+      "evidence": "The lung specimen carried EGFR L858R.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-6046f9db02d34fb5cf",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1252,
+      "end_offset": 1291,
+      "evidence": "She has been followed with scans alone.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-2724c1618addfd4be9",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "assessment",
+      "temporal_role": "assessment",
+      "start_offset": 1292,
+      "end_offset": 1317,
+      "evidence": "She quit smoking in 2008.",
+      "effective": {
+        "start": "2008-01-01",
+        "end": "2008-12-31",
+        "precision": "year"
+      },
+      "date_evidence": "She quit smoking in 2008.",
+      "documentation_date": "2025-09-18",
+      "validation": "supported",
+      "basis": "explicit_event"
+    },
+    {
+      "frame_id": "frame-0d1f1612d5a9f56765",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1318,
+      "end_offset": 1413,
+      "evidence": "CT chest 08/19/25 showed a new moderate right effusion and fine nodularity along the diaphragm.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-a3d2ba96ca5f76c78d",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1414,
+      "end_offset": 1441,
+      "evidence": "No mass at the staple line.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-1409525f4407c4545e",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1442,
+      "end_offset": 1471,
+      "evidence": "The first tap yielded 900 mL.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-f2db64412ef6ee9545",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1472,
+      "end_offset": 1571,
+      "evidence": "Cytology was positive for adenocarcinoma but there were too few cells left in the block for stains.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-2fbe3798f6b3b86572",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1572,
+      "end_offset": 1625,
+      "evidence": "The ED discharge summary lists recurrent lung cancer.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-9ec9cc5182f315237a",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1626,
+      "end_offset": 1687,
+      "evidence": "On 09/05/25 she underwent thoracoscopy with pleural biopsies.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "cancer_context_ref": "cancer:breast_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-08cadcbeee9ce7ec52",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1688,
+      "end_offset": 1771,
+      "evidence": "The cells grow in single files and stain for GATA3 and ER, with loss of E-cadherin.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "cancer_context_ref": "cancer:breast_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-c921f226f7a57f80c4",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1772,
+      "end_offset": 1804,
+      "evidence": "TTF-1 and napsin A are negative.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "cancer_context_ref": "cancer:breast_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-cd9e173af12f91f797",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1805,
+      "end_offset": 1881,
+      "evidence": "Comparison with her lumpectomy confirms metastatic lobular breast carcinoma.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "cancer_context_ref": "cancer:breast_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-eb48e2595d39753338",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1882,
+      "end_offset": 1928,
+      "evidence": "On this biopsy ER is 80%, PR <1%, HER2 IHC 2+.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "cancer_context_ref": "cancer:breast_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-6047dde32671393ce5",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1929,
+      "end_offset": 1991,
+      "evidence": "The ISH addendum received this morning shows no amplification.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "cancer_context_ref": "cancer:breast_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-03a392b49c12b3a8e4",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1992,
+      "end_offset": 2062,
+      "evidence": "CT abdomen/pelvis and bone scan showed no other convincing metastases.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "cancer_context_ref": "cancer:breast_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-e931c7192e84f92e1a",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2063,
+      "end_offset": 2103,
+      "evidence": "Breath sounds reduced at the right base.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-0d62d9e97884ac661a",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2104,
+      "end_offset": 2127,
+      "evidence": "O2 sat 96% on room air.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-e5f7e7373ebb8b1459",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2128,
+      "end_offset": 2175,
+      "evidence": "No palpable breast mass or axillary adenopathy.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-f3cbebb4ad63909fcd",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2176,
+      "end_offset": 2226,
+      "evidence": "ANC 3.2 x 10^9/L, bilirubin 0.6 mg/dL, AST 24 U/L.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "cancer_context_ref": "cancer:breast_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-2730bd31b7370a65e6",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2227,
+      "end_offset": 2283,
+      "evidence": "She lives alone and is concerned about managing a drain.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-3dcc4b341f06a9a2ec",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2284,
+      "end_offset": 2390,
+      "evidence": "We discussed the late breast recurrence and the change in the pathology interpretation since her ED visit.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "cancer_context_ref": "cancer:breast_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-dd3fcc3136505c3c4a",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2391,
+      "end_offset": 2443,
+      "evidence": "There is no evidence of relapse of her lung primary.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-f1e8a9697123e277e1",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2444,
+      "end_offset": 2498,
+      "evidence": "She started letrozole on 09/12 and is taking it daily.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "cancer_context_ref": "cancer:breast_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-bd14a61db238c6a1c0",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2499,
+      "end_offset": 2544,
+      "evidence": "I sent the prescription for ribociclib today.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-0e21e32ca295b250b3",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2545,
+      "end_offset": 2571,
+      "evidence": "She will wait for our call",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-a6fa1b5938d8a58803",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2572,
+      "end_offset": 2614,
+      "evidence": "after the baseline ECG and pharmacy review",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-f15b033a87d7665c2c",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2615,
+      "end_offset": 2644,
+      "evidence": "before taking the first dose.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-7015756d1bd6414d74",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2645,
+      "end_offset": 2727,
+      "evidence": "If the fluid reaccumulates quickly she would consider a tunneled pleural catheter.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-fd1c2da1d3d5ed4299",
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2728,
+      "end_offset": 2761,
+      "evidence": "Pulmonary will see her next week.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2025-09-18",
+      "validation": "unresolved",
+      "basis": "unknown"
+    }
+  ],
+  "source_documents": [
+    {
+      "source_ref": "PlainTextDocument/test_12:PlainTextDocument.text",
+      "documentation_date": "2025-09-18"
+    }
+  ],
+  "cancer_related_unmatched_terms": [],
+  "warnings": [],
+  "errors": [],
+  "debug_artifacts": {
+    "benchmark_curation": {
+      "kind": "source_curated_text_benchmark",
+      "curated_at": "2026-12-12T15:38:04+00:00",
+      "source_sha256": "2c21d93dd9b4568792c54af14091947ca9d1d4750b5b66aeb8fb49c7a61c999f",
+      "prior_reference_sha256": "0cac06a4ef4528a05958fc16d6ec6ad9b53f2e5b520842945f73cee68704566e",
+      "prior_reference": "local curated holdout",
+      "extraction_sha256": "2fa7aaa4b28d89a970e9fae89424f1a56b2d670f5e6787049e863a4915666206",
+      "review": "Preserved the two separate primary cancers, the breast origin of the pleural recurrence, and specimen-specific receptor and EGFR results. Letrozole was started. Ribociclib remains a plan pending ECG, pharmacy review and the call.",
+      "removed_records": [
+        "Removed disease_status/recurrent disease"
+      ]
+    }
+  },
+  "llm_usage": {},
+  "allow_interpretation": true
+}

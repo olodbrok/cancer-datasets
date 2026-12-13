@@ -1,0 +1,80 @@
+age	70 <= age < 80
+ajcc_m	cM0
+ajcc_m	M0
+ajcc_n	cN0
+ajcc_n	N0
+ajcc_n	ypN0
+ajcc_t	cT2
+ajcc_t	pT1
+ajcc_t	pTis
+ajcc_t	T1
+ajcc_t	T2
+ajcc_t	T3
+ajcc_t	T3a
+ajcc_t	Tis
+ajcc_t	ypT3
+ajcc_t	ypT3a
+broad_disease_stage	advanced stage
+broad_disease_stage	early stage
+cancers	Bladder Cancer
+cancers	Solid Tumor
+clinical_conditions	muscle-invasive disease
+clinical_conditions	non-muscle-invasive disease
+disease_status	newly diagnosed disease
+disease_status	recurrent disease
+disease_status	relapsed or refractory disease
+drug_classes	antimetabolites
+drug_classes	cancer vaccines
+drug_classes	immune checkpoint inhibitors
+drug_classes	monoclonal antibodies
+drug_classes	PD-1 inhibitors
+drug_classes	platinum agents
+drugs	bacillus calmette-guerin
+drugs	cisplatin
+drugs	gemcitabine
+drugs	nivolumab
+gender	male
+histologic_invasiveness	in situ
+histologic_invasiveness	invasive
+histologies	carcinoma
+histologies	epithelial
+histologies	papillary
+histologies	transitional cell
+lab_values	creatinine value reported
+lab_values	platelet count low
+lab_values	WBC value reported
+residual_disease	residual disease
+solid_tumor_extent	localized
+solid_tumor_extent	locally advanced
+solid_tumor_extent	no distant metastases
+solid_tumor_extent	regional lymph node(s) negative
+stages	Stage II
+therapies	cancer surgery
+therapies	cancer vaccine therapy
+therapies	cancer-directed therapy
+therapies	chemotherapy
+therapies	complete resection
+therapies	cystectomy
+therapies	immunotherapy
+therapies	lymphadenectomy
+therapies	R0 resection
+therapies	systemic therapy
+therapies	targeted therapy
+therapies	tumor resection
+treatment_setting	adjuvant setting
+treatment_setting	maintenance
+treatment_setting	neoadjuvant setting
+proposed_therapies:
+proposed_therapies/drugs	bacillus calmette-guerin
+proposed_therapies/treatment_setting	maintenance
+proposed_therapies/drug_classes	cancer vaccines
+proposed_therapies/therapies	cancer vaccine therapy
+proposed_therapies/therapies	cancer-directed therapy
+proposed_therapies/therapies	immunotherapy
+proposed_therapies/drugs	nivolumab
+proposed_therapies/drug_classes	PD-1 inhibitors
+proposed_therapies/drug_classes	immune checkpoint inhibitors
+proposed_therapies/drug_classes	monoclonal antibodies
+proposed_therapies/therapies	systemic therapy
+proposed_therapies/therapies	targeted therapy
+proposed_therapies/therapies	biopsy

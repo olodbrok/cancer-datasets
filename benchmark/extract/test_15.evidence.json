@@ -1,0 +1,3384 @@
+{
+  "schema_version": "onco-source-evidence/1",
+  "patient_id": "test_15",
+  "bundle_path": "textfiles/test_15.txt",
+  "input_type": "plain_text",
+  "run_time": "2026-12-12T06:30:45Z",
+  "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+  "facts": [
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "age",
+      "term": "50 <= age < 60",
+      "date": "2026-03-06",
+      "source": "document",
+      "evidence": "54-year-old",
+      "rationale": "Explicit patient demographic mapped deterministically to reviewed terminology.",
+      "confidence": 1.0,
+      "source_value": {
+        "type": "Quantity",
+        "value": 54.0,
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "a",
+          "display": "a"
+        },
+        "codings": [],
+        "reference_ranges": []
+      },
+      "derivation": {
+        "action": "deterministic_validation",
+        "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+        "evidence": "54-year-old",
+        "reason": "Explicit patient demographic mapped deterministically to reviewed terminology.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "Thank you for asking me to see this 54-year-old",
+      "concept_ref": {
+        "category": "age",
+        "node": "age",
+        "axis": "value_bucket",
+        "state": "50_age_60"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-e066343aa13d4259"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "gender",
+      "term": "female",
+      "date": "2026-03-06",
+      "source": "document",
+      "evidence": "woman",
+      "rationale": "Explicit patient demographic mapped deterministically to reviewed terminology.",
+      "confidence": 1.0,
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "Thank you for asking me to see this 54-year-old woman",
+      "concept_ref": {
+        "category": "gender",
+        "node": "female",
+        "axis": "terms",
+        "state": "female"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-2b0348d3db739048"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-04",
+          "approximate": false,
+          "evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining. Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT. CEA was 8.4 ng/mL."
+        }
+      ],
+      "polarity": "positive",
+      "group": "ajcc_m",
+      "term": "cM0",
+      "date": "2024-04",
+      "source": "document",
+      "evidence": "No distant metastases on staging CT.",
+      "rationale": "No distant metastases on staging CT supports clinical M0 for the rectal cancer.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+        "evidence": "No distant metastases on staging CT.",
+        "reason": "No distant metastases on staging CT supports clinical M0 for the rectal cancer.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining. Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT. CEA was 8.4 ng/mL.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "ajcc_m",
+        "node": "cm0",
+        "axis": "terms",
+        "state": "cm0"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-e687e3d00bf39d6f"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-04",
+          "approximate": false,
+          "evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining. Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT. CEA was 8.4 ng/mL."
+        }
+      ],
+      "polarity": "positive",
+      "group": "ajcc_n",
+      "term": "cN1",
+      "date": "2024-04",
+      "source": "document",
+      "evidence": "Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1.",
+      "rationale": "The MRI assessment explicitly states cT3bN1, including cN1.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining. Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT. CEA was 8.4 ng/mL.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "ajcc_n",
+        "node": "cn1",
+        "axis": "terms",
+        "state": "cn1"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-8f31b74811e3b35f"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-04",
+          "approximate": false,
+          "evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining. Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT. CEA was 8.4 ng/mL."
+        }
+      ],
+      "polarity": "positive",
+      "group": "ajcc_t",
+      "term": "cT3b",
+      "date": "2024-04",
+      "source": "document",
+      "evidence": "Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1.",
+      "rationale": "The MRI assessment explicitly states cT3bN1, including cT3b.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining. Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT. CEA was 8.4 ng/mL.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "ajcc_t",
+        "node": "ct3b",
+        "axis": "terms",
+        "state": "ct3b"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-15b1f7d69e8f92e4"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-04",
+          "approximate": false,
+          "evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining. Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT. CEA was 8.4 ng/mL."
+        }
+      ],
+      "polarity": "positive",
+      "group": "biomarkers",
+      "term": "pMMR",
+      "date": "2024-04",
+      "source": "document",
+      "evidence": "Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining.",
+      "rationale": "Intact staining for all four listed mismatch-repair proteins supports pMMR.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+        "evidence": "Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining.",
+        "reason": "Intact staining for all four listed mismatch-repair proteins supports pMMR.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining. Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT. CEA was 8.4 ng/mL.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "biomarkers",
+        "node": "mmr",
+        "axis": "results",
+        "state": "pmmr"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-86e6da6279ac0b79"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-04",
+          "approximate": false,
+          "evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining. Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT. CEA was 8.4 ng/mL."
+        }
+      ],
+      "polarity": "positive",
+      "group": "broad_disease_stage",
+      "term": "advanced stage",
+      "date": "2024-04",
+      "source": "document",
+      "evidence": "Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT.",
+      "rationale": "For rectal cancer, cT3bN1 with no distant metastases is nonmetastatic, locally advanced disease and supports an advanced broad-stage assessment.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+        "evidence": "Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT.",
+        "reason": "For rectal cancer, cT3bN1 with no distant metastases is nonmetastatic, locally advanced disease and supports an advanced broad-stage assessment.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining. Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT. CEA was 8.4 ng/mL.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "broad_disease_stage",
+        "node": "broad_disease_stage",
+        "axis": "broad_stage",
+        "state": "advanced"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-5a8b6097242a981e"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-04",
+          "approximate": false,
+          "evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining."
+        }
+      ],
+      "polarity": "positive",
+      "group": "cancers",
+      "term": "Rectal Cancer",
+      "date": "2024-04",
+      "source": "document",
+      "evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining.",
+      "rationale": "Biopsy-proven adenocarcinoma of the low rectal mass establishes rectal cancer. Presentation is explicitly dated April 2024.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+        "evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining.",
+        "reason": "Biopsy-proven adenocarcinoma of the low rectal mass establishes rectal cancer. Presentation is explicitly dated April 2024.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-0c0a8ed266415f8710",
+      "concept_ref": {
+        "category": "cancers",
+        "node": "rectal_cancer",
+        "axis": "terms",
+        "state": "rectal_cancer"
+      },
+      "qualifiers": {
+        "proposed_temporal": {},
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-58c432e8b8f97762"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-04",
+          "approximate": false,
+          "evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining."
+        }
+      ],
+      "polarity": "positive",
+      "group": "disease_status",
+      "term": "newly diagnosed disease",
+      "date": "2024-04",
+      "source": "document",
+      "evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining.",
+      "rationale": "The April 2024 presentation and diagnostic biopsy support newly diagnosed rectal cancer at that historical assessment, distinct from later regrowth.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+        "evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining.",
+        "reason": "The April 2024 presentation and diagnostic biopsy support newly diagnosed rectal cancer at that historical assessment, distinct from later regrowth.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-0c0a8ed266415f8710",
+      "concept_ref": {
+        "category": "disease_status",
+        "node": "disease_status",
+        "axis": "results",
+        "state": "newly_diagnosed"
+      },
+      "qualifiers": {
+        "proposed_temporal": {},
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-134ece608ffedac5"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-04",
+          "approximate": false,
+          "evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining. Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT. CEA was 8.4 ng/mL."
+        }
+      ],
+      "polarity": "positive",
+      "group": "histologic_invasiveness",
+      "term": "invasive",
+      "date": "2024-04",
+      "source": "document",
+      "evidence": "Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1.",
+      "rationale": "The rectal adenocarcinoma's documented extension beyond the muscularis propria establishes invasive, rather than in-situ, disease.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+        "evidence": "Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1.",
+        "reason": "The rectal adenocarcinoma's documented extension beyond the muscularis propria establishes invasive, rather than in-situ, disease.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining. Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT. CEA was 8.4 ng/mL.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "histologic_invasiveness",
+        "node": "histologic_invasiveness",
+        "axis": "results",
+        "state": "invasive"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-e4e6b62ae837d657"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2026-02-20",
+          "approximate": false,
+          "evidence": "02/20/26 Examination under anesthesia with deeper biopsies confirmed invasive adenocarcinoma consistent with the original rectal tumor."
+        }
+      ],
+      "polarity": "positive",
+      "group": "histologic_invasiveness",
+      "term": "invasive",
+      "date": "2026-02-20",
+      "source": "document",
+      "evidence": "02/20/26 Examination under anesthesia with deeper biopsies confirmed invasive adenocarcinoma consistent with the original rectal tumor.",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "02/20/26 Examination under anesthesia with deeper biopsies confirmed invasive adenocarcinoma consistent with the original rectal tumor.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "histologic_invasiveness",
+        "node": "histologic_invasiveness",
+        "axis": "results",
+        "state": "invasive"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-51b1e90ca085b708"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-04",
+          "approximate": false,
+          "evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining. Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT. CEA was 8.4 ng/mL."
+        }
+      ],
+      "polarity": "positive",
+      "group": "histologies",
+      "term": "adenocarcinoma",
+      "date": "2024-04",
+      "source": "document",
+      "evidence": "Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining.",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining. Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT. CEA was 8.4 ng/mL.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "histologies",
+        "node": "adenocarcinoma",
+        "axis": "terms",
+        "state": "adenocarcinoma"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-010e1b50228f9591"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2026-02-20",
+          "approximate": false,
+          "evidence": "02/20/26 Examination under anesthesia with deeper biopsies confirmed invasive adenocarcinoma consistent with the original rectal tumor."
+        }
+      ],
+      "polarity": "positive",
+      "group": "histologies",
+      "term": "adenocarcinoma",
+      "date": "2026-02-20",
+      "source": "document",
+      "evidence": "02/20/26 Examination under anesthesia with deeper biopsies confirmed invasive adenocarcinoma consistent with the original rectal tumor.",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "02/20/26 Examination under anesthesia with deeper biopsies confirmed invasive adenocarcinoma consistent with the original rectal tumor.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "histologies",
+        "node": "adenocarcinoma",
+        "axis": "terms",
+        "state": "adenocarcinoma"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-122972a024250bbf"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-04",
+          "approximate": false,
+          "evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining. Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT. CEA was 8.4 ng/mL."
+        }
+      ],
+      "polarity": "positive",
+      "group": "lab_values",
+      "term": "CEA value reported",
+      "date": "2024-04",
+      "source": "document",
+      "evidence": "CEA was 8.4 ng/mL.",
+      "rationale": "Reported source measurement; no reference interpretation inferred.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "source_value": {
+        "type": "Quantity",
+        "value": 8.4,
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "ng/mL",
+          "display": "ng/mL"
+        },
+        "codings": [],
+        "reference_ranges": []
+      },
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining. Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT. CEA was 8.4 ng/mL.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "lab_values",
+        "node": "cea",
+        "axis": "observation",
+        "state": "reported"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-094f32bba80921fd"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2026-02-26",
+          "approximate": false,
+          "evidence": "02/26/26 CT chest, abdomen and pelvis showed a solitary 5 mm right lower lobe nodule, new since last year. Too small to characterize. No liver lesions or peritoneal disease. CEA 2.6 ng/mL."
+        }
+      ],
+      "polarity": "positive",
+      "group": "lab_values",
+      "term": "CEA value reported",
+      "date": "2026-02-26",
+      "source": "document",
+      "evidence": "CEA 2.6 ng/mL.",
+      "rationale": "Reported source measurement; no reference interpretation inferred.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "source_value": {
+        "type": "Quantity",
+        "value": 2.6,
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "ng/mL",
+          "display": "ng/mL"
+        },
+        "codings": [],
+        "reference_ranges": []
+      },
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "02/26/26 CT chest, abdomen and pelvis showed a solitary 5 mm right lower lobe nodule, new since last year. Too small to characterize. No liver lesions or peritoneal disease. CEA 2.6 ng/mL.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "lab_values",
+        "node": "cea",
+        "axis": "observation",
+        "state": "reported"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-76a93f43aca8c3e9"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2026-02-26",
+          "approximate": false,
+          "evidence": "02/26/26 CT chest, abdomen and pelvis showed a solitary 5 mm right lower lobe nodule, new since last year. Too small to characterize. No liver lesions or peritoneal disease. CEA 2.6 ng/mL."
+        }
+      ],
+      "polarity": "positive",
+      "group": "metastatic_sites",
+      "term": "no liver metastases",
+      "date": "2026-02-26",
+      "source": "document",
+      "evidence": "No liver lesions or peritoneal disease.",
+      "rationale": "The CT assessment reports no liver lesions, supporting no radiographically evident liver metastases.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+        "evidence": "No liver lesions or peritoneal disease.",
+        "reason": "The CT assessment reports no liver lesions, supporting no radiographically evident liver metastases.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "02/26/26 CT chest, abdomen and pelvis showed a solitary 5 mm right lower lobe nodule, new since last year. Too small to characterize. No liver lesions or peritoneal disease. CEA 2.6 ng/mL.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "metastatic_sites",
+        "node": "liver_metastases",
+        "axis": "results",
+        "state": "negative"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-de53a6cfc3b5d5eb"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2025-01",
+          "approximate": false,
+          "evidence": "On reassessment in January 2025 there was a flat white scar with telangiectasia, no palpable mass and no residual restricted diffusion or suspicious nodes on MRI. We felt she had a complete clinical response."
+        }
+      ],
+      "polarity": "positive",
+      "group": "residual_disease",
+      "term": "no residual disease",
+      "date": "2025-01",
+      "source": "document",
+      "evidence": "On reassessment in January 2025 there was a flat white scar with telangiectasia, no palpable mass and no residual restricted diffusion or suspicious nodes on MRI. We felt she had a complete clinical response.",
+      "rationale": "After treatment, the January 2025 assessment found no palpable mass or residual suspicious MRI findings and concluded complete clinical response. This supports no clinically evident residual disease at that assessment, not a pathological finding or current status.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+        "evidence": "On reassessment in January 2025 there was a flat white scar with telangiectasia, no palpable mass and no residual restricted diffusion or suspicious nodes on MRI. We felt she had a complete clinical response.",
+        "reason": "After treatment, the January 2025 assessment found no palpable mass or residual suspicious MRI findings and concluded complete clinical response. This supports no clinically evident residual disease at that assessment, not a pathological finding or current status.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "On reassessment in January 2025 there was a flat white scar with telangiectasia, no palpable mass and no residual restricted diffusion or suspicious nodes on MRI. We felt she had a complete clinical response.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "residual_disease",
+        "node": "residual_disease",
+        "axis": "results",
+        "state": "negative"
+      },
+      "qualifiers": {
+        "proposed_temporal": {},
+        "validation_method": "semantic_verification",
+        "verified_assessment_dates": [
+          {
+            "kind": "calendar",
+            "role": "assessment",
+            "value": "2025-01",
+            "approximate": false,
+            "evidence": "On reassessment in January 2025 there was a flat white scar with telangiectasia, no palpable mass and no residual restricted diffusion or suspicious nodes on MRI. We felt she had a complete clinical response."
+          }
+        ]
+      },
+      "relative_timing": [],
+      "fact_id": "fact-532daeede85199cb"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-04",
+          "approximate": false,
+          "evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining. Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT. CEA was 8.4 ng/mL."
+        }
+      ],
+      "polarity": "positive",
+      "group": "solid_tumor_extent",
+      "term": "regional lymph node(s) positive",
+      "date": "2024-04",
+      "source": "document",
+      "evidence": "Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1.",
+      "rationale": "Suspicious mesorectal nodes staged cN1 support clinically positive regional nodes; pathological confirmation is not implied.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+        "evidence": "Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1.",
+        "reason": "Suspicious mesorectal nodes staged cN1 support clinically positive regional nodes; pathological confirmation is not implied.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining. Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT. CEA was 8.4 ng/mL.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-0c0a8ed266415f8710",
+      "concept_ref": {
+        "category": "solid_tumor_extent",
+        "node": "regional_lymph_nodes",
+        "axis": "results",
+        "state": "positive"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-aa0fc603c820ab93"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-04",
+          "approximate": false,
+          "evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining. Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT. CEA was 8.4 ng/mL."
+        }
+      ],
+      "polarity": "positive",
+      "group": "solid_tumor_extent",
+      "term": "locally advanced",
+      "date": "2024-04",
+      "source": "document",
+      "evidence": "Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1.",
+      "rationale": "Rectal cancer staged cT3bN1, with no distant metastases in the local context, supports locally advanced disease.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+        "evidence": "Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1.",
+        "reason": "Rectal cancer staged cT3bN1, with no distant metastases in the local context, supports locally advanced disease.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining. Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT. CEA was 8.4 ng/mL.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-0c0a8ed266415f8710",
+      "concept_ref": {
+        "category": "solid_tumor_extent",
+        "node": "locally_advanced",
+        "axis": "terms",
+        "state": "locally_advanced"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-21f768164aeaef7d"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-04",
+          "approximate": false,
+          "evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining. Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT. CEA was 8.4 ng/mL."
+        }
+      ],
+      "polarity": "positive",
+      "group": "solid_tumor_extent",
+      "term": "no distant metastases",
+      "date": "2024-04",
+      "source": "document",
+      "evidence": "No distant metastases on staging CT.",
+      "rationale": "Explicit negative-result term or reviewed alias.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining. Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT. CEA was 8.4 ng/mL.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-0c0a8ed266415f8710",
+      "concept_ref": {
+        "category": "solid_tumor_extent",
+        "node": "distant_metastases",
+        "axis": "results",
+        "state": "negative"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-4ec352cbd2bbf30d"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2025-01",
+          "approximate": false,
+          "evidence": "On reassessment in January 2025 there was a flat white scar with telangiectasia, no palpable mass and no residual restricted diffusion or suspicious nodes on MRI."
+        }
+      ],
+      "polarity": "positive",
+      "group": "solid_tumor_extent",
+      "term": "regional lymph node(s) negative",
+      "date": "2025-01",
+      "source": "document",
+      "evidence": "On reassessment in January 2025 there was a flat white scar with telangiectasia, no palpable mass and no residual restricted diffusion or suspicious nodes on MRI.",
+      "rationale": "The January 2025 reassessment reports no suspicious nodes on MRI, supporting clinically negative regional nodes at that assessment.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+        "evidence": "On reassessment in January 2025 there was a flat white scar with telangiectasia, no palpable mass and no residual restricted diffusion or suspicious nodes on MRI.",
+        "reason": "The January 2025 reassessment reports no suspicious nodes on MRI, supporting clinically negative regional nodes at that assessment.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "On reassessment in January 2025 there was a flat white scar with telangiectasia, no palpable mass and no residual restricted diffusion or suspicious nodes on MRI.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-10c85e45ad1f0faa0a",
+      "concept_ref": {
+        "category": "solid_tumor_extent",
+        "node": "regional_lymph_nodes",
+        "axis": "results",
+        "state": "negative"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-10c85e45ad1f0faa0a"
+        },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-10c85e45ad1f0faa0a",
+          "basis": "explicit_event",
+          "temporal_role": "assessment"
+        },
+        "validation_method": "semantic_verification",
+        "verified_assessment_dates": [
+          {
+            "kind": "calendar",
+            "role": "assessment",
+            "value": "2025-01",
+            "approximate": false,
+            "evidence": "On reassessment in January 2025 there was a flat white scar with telangiectasia, no palpable mass and no residual restricted diffusion or suspicious nodes on MRI."
+          }
+        ]
+      },
+      "relative_timing": [],
+      "fact_id": "fact-0ad7607b549e591c"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-04",
+          "approximate": false,
+          "evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining. Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT. CEA was 8.4 ng/mL."
+        }
+      ],
+      "polarity": "positive",
+      "group": "stages",
+      "term": "Stage IIIB",
+      "date": "2024-04",
+      "source": "document",
+      "evidence": "Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT.",
+      "rationale": "For rectal cancer, cT3bN1 with no distant metastases corresponds to AJCC Stage IIIB.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+        "evidence": "Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT.",
+        "reason": "For rectal cancer, cT3bN1 with no distant metastases corresponds to AJCC Stage IIIB.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining. Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT. CEA was 8.4 ng/mL.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "stages",
+        "node": "stage_iiib",
+        "axis": "terms",
+        "state": "stage_iiib"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-040c7e00e29ab6a2"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2025-01",
+          "approximate": false,
+          "evidence": "On reassessment in January 2025 there was a flat white scar with telangiectasia, no palpable mass and no residual restricted diffusion or suspicious nodes on MRI. We felt she had a complete clinical response."
+        }
+      ],
+      "polarity": "positive",
+      "group": "therapeutic_response",
+      "term": "complete response",
+      "date": "2025-01",
+      "source": "document",
+      "evidence": "On reassessment in January 2025 there was a flat white scar with telangiectasia, no palpable mass and no residual restricted diffusion or suspicious nodes on MRI. We felt she had a complete clinical response.",
+      "rationale": "The January 2025 reassessment explicitly documents a complete clinical response; it does not claim a pathological complete response.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "On reassessment in January 2025 there was a flat white scar with telangiectasia, no palpable mass and no residual restricted diffusion or suspicious nodes on MRI. We felt she had a complete clinical response.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "therapeutic_response",
+        "node": "therapeutic_response",
+        "axis": "results",
+        "state": "complete_response"
+      },
+      "qualifiers": {
+        "proposed_temporal": {},
+        "validation_method": "semantic_verification",
+        "verified_assessment_dates": [
+          {
+            "kind": "calendar",
+            "role": "assessment",
+            "value": "2025-01",
+            "approximate": false,
+            "evidence": "On reassessment in January 2025 there was a flat white scar with telangiectasia, no palpable mass and no residual restricted diffusion or suspicious nodes on MRI. We felt she had a complete clinical response."
+          }
+        ],
+        "clinical_scope": "Clinical response on reassessment. No resection specimen was available."
+      },
+      "relative_timing": [],
+      "therapy_evidence": "On reassessment in January 2025 there was a flat white scar with telangiectasia, no palpable mass and no residual restricted diffusion or suspicious nodes on MRI. We felt she had a complete clinical response.",
+      "fact_id": "fact-b679c9d7c0025c8e"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "treatment_setting",
+      "term": "neoadjuvant setting",
+      "source": "document",
+      "evidence": "She received total neoadjuvant therapy.",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "She received total neoadjuvant therapy.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-a8d9a68ae9e2d2af04",
+      "concept_ref": {
+        "category": "treatment_setting",
+        "node": "neoadjuvant_setting",
+        "axis": "terms",
+        "state": "neoadjuvant"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-a8d9a68ae9e2d2af04"
+        },
+        "validation_method": "deterministic_validation"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-f995a85e413fbb2a"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "treatment_end",
+          "value": "2024-06-28",
+          "approximate": false,
+          "evidence": "Long-course pelvic radiation with concurrent capecitabine ended 06/28/24."
+        }
+      ],
+      "polarity": "positive",
+      "group": "drugs",
+      "term": "capecitabine",
+      "source": "document",
+      "evidence": "Long-course pelvic radiation with concurrent capecitabine ended 06/28/24.",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": "completed",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "Long-course pelvic radiation with concurrent capecitabine ended 06/28/24.",
+      "temporal_role": "treatment_period",
+      "treatment_period": {
+        "end": "2024-06-28",
+        "precision": "unknown",
+        "end_date": "2024-06-28"
+      },
+      "concept_ref": {
+        "category": "drugs",
+        "node": "capecitabine",
+        "axis": "terms",
+        "state": "capecitabine"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-e5c23303174dd413"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "drugs",
+      "term": "oxaliplatin",
+      "source": "document",
+      "evidence": "She then completed eight cycles of modified FOLFOX6 between July and November. Oxaliplatin was left out of the last two cycles for sensory neuropathy.",
+      "rationale": "Oxaliplatin was part of modified FOLFOX6 but was left out of the last two cycles.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": "received",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "She then completed eight cycles of modified FOLFOX6 between July and November. Oxaliplatin was left out of the last two cycles for sensory neuropathy.",
+      "temporal_role": "unknown",
+      "concept_ref": {
+        "category": "drugs",
+        "node": "oxaliplatin",
+        "axis": "terms",
+        "state": "oxaliplatin"
+      },
+      "qualifiers": {
+        "proposed_temporal": {},
+        "validation_method": "deterministic_validation",
+        "treatment_status_evidence": "She then completed eight cycles of modified FOLFOX6 between July and November. Oxaliplatin was left out of the last two cycles for sensory neuropathy."
+      },
+      "relative_timing": [],
+      "fact_id": "fact-b55479773782a38c"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "period",
+          "role": "therapy_occurrence",
+          "start": "2024-07",
+          "end": "2024-11",
+          "approximate": false,
+          "evidence": "Long-course pelvic radiation with concurrent capecitabine ended 06/28/24. She then completed eight cycles of modified FOLFOX6 between July and November."
+        },
+        {
+          "kind": "relative",
+          "role": "therapy_occurrence",
+          "relation": "after",
+          "anchor_kind": "event",
+          "anchor_evidence": "Long-course pelvic radiation with concurrent capecitabine ended 06/28/24",
+          "anchor_boundary": "end",
+          "approximate": false,
+          "evidence": "Long-course pelvic radiation with concurrent capecitabine ended 06/28/24. She then completed eight cycles of modified FOLFOX6 between July and November."
+        }
+      ],
+      "polarity": "positive",
+      "group": "regimens",
+      "term": "FOLFOX",
+      "date": "2024-07",
+      "source": "document",
+      "evidence": "She then completed eight cycles of modified FOLFOX6 between July and November.",
+      "rationale": "Modified FOLFOX6 explicitly names a FOLFOX regimen, and eight cycles were completed. Later omission of oxaliplatin does not negate the named course.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": "completed",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "Long-course pelvic radiation with concurrent capecitabine ended 06/28/24. She then completed eight cycles of modified FOLFOX6 between July and November.",
+      "temporal_role": "treatment_period",
+      "treatment_period": {
+        "start": "2024-07-01",
+        "end": "2024-11-30",
+        "precision": "month",
+        "start_date": "2024-07",
+        "end_date": "2024-11"
+      },
+      "concept_ref": {
+        "category": "regimens",
+        "node": "folfox",
+        "axis": "terms",
+        "state": "folfox"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-6e73d9ac6b05b78d"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "procedure",
+          "value": "2024-04",
+          "approximate": false,
+          "evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining."
+        }
+      ],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "biopsy",
+      "date": "2024-04",
+      "source": "document",
+      "evidence": "Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining.",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining.",
+      "temporal_role": "procedure",
+      "concept_ref": {
+        "category": "therapies",
+        "node": "biopsy",
+        "axis": "terms",
+        "state": "biopsy"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-afdfcd700cff7408"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "treatment_end",
+          "value": "2024-06-28",
+          "approximate": false,
+          "evidence": "Long-course pelvic radiation with concurrent capecitabine ended 06/28/24."
+        }
+      ],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "radiation therapy",
+      "source": "document",
+      "evidence": "Long-course pelvic radiation with concurrent capecitabine ended 06/28/24.",
+      "rationale": "The patient received pelvic radiation. June 28, 2024 is its stated completion date, not a course start date.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": "completed",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "Long-course pelvic radiation with concurrent capecitabine ended 06/28/24.",
+      "temporal_role": "treatment_period",
+      "treatment_period": {
+        "end": "2024-06-28",
+        "precision": "unknown",
+        "end_date": "2024-06-28"
+      },
+      "concept_ref": {
+        "category": "therapies",
+        "node": "radiation_therapy",
+        "axis": "terms",
+        "state": "radiation_therapy"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-da2aa8dd6375063b"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "relative",
+          "role": "therapy_occurrence",
+          "relation": "after",
+          "anchor_kind": "event",
+          "anchor_evidence": "We felt she had a complete clinical response.",
+          "anchor_boundary": "occurrence",
+          "approximate": false,
+          "evidence": "We felt she had a complete clinical response. The operation provisionally booked for February was cancelled and she elected watch and wait."
+        }
+      ],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "active surveillance",
+      "source": "document",
+      "evidence": "The operation provisionally booked for February was cancelled and she elected watch and wait.",
+      "rationale": "Watch and wait after complete clinical response, with subsequent endoscopic review, is active surveillance in this rectal cancer context.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "We felt she had a complete clinical response. The operation provisionally booked for February was cancelled and she elected watch and wait.",
+      "temporal_role": "therapy_occurrence",
+      "concept_ref": {
+        "category": "therapies",
+        "node": "active_surveillance",
+        "axis": "terms",
+        "state": "active_surveillance"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-57de9f0f68b3d25c"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "procedure",
+          "value": "2026-02-03",
+          "approximate": false,
+          "evidence": "02/03/26 Office flex sig showed a friable nodule within the scar. Superficial biopsies returned granulation tissue and radiation change."
+        }
+      ],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "biopsy",
+      "date": "2026-02-03",
+      "source": "document",
+      "evidence": "02/03/26 Office flex sig showed a friable nodule within the scar. Superficial biopsies returned granulation tissue and radiation change.",
+      "rationale": "Superficial biopsies were performed; biopsy is a diagnostic procedure, not disease-directed treatment.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "02/03/26 Office flex sig showed a friable nodule within the scar. Superficial biopsies returned granulation tissue and radiation change.",
+      "temporal_role": "procedure",
+      "concept_ref": {
+        "category": "therapies",
+        "node": "biopsy",
+        "axis": "terms",
+        "state": "biopsy"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-24c9dd7641789dfb"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "procedure",
+          "value": "2026-02-20",
+          "approximate": false,
+          "evidence": "02/20/26 Examination under anesthesia with deeper biopsies confirmed invasive adenocarcinoma consistent with the original rectal tumor."
+        }
+      ],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "biopsy",
+      "date": "2026-02-20",
+      "source": "document",
+      "evidence": "02/20/26 Examination under anesthesia with deeper biopsies confirmed invasive adenocarcinoma consistent with the original rectal tumor.",
+      "rationale": "Deeper biopsies were performed during examination under anesthesia; this is a separate diagnostic biopsy occurrence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "02/20/26 Examination under anesthesia with deeper biopsies confirmed invasive adenocarcinoma consistent with the original rectal tumor.",
+      "temporal_role": "procedure",
+      "concept_ref": {
+        "category": "therapies",
+        "node": "biopsy",
+        "axis": "terms",
+        "state": "biopsy"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-26f41458d75aa4aa"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-04",
+          "approximate": false,
+          "evidence": "Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1."
+        }
+      ],
+      "polarity": "positive",
+      "group": "solid_tumor_extent",
+      "term": "regionally advanced",
+      "date": "2024-04",
+      "source": "document",
+      "evidence": "Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "derivation": {
+        "action": "benchmark_source_review"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1.",
+      "concept_ref": {
+        "category": "solid_tumor_extent",
+        "node": "regionally_advanced",
+        "axis": "terms",
+        "state": "regionally_advanced"
+      },
+      "qualifiers": {},
+      "relative_timing": [],
+      "fact_id": "fact-a34d15fa1a228a5e"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2026-02-20",
+          "approximate": false,
+          "evidence": "02/20/26 Examination under anesthesia with deeper biopsies confirmed invasive adenocarcinoma consistent with the original rectal tumor."
+        }
+      ],
+      "polarity": "positive",
+      "group": "disease_status",
+      "term": "recurrent disease",
+      "date": "2026-02-20",
+      "source": "document",
+      "evidence": "02/20/26 Examination under anesthesia with deeper biopsies confirmed invasive adenocarcinoma consistent with the original rectal tumor.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "derivation": {
+        "action": "benchmark_source_review"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "02/20/26 Examination under anesthesia with deeper biopsies confirmed invasive adenocarcinoma consistent with the original rectal tumor.",
+      "concept_ref": {
+        "category": "disease_status",
+        "node": "disease_status",
+        "axis": "results",
+        "state": "recurrent"
+      },
+      "qualifiers": {},
+      "relative_timing": [],
+      "fact_id": "fact-6c7b799e3a4f39f4"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2026-02-11",
+          "approximate": false,
+          "evidence": "02/11/26 MRI showed a new 1.4 cm focus of restricted diffusion at the original tumor bed abutting the upper internal sphincter. No enlarged pelvic nodes."
+        }
+      ],
+      "polarity": "positive",
+      "group": "solid_tumor_extent",
+      "term": "regional lymph node(s) negative",
+      "date": "2026-02-11",
+      "source": "document",
+      "evidence": "02/11/26 MRI showed a new 1.4 cm focus of restricted diffusion at the original tumor bed abutting the upper internal sphincter. No enlarged pelvic nodes.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "derivation": {
+        "action": "benchmark_source_review"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "02/11/26 MRI showed a new 1.4 cm focus of restricted diffusion at the original tumor bed abutting the upper internal sphincter. No enlarged pelvic nodes.",
+      "concept_ref": {
+        "category": "solid_tumor_extent",
+        "node": "regional_lymph_nodes",
+        "axis": "results",
+        "state": "negative"
+      },
+      "qualifiers": {},
+      "relative_timing": [],
+      "fact_id": "fact-cc2109573762d083"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-04",
+          "approximate": false,
+          "evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining. Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT. CEA was 8.4 ng/mL."
+        }
+      ],
+      "polarity": "positive",
+      "group": "ajcc_m",
+      "term": "M0",
+      "date": "2024-04",
+      "source": "document",
+      "evidence": "No distant metastases on staging CT.",
+      "rationale": "Unprefixed classification established by the reviewed AJCC TNM hierarchy.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "a8d979bc7d816485"
+        ],
+        "source_fact_ids": [
+          "fact-e687e3d00bf39d6f"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining. Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT. CEA was 8.4 ng/mL.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "ajcc_m",
+        "node": "m0",
+        "axis": "terms",
+        "state": "m0"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-0597253aebab4c59"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-04",
+          "approximate": false,
+          "evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining. Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT. CEA was 8.4 ng/mL."
+        }
+      ],
+      "polarity": "positive",
+      "group": "ajcc_n",
+      "term": "N1",
+      "date": "2024-04",
+      "source": "document",
+      "evidence": "Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1.",
+      "rationale": "Unprefixed classification established by the reviewed AJCC TNM hierarchy.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "fd4a96cc1aede0f9"
+        ],
+        "source_fact_ids": [
+          "fact-8f31b74811e3b35f"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining. Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT. CEA was 8.4 ng/mL.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "ajcc_n",
+        "node": "n1",
+        "axis": "terms",
+        "state": "n1"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-43e0bfd971a0139c"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-04",
+          "approximate": false,
+          "evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining. Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT. CEA was 8.4 ng/mL."
+        }
+      ],
+      "polarity": "positive",
+      "group": "ajcc_t",
+      "term": "T3b",
+      "date": "2024-04",
+      "source": "document",
+      "evidence": "Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1.",
+      "rationale": "Unprefixed classification established by the reviewed AJCC TNM hierarchy.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "fee0fd20dee5b878"
+        ],
+        "source_fact_ids": [
+          "fact-15b1f7d69e8f92e4"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "date_evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining. Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT. CEA was 8.4 ng/mL.",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "ajcc_t",
+        "node": "t3b",
+        "axis": "terms",
+        "state": "t3b"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "timing_review": "benchmark_source_review"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-c4f894d4665efbf3"
+    }
+  ],
+  "cancer_contexts": [
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "diagnosis",
+          "value": "2024-04",
+          "approximate": false,
+          "evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining. Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT. CEA was 8.4 ng/mL."
+        }
+      ],
+      "context_ref": "cancer:rectal_cancer",
+      "cancer_term": "Rectal Cancer",
+      "diagnosis_date": "2024-04",
+      "evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining.",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text"
+    }
+  ],
+  "future_treatment_mentions": [
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "status": "planned",
+      "line_of_therapy": "unknown",
+      "modality_labels": [
+        "surgery"
+      ],
+      "drug_or_regimen_mentions": [],
+      "intent_labels": [],
+      "evidence": "Given the location and her current continence, I recommended salvage abdominoperineal resection. She asked about local excision, which I think would be unlikely to give an adequate deep margin. She has agreed to proceed with APR and will meet the stoma nurse next week.",
+      "confidence": "certain",
+      "resource_type": "PlainTextDocument",
+      "resource_id": "test_15",
+      "fhir_path": "PlainTextDocument.text",
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "validation": "supported",
+      "establishment": "derived",
+      "qualifier_verdicts": {
+        "status:planned": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "She agreed to proceed with the recommended APR; it is planned, not documented as performed.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "modality_labels:surgery": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Abdominoperineal resection (APR) is a surgical procedure.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "concepts:therapies/tumor resection": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        },
+        "concepts:treatment_setting/salvage": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        },
+        "concepts:therapies/cancer surgery": {
+          "validation": "supported",
+          "establishment": "derived",
+          "reason": "The recommended APR is surgery for the documented local rectal cancer regrowth, supporting cancer surgery.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "relationship:single": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "The selected plan is one operation, APR; local excision was separately discussed, not combined with it.",
+          "date_validation": null,
+          "source_value_validation": null
+        }
+      },
+      "proposed_labels": {
+        "extracted_conditions": [],
+        "status": "planned",
+        "line_of_therapy": "unknown",
+        "modality_labels": [
+          "surgery"
+        ],
+        "drug_or_regimen_mentions": [],
+        "intent_labels": [],
+        "concepts": [
+          {
+            "group": "therapies",
+            "term": "tumor resection",
+            "evidence": "Given the location and her current continence, I recommended salvage abdominoperineal resection.",
+            "concept_ref": {
+              "category": "therapies",
+              "node": "tumor_resection",
+              "axis": "terms",
+              "state": "tumor_resection"
+            },
+            "validation": "unresolved",
+            "establishment": "derived"
+          },
+          {
+            "group": "treatment_setting",
+            "term": "salvage",
+            "evidence": "Given the location and her current continence, I recommended salvage abdominoperineal resection.",
+            "concept_ref": {
+              "category": "treatment_setting",
+              "node": "salvage",
+              "axis": "terms",
+              "state": "salvage"
+            },
+            "validation": "unresolved",
+            "establishment": "direct"
+          },
+          {
+            "group": "therapies",
+            "term": "cancer surgery",
+            "evidence": "Given the location and her current continence, I recommended salvage abdominoperineal resection. She asked about local excision, which I think would be unlikely to give an adequate deep margin. She has agreed to proceed with APR and will meet the stoma nurse next week.",
+            "concept_ref": {
+              "category": "therapies",
+              "node": "cancer_surgery",
+              "axis": "terms",
+              "state": "cancer_surgery"
+            },
+            "validation": "unresolved",
+            "establishment": "direct"
+          }
+        ],
+        "alternatives": [],
+        "relationship": "single",
+        "steps": []
+      },
+      "concepts": [
+        {
+          "group": "therapies",
+          "term": "tumor resection",
+          "evidence": "Given the location and her current continence, I recommended salvage abdominoperineal resection.",
+          "concept_ref": {
+            "category": "therapies",
+            "node": "tumor_resection",
+            "axis": "terms",
+            "state": "tumor_resection"
+          },
+          "validation": "supported",
+          "establishment": "direct",
+          "rationale": "Future option or qualifier stated explicitly or by a reviewed alias."
+        },
+        {
+          "group": "treatment_setting",
+          "term": "salvage",
+          "evidence": "Given the location and her current continence, I recommended salvage abdominoperineal resection.",
+          "concept_ref": {
+            "category": "treatment_setting",
+            "node": "salvage",
+            "axis": "terms",
+            "state": "salvage"
+          },
+          "validation": "supported",
+          "establishment": "direct",
+          "rationale": "Future option or qualifier stated explicitly or by a reviewed alias."
+        },
+        {
+          "group": "therapies",
+          "term": "cancer surgery",
+          "evidence": "Given the location and her current continence, I recommended salvage abdominoperineal resection. She asked about local excision, which I think would be unlikely to give an adequate deep margin. She has agreed to proceed with APR and will meet the stoma nurse next week.",
+          "concept_ref": {
+            "category": "therapies",
+            "node": "cancer_surgery",
+            "axis": "terms",
+            "state": "cancer_surgery"
+          },
+          "validation": "supported",
+          "establishment": "derived",
+          "rationale": "The recommended APR is surgery for the documented local rectal cancer regrowth, supporting cancer surgery."
+        }
+      ],
+      "alternatives": [],
+      "steps": [],
+      "relationship": "single",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "context_evidence": []
+    },
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "status": "discussed",
+      "line_of_therapy": "unknown",
+      "modality_labels": [
+        "surgery"
+      ],
+      "drug_or_regimen_mentions": [],
+      "intent_labels": [],
+      "evidence": "She asked about local excision, which I think would be unlikely to give an adequate deep margin.",
+      "confidence": "certain",
+      "resource_type": "PlainTextDocument",
+      "resource_id": "test_15",
+      "fhir_path": "PlainTextDocument.text",
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "validation": "supported",
+      "establishment": "derived",
+      "qualifier_verdicts": {
+        "status:discussed": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "She asked about local excision, and the clinician discussed why it was unlikely to provide an adequate margin. It was discussed, not planned.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "modality_labels:surgery": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Local excision is a surgical option, although the clinician considered it unlikely to provide an adequate margin.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "concepts:therapies/tumor resection": {
+          "validation": "supported",
+          "establishment": "derived",
+          "reason": "Local excision of the documented cancer regrowth would surgically remove tumor; the concern about the deep margin reinforces that resection is the option discussed.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "concepts:therapies/cancer surgery": {
+          "validation": "supported",
+          "establishment": "derived",
+          "reason": "The discussed local excision concerns the documented rectal cancer regrowth, making it a cancer-surgery option, not a planned procedure.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "relationship:single": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "The discussed local-excision option is a single procedure, separate from the recommended APR.",
+          "date_validation": null,
+          "source_value_validation": null
+        }
+      },
+      "proposed_labels": {
+        "extracted_conditions": [],
+        "status": "discussed",
+        "line_of_therapy": "unknown",
+        "modality_labels": [
+          "surgery"
+        ],
+        "drug_or_regimen_mentions": [],
+        "intent_labels": [],
+        "concepts": [
+          {
+            "group": "therapies",
+            "term": "tumor resection",
+            "evidence": "She asked about local excision, which I think would be unlikely to give an adequate deep margin.",
+            "concept_ref": {
+              "category": "therapies",
+              "node": "tumor_resection",
+              "axis": "terms",
+              "state": "tumor_resection"
+            },
+            "validation": "unresolved",
+            "establishment": "derived"
+          },
+          {
+            "group": "therapies",
+            "term": "cancer surgery",
+            "evidence": "She asked about local excision, which I think would be unlikely to give an adequate deep margin.",
+            "concept_ref": {
+              "category": "therapies",
+              "node": "cancer_surgery",
+              "axis": "terms",
+              "state": "cancer_surgery"
+            },
+            "validation": "unresolved",
+            "establishment": "direct"
+          }
+        ],
+        "alternatives": [],
+        "relationship": "single",
+        "steps": []
+      },
+      "concepts": [
+        {
+          "group": "therapies",
+          "term": "tumor resection",
+          "evidence": "She asked about local excision, which I think would be unlikely to give an adequate deep margin.",
+          "concept_ref": {
+            "category": "therapies",
+            "node": "tumor_resection",
+            "axis": "terms",
+            "state": "tumor_resection"
+          },
+          "validation": "supported",
+          "establishment": "derived",
+          "rationale": "Local excision of the documented cancer regrowth would surgically remove tumor; the concern about the deep margin reinforces that resection is the option discussed."
+        },
+        {
+          "group": "therapies",
+          "term": "cancer surgery",
+          "evidence": "She asked about local excision, which I think would be unlikely to give an adequate deep margin.",
+          "concept_ref": {
+            "category": "therapies",
+            "node": "cancer_surgery",
+            "axis": "terms",
+            "state": "cancer_surgery"
+          },
+          "validation": "supported",
+          "establishment": "derived",
+          "rationale": "The discussed local excision concerns the documented rectal cancer regrowth, making it a cancer-surgery option, not a planned procedure."
+        }
+      ],
+      "alternatives": [],
+      "steps": [],
+      "relationship": "single",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "context_evidence": []
+    },
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "status": "not planned",
+      "line_of_therapy": "unknown",
+      "modality_labels": [
+        "surgery"
+      ],
+      "drug_or_regimen_mentions": [],
+      "intent_labels": [],
+      "evidence": "The operation provisionally booked for February was cancelled and she elected watch and wait.",
+      "confidence": "certain",
+      "resource_type": "PlainTextDocument",
+      "resource_id": "test_15",
+      "fhir_path": "PlainTextDocument.text",
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "validation": "supported",
+      "establishment": "derived",
+      "qualifier_verdicts": {
+        "status:not planned": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "The earlier provisionally booked operation was cancelled when she elected watch and wait. This status does not negate the later APR plan.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "modality_labels:surgery": {
+          "validation": "supported",
+          "establishment": "derived",
+          "reason": "The cancelled operation in the rectal-cancer watch-and-wait context was a surgical option, not evidence of surgery received.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "concepts:therapies/cancer surgery": {
+          "validation": "supported",
+          "establishment": "derived",
+          "reason": "The provisionally booked operation was cancelled after assessment of the rectal cancer response, supporting its identity as cancer surgery without identifying a specific procedure.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "relationship:single": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "The cancelled option is described as one operation, with no combination or sequence specified.",
+          "date_validation": null,
+          "source_value_validation": null
+        }
+      },
+      "proposed_labels": {
+        "extracted_conditions": [],
+        "status": "not planned",
+        "line_of_therapy": "unknown",
+        "modality_labels": [
+          "surgery"
+        ],
+        "drug_or_regimen_mentions": [],
+        "intent_labels": [],
+        "concepts": [
+          {
+            "group": "therapies",
+            "term": "cancer surgery",
+            "evidence": "The operation provisionally booked for February was cancelled and she elected watch and wait.",
+            "concept_ref": {
+              "category": "therapies",
+              "node": "cancer_surgery",
+              "axis": "terms",
+              "state": "cancer_surgery"
+            },
+            "validation": "unresolved",
+            "establishment": "derived"
+          }
+        ],
+        "alternatives": [],
+        "relationship": "single",
+        "steps": []
+      },
+      "concepts": [
+        {
+          "group": "therapies",
+          "term": "cancer surgery",
+          "evidence": "The operation provisionally booked for February was cancelled and she elected watch and wait.",
+          "concept_ref": {
+            "category": "therapies",
+            "node": "cancer_surgery",
+            "axis": "terms",
+            "state": "cancer_surgery"
+          },
+          "validation": "supported",
+          "establishment": "derived",
+          "rationale": "The provisionally booked operation was cancelled after assessment of the rectal cancer response, supporting its identity as cancer surgery without identifying a specific procedure."
+        }
+      ],
+      "alternatives": [],
+      "steps": [],
+      "relationship": "single",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "context_evidence": []
+    },
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "status": "under consideration",
+      "line_of_therapy": "unknown",
+      "modality_labels": [
+        "systemic therapy"
+      ],
+      "drug_or_regimen_mentions": [],
+      "intent_labels": [],
+      "evidence": "We will review the need for any further systemic treatment once we have the surgical pathology.",
+      "confidence": "certain",
+      "resource_type": "PlainTextDocument",
+      "resource_id": "test_15",
+      "fhir_path": "PlainTextDocument.text",
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "validation": "supported",
+      "establishment": "direct",
+      "qualifier_verdicts": {
+        "status:under consideration": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "The need for further systemic treatment will be reviewed once surgical pathology is available; treatment remains under consideration, not committed.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "modality_labels:systemic therapy": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        },
+        "concepts:therapies/systemic therapy": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        },
+        "relationship:single": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "This conditional mention concerns systemic treatment as one option; it does not establish a combined or ordered treatment plan.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "condition:once we have the surgical pathology": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        }
+      },
+      "proposed_labels": {
+        "extracted_conditions": [
+          {
+            "group": "",
+            "evidence": "once we have the surgical pathology"
+          }
+        ],
+        "status": "under consideration",
+        "line_of_therapy": "unknown",
+        "modality_labels": [
+          "systemic therapy"
+        ],
+        "drug_or_regimen_mentions": [],
+        "intent_labels": [],
+        "concepts": [
+          {
+            "group": "therapies",
+            "term": "systemic therapy",
+            "evidence": "We will review the need for any further systemic treatment once we have the surgical pathology.",
+            "concept_ref": {
+              "category": "therapies",
+              "node": "systemic_therapy",
+              "axis": "terms",
+              "state": "systemic_therapy"
+            },
+            "validation": "unresolved",
+            "establishment": "direct"
+          }
+        ],
+        "alternatives": [],
+        "relationship": "single",
+        "steps": []
+      },
+      "concepts": [
+        {
+          "group": "therapies",
+          "term": "systemic therapy",
+          "evidence": "We will review the need for any further systemic treatment once we have the surgical pathology.",
+          "concept_ref": {
+            "category": "therapies",
+            "node": "systemic_therapy",
+            "axis": "terms",
+            "state": "systemic_therapy"
+          },
+          "validation": "supported",
+          "establishment": "direct",
+          "rationale": "Future option or qualifier stated explicitly or by a reviewed alias."
+        }
+      ],
+      "alternatives": [],
+      "steps": [],
+      "relationship": "single",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06",
+      "condition_evidence": "once we have the surgical pathology",
+      "context_evidence": []
+    }
+  ],
+  "therapy_course_mentions": [
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "course_id": "course-feaf7bb3b416e3fa",
+      "status": "completed",
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "effective": {
+        "precision": "unknown"
+      },
+      "concepts": [
+        {
+          "kind": "tx_ref",
+          "category": "drugs",
+          "term": "capecitabine"
+        },
+        {
+          "kind": "tx_ref",
+          "category": "drugs",
+          "term": "oxaliplatin"
+        },
+        {
+          "kind": "tx_ref",
+          "category": "regimens",
+          "term": "FOLFOX"
+        },
+        {
+          "kind": "tx_ref",
+          "category": "therapies",
+          "term": "radiation therapy"
+        },
+        {
+          "kind": "tx_ref",
+          "category": "therapies",
+          "term": "cancer-directed therapy"
+        }
+      ],
+      "delivery_pattern": "sequential",
+      "delivery_ids": [],
+      "outcomes": [],
+      "evidence": "She received total neoadjuvant therapy. Long-course pelvic radiation with concurrent capecitabine ended 06/28/24. She then completed eight cycles of modified FOLFOX6 between July and November. Oxaliplatin was left out of the last two cycles for sensory neuropathy.",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "proposed_temporal": {},
+      "source_fact_ids": [],
+      "components": [
+        {
+          "temporal_resolution": {},
+          "temporal_evidence": [
+            {
+              "kind": "period",
+              "role": "therapy_occurrence",
+              "end": "2024-06-28",
+              "approximate": false,
+              "evidence": "Long-course pelvic radiation with concurrent capecitabine ended 06/28/24."
+            }
+          ],
+          "component_id": "component-0531267befd62f9a",
+          "concepts": [
+            {
+              "kind": "tx_ref",
+              "category": "drugs",
+              "term": "capecitabine"
+            },
+            {
+              "kind": "tx_ref",
+              "category": "therapies",
+              "term": "radiation therapy"
+            },
+            {
+              "kind": "tx_ref",
+              "category": "therapies",
+              "term": "cancer-directed therapy"
+            }
+          ],
+          "evidence": "Long-course pelvic radiation with concurrent capecitabine ended 06/28/24.",
+          "effective": {
+            "end": "2024-06-28",
+            "precision": "unknown",
+            "end_date": "2024-06-28"
+          },
+          "delivery_pattern": "concurrent",
+          "source_fact_ids": [],
+          "temporal_role": "treatment_period"
+        },
+        {
+          "temporal_resolution": {},
+          "temporal_evidence": [
+            {
+              "kind": "period",
+              "role": "therapy_occurrence",
+              "start": "2024-07",
+              "end": "2024-11",
+              "approximate": false,
+              "evidence": "Long-course pelvic radiation with concurrent capecitabine ended 06/28/24. She then completed eight cycles of modified FOLFOX6 between July and November."
+            }
+          ],
+          "component_id": "component-a1e0c9ad35734d12",
+          "concepts": [
+            {
+              "kind": "tx_ref",
+              "category": "drugs",
+              "term": "oxaliplatin"
+            },
+            {
+              "kind": "tx_ref",
+              "category": "regimens",
+              "term": "FOLFOX"
+            },
+            {
+              "kind": "tx_ref",
+              "category": "therapies",
+              "term": "cancer-directed therapy"
+            }
+          ],
+          "evidence": "She then completed eight cycles of modified FOLFOX6 between July and November. Oxaliplatin was left out of the last two cycles for sensory neuropathy.",
+          "effective": {
+            "start": "2024-07-01",
+            "end": "2024-11-30",
+            "precision": "month",
+            "start_date": "2024-07",
+            "end_date": "2024-11"
+          },
+          "source_fact_ids": [],
+          "temporal_role": "treatment_period"
+        }
+      ]
+    }
+  ],
+  "treatment_counts": [],
+  "measurements": [
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-04",
+          "approximate": false,
+          "evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining. Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT. CEA was 8.4 ng/mL."
+        }
+      ],
+      "name": "extension beyond the muscularis propria",
+      "value": {
+        "type": "Quantity",
+        "value": 4.0,
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "mm",
+          "display": "mm"
+        },
+        "codings": [],
+        "text": "4 mm",
+        "reference_ranges": []
+      },
+      "evidence": "Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1.",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "date": "2024-04",
+      "documentation_date": "2026-03-06",
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "approximate": false,
+      "validation": "supported",
+      "source_fact_ids": [],
+      "measurement_id": "measurement-c5382156a0ac1922"
+    },
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2026-02-11",
+          "approximate": false,
+          "evidence": "02/11/26 MRI showed a new 1.4 cm focus of restricted diffusion at the original tumor bed abutting the upper internal sphincter."
+        }
+      ],
+      "name": "focus of restricted diffusion",
+      "value": {
+        "type": "Quantity",
+        "value": 1.4,
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "cm",
+          "display": "cm"
+        },
+        "codings": [],
+        "text": "1.4 cm",
+        "reference_ranges": []
+      },
+      "evidence": "02/11/26    MRI showed a new 1.4 cm focus of restricted diffusion at the original tumor bed abutting the upper internal sphincter.",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "date": "2026-02-11",
+      "documentation_date": "2026-03-06",
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "site": "original tumor bed abutting the upper internal sphincter",
+      "approximate": false,
+      "validation": "supported",
+      "source_fact_ids": [],
+      "measurement_id": "measurement-e46c81033fe1150d"
+    },
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2026-02-26",
+          "approximate": false,
+          "evidence": "02/26/26 CT chest, abdomen and pelvis showed a solitary 5 mm right lower lobe nodule, new since last year. Too small to characterize. No liver lesions or peritoneal disease. CEA 2.6 ng/mL."
+        }
+      ],
+      "name": "right lower lobe nodule",
+      "value": {
+        "type": "Quantity",
+        "value": 5.0,
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "mm",
+          "display": "mm"
+        },
+        "codings": [],
+        "text": "5 mm",
+        "reference_ranges": []
+      },
+      "evidence": "02/26/26    CT chest, abdomen and pelvis showed a solitary 5 mm right lower lobe nodule, new since last year. Too small to characterize.",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "date": "2026-02-26",
+      "documentation_date": "2026-03-06",
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "site": "right lower lobe",
+      "approximate": false,
+      "validation": "supported",
+      "source_fact_ids": [],
+      "measurement_id": "measurement-cf154eb19dd77cc6"
+    },
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "name": "distance from anal verge",
+      "value": {
+        "type": "Quantity",
+        "value": 2.0,
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "cm",
+          "display": "cm"
+        },
+        "codings": [],
+        "reference_ranges": []
+      },
+      "evidence": "distal edge 2 cm from the anal verge",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "date": "2024-04",
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "approximate": false,
+      "validation": "supported",
+      "source_fact_ids": [],
+      "measurement_id": "measurement-557a0f4f94ab17fe"
+    },
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "name": "modified FOLFOX6 cycles completed",
+      "value": {
+        "type": "Quantity",
+        "value": 8.0,
+        "codings": [],
+        "reference_ranges": []
+      },
+      "evidence": "completed eight cycles of modified FOLFOX6",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "approximate": false,
+      "validation": "supported",
+      "source_fact_ids": [],
+      "measurement_id": "measurement-38dd76d96bd2fa22"
+    },
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "name": "modified FOLFOX6 cycles without oxaliplatin",
+      "value": {
+        "type": "Quantity",
+        "value": 2.0,
+        "codings": [],
+        "reference_ranges": []
+      },
+      "evidence": "Oxaliplatin was left out of the last two cycles",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "approximate": false,
+      "validation": "supported",
+      "source_fact_ids": [],
+      "measurement_id": "measurement-d4c490e7ecd22f45"
+    }
+  ],
+  "sources": [
+    {
+      "resource_type": "PlainTextDocument",
+      "resource_id": "test_15",
+      "fhir_path": "PlainTextDocument.text",
+      "date": "2026-03-06",
+      "source_order": 0,
+      "encounter_refs": [],
+      "reason_refs": [],
+      "resource_links": {},
+      "quote_positions": {
+        "54-year-old": [
+          91
+        ],
+        "Thank you for asking me to see this 54-year-old": [
+          55
+        ],
+        "woman": [
+          103
+        ],
+        "Thank you for asking me to see this 54-year-old woman": [
+          55
+        ],
+        "No distant metastases on staging CT.": [
+          733
+        ],
+        "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining. Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT. CEA was 8.4 ng/mL.": [
+          407
+        ],
+        "Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1.": [
+          613
+        ],
+        "Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining.": [
+          510
+        ],
+        "Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT.": [
+          613
+        ],
+        "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining.": [
+          407
+        ],
+        "02/20/26 Examination under anesthesia with deeper biopsies confirmed invasive adenocarcinoma consistent with the original rectal tumor.": [
+          1839
+        ],
+        "CEA was 8.4 ng/mL.": [
+          770
+        ],
+        "CEA 2.6 ng/mL.": [
+          2149
+        ],
+        "02/26/26 CT chest, abdomen and pelvis showed a solitary 5 mm right lower lobe nodule, new since last year. Too small to characterize. No liver lesions or peritoneal disease. CEA 2.6 ng/mL.": [
+          1975
+        ],
+        "No liver lesions or peritoneal disease.": [
+          2109
+        ],
+        "On reassessment in January 2025 there was a flat white scar with telangiectasia, no palpable mass and no residual restricted diffusion or suspicious nodes on MRI. We felt she had a complete clinical response.": [
+          1127
+        ],
+        "On reassessment in January 2025 there was a flat white scar with telangiectasia, no palpable mass and no residual restricted diffusion or suspicious nodes on MRI.": [
+          1127
+        ],
+        "She received total neoadjuvant therapy.": [
+          789
+        ],
+        "Long-course pelvic radiation with concurrent capecitabine ended 06/28/24.": [
+          829
+        ],
+        "She then completed eight cycles of modified FOLFOX6 between July and November. Oxaliplatin was left out of the last two cycles for sensory neuropathy.": [
+          903
+        ],
+        "She then completed eight cycles of modified FOLFOX6 between July and November.": [
+          903
+        ],
+        "Long-course pelvic radiation with concurrent capecitabine ended 06/28/24. She then completed eight cycles of modified FOLFOX6 between July and November.": [
+          829
+        ],
+        "Long-course pelvic radiation with concurrent capecitabine ended 06/28/24": [
+          829
+        ],
+        "The operation provisionally booked for February was cancelled and she elected watch and wait.": [
+          1336
+        ],
+        "We felt she had a complete clinical response. The operation provisionally booked for February was cancelled and she elected watch and wait.": [
+          1290
+        ],
+        "We felt she had a complete clinical response.": [
+          1290
+        ],
+        "02/03/26 Office flex sig showed a friable nodule within the scar. Superficial biopsies returned granulation tissue and radiation change.": [
+          1548
+        ],
+        "02/11/26 MRI showed a new 1.4 cm focus of restricted diffusion at the original tumor bed abutting the upper internal sphincter. No enlarged pelvic nodes.": [
+          1685
+        ],
+        "Given the location and her current continence, I recommended salvage abdominoperineal resection. She asked about local excision, which I think would be unlikely to give an adequate deep margin. She has agreed to proceed with APR and will meet the stoma nurse next week.": [
+          2473
+        ],
+        "Given the location and her current continence, I recommended salvage abdominoperineal resection.": [
+          2473
+        ],
+        "She asked about local excision, which I think would be unlikely to give an adequate deep margin.": [
+          2570
+        ],
+        "We will review the need for any further systemic treatment once we have the surgical pathology.": [
+          2813
+        ],
+        "once we have the surgical pathology": [
+          2872
+        ],
+        "She received total neoadjuvant therapy. Long-course pelvic radiation with concurrent capecitabine ended 06/28/24. She then completed eight cycles of modified FOLFOX6 between July and November. Oxaliplatin was left out of the last two cycles for sensory neuropathy.": [
+          789
+        ],
+        "02/11/26 MRI showed a new 1.4 cm focus of restricted diffusion at the original tumor bed abutting the upper internal sphincter.": [
+          1685
+        ],
+        "02/26/26 CT chest, abdomen and pelvis showed a solitary 5 mm right lower lobe nodule, new since last year. Too small to characterize.": [
+          1975
+        ],
+        "distal edge 2 cm from the anal verge": [
+          472
+        ],
+        "completed eight cycles of modified FOLFOX6": [
+          912
+        ],
+        "Oxaliplatin was left out of the last two cycles": [
+          982
+        ],
+        "Colorectal surgery - return consultation, 6 March 2026": [
+          0
+        ],
+        "Thank you for asking me to see this 54-year-old woman again.": [
+          55
+        ],
+        "I first met her nearly two years ago when we discussed the likelihood of a permanent colostomy.": [
+          116
+        ],
+        "She has done well on surveillance until recently.": [
+          212
+        ],
+        "In January she noticed a small amount of blood on the tissue and a sense of incomplete emptying.": [
+          262
+        ],
+        "She initially attributed it to her hemorrhoids.": [
+          359
+        ],
+        "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge.": [
+          407
+        ],
+        "She": [
+          212,
+          359,
+          789,
+          903,
+          1054,
+          2265,
+          2570,
+          2667
+        ],
+        "then completed eight cycles of modified FOLFOX6 between July and November.": [
+          907
+        ],
+        "Oxaliplatin was left out of the last two cycles for sensory neuropathy.": [
+          982
+        ],
+        "She still has difficulty fastening the small buttons on her work shirts.": [
+          1054
+        ],
+        "I reviewed the endoscopy photographs from May and September.": [
+          1430
+        ],
+        "The scar looked unchanged at both visits.": [
+          1491
+        ],
+        "Recent work-up": [
+          1533
+        ],
+        "02/03/26 Office flex sig showed a friable nodule within the scar.": [
+          1548
+        ],
+        "Superficial biopsies returned granulation tissue and radiation change. 02/11/26 MRI showed a new 1.4 cm focus of restricted diffusion at the original tumor bed abutting the upper internal sphincter.": [
+          1614
+        ],
+        "No enlarged pelvic nodes. 02/20/26 Examination under anesthesia with deeper biopsies confirmed invasive adenocarcinoma consistent with the original rectal tumor. 02/26/26 CT chest, abdomen and pelvis showed a solitary 5 mm right lower lobe nodule, new since last year.": [
+          1813
+        ],
+        "Too small to characterize.": [
+          2082
+        ],
+        "On digital exam today I can feel a firm ulcer just above the dentate line posteriorly.": [
+          2164
+        ],
+        "Tone is poor.": [
+          2251
+        ],
+        "She has urgency and occasional leakage even with formed stools.": [
+          2265
+        ],
+        "We reviewed her scans at conference yesterday.": [
+          2329
+        ],
+        "This is biopsy-proven local regrowth.": [
+          2376
+        ],
+        "The chest finding will be followed with short interval CT.": [
+          2414
+        ],
+        "She has agreed to proceed with APR and will meet the stoma nurse next week.": [
+          2667
+        ],
+        "Her sister can stay with her for the first two weeks": [
+          2743
+        ],
+        "after discharge.": [
+          2796
+        ]
+      }
+    }
+  ],
+  "source_frames": [
+    {
+      "frame_id": "frame-483af60ac8d3df9b69",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "procedure",
+      "temporal_role": "procedure",
+      "start_offset": 0,
+      "end_offset": 54,
+      "evidence": "Colorectal surgery - return consultation, 6 March 2026",
+      "effective": {
+        "start": "2026-03-06",
+        "end": "2026-03-06",
+        "precision": "day"
+      },
+      "date_evidence": "Colorectal surgery - return consultation, 6 March 2026",
+      "documentation_date": "2026-03-06",
+      "validation": "supported",
+      "basis": "explicit_event"
+    },
+    {
+      "frame_id": "frame-afb2090346aadfbae6",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 55,
+      "end_offset": 115,
+      "evidence": "Thank you for asking me to see this 54-year-old woman again.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-8df0780d6c61d4664c",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 116,
+      "end_offset": 211,
+      "evidence": "I first met her nearly two years ago when we discussed the likelihood of a permanent colostomy.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-77ca75abc9f5d1a1de",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 212,
+      "end_offset": 261,
+      "evidence": "She has done well on surveillance until recently.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-a2d457aa9cb7f0156a",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 262,
+      "end_offset": 358,
+      "evidence": "In January she noticed a small amount of blood on the tissue and a sense of incomplete emptying.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-48cca6f5a398c3f108",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 359,
+      "end_offset": 406,
+      "evidence": "She initially attributed it to her hemorrhoids.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-9e89aedd1a36c2d07f",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "assessment",
+      "temporal_role": "assessment",
+      "start_offset": 407,
+      "end_offset": 509,
+      "evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge.",
+      "effective": {
+        "start": "2024-04-01",
+        "end": "2024-04-30",
+        "precision": "month"
+      },
+      "date_evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge.",
+      "documentation_date": "2026-03-06",
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "validation": "supported",
+      "basis": "explicit_event"
+    },
+    {
+      "frame_id": "frame-4939e45e8d21f2ea03",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 510,
+      "end_offset": 612,
+      "evidence": "Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-9cbd05ca9a6abbcfa0",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 613,
+      "end_offset": 732,
+      "evidence": "Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-985f3f80cc9e1ee1a7",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 733,
+      "end_offset": 769,
+      "evidence": "No distant metastases on staging CT.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-f7692d54a213fb8ace",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 770,
+      "end_offset": 788,
+      "evidence": "CEA was 8.4 ng/mL.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-a8d9a68ae9e2d2af04",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 789,
+      "end_offset": 828,
+      "evidence": "She received total neoadjuvant therapy.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-9d4d8ab9b9339ce623",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 829,
+      "end_offset": 902,
+      "evidence": "Long-course pelvic radiation with concurrent capecitabine ended 06/28/24.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-a551f5b15ae5b56c32",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 903,
+      "end_offset": 906,
+      "evidence": "She",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-222eef56adeeb47298",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 907,
+      "end_offset": 981,
+      "evidence": "then completed eight cycles of modified FOLFOX6 between July and November.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-d9b62b45b68db95dcb",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 982,
+      "end_offset": 1053,
+      "evidence": "Oxaliplatin was left out of the last two cycles for sensory neuropathy.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-c13d5cd11dea3d3092",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1054,
+      "end_offset": 1126,
+      "evidence": "She still has difficulty fastening the small buttons on her work shirts.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-10c85e45ad1f0faa0a",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "assessment",
+      "temporal_role": "assessment",
+      "start_offset": 1127,
+      "end_offset": 1289,
+      "evidence": "On reassessment in January 2025 there was a flat white scar with telangiectasia, no palpable mass and no residual restricted diffusion or suspicious nodes on MRI.",
+      "effective": {
+        "start": "2025-01-01",
+        "end": "2025-01-31",
+        "precision": "month"
+      },
+      "date_evidence": "On reassessment in January 2025 there was a flat white scar with telangiectasia, no palpable mass and no residual restricted diffusion or suspicious nodes on MRI.",
+      "documentation_date": "2026-03-06",
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "validation": "supported",
+      "basis": "explicit_event"
+    },
+    {
+      "frame_id": "frame-894d09688f1bb8b61d",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1290,
+      "end_offset": 1335,
+      "evidence": "We felt she had a complete clinical response.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-a158bae6b115955f2c",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1336,
+      "end_offset": 1429,
+      "evidence": "The operation provisionally booked for February was cancelled and she elected watch and wait.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-1f42f2267e38441762",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1430,
+      "end_offset": 1490,
+      "evidence": "I reviewed the endoscopy photographs from May and September.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-84dbc8a7e99e79f0fa",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1491,
+      "end_offset": 1532,
+      "evidence": "The scar looked unchanged at both visits.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-d38886e10771328cdf",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1533,
+      "end_offset": 1547,
+      "evidence": "Recent work-up",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-da9d239e928473f020",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1548,
+      "end_offset": 1613,
+      "evidence": "02/03/26 Office flex sig showed a friable nodule within the scar.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-ff378656e9a676193c",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1614,
+      "end_offset": 1812,
+      "evidence": "Superficial biopsies returned granulation tissue and radiation change. 02/11/26 MRI showed a new 1.4 cm focus of restricted diffusion at the original tumor bed abutting the upper internal sphincter.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-2b339f8a82b38348f4",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1813,
+      "end_offset": 2081,
+      "evidence": "No enlarged pelvic nodes. 02/20/26 Examination under anesthesia with deeper biopsies confirmed invasive adenocarcinoma consistent with the original rectal tumor. 02/26/26 CT chest, abdomen and pelvis showed a solitary 5 mm right lower lobe nodule, new since last year.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-fc81bc20d6f14676e5",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2082,
+      "end_offset": 2108,
+      "evidence": "Too small to characterize.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-d34683d0ce37a2c7b4",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2109,
+      "end_offset": 2148,
+      "evidence": "No liver lesions or peritoneal disease.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-8997c2ccf2f4050ab5",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2149,
+      "end_offset": 2163,
+      "evidence": "CEA 2.6 ng/mL.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-80cd6b0812a3eecc95",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2164,
+      "end_offset": 2250,
+      "evidence": "On digital exam today I can feel a firm ulcer just above the dentate line posteriorly.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-49d0bed48f8a5c0de2",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2251,
+      "end_offset": 2264,
+      "evidence": "Tone is poor.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-b18b16d1afb30e1778",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2265,
+      "end_offset": 2328,
+      "evidence": "She has urgency and occasional leakage even with formed stools.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-d9acb934952c1333ed",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2329,
+      "end_offset": 2375,
+      "evidence": "We reviewed her scans at conference yesterday.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-8ba50a9e7223a1b7f8",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2376,
+      "end_offset": 2413,
+      "evidence": "This is biopsy-proven local regrowth.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-ef1e82e6abc8c15700",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2414,
+      "end_offset": 2472,
+      "evidence": "The chest finding will be followed with short interval CT.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-cff0d2dbf0f088014d",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2473,
+      "end_offset": 2569,
+      "evidence": "Given the location and her current continence, I recommended salvage abdominoperineal resection.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-2ffe7816276eed9d84",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2570,
+      "end_offset": 2666,
+      "evidence": "She asked about local excision, which I think would be unlikely to give an adequate deep margin.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-bdd0bc5e08617a0063",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2667,
+      "end_offset": 2742,
+      "evidence": "She has agreed to proceed with APR and will meet the stoma nurse next week.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-afe4667645231208ef",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2743,
+      "end_offset": 2795,
+      "evidence": "Her sister can stay with her for the first two weeks",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-a65fe9a568bec23e1a",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2796,
+      "end_offset": 2812,
+      "evidence": "after discharge.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-c22f79fb497cdcb308",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2813,
+      "end_offset": 2908,
+      "evidence": "We will review the need for any further systemic treatment once we have the surgical pathology.",
+      "effective": {
+        "precision": "unknown"
+      },
+      "documentation_date": "2026-03-06",
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-0c0a8ed266415f8710",
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "kind": "assessment",
+      "temporal_role": "assessment",
+      "start_offset": 407,
+      "end_offset": 788,
+      "evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining. Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT. CEA was 8.4 ng/mL.",
+      "effective": {
+        "start": "2024-04-01",
+        "end": "2024-04-30",
+        "precision": "month"
+      },
+      "date_evidence": "At presentation in April 2024 she had a low rectal mass with its distal edge 2 cm from the anal verge. Biopsy showed moderately differentiated adenocarcinoma with intact MLH1, PMS2, MSH2 and MSH6 staining. Rectal protocol MRI showed 4 mm of extension beyond the muscularis propria and two suspicious mesorectal nodes, cT3bN1. No distant metastases on staging CT. CEA was 8.4 ng/mL.",
+      "documentation_date": "2026-03-06",
+      "cancer_context_ref": "cancer:rectal_cancer",
+      "validation": "supported",
+      "basis": "dated_paragraph"
+    }
+  ],
+  "source_documents": [
+    {
+      "source_ref": "PlainTextDocument/test_15:PlainTextDocument.text",
+      "documentation_date": "2026-03-06"
+    }
+  ],
+  "cancer_related_unmatched_terms": [],
+  "warnings": [],
+  "errors": [],
+  "debug_artifacts": {
+    "benchmark_curation": {
+      "kind": "source_curated_text_benchmark",
+      "curated_at": "2026-12-12T15:38:04+00:00",
+      "source_sha256": "c04d75ea968cee1b397ad4a8188f1b6348d0ff3f71fd6def35c05a8be77929c3",
+      "prior_reference_sha256": "bc670803d010f4115de6cf10b45ad4b1c688a423d9c57d5f58bacfbbb8c5f057",
+      "prior_reference": "local curated holdout",
+      "extraction_sha256": "9156d76b0ac7534fe22297ddd21796e241c89f0188d9cb9ddbb76a50e23b1f46",
+      "review": "Preserved local staging, end-dated chemoradiation, oxaliplatin omissions, complete clinical response, and biopsy-confirmed local regrowth. The 5 mm lung nodule remains indeterminate. The cancelled operation and the later planned salvage APR remain distinct.",
+      "removed_records": [
+        "Removed disease_status/recurrent disease"
+      ]
+    }
+  },
+  "llm_usage": {},
+  "allow_interpretation": true
+}
