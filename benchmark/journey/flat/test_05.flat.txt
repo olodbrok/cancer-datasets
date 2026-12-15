@@ -3,9 +3,8 @@ ajcc_m	cM1
 ajcc_m	M0
 ajcc_m	M1
 ajcc_m	pM1
-ajcc_t	T2
-ajcc_t	ypT2
 biomarkers	ER negative
+biomarkers	HER2 expression zero
 biomarkers	HER2 status negative
 biomarkers	HR negative
 biomarkers	PD-L1 CPS >= 1 and < 5
@@ -49,7 +48,6 @@ performance	ECOG 1
 regimens	ddAC-T
 residual_disease	no residual disease
 residual_disease	residual disease
-solid_tumor_extent	distant lymph node(s) positive
 solid_tumor_extent	distant metastases
 solid_tumor_extent	locally advanced
 solid_tumor_extent	lymph node(s) positive
@@ -66,6 +64,7 @@ therapies	chemotherapy
 therapies	lymphadenectomy
 therapies	radiation therapy
 therapies	systemic therapy
+therapies	tumor resection
 treatment_setting	adjuvant setting
 treatment_setting	neoadjuvant setting
 proposed_therapies:
@@ -78,5 +77,5 @@ proposed_therapies/drug_classes	ADC
 proposed_therapies/drug_classes	Trop-2 ADC
 proposed_therapies/therapies	targeted therapy
 proposed_therapies/drug_classes	monoclonal antibodies
-proposed_therapies/drug_classes	bone-targeted
 proposed_therapies/therapies	radiation therapy
+proposed_therapies/drug_classes	bone-targeted

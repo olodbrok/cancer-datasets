@@ -1,0 +1,181 @@
+{
+  "patient_id": "test_14",
+  "extract_sha256": "da7090e6443593e3f013d2012b90dffbb97196bfc39bcdb03da91069b47179cc",
+  "events": [
+    {
+      "document_sequence": 1,
+      "event": "Initial November 2021 findings and measurements",
+      "members": [
+        "fact-59feef7a71b163f2",
+        "fact-7dfdb77744c65a1e",
+        "fact-f63a70b0708b2533",
+        "measurement-931e88d40e785527",
+        "measurement-3fc751be9ee7a026"
+      ]
+    },
+    {
+      "document_sequence": 2,
+      "event": "December marrow, cytogenetics and diagnosis",
+      "members": [
+        "cancer:multiple_myeloma",
+        "fact-ad5585a2951341a7",
+        "fact-bbf349970cfbcf1e",
+        "fact-251cba1fb886f264",
+        "fact-a9b68e67d1a6d940",
+        "measurement-13e90272c72d7802"
+      ]
+    },
+    {
+      "document_sequence": 3,
+      "event": "Palliative radiation before induction",
+      "members": [
+        "fact-fa63d8e3a5e3db21",
+        "fact-ea41dd6b2244a3c7",
+        "course-e20535942c196249"
+      ]
+    },
+    {
+      "document_sequence": 4,
+      "event": "December VRd initiation",
+      "members": [
+        "fact-f6b9f5b125774b1e",
+        "course-54c3cd7272e897f3"
+      ]
+    },
+    {
+      "document_sequence": 5,
+      "event": "Bortezomib schedule change after cycle two",
+      "members": [
+        "fact-5bee0c83b66cc81d"
+      ]
+    },
+    {
+      "document_sequence": 6,
+      "event": "Response after five cycles",
+      "members": [
+        "fact-47acf0ccb03505dd"
+      ]
+    },
+    {
+      "document_sequence": 7,
+      "event": "High-dose melphalan conditioning",
+      "members": [
+        "fact-f834ebabbe96bc46",
+        "component-40911efdc1763f4c"
+      ]
+    },
+    {
+      "document_sequence": 8,
+      "event": "May 2022 stem cell infusion",
+      "members": [
+        "fact-f3f9138a27671a6e",
+        "component-327a3e87340c2f5f"
+      ]
+    },
+    {
+      "document_sequence": 9,
+      "event": "Day 100 marrow",
+      "members": [
+        "measurement-cd47e3815a69050c"
+      ]
+    },
+    {
+      "document_sequence": 10,
+      "event": "September maintenance initiation",
+      "members": [
+        "fact-a5c94b2f3720a2d8",
+        "fact-9b3a13b553493a75",
+        "course-c5b0c8be28f5556a"
+      ]
+    },
+    {
+      "document_sequence": 11,
+      "event": "Reappearance of the original peak in late 2024",
+      "members": [
+        "fact-c7d03c43c0dd90e6"
+      ]
+    },
+    {
+      "document_sequence": 12,
+      "event": "Progression on maintenance, March 2025 marrow and last lenalidomide dose",
+      "members": [
+        "fact-01055b2475c5a849",
+        "fact-5ed7a0288aee5f6a",
+        "fact-a63f5aeb51ac1b18",
+        "fact-49cb774073598f04",
+        "measurement-2769f8e6fa33e592",
+        "measurement-479dbe2ac242042d"
+      ]
+    },
+    {
+      "document_sequence": 13,
+      "event": "March discussion of another transplant",
+      "members": [
+        "future_treatment_mentions/2"
+      ]
+    },
+    {
+      "document_sequence": 14,
+      "event": "April 15 daratumumab and dexamethasone initiation",
+      "members": [
+        "fact-8220ac67353a55cd",
+        "fact-d065ea0514cec98d",
+        "course-281da35012840397",
+        "component-9dc15f0a4dcb2721"
+      ]
+    },
+    {
+      "document_sequence": 15,
+      "event": "Day 8 pomalidomide start",
+      "members": [
+        "fact-f5fb2002aac12273",
+        "component-fab1a86d79d5dd57"
+      ]
+    },
+    {
+      "document_sequence": 16,
+      "event": "Cycle 4 delay for pneumonia",
+      "members": [
+        "fact-c2e07f399cd9da48"
+      ]
+    },
+    {
+      "document_sequence": 17,
+      "event": "October 7 laboratory panel",
+      "members": [
+        "fact-97ecff1085824ee6",
+        "fact-0f9d953acf5370f7",
+        "fact-7fffa8048b8e6548",
+        "fact-1a951c8f94700fb3",
+        "measurement-ca035649467760a2",
+        "measurement-d5c3cf7af955e519",
+        "measurement-5ce7e6f25e98f548",
+        "measurement-fb979ef19d2194e1",
+        "measurement-0c54d359854705cc"
+      ]
+    },
+    {
+      "document_sequence": 18,
+      "event": "October 14 review of six completed cycles and further treatment decisions",
+      "members": [
+        "measurement-2adc0a92cc732e8f",
+        "future_treatment_mentions/0",
+        "future_treatment_mentions/1"
+      ]
+    },
+    {
+      "document_sequence": null,
+      "event": "Conditioning and infusion are separate components of one course",
+      "members": [
+        "course-d8cb741358017107"
+      ]
+    },
+    {
+      "document_sequence": null,
+      "event": "Neutropenia interrupted maintenance twice without a stated relationship to relapse",
+      "members": [
+        "fact-c15b00f1b7f024f8"
+      ]
+    }
+  ]
+}

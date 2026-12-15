@@ -1,52 +1,59 @@
 patient_id:	test_08
 bundle_path:	textfiles/test_08.txt
 input_type:	plain_text
-run_time:	2026-12-11T18:56:22Z
+run_time:	2026-12-14T06:45:25Z
+# episode_position orders facts and treatment decisions within each episode. Ties leave order open. Blanks are unplaced.
+# sequence orders observations on one clinical axis within the cancer context (# established, ~ approximate, #? unresolved).
+# Planned dates describe intended treatment. The decision position uses note order or documentation time.
+# course_id groups treatment events. course_relationship shows components, ordered steps or alternatives. ? marks unresolved grouping.
 matched_terms:
-date	documentation_date	cancer	status	category	term	sequence	value	source_key
-2024	unknown	Non-Small Cell Lung Cancer	fact	ajcc_m	M1			
-2024	unknown	Non-Small Cell Lung Cancer	fact	broad_disease_stage	advanced stage			
-2024	unknown	Non-Small Cell Lung Cancer	fact	cancers	Lung Cancer			
-2024	unknown	Non-Small Cell Lung Cancer	fact	cancers	Non-Small Cell Lung Cancer			
-2024	unknown	Non-Small Cell Lung Cancer	fact	cancers	Solid Tumor			
-2024	unknown	Non-Small Cell Lung Cancer	fact	disease_status	newly diagnosed disease			
-2024	unknown	Non-Small Cell Lung Cancer	fact	histologic_invasiveness	invasive			
-2024	unknown	Non-Small Cell Lung Cancer	fact	histologies	adenocarcinoma			
-2024	unknown	Non-Small Cell Lung Cancer	fact	histologies	carcinoma			
-2024	unknown	Non-Small Cell Lung Cancer	fact	histologies	epithelial			
-2024	unknown	Non-Small Cell Lung Cancer	fact	histologies	non-small cell			
-2024	unknown	Non-Small Cell Lung Cancer	fact	solid_tumor_extent	distant metastases			
-2024	unknown	Non-Small Cell Lung Cancer	fact	stages	Stage IV			
-unknown	unknown	Non-Small Cell Lung Cancer	fact	age	60 <= age < 70			
-unknown	unknown	Non-Small Cell Lung Cancer	fact	biomarkers	EGFR aberration detected			
-unknown	unknown	Non-Small Cell Lung Cancer	fact	biomarkers	EGFR exon 19 deletion detected			
-unknown	unknown	Non-Small Cell Lung Cancer	fact	biomarkers	EGFR mutation detected			
-unknown	unknown	Non-Small Cell Lung Cancer	fact	biomarkers	No ALK rearrangement detected			
-unknown	unknown	Non-Small Cell Lung Cancer	fact	biomarkers	No ROS1 rearrangement detected			
-unknown	unknown	Non-Small Cell Lung Cancer	fact	biomarkers	PD-L1 value reported		20.0 %	
-unknown	unknown	Non-Small Cell Lung Cancer	fact	clinical_conditions	anemia			
-unknown	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	EGFR inhibitors			
-unknown	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	EGFR inhibitors			
-unknown	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	EGFR tyrosine kinase inhibitors			
-unknown	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	tyrosine kinase inhibitors			
-unknown	unknown	Non-Small Cell Lung Cancer	fact	drugs	osimertinib			
-unknown	unknown	Non-Small Cell Lung Cancer	fact	gender	male			
-unknown	unknown	Non-Small Cell Lung Cancer	fact	lab_values	Hb low			
-unknown	unknown	Non-Small Cell Lung Cancer	fact	lab_values	LDH high			
-unknown	unknown	Non-Small Cell Lung Cancer	fact	lines_of_therapy	first line			
-unknown	unknown	Non-Small Cell Lung Cancer	fact	metastatic_sites	bone metastases			
-unknown	unknown	Non-Small Cell Lung Cancer	fact	metastatic_sites	bone metastases			
-unknown	unknown	Non-Small Cell Lung Cancer	fact	metastatic_sites	lung metastases			
-unknown	unknown	Non-Small Cell Lung Cancer	fact	metastatic_sites	visceral metastases			
-unknown	unknown	Non-Small Cell Lung Cancer	fact	performance	ECOG 1		1.0	
-unknown	unknown	Non-Small Cell Lung Cancer	fact	therapeutic_response	partial response	#?		
-unknown	unknown	Non-Small Cell Lung Cancer	fact	therapeutic_response	progressive disease	#?		
-unknown	unknown	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy			
-unknown	unknown	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy			
-unknown	unknown	Non-Small Cell Lung Cancer	fact	therapies	systemic therapy			
-unknown	unknown	Non-Small Cell Lung Cancer	fact	therapies	targeted therapy			
-unknown	unknown	Non-Small Cell Lung Cancer	fact	therapies	targeted therapy			
-unknown	unknown	Non-Small Cell Lung Cancer	option	therapies	systemic therapy			
-unknown	unknown	Non-Small Cell Lung Cancer	option	lines_of_therapy	second line			
-unknown	unknown	Non-Small Cell Lung Cancer	option	therapies	cancer-directed therapy			
-unknown	unknown	Non-Small Cell Lung Cancer	option	therapies	clinical trial			
+date	end_date	documented	cancer	episode_position	type	category	term	value	sequence	status	course_id	course_relationship
+2024	unknown	unknown	Non-Small Cell Lung Cancer	1	fact	ajcc_m	M1		#?			
+2024	unknown	unknown	Non-Small Cell Lung Cancer	1	fact	ajcc_m	M1		#?			
+2024	unknown	unknown	Non-Small Cell Lung Cancer	1	fact	biomarkers	EGFR aberration detected					
+2024	unknown	unknown	Non-Small Cell Lung Cancer	1	fact	biomarkers	EGFR exon 19 deletion detected					
+2024	unknown	unknown	Non-Small Cell Lung Cancer	1	fact	biomarkers	EGFR mutation detected					
+2024	unknown	unknown	Non-Small Cell Lung Cancer	1	fact	biomarkers	No ALK rearrangement detected					
+2024	unknown	unknown	Non-Small Cell Lung Cancer	1	fact	biomarkers	No ROS1 rearrangement detected					
+2024	unknown	unknown	Non-Small Cell Lung Cancer	1	fact	biomarkers	PD-L1 value reported	20.0 %				
+2024	unknown	unknown	Non-Small Cell Lung Cancer	1	fact	broad_disease_stage	advanced stage					
+2024	unknown	unknown	Non-Small Cell Lung Cancer	1	fact	cancers	Lung Cancer					
+2024	unknown	unknown	Non-Small Cell Lung Cancer	1	fact	cancers	Non-Small Cell Lung Cancer					
+2024	unknown	unknown	Non-Small Cell Lung Cancer	1	fact	cancers	Solid Tumor					
+2024	unknown	unknown	Non-Small Cell Lung Cancer	1	fact	disease_status	newly diagnosed disease					
+2024	unknown	unknown	Non-Small Cell Lung Cancer	1	fact	histologic_invasiveness	invasive					
+2024	unknown	unknown	Non-Small Cell Lung Cancer	1	fact	histologies	adenocarcinoma					
+2024	unknown	unknown	Non-Small Cell Lung Cancer	1	fact	histologies	carcinoma					
+2024	unknown	unknown	Non-Small Cell Lung Cancer	1	fact	histologies	epithelial					
+2024	unknown	unknown	Non-Small Cell Lung Cancer	1	fact	histologies	non-small cell					
+2024	unknown	unknown	Non-Small Cell Lung Cancer	1	fact	metastatic_sites	bone metastases		~1			
+2024	unknown	unknown	Non-Small Cell Lung Cancer	1	fact	solid_tumor_extent	distant metastases		#?			
+2024	unknown	unknown	Non-Small Cell Lung Cancer	1	fact	solid_tumor_extent	distant metastases		#?			
+2024	unknown	unknown	Non-Small Cell Lung Cancer	1	fact	stages	Stage IV		#?			
+2024	unknown	unknown	Non-Small Cell Lung Cancer	1	fact	stages	Stage IV		#?			
+unknown	unknown	unknown	Non-Small Cell Lung Cancer	2	fact	drug_classes	EGFR inhibitors		~1	started	C1	
+unknown	unknown	unknown	Non-Small Cell Lung Cancer	2	fact	drug_classes	EGFR tyrosine kinase inhibitors			started	C1	
+unknown	unknown	unknown	Non-Small Cell Lung Cancer	2	fact	drug_classes	tyrosine kinase inhibitors			started	C1	
+unknown	unknown	unknown	Non-Small Cell Lung Cancer	2	fact	drugs	osimertinib			started	C1	
+unknown	unknown	unknown	Non-Small Cell Lung Cancer	2	fact	lines_of_therapy	first line					
+unknown	unknown	unknown	Non-Small Cell Lung Cancer	2	fact	therapies	cancer-directed therapy		~1	started	C1	
+unknown	unknown	unknown	Non-Small Cell Lung Cancer	2	fact	therapies	systemic therapy			started	C1	
+unknown	unknown	unknown	Non-Small Cell Lung Cancer	2	fact	therapies	targeted therapy		~1	started	C1	
+unknown	unknown	unknown	Non-Small Cell Lung Cancer	3	fact	therapeutic_response	partial response		~1			
+unknown	unknown	unknown	Non-Small Cell Lung Cancer	4	fact	clinical_conditions	anemia					
+unknown	unknown	unknown	Non-Small Cell Lung Cancer	4	fact	drug_classes	EGFR inhibitors		~2	received		
+unknown	unknown	unknown	Non-Small Cell Lung Cancer	4	fact	lab_values	Hb low					
+unknown	unknown	unknown	Non-Small Cell Lung Cancer	4	fact	lab_values	LDH high					
+unknown	unknown	unknown	Non-Small Cell Lung Cancer	4	fact	metastatic_sites	bone metastases		~2			
+unknown	unknown	unknown	Non-Small Cell Lung Cancer	4	fact	metastatic_sites	lung metastases					
+unknown	unknown	unknown	Non-Small Cell Lung Cancer	4	fact	metastatic_sites	visceral metastases					
+unknown	unknown	unknown	Non-Small Cell Lung Cancer	4	fact	performance	ECOG 1	1.0				
+unknown	unknown	unknown	Non-Small Cell Lung Cancer	4	fact	therapeutic_response	progressive disease		~2			
+unknown	unknown	unknown	Non-Small Cell Lung Cancer	4	fact	therapies	cancer-directed therapy		~2	received		
+unknown	unknown	unknown	Non-Small Cell Lung Cancer	4	fact	therapies	targeted therapy		~2	received		
+unknown	unknown	unknown	Non-Small Cell Lung Cancer	5	option	therapies	clinical trial			under consideration		single
+unknown	unknown	unknown	Non-Small Cell Lung Cancer	5	option	lines_of_therapy	second line			under consideration		single
+unknown	unknown	unknown	Non-Small Cell Lung Cancer	5	option	therapies	systemic therapy			under consideration		single
+unknown	unknown	unknown	Non-Small Cell Lung Cancer	5	option	therapies	cancer-directed therapy			under consideration		single
+unknown	unknown	unknown	Non-Small Cell Lung Cancer		fact	age	60 <= age < 70					
+unknown	unknown	unknown	Non-Small Cell Lung Cancer		fact	gender	male					

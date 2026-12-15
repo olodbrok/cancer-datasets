@@ -2,43 +2,45 @@ patient_id:	test_14
 bundle_path:	textfiles/test_14.txt
 input_type:	plain_text
 run_time:	2026-12-12T06:27:43Z
+# episode_position orders facts and treatment decisions within each source cancer context. Ties leave order open. Blanks are unplaced.
+# sequence orders observations on one clinical axis within the cancer context (# established, ~ approximate, #? unresolved).
 matched_terms:
-date	documentation_date	cancer	status	category	term	value	source_key
-2021-11	2025-10-14	Multiple Myeloma	fact	lab_values	Hb value reported	8.7 g/dL	
-2021-11	2025-10-14	Multiple Myeloma	fact	lab_values	creatinine value reported	1.1 mg/dL	
-2021-12	2025-10-14	Multiple Myeloma	fact	cancers	Multiple Myeloma		
-2021-12	2025-10-14	Multiple Myeloma	fact	myeloma_extent	systemic myeloma		
-2021-12	2025-10-14	Multiple Myeloma	fact	regimens	VRd		
-2021-12	2025-10-14	Multiple Myeloma	fact	disease_status	newly diagnosed disease		
-2022-05-20	2025-10-14	Multiple Myeloma	fact	therapies	autologous hematopoietic stem cell transplantation		
-2022-09	2025-10-14	Multiple Myeloma	fact	treatment_setting	maintenance		
-2022-09	2025-10-14	Multiple Myeloma	fact	drugs	lenalidomide		
-2024	2025-10-14	Multiple Myeloma	fact	disease_status	relapsed disease		
-2025-03	2025-10-14	Multiple Myeloma	fact	disease_status	lenalidomide refractory disease		
-2025-03	2025-10-14	Multiple Myeloma	fact	therapeutic_response	progressive disease		
-2025-03	2025-10-14	Multiple Myeloma	fact	drugs	lenalidomide		
-2025-04-15	2025-10-14	Multiple Myeloma	fact	drugs	daratumumab		
-2025-04-15	2025-10-14	Multiple Myeloma	fact	drugs	dexamethasone		
-2025-10-07	2025-10-14	Multiple Myeloma	fact	lab_values	Hb value reported	11.6 g/dL	
-2025-10-07	2025-10-14	Multiple Myeloma	fact	lab_values	ANC value reported	1.4 x 10^9/L	
-2025-10-07	2025-10-14	Multiple Myeloma	fact	lab_values	platelet count value reported	134.0 x 10^9/L	
-2025-10-07	2025-10-14	Multiple Myeloma	fact	lab_values	creatinine value reported	1.02 mg/dL	
-2025-10-14	2025-10-14	unknown	fact	age	60 <= age < 70		
-2025-10-14	2025-10-14	unknown	fact	gender	male		
-unknown	2025-10-14	Multiple Myeloma	fact	biomarkers	No del(17p) deletion detected		
-unknown	2025-10-14	Multiple Myeloma	fact	clinical_conditions	neutropenia		
-unknown	2025-10-14	Multiple Myeloma	fact	clinical_conditions	current or history of interstitial lung disease (ILD) or pneumonia		
-unknown	2025-10-14	Multiple Myeloma	fact	therapeutic_response	partial response		
-unknown	2025-10-14	Multiple Myeloma	fact	treatment_intent	palliative intent		
-unknown	2025-10-14	Multiple Myeloma	fact	drugs	bortezomib		
-unknown	2025-10-14	Multiple Myeloma	fact	drugs	melphalan		
-unknown	2025-10-14	Multiple Myeloma	fact	drugs	lenalidomide		
-unknown	2025-10-14	Multiple Myeloma	fact	drugs	pomalidomide		
-unknown	2025-10-14	Multiple Myeloma	fact	therapies	radiation therapy		
-unknown	2025-10-14	Multiple Myeloma	fact	hematologic_extent	disseminated or systemic		
-unknown	2025-10-14	Multiple Myeloma	option	unclassified	He would like to defer another marrow exam until his next visit here.		
-unknown	2025-10-14	Multiple Myeloma	planned	drugs	dexamethasone		
-unknown	2025-10-14	Multiple Myeloma	planned	therapies	systemic therapy		
-unknown	2025-10-14	Multiple Myeloma	planned	drugs	daratumumab		
-unknown	2025-10-14	Multiple Myeloma	planned	drugs	pomalidomide		
-unknown	2025-10-14	Multiple Myeloma	option	therapies	cellular therapy		
+date	end_date	documented	cancer	episode_position	type	category	term	value	sequence	status
+2021-11	unknown	2025-10-14	Multiple Myeloma	1	fact	lab_values	Hb value reported	8.7 g/dL	#1	
+2021-11	unknown	2025-10-14	Multiple Myeloma	1	fact	lab_values	creatinine value reported	1.1 mg/dL	#1	
+unknown	unknown	2025-10-14	Multiple Myeloma	1	fact	hematologic_extent	disseminated or systemic			
+2021-12	unknown	2025-10-14	Multiple Myeloma	2	fact	cancers	Multiple Myeloma			
+2021-12	unknown	2025-10-14	Multiple Myeloma	2	fact	myeloma_extent	systemic myeloma			
+2021-12	unknown	2025-10-14	Multiple Myeloma	2	fact	disease_status	newly diagnosed disease		#1	
+unknown	unknown	2025-10-14	Multiple Myeloma	2	fact	biomarkers	No del(17p) deletion detected			
+unknown	unknown	2025-10-14	Multiple Myeloma	3	fact	treatment_intent	palliative intent			
+unknown	unknown	2025-10-14	Multiple Myeloma	3	fact	therapies	radiation therapy			received
+2021-12	unknown	2025-10-14	Multiple Myeloma	4	fact	regimens	VRd			started
+unknown	unknown	2025-10-14	Multiple Myeloma	5	fact	drugs	bortezomib			received
+unknown	unknown	2025-10-14	Multiple Myeloma	6	fact	therapeutic_response	partial response		~1	
+unknown	unknown	2025-10-14	Multiple Myeloma	7	fact	drugs	melphalan			received
+2022-05-20	unknown	2025-10-14	Multiple Myeloma	8	fact	therapies	autologous hematopoietic stem cell transplantation			
+2022-09	unknown	2025-10-14	Multiple Myeloma	9	fact	treatment_setting	maintenance			
+2022-09	unknown	2025-10-14	Multiple Myeloma	9	fact	drugs	lenalidomide		~1	started
+2024	unknown	2025-10-14	Multiple Myeloma	10	fact	disease_status	relapsed disease		#2	
+2025-03	unknown	2025-10-14	Multiple Myeloma	11	fact	disease_status	lenalidomide refractory disease		#3	
+2025-03	unknown	2025-10-14	Multiple Myeloma	11	fact	therapeutic_response	progressive disease		~2	
+2025-03	unknown	2025-10-14	Multiple Myeloma	11	fact	drugs	lenalidomide		~2	received
+unknown	2025-03	2025-10-14	Multiple Myeloma	11	fact	drugs	lenalidomide		~2	received
+unknown	unknown	2025-10-14	Multiple Myeloma	12	option	therapies	cellular therapy			discussed
+2025-04-15	unknown	2025-10-14	Multiple Myeloma	13	fact	drugs	daratumumab			started
+2025-04-15	unknown	2025-10-14	Multiple Myeloma	13	fact	drugs	dexamethasone			started
+unknown	unknown	2025-10-14	Multiple Myeloma	14	fact	drugs	pomalidomide			started
+unknown	unknown	2025-10-14	Multiple Myeloma	15	fact	clinical_conditions	current or history of interstitial lung disease (ILD) or pneumonia			
+2025-10-07	unknown	2025-10-14	Multiple Myeloma	16	fact	lab_values	Hb value reported	11.6 g/dL	#2	
+2025-10-07	unknown	2025-10-14	Multiple Myeloma	16	fact	lab_values	ANC value reported	1.4 x 10^9/L		
+2025-10-07	unknown	2025-10-14	Multiple Myeloma	16	fact	lab_values	platelet count value reported	134.0 x 10^9/L		
+2025-10-07	unknown	2025-10-14	Multiple Myeloma	16	fact	lab_values	creatinine value reported	1.02 mg/dL	#2	
+unknown	unknown	2025-10-14	Multiple Myeloma	17	option	unclassified	He would like to defer another marrow exam until his next visit here.			under consideration
+unknown	unknown	2025-10-14	Multiple Myeloma	17	planned	drugs	dexamethasone			planned
+unknown	unknown	2025-10-14	Multiple Myeloma	17	planned	therapies	systemic therapy			planned
+unknown	unknown	2025-10-14	Multiple Myeloma	17	planned	drugs	daratumumab			planned
+unknown	unknown	2025-10-14	Multiple Myeloma	17	planned	drugs	pomalidomide			planned
+unknown	unknown	2025-10-14	Multiple Myeloma		fact	clinical_conditions	neutropenia			
+2025-10-14	unknown	2025-10-14	unknown		fact	age	60 <= age < 70			
+2025-10-14	unknown	2025-10-14	unknown		fact	gender	male			

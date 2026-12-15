@@ -3,10 +3,12 @@
   "patient_id": "test_11",
   "bundle_path": "textfiles/test_11.txt",
   "input_type": "plain_text",
-  "run_time": "2026-12-11T19:04:44Z",
+  "run_time": "2026-12-14T06:52:23Z",
   "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
   "facts": [
     {
+      "document_sequence": null,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "age",
@@ -71,6 +73,8 @@
       "fact_id": "fact-d4dcb553f12a2965"
     },
     {
+      "document_sequence": null,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "gender",
@@ -116,6 +120,8 @@
       "fact_id": "fact-27ecd23d98e25bc4"
     },
     {
+      "document_sequence": 6,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -142,7 +148,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Staging CT showed localized disease without distant metastases.",
-      "rationale": "The 2023 colon-cancer staging CT found no distant metastases, supporting clinical M0 at that assessment.",
+      "rationale": "The staging CT reported disease “without distant metastases,” implying clinical M0 for the colon cancer at that assessment.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
@@ -151,7 +157,7 @@
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_11:PlainTextDocument.text",
         "evidence": "Staging CT showed localized disease without distant metastases.",
-        "reason": "The 2023 colon-cancer staging CT found no distant metastases, supporting clinical M0 at that assessment.",
+        "reason": "The staging CT reported disease “without distant metastases,” implying clinical M0 for the colon cancer at that assessment.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -176,9 +182,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-ba27e90ca8fb5bda32"
-        },
+        "proposed_temporal": {},
         "frame_binding": {
           "validation": "supported",
           "frame_ref": "frame-ba27e90ca8fb5bda32",
@@ -193,6 +197,8 @@
       "fact_id": "fact-4ff45b330f34b637"
     },
     {
+      "document_sequence": 9,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "ajcc_m",
@@ -203,7 +209,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Liver biopsy confirmed metastatic colorectal adenocarcinoma.",
-      "rationale": "A liver biopsy confirmed metastatic colorectal adenocarcinoma; biopsy-proven distant metastasis supports pM1.",
+      "rationale": "“Liver biopsy confirmed metastatic colorectal adenocarcinoma”; histologic confirmation of a distant metastasis implies pM1.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
@@ -212,7 +218,7 @@
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_11:PlainTextDocument.text",
         "evidence": "Liver biopsy confirmed metastatic colorectal adenocarcinoma.",
-        "reason": "A liver biopsy confirmed metastatic colorectal adenocarcinoma; biopsy-proven distant metastasis supports pM1.",
+        "reason": "“Liver biopsy confirmed metastatic colorectal adenocarcinoma”; histologic confirmation of a distant metastasis implies pM1.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -237,9 +243,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-f926705a7b7f8474df"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -248,6 +252,8 @@
       "fact_id": "fact-345af48d8899e3dd"
     },
     {
+      "document_sequence": 7,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -273,8 +279,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "surgical pathology demonstrating pT3N2a disease with 5/18 positive lymph nodes.",
-      "rationale": "The colon-cancer surgical pathology states pT3N2a, with 5 of 18 lymph nodes positive.",
+      "evidence": "surgical pathology demonstrating pT3N2a disease with 5/18 positive lymph nodes",
+      "rationale": "Colon surgical pathology reports “pT3N2a” with five positive lymph nodes; the pathological prefix applies to N2a.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
@@ -301,9 +307,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-42ea036588d243d692"
-        },
+        "proposed_temporal": {},
         "frame_binding": {
           "validation": "supported",
           "frame_ref": "frame-42ea036588d243d692",
@@ -315,9 +319,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-5419da16677b5da2"
+      "fact_id": "fact-1e4caf169274faa4"
     },
     {
+      "document_sequence": 7,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -343,8 +349,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "surgical pathology demonstrating pT3N2a disease with 5/18 positive lymph nodes.",
-      "rationale": "The colon-cancer surgical pathology explicitly states pT3N2a.",
+      "evidence": "surgical pathology demonstrating pT3N2a disease with 5/18 positive lymph nodes",
+      "rationale": "The colon surgical pathology explicitly reports “pT3N2a.”",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
@@ -371,9 +377,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-42ea036588d243d692"
-        },
+        "proposed_temporal": {},
         "frame_binding": {
           "validation": "supported",
           "frame_ref": "frame-42ea036588d243d692",
@@ -385,9 +389,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-94fa55e303a2140b"
+      "fact_id": "fact-636c700447a372d7"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -402,7 +408,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "A 58-year-old woman with a prior history of breast cancer was initially diagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative invasive ductal carcinoma of the left breast."
+          "evidence": "diagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative\ninvasive ductal carcinoma of the left breast"
         }
       ],
       "polarity": "positive",
@@ -413,8 +419,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "hormone receptor- positive, HER2-negative invasive ductal carcinoma of the left breast.",
-      "rationale": "The breast carcinoma is described as hormone receptor-positive.",
+      "evidence": "diagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative invasive ductal carcinoma of the left breast",
+      "rationale": "The breast carcinoma is described as “hormone receptor- positive.”",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -442,7 +448,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-522ed70e2796ac404b"
+          "date": "2021"
         },
         "frame_binding": {
           "validation": "supported",
@@ -455,9 +461,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-de60e2639decc0a1"
+      "fact_id": "fact-f49ff286502eb821"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -472,7 +480,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "A 58-year-old woman with a prior history of breast cancer was initially diagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative invasive ductal carcinoma of the left breast."
+          "evidence": "diagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative\ninvasive ductal carcinoma of the left breast"
         }
       ],
       "polarity": "positive",
@@ -483,7 +491,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "hormone receptor- positive, HER2-negative invasive ductal carcinoma of the left breast.",
+      "evidence": "diagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative invasive ductal carcinoma of the left breast",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
@@ -512,7 +520,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-522ed70e2796ac404b"
+          "date": "2021"
         },
         "frame_binding": {
           "validation": "supported",
@@ -525,9 +533,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-e7eabdd1b405d91e"
+      "fact_id": "fact-835d76385ae7a414"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -542,7 +552,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "A 58-year-old woman with a prior history of breast cancer was initially diagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative invasive ductal carcinoma of the left breast."
+          "evidence": "diagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative\ninvasive ductal carcinoma of the left breast"
         }
       ],
       "polarity": "positive",
@@ -553,8 +563,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "diagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative invasive ductal carcinoma of the left breast.",
-      "rationale": "The documented 2021 stage IIA breast carcinoma falls within early-stage breast cancer.",
+      "evidence": "diagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative invasive ductal carcinoma of the left breast",
+      "rationale": "“Stage IIA ... invasive ductal carcinoma of the left breast” supports an early-stage classification under breast cancer staging.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -562,8 +572,8 @@
       "derivation": {
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_11:PlainTextDocument.text",
-        "evidence": "diagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative invasive ductal carcinoma of the left breast.",
-        "reason": "The documented 2021 stage IIA breast carcinoma falls within early-stage breast cancer.",
+        "evidence": "diagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative invasive ductal carcinoma of the left breast",
+        "reason": "“Stage IIA ... invasive ductal carcinoma of the left breast” supports an early-stage classification under breast cancer staging.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -589,7 +599,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-522ed70e2796ac404b"
+          "date": "2021"
         },
         "frame_binding": {
           "validation": "supported",
@@ -602,9 +612,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-e5b91b1e3be47d14"
+      "fact_id": "fact-de1bb05e17032ef7"
     },
     {
+      "document_sequence": 9,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "broad_disease_stage",
@@ -615,7 +627,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Liver biopsy confirmed metastatic colorectal adenocarcinoma.",
-      "rationale": "Biopsy-confirmed metastatic colorectal adenocarcinoma establishes distant spread, an advanced phase of colon cancer.",
+      "rationale": "“Liver biopsy confirmed metastatic colorectal adenocarcinoma”; distant metastatic colon cancer supports an advanced-stage classification.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
@@ -624,7 +636,7 @@
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_11:PlainTextDocument.text",
         "evidence": "Liver biopsy confirmed metastatic colorectal adenocarcinoma.",
-        "reason": "Biopsy-confirmed metastatic colorectal adenocarcinoma establishes distant spread, an advanced phase of colon cancer.",
+        "reason": "“Liver biopsy confirmed metastatic colorectal adenocarcinoma”; distant metastatic colon cancer supports an advanced-stage classification.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -649,9 +661,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-f926705a7b7f8474df"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -660,6 +670,8 @@
       "fact_id": "fact-1d6deb594bce87e7"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -674,7 +686,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "A 58-year-old woman with a prior history of breast cancer was initially diagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative invasive ductal carcinoma of the left breast."
+          "evidence": "diagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative\ninvasive ductal carcinoma of the left breast"
         }
       ],
       "polarity": "positive",
@@ -685,8 +697,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "was initially diagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative invasive ductal carcinoma of the left breast.",
-      "rationale": "The source documents invasive ductal carcinoma of the left breast.",
+      "evidence": "diagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative invasive ductal carcinoma of the left breast",
+      "rationale": "Invasive ductal carcinoma of the left breast establishes breast cancer.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -714,7 +726,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-522ed70e2796ac404b"
+          "date": "2021"
         },
         "frame_binding": {
           "validation": "supported",
@@ -727,9 +739,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-77415c19307d9a46"
+      "fact_id": "fact-37e97f21bd4b5836"
     },
     {
+      "document_sequence": 6,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -784,7 +798,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-610492645bf604fef5"
+          "date": "2023"
         },
         "frame_binding": {
           "validation": "supported",
@@ -800,6 +814,8 @@
       "fact_id": "fact-9a2d08af1c0b721f"
     },
     {
+      "document_sequence": 5,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -814,7 +830,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "In 2023, the patient was diagnosed with colon cancer after evaluation of abdominal pain and iron-deficiency anemia."
+          "evidence": "In 2023, the patient was diagnosed with colon cancer after evaluation of abdominal pain and iron-deficiency anemia. Colonoscopy revealed an ascending colon mass, and biopsy confirmed moderately differentiated adenocarcinoma. Staging CT showed localized disease without distant metastases. She underwent right hemicolectomy, with surgical pathology demonstrating pT3N2a disease with 5/18 positive lymph nodes."
         }
       ],
       "polarity": "positive",
@@ -825,7 +841,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "evaluation of abdominal pain and iron-deficiency anemia.",
+      "evidence": "the patient was diagnosed with colon cancer after evaluation of abdominal pain and iron-deficiency anemia",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
@@ -837,11 +853,11 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_11:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "In 2023, the patient was diagnosed with colon cancer after evaluation of abdominal pain and iron-deficiency anemia.",
+      "date_evidence": "In 2023, the patient was diagnosed with colon cancer after evaluation of abdominal pain and iron-deficiency anemia. Colonoscopy revealed an ascending colon mass, and biopsy confirmed moderately differentiated adenocarcinoma. Staging CT showed localized disease without distant metastases. She underwent right hemicolectomy, with surgical pathology demonstrating pT3N2a disease with 5/18 positive lymph nodes.",
       "temporal_role": "assessment",
-      "source_frame_ref": "frame-0bf394d853267c70d1",
+      "source_frame_ref": "frame-42d1e639fb407c5bc9",
       "treatment_period": null,
-      "assessment_ref": null,
+      "assessment_ref": "frame-42d1e639fb407c5bc9",
       "specimen_ref": null,
       "course_ref": null,
       "occurrence_ref": null,
@@ -853,12 +869,10 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-0bf394d853267c70d1"
-        },
+        "proposed_temporal": {},
         "frame_binding": {
           "validation": "supported",
-          "frame_ref": "frame-0bf394d853267c70d1",
+          "frame_ref": "frame-42d1e639fb407c5bc9",
           "basis": "dated_paragraph",
           "temporal_role": "assessment"
         },
@@ -867,13 +881,15 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-af819f8d0b2d5b22"
+      "fact_id": "fact-5e51c5b217df011e"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
-          "role": "diagnosis",
+          "role": "assessment",
           "value": "2021",
           "start": null,
           "end": null,
@@ -884,7 +900,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "was initially\ndiagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative\ninvasive ductal carcinoma of the left breast."
+          "evidence": "initially\ndiagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative\ninvasive ductal carcinoma of the left breast"
         }
       ],
       "polarity": "positive",
@@ -895,8 +911,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "was initially diagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative invasive ductal carcinoma of the left breast.",
-      "rationale": "The breast cancer is described as initially diagnosed in 2021; this is a historical newly diagnosed assessment.",
+      "evidence": "initially diagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative invasive ductal carcinoma of the left breast",
+      "rationale": "“Initially diagnosed in 2021” describes the breast cancer at its initial diagnosis.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -924,7 +940,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-522ed70e2796ac404b"
+          "date": "2021"
         },
         "frame_binding": {
           "validation": "supported",
@@ -937,13 +953,15 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-69b35b0bb5a1781a"
+      "fact_id": "fact-354ec4ee63f8b7ce"
     },
     {
+      "document_sequence": 6,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
-          "role": "diagnosis",
+          "role": "assessment",
           "value": "2023",
           "start": null,
           "end": null,
@@ -966,7 +984,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "In 2023, the patient was diagnosed with colon cancer",
-      "rationale": "The 2023 diagnostic workup and diagnosis of colon cancer establish newly diagnosed colon disease at that assessment.",
+      "rationale": "“In 2023, the patient was diagnosed with colon cancer” establishes a new colon cancer diagnosis at that assessment, not a new breast cancer diagnosis.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
@@ -975,7 +993,7 @@
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_11:PlainTextDocument.text",
         "evidence": "In 2023, the patient was diagnosed with colon cancer",
-        "reason": "The 2023 diagnostic workup and diagnosis of colon cancer establish newly diagnosed colon disease at that assessment.",
+        "reason": "“In 2023, the patient was diagnosed with colon cancer” establishes a new colon cancer diagnosis at that assessment, not a new breast cancer diagnosis.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -1001,7 +1019,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-610492645bf604fef5"
+          "date": "2023"
         },
         "frame_binding": {
           "validation": "supported",
@@ -1017,6 +1035,8 @@
       "fact_id": "fact-6b3de947dcef49c3"
     },
     {
+      "document_sequence": 9,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "disease_status",
@@ -1027,13 +1047,20 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Approximately 14 months later, surveillance imaging demonstrated multiple hepatic lesions consistent with metastatic recurrence. Liver biopsy confirmed metastatic colorectal adenocarcinoma.",
-      "rationale": "Surveillance imaging describes metastatic recurrence, and the liver biopsy confirms metastatic colorectal adenocarcinoma.",
+      "rationale": "Surveillance imaging described lesions “consistent with metastatic recurrence,” and liver biopsy confirmed metastatic colorectal cancer after colon surgery and adjuvant treatment. Together these establish recurrence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
       "source_value": null,
-      "derivation": null,
-      "establishment": "direct",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_11:PlainTextDocument.text",
+        "evidence": "Approximately 14 months later, surveillance imaging demonstrated multiple hepatic lesions consistent with metastatic recurrence. Liver biopsy confirmed metastatic colorectal adenocarcinoma.",
+        "reason": "Surveillance imaging described lesions “consistent with metastatic recurrence,” and liver biopsy confirmed metastatic colorectal cancer after colon surgery and adjuvant treatment. Together these establish recurrence.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
       "validation": "supported",
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_11:PlainTextDocument.text",
@@ -1054,10 +1081,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-dbcf040c66f14af928"
-        },
-        "rejected_source_frame_ref": "frame-dbcf040c66f14af928",
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -1066,6 +1090,8 @@
       "fact_id": "fact-08b331940d20e703"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -1080,7 +1106,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "A 58-year-old woman with a prior history of breast cancer was initially diagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative invasive ductal carcinoma of the left breast."
+          "evidence": "diagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative\ninvasive ductal carcinoma of the left breast"
         }
       ],
       "polarity": "positive",
@@ -1091,7 +1117,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "invasive ductal carcinoma of the left breast.",
+      "evidence": "diagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative invasive ductal carcinoma of the left breast",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
@@ -1120,7 +1146,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-522ed70e2796ac404b"
+          "date": "2021"
         },
         "frame_binding": {
           "validation": "supported",
@@ -1133,9 +1159,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-d671cc2f64b7d4b1"
+      "fact_id": "fact-a0722db8d7029f51"
     },
     {
+      "document_sequence": 7,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -1161,8 +1189,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "surgical pathology demonstrating pT3N2a disease with 5/18 positive lymph nodes.",
-      "rationale": "For the documented colon adenocarcinoma, pathological pT3 disease entails invasion beyond the bowel's muscular wall.",
+      "evidence": "surgical pathology demonstrating pT3N2a disease with 5/18 positive lymph nodes",
+      "rationale": "Colon surgical pathology reported “pT3N2a”; a pT3 colon primary invades beyond the muscularis propria and is invasive.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
@@ -1170,8 +1198,8 @@
       "derivation": {
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_11:PlainTextDocument.text",
-        "evidence": "surgical pathology demonstrating pT3N2a disease with 5/18 positive lymph nodes.",
-        "reason": "For the documented colon adenocarcinoma, pathological pT3 disease entails invasion beyond the bowel's muscular wall.",
+        "evidence": "surgical pathology demonstrating pT3N2a disease with 5/18 positive lymph nodes",
+        "reason": "Colon surgical pathology reported “pT3N2a”; a pT3 colon primary invades beyond the muscularis propria and is invasive.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -1196,9 +1224,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-42ea036588d243d692"
-        },
+        "proposed_temporal": {},
         "frame_binding": {
           "validation": "supported",
           "frame_ref": "frame-42ea036588d243d692",
@@ -1210,9 +1236,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-4a79b387f182117f"
+      "fact_id": "fact-27849688b2ac4e65"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -1227,7 +1255,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "A 58-year-old woman with a prior history of breast cancer was initially diagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative invasive ductal carcinoma of the left breast."
+          "evidence": "diagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative\ninvasive ductal carcinoma of the left breast"
         }
       ],
       "polarity": "positive",
@@ -1238,7 +1266,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "invasive ductal carcinoma of the left breast.",
+      "evidence": "diagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative invasive ductal carcinoma of the left breast",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
@@ -1267,7 +1295,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-522ed70e2796ac404b"
+          "date": "2021"
         },
         "frame_binding": {
           "validation": "supported",
@@ -1280,9 +1308,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-ae2d8fdacf1d4be3"
+      "fact_id": "fact-fa20bec3c309e2ac"
     },
     {
+      "document_sequence": 6,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -1336,9 +1366,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-17e8581b7baa699f26"
-        },
+        "proposed_temporal": {},
         "frame_binding": {
           "validation": "supported",
           "frame_ref": "frame-17e8581b7baa699f26",
@@ -1353,6 +1381,8 @@
       "fact_id": "fact-96ff78842bd68035"
     },
     {
+      "document_sequence": 9,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "histologies",
@@ -1390,9 +1420,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-f926705a7b7f8474df"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -1401,6 +1429,8 @@
       "fact_id": "fact-c41b47b32c8c1f2c"
     },
     {
+      "document_sequence": 3,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "lines_of_therapy",
@@ -1410,8 +1440,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "adjuvant first-line systemic therapy consisting of docetaxel/cyclophosphamide for 4 cycles",
-      "rationale": "The breast-cancer systemic therapy is explicitly called first-line.",
+      "evidence": "followed by adjuvant first-line systemic therapy consisting of docetaxel/cyclophosphamide for 4 cycles",
+      "rationale": "The breast cancer systemic therapy is explicitly called “first-line.”",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -1422,7 +1452,7 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_11:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "adjuvant first-line systemic therapy\nconsisting of docetaxel/cyclophosphamide for 4 cycles",
+      "date_evidence": "followed by adjuvant first-line systemic therapy\nconsisting of docetaxel/cyclophosphamide for 4 cycles",
       "temporal_role": "assessment",
       "source_frame_ref": "frame-3703065046f8b18d34",
       "treatment_period": null,
@@ -1438,17 +1468,17 @@
       },
       "line_number": 1,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-3703065046f8b18d34"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-d8a2b2c5e440891c"
+      "fact_id": "fact-abd1dc4ed3888551"
     },
     {
+      "document_sequence": 8,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "lines_of_therapy",
@@ -1459,7 +1489,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "The patient received first-line adjuvant chemotherapy with FOLFOX for 6 months.",
-      "rationale": "The received colon-cancer adjuvant FOLFOX chemotherapy is explicitly called first-line.",
+      "rationale": "The received FOLFOX chemotherapy for colon cancer is explicitly called “first-line.”",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
@@ -1486,9 +1516,7 @@
       },
       "line_number": 1,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-f104966636b587b60c"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -1503,6 +1531,8 @@
       "fact_id": "fact-37e798949ab1adec"
     },
     {
+      "document_sequence": 10,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "lines_of_therapy",
@@ -1512,8 +1542,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "subsequently initiated second-line systemic therapy with FOLFIRI plus bevacizumab.",
-      "rationale": "The initiated FOLFIRI plus bevacizumab therapy is explicitly called second-line.",
+      "evidence": "She subsequently initiated second-line systemic therapy with FOLFIRI plus bevacizumab.",
+      "rationale": "The initiated FOLFIRI plus bevacizumab therapy is explicitly called “second-line.”",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
@@ -1524,9 +1554,9 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_11:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "subsequently\ninitiated second-line systemic therapy with FOLFIRI plus bevacizumab.",
-      "temporal_role": "assessment",
-      "source_frame_ref": "frame-136b037b7d439f3022",
+      "date_evidence": "She subsequently\ninitiated second-line systemic therapy with FOLFIRI plus bevacizumab.",
+      "temporal_role": null,
+      "source_frame_ref": null,
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -1540,17 +1570,17 @@
       },
       "line_number": 2,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-136b037b7d439f3022"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-cbc0801894d423fc"
+      "fact_id": "fact-3b4b9cb30253a3b2"
     },
     {
+      "document_sequence": 9,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "metastatic_sites",
@@ -1560,8 +1590,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Liver biopsy confirmed metastatic colorectal adenocarcinoma.",
-      "rationale": "A liver biopsy confirming metastatic colorectal adenocarcinoma establishes colorectal cancer metastasis in the liver.",
+      "evidence": "surveillance imaging demonstrated multiple hepatic lesions consistent with metastatic recurrence. Liver biopsy confirmed metastatic colorectal adenocarcinoma.",
+      "rationale": "Imaging found “multiple hepatic lesions consistent with metastatic recurrence,” and “Liver biopsy confirmed metastatic colorectal adenocarcinoma”; together these establish liver metastases.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
@@ -1569,8 +1599,8 @@
       "derivation": {
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_11:PlainTextDocument.text",
-        "evidence": "Liver biopsy confirmed metastatic colorectal adenocarcinoma.",
-        "reason": "A liver biopsy confirming metastatic colorectal adenocarcinoma establishes colorectal cancer metastasis in the liver.",
+        "evidence": "surveillance imaging demonstrated multiple hepatic lesions consistent with metastatic recurrence. Liver biopsy confirmed metastatic colorectal adenocarcinoma.",
+        "reason": "Imaging found “multiple hepatic lesions consistent with metastatic recurrence,” and “Liver biopsy confirmed metastatic colorectal adenocarcinoma”; together these establish liver metastases.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -1579,9 +1609,9 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_11:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "Liver\nbiopsy confirmed metastatic colorectal adenocarcinoma.",
-      "temporal_role": "assessment",
-      "source_frame_ref": "frame-f926705a7b7f8474df",
+      "date_evidence": "surveillance imaging demonstrated\nmultiple hepatic lesions consistent with metastatic recurrence. Liver\nbiopsy confirmed metastatic colorectal adenocarcinoma.",
+      "temporal_role": null,
+      "source_frame_ref": null,
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -1595,17 +1625,65 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-f926705a7b7f8474df"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-4bd92a96744d1274"
+      "fact_id": "fact-e7d895a9db37464a"
     },
     {
+      "document_sequence": 11,
+      "sequence_chunk": null,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "metastatic_sites",
+      "term": "liver metastases",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "Follow-up imaging after 8 months of therapy demonstrated interval enlargement of hepatic metastases",
+      "rationale": "“Hepatic metastases” is an ordinary synonym for liver metastases.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:colon_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_11:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "Follow-up imaging after 8 months of therapy demonstrated interval\nenlargement of hepatic metastases",
+      "temporal_role": null,
+      "source_frame_ref": null,
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "metastatic_sites",
+        "node": "liver_metastases",
+        "axis": "results",
+        "state": "positive"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {},
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-028d9d5f6fed4281"
+    },
+    {
+      "document_sequence": 11,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "performance",
@@ -1658,9 +1736,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-3587a0d04bdd4945f3"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -1669,6 +1745,8 @@
       "fact_id": "fact-49ca0ec768f972d0"
     },
     {
+      "document_sequence": 4,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "residual_disease",
@@ -1679,7 +1757,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Post-treatment imaging and surveillance examinations demonstrated no evidence of residual or recurrent disease, and she remained disease-free for approximately 2 years.",
-      "rationale": "Post-treatment assessments explicitly found no evidence of residual disease. This is a historical breast-cancer assessment, not a claim about today's status.",
+      "rationale": "Post-treatment assessments explicitly found “no evidence of residual or recurrent disease” in the breast cancer follow-up period.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -1706,9 +1784,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-829e5aaf339a3440f0"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -1723,6 +1799,8 @@
       "fact_id": "fact-514e4cae16c1d6a7"
     },
     {
+      "document_sequence": 6,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -1749,7 +1827,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Staging CT showed localized disease without distant metastases.",
-      "rationale": "The initial colon-cancer staging CT explicitly describes localized disease.",
+      "rationale": "The colon staging CT explicitly described “localized disease.”",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
@@ -1776,9 +1854,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-ba27e90ca8fb5bda32"
-        },
+        "proposed_temporal": {},
         "frame_binding": {
           "validation": "supported",
           "frame_ref": "frame-ba27e90ca8fb5bda32",
@@ -1793,6 +1869,8 @@
       "fact_id": "fact-72488cdb31394cd0"
     },
     {
+      "document_sequence": 6,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -1819,7 +1897,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Staging CT showed localized disease without distant metastases.",
-      "rationale": "The initial staging CT explicitly reports no distant metastases.",
+      "rationale": "The colon staging CT explicitly found disease “without distant metastases” at that assessment.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
@@ -1846,9 +1924,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-ba27e90ca8fb5bda32"
-        },
+        "proposed_temporal": {},
         "frame_binding": {
           "validation": "supported",
           "frame_ref": "frame-ba27e90ca8fb5bda32",
@@ -1863,6 +1939,8 @@
       "fact_id": "fact-056d523f46a874d6"
     },
     {
+      "document_sequence": 7,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -1889,7 +1967,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "She underwent right hemicolectomy, with surgical pathology demonstrating pT3N2a disease with 5/18 positive lymph nodes.",
-      "rationale": "The colon-cancer surgical pathology reports pN2a and 5 of 18 positive lymph nodes; pN classification denotes regional nodal involvement.",
+      "rationale": "Colon surgical pathology reported “pT3N2a disease with 5/18 positive lymph nodes”; the colon pN2a classification establishes regional nodal involvement.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
@@ -1898,7 +1976,7 @@
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_11:PlainTextDocument.text",
         "evidence": "She underwent right hemicolectomy, with surgical pathology demonstrating pT3N2a disease with 5/18 positive lymph nodes.",
-        "reason": "The colon-cancer surgical pathology reports pN2a and 5 of 18 positive lymph nodes; pN classification denotes regional nodal involvement.",
+        "reason": "Colon surgical pathology reported “pT3N2a disease with 5/18 positive lymph nodes”; the colon pN2a classification establishes regional nodal involvement.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -1923,9 +2001,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-42ea036588d243d692"
-        },
+        "proposed_temporal": {},
         "frame_binding": {
           "validation": "supported",
           "frame_ref": "frame-42ea036588d243d692",
@@ -1940,6 +2016,8 @@
       "fact_id": "fact-44c215a5832f6614"
     },
     {
+      "document_sequence": 9,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "solid_tumor_extent",
@@ -1977,9 +2055,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-f926705a7b7f8474df"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -1988,6 +2064,56 @@
       "fact_id": "fact-749fdef0a3c080bc"
     },
     {
+      "document_sequence": 11,
+      "sequence_chunk": null,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "solid_tumor_extent",
+      "term": "distant metastases",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "Current assessment is metastatic colon cancer with progression following two prior lines of systemic therapy.",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:colon_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_11:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "Current assessment is\nmetastatic colon cancer with progression following two prior lines of\nsystemic therapy.",
+      "temporal_role": null,
+      "source_frame_ref": null,
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "solid_tumor_extent",
+        "node": "distant_metastases",
+        "axis": "results",
+        "state": "positive"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {},
+        "validation_method": "deterministic_validation"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-c108c791d8c4fe8c"
+    },
+    {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -2002,7 +2128,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "A 58-year-old woman with a prior history of breast cancer was initially diagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative invasive ductal carcinoma of the left breast."
+          "evidence": "diagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative\ninvasive ductal carcinoma of the left breast"
         }
       ],
       "polarity": "positive",
@@ -2013,7 +2139,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "diagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative invasive ductal carcinoma of the left breast.",
+      "evidence": "diagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative invasive ductal carcinoma of the left breast",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
@@ -2042,7 +2168,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-522ed70e2796ac404b"
+          "date": "2021"
         },
         "frame_binding": {
           "validation": "supported",
@@ -2055,9 +2181,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-9535a60eb9335d45"
+      "fact_id": "fact-6b1728e9526ecbc7"
     },
     {
+      "document_sequence": 7,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -2084,7 +2212,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Staging CT showed localized disease without distant metastases. She underwent right hemicolectomy, with surgical pathology demonstrating pT3N2a disease with 5/18 positive lymph nodes.",
-      "rationale": "For the initial colon-cancer staging episode, pathological T3N2a together with the staging CT's absence of distant metastases corresponds to Stage IIIB.",
+      "rationale": "Colon pathology reported “pT3N2a,” and initial staging CT found no distant metastases. T3N2aM0 corresponds to colon cancer Stage IIIB.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
@@ -2093,7 +2221,7 @@
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_11:PlainTextDocument.text",
         "evidence": "Staging CT showed localized disease without distant metastases. She underwent right hemicolectomy, with surgical pathology demonstrating pT3N2a disease with 5/18 positive lymph nodes.",
-        "reason": "For the initial colon-cancer staging episode, pathological T3N2a together with the staging CT's absence of distant metastases corresponds to Stage IIIB.",
+        "reason": "Colon pathology reported “pT3N2a,” and initial staging CT found no distant metastases. T3N2aM0 corresponds to colon cancer Stage IIIB.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -2118,9 +2246,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-42d1e639fb407c5bc9"
-        },
+        "proposed_temporal": {},
         "frame_binding": {
           "validation": "supported",
           "frame_ref": "frame-42d1e639fb407c5bc9",
@@ -2135,6 +2261,8 @@
       "fact_id": "fact-c3b4942f35bfc655"
     },
     {
+      "document_sequence": 9,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "stages",
@@ -2145,7 +2273,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Liver biopsy confirmed metastatic colorectal adenocarcinoma.",
-      "rationale": "Biopsy-confirmed distant colorectal metastasis establishes Stage IV colon cancer at the metastatic assessment.",
+      "rationale": "“Liver biopsy confirmed metastatic colorectal adenocarcinoma”; distant metastatic colon cancer corresponds to Stage IV at this later assessment.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
@@ -2154,7 +2282,7 @@
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_11:PlainTextDocument.text",
         "evidence": "Liver biopsy confirmed metastatic colorectal adenocarcinoma.",
-        "reason": "Biopsy-confirmed distant colorectal metastasis establishes Stage IV colon cancer at the metastatic assessment.",
+        "reason": "“Liver biopsy confirmed metastatic colorectal adenocarcinoma”; distant metastatic colon cancer corresponds to Stage IV at this later assessment.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -2179,9 +2307,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-f926705a7b7f8474df"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -2190,7 +2316,25 @@
       "fact_id": "fact-93a2dffcb5fd3eb8"
     },
     {
-      "temporal_evidence": [],
+      "document_sequence": 11,
+      "sequence_chunk": null,
+      "temporal_evidence": [
+        {
+          "kind": "relative",
+          "role": "assessment",
+          "value": null,
+          "start": null,
+          "end": null,
+          "relation": "after",
+          "anchor_kind": "event",
+          "anchor_evidence": "initiated second-line systemic therapy with FOLFIRI plus bevacizumab",
+          "anchor_source_ref": "PlainTextDocument/test_11:PlainTextDocument.text",
+          "anchor_boundary": "start",
+          "offset": null,
+          "approximate": false,
+          "evidence": "initiated second-line systemic therapy with FOLFIRI plus bevacizumab.\n\nFollow-up imaging after 8 months of therapy demonstrated interval\nenlargement of hepatic metastases and new bilateral pulmonary nodules\nconsistent with progressive metastatic disease."
+        }
+      ],
       "polarity": "positive",
       "group": "therapeutic_response",
       "term": "progressive disease",
@@ -2200,7 +2344,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Follow-up imaging after 8 months of therapy demonstrated interval enlargement of hepatic metastases and new bilateral pulmonary nodules consistent with progressive metastatic disease.",
-      "rationale": "Follow-up imaging after therapy documents enlarging metastases and new nodules, explicitly assessed as progressive metastatic disease.",
+      "rationale": "Post-therapy follow-up imaging documented enlarging hepatic metastases and new nodules, explicitly described as “progressive metastatic disease.”",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
@@ -2227,10 +2371,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-1d44e298b0e9cafeb2"
-        },
-        "rejected_source_frame_ref": "frame-1d44e298b0e9cafeb2",
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -2239,54 +2380,8 @@
       "fact_id": "fact-f5ea34d9ee256c62"
     },
     {
-      "temporal_evidence": [],
-      "polarity": "positive",
-      "group": "treatment_setting",
-      "term": "adjuvant setting",
-      "date": null,
-      "source": "document",
-      "source_key": null,
-      "resource_type": null,
-      "resource_id": null,
-      "evidence": "adjuvant first-line systemic therapy consisting of docetaxel/cyclophosphamide for 4 cycles",
-      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:breast_cancer",
-      "source_concept": null,
-      "source_value": null,
-      "derivation": null,
-      "establishment": "direct",
-      "validation": "supported",
-      "treatment_status": null,
-      "source_ref": "PlainTextDocument/test_11:PlainTextDocument.text",
-      "documentation_date": null,
-      "date_evidence": "adjuvant first-line systemic therapy\nconsisting of docetaxel/cyclophosphamide for 4 cycles",
-      "temporal_role": "assessment",
-      "source_frame_ref": "frame-3703065046f8b18d34",
-      "treatment_period": null,
-      "assessment_ref": null,
-      "specimen_ref": null,
-      "course_ref": null,
-      "occurrence_ref": null,
-      "concept_ref": {
-        "category": "treatment_setting",
-        "node": "adjuvant_setting",
-        "axis": "terms",
-        "state": "adjuvant"
-      },
-      "line_number": null,
-      "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-3703065046f8b18d34"
-        },
-        "validation_method": "deterministic_validation"
-      },
-      "relative_timing": [],
-      "duration": null,
-      "therapy_evidence": null,
-      "fact_id": "fact-b0ab30a99add660b"
-    },
-    {
+      "document_sequence": 3,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "treatment_setting",
@@ -2324,9 +2419,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-3703065046f8b18d34"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -2335,6 +2428,8 @@
       "fact_id": "fact-33e587520da6dc96"
     },
     {
+      "document_sequence": 8,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "treatment_setting",
@@ -2372,9 +2467,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-f104966636b587b60c"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -2389,6 +2482,8 @@
       "fact_id": "fact-aba424c4d9c610e3"
     },
     {
+      "document_sequence": 3,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "drugs",
@@ -2426,9 +2521,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-3703065046f8b18d34"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation",
         "treatment_status_evidence": "She underwent lumpectomy with\nsentinel lymph node biopsy followed by adjuvant first-line systemic therapy\nconsisting of docetaxel/cyclophosphamide for 4 cycles and adjuvant\nendocrine therapy."
       },
@@ -2438,6 +2531,8 @@
       "fact_id": "fact-196babd598c22dff"
     },
     {
+      "document_sequence": 3,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "drugs",
@@ -2475,9 +2570,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-3703065046f8b18d34"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation",
         "treatment_status_evidence": "She underwent lumpectomy with\nsentinel lymph node biopsy followed by adjuvant first-line systemic therapy\nconsisting of docetaxel/cyclophosphamide for 4 cycles and adjuvant\nendocrine therapy."
       },
@@ -2487,6 +2580,8 @@
       "fact_id": "fact-91ea9c9fdca97b12"
     },
     {
+      "document_sequence": 10,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "drugs",
@@ -2496,7 +2591,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "subsequently initiated second-line systemic therapy with FOLFIRI plus bevacizumab.",
+      "evidence": "She subsequently initiated second-line systemic therapy with FOLFIRI plus bevacizumab.",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
@@ -2508,9 +2603,9 @@
       "treatment_status": "started",
       "source_ref": "PlainTextDocument/test_11:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "subsequently\ninitiated second-line systemic therapy with FOLFIRI plus bevacizumab.",
+      "date_evidence": "She subsequently\ninitiated second-line systemic therapy with FOLFIRI plus bevacizumab.",
       "temporal_role": "unknown",
-      "source_frame_ref": "frame-136b037b7d439f3022",
+      "source_frame_ref": null,
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -2524,17 +2619,17 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-136b037b7d439f3022"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-be3d716ae5294130"
+      "fact_id": "fact-52f63082caffeebe"
     },
     {
+      "document_sequence": 8,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "regimens",
@@ -2572,9 +2667,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-f104966636b587b60c"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -2589,6 +2682,8 @@
       "fact_id": "fact-cc58139f841b24c4"
     },
     {
+      "document_sequence": 10,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "regimens",
@@ -2598,7 +2693,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "subsequently initiated second-line systemic therapy with FOLFIRI plus bevacizumab.",
+      "evidence": "She subsequently initiated second-line systemic therapy with FOLFIRI plus bevacizumab.",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
@@ -2610,9 +2705,9 @@
       "treatment_status": "started",
       "source_ref": "PlainTextDocument/test_11:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "subsequently\ninitiated second-line systemic therapy with FOLFIRI plus bevacizumab.",
+      "date_evidence": "She subsequently\ninitiated second-line systemic therapy with FOLFIRI plus bevacizumab.",
       "temporal_role": "unknown",
-      "source_frame_ref": "frame-136b037b7d439f3022",
+      "source_frame_ref": null,
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -2626,17 +2721,17 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-136b037b7d439f3022"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-36ff17361f2674ec"
+      "fact_id": "fact-e404b99ab1e60859"
     },
     {
+      "document_sequence": 2,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapies",
@@ -2647,20 +2742,13 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "She underwent lumpectomy with sentinel lymph node biopsy",
-      "rationale": "In the documented breast-cancer context, an undergone lumpectomy is a cancer-directed surgical procedure.",
+      "rationale": "The patient underwent lumpectomy for the documented breast cancer; lumpectomy is cancer surgery.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
       "source_value": null,
-      "derivation": {
-        "action": "semantic_verification",
-        "source_ref": "PlainTextDocument/test_11:PlainTextDocument.text",
-        "evidence": "She underwent lumpectomy with sentinel lymph node biopsy",
-        "reason": "In the documented breast-cancer context, an undergone lumpectomy is a cancer-directed surgical procedure.",
-        "source_fact_ids": [],
-        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
-      },
-      "establishment": "derived",
+      "derivation": null,
+      "establishment": "direct",
       "validation": "supported",
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_11:PlainTextDocument.text",
@@ -2681,9 +2769,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-c1b1e7ccd71efdba83"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -2692,6 +2778,8 @@
       "fact_id": "fact-2faad4ad56d0f726"
     },
     {
+      "document_sequence": 2,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapies",
@@ -2729,9 +2817,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-c1b1e7ccd71efdba83"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -2740,6 +2826,8 @@
       "fact_id": "fact-35b8831674f36218"
     },
     {
+      "document_sequence": 3,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapies",
@@ -2777,9 +2865,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-3703065046f8b18d34"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation",
         "treatment_status_evidence": "She underwent lumpectomy with\nsentinel lymph node biopsy followed by adjuvant first-line systemic therapy\nconsisting of docetaxel/cyclophosphamide for 4 cycles and adjuvant\nendocrine therapy."
       },
@@ -2789,6 +2875,8 @@
       "fact_id": "fact-4d2e999405abc8fe"
     },
     {
+      "document_sequence": 3,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapies",
@@ -2826,9 +2914,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-3703065046f8b18d34"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation",
         "treatment_status_evidence": "She underwent lumpectomy with\nsentinel lymph node biopsy followed by adjuvant first-line systemic therapy\nconsisting of docetaxel/cyclophosphamide for 4 cycles and adjuvant\nendocrine therapy. Post-treatment imaging and surveillance examinations\ndemonstrated no evidence of residual or recurrent disease, and she remained\ndisease-free for approximately 2 years."
       },
@@ -2838,6 +2924,8 @@
       "fact_id": "fact-0867a8d1ca4abb77"
     },
     {
+      "document_sequence": 6,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -2891,9 +2979,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-17e8581b7baa699f26"
-        },
+        "proposed_temporal": {},
         "frame_binding": {
           "validation": "supported",
           "frame_ref": "frame-17e8581b7baa699f26",
@@ -2908,6 +2994,8 @@
       "fact_id": "fact-173cf8a976f4c954"
     },
     {
+      "document_sequence": 7,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -2934,20 +3022,13 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "She underwent right hemicolectomy, with surgical pathology demonstrating pT3N2a disease with 5/18 positive lymph nodes.",
-      "rationale": "In the documented colon-cancer context, an undergone right hemicolectomy with tumor pathology is cancer surgery.",
+      "rationale": "The patient underwent right hemicolectomy for the documented colon cancer, establishing cancer surgery.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
       "source_value": null,
-      "derivation": {
-        "action": "semantic_verification",
-        "source_ref": "PlainTextDocument/test_11:PlainTextDocument.text",
-        "evidence": "She underwent right hemicolectomy, with surgical pathology demonstrating pT3N2a disease with 5/18 positive lymph nodes.",
-        "reason": "In the documented colon-cancer context, an undergone right hemicolectomy with tumor pathology is cancer surgery.",
-        "source_fact_ids": [],
-        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
-      },
-      "establishment": "derived",
+      "derivation": null,
+      "establishment": "direct",
       "validation": "supported",
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_11:PlainTextDocument.text",
@@ -2968,9 +3049,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-42ea036588d243d692"
-        },
+        "proposed_temporal": {},
         "frame_binding": {
           "validation": "supported",
           "frame_ref": "frame-42ea036588d243d692",
@@ -2985,6 +3064,8 @@
       "fact_id": "fact-16b59c744deb8bae"
     },
     {
+      "document_sequence": 8,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapies",
@@ -3022,9 +3103,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-f104966636b587b60c"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -3039,6 +3118,8 @@
       "fact_id": "fact-0ef6845405c4a297"
     },
     {
+      "document_sequence": 9,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapies",
@@ -3076,9 +3157,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-f926705a7b7f8474df"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -3087,6 +3166,8 @@
       "fact_id": "fact-4f1dc5c218cfafd2"
     },
     {
+      "document_sequence": 10,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapies",
@@ -3096,7 +3177,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "subsequently initiated second-line systemic therapy with FOLFIRI plus bevacizumab.",
+      "evidence": "She subsequently initiated second-line systemic therapy with FOLFIRI plus bevacizumab.",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
@@ -3108,9 +3189,9 @@
       "treatment_status": "started",
       "source_ref": "PlainTextDocument/test_11:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "subsequently\ninitiated second-line systemic therapy with FOLFIRI plus bevacizumab.",
+      "date_evidence": "She subsequently\ninitiated second-line systemic therapy with FOLFIRI plus bevacizumab.",
       "temporal_role": "unknown",
-      "source_frame_ref": "frame-136b037b7d439f3022",
+      "source_frame_ref": null,
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -3124,17 +3205,17 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-136b037b7d439f3022"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-d897aca1ca345e93"
+      "fact_id": "fact-0ecf398d8d79998a"
     },
     {
+      "document_sequence": 6,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -3197,9 +3278,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-ba27e90ca8fb5bda32"
-        },
+        "proposed_temporal": {},
         "frame_binding": {
           "validation": "supported",
           "frame_ref": "frame-ba27e90ca8fb5bda32",
@@ -3214,6 +3293,8 @@
       "fact_id": "fact-c2101e6fd6983d1e"
     },
     {
+      "document_sequence": 9,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "ajcc_m",
@@ -3260,9 +3341,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-f926705a7b7f8474df"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -3271,6 +3350,8 @@
       "fact_id": "fact-e08ad97f1cdaaddf"
     },
     {
+      "document_sequence": 7,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -3296,7 +3377,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "surgical pathology demonstrating pT3N2a disease with 5/18 positive lymph nodes.",
+      "evidence": "surgical pathology demonstrating pT3N2a disease with 5/18 positive lymph nodes",
       "rationale": "Unprefixed classification established by the reviewed AJCC TNM hierarchy.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
@@ -3309,7 +3390,7 @@
           "91887936ac4cc640"
         ],
         "source_fact_ids": [
-          "fact-5419da16677b5da2"
+          "fact-1e4caf169274faa4"
         ]
       },
       "establishment": "derived",
@@ -3333,9 +3414,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-42ea036588d243d692"
-        },
+        "proposed_temporal": {},
         "frame_binding": {
           "validation": "supported",
           "frame_ref": "frame-42ea036588d243d692",
@@ -3347,9 +3426,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-9faa28de88293865"
+      "fact_id": "fact-9ea3d16408e6b16e"
     },
     {
+      "document_sequence": 7,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -3375,7 +3456,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "surgical pathology demonstrating pT3N2a disease with 5/18 positive lymph nodes.",
+      "evidence": "surgical pathology demonstrating pT3N2a disease with 5/18 positive lymph nodes",
       "rationale": "Unprefixed classification established by the reviewed AJCC TNM hierarchy.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
@@ -3388,7 +3469,7 @@
           "e307f587c4b9a86b"
         ],
         "source_fact_ids": [
-          "fact-94fa55e303a2140b"
+          "fact-636c700447a372d7"
         ]
       },
       "establishment": "derived",
@@ -3412,9 +3493,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-42ea036588d243d692"
-        },
+        "proposed_temporal": {},
         "frame_binding": {
           "validation": "supported",
           "frame_ref": "frame-42ea036588d243d692",
@@ -3426,11 +3505,13 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-9dd0479bd4590e62"
+      "fact_id": "fact-0f43ca2cb1768ca3"
     }
   ],
   "cancer_contexts": [
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -3445,17 +3526,19 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "was initially\ndiagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative\ninvasive ductal carcinoma of the left breast."
+          "evidence": "initially diagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative invasive ductal carcinoma of the left breast"
         }
       ],
       "context_ref": "cancer:breast_cancer",
       "cancer_term": "Breast Cancer",
       "episode_key": null,
       "diagnosis_date": "2021",
-      "evidence": "was initially diagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative invasive ductal carcinoma of the left breast.",
+      "evidence": "initially diagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative invasive ductal carcinoma of the left breast",
       "source_ref": "PlainTextDocument/test_11:PlainTextDocument.text"
     },
     {
+      "document_sequence": 6,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -3484,9 +3567,60 @@
   "future_treatment_mentions": [],
   "therapy_course_mentions": [
     {
+      "document_sequence": 10,
+      "sequence_chunk": null,
       "temporal_resolution": {},
       "temporal_evidence": [],
-      "course_id": "course-478bb849056436e7",
+      "course_id": "course-169ed6f2f18c753c",
+      "status": "started",
+      "episode_ref": null,
+      "cancer_context_ref": "cancer:colon_cancer",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "concepts": [
+        {
+          "kind": "tx_ref",
+          "category": "drugs",
+          "term": "bevacizumab"
+        },
+        {
+          "kind": "tx_ref",
+          "category": "regimens",
+          "term": "FOLFIRI"
+        },
+        {
+          "kind": "tx_ref",
+          "category": "therapies",
+          "term": "systemic therapy"
+        },
+        {
+          "kind": "tx_ref",
+          "category": "therapies",
+          "term": "cancer-directed therapy"
+        }
+      ],
+      "delivery_pattern": "concurrent",
+      "delivery_ids": [],
+      "outcomes": [],
+      "evidence": "She subsequently initiated second-line systemic therapy with FOLFIRI plus bevacizumab.",
+      "source_ref": "PlainTextDocument/test_11:PlainTextDocument.text",
+      "source_frame_ref": null,
+      "temporal_role": null,
+      "proposed_temporal": {},
+      "source_fact_ids": [],
+      "components": []
+    },
+    {
+      "document_sequence": 2,
+      "sequence_chunk": null,
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "course_id": "course-44531fcecf2c2e23",
       "status": "received",
       "episode_ref": null,
       "cancer_context_ref": "cancer:breast_cancer",
@@ -3534,7 +3668,7 @@
           "term": "cancer-directed therapy"
         }
       ],
-      "delivery_pattern": "sequential",
+      "delivery_pattern": null,
       "delivery_ids": [],
       "outcomes": [],
       "evidence": "She underwent lumpectomy with sentinel lymph node biopsy followed by adjuvant first-line systemic therapy consisting of docetaxel/cyclophosphamide for 4 cycles and adjuvant endocrine therapy.",
@@ -3544,15 +3678,16 @@
       "proposed_temporal": {
         "components": [
           {
-            "temporal_evidence": [],
-            "source_ref": null,
-            "source_frame_ref": "frame-c1b1e7ccd71efdba83",
-            "status": "received",
-            "delivery_pattern": null,
-            "evidence": "She underwent lumpectomy with\nsentinel lymph node biopsy",
+            "document_sequence": 2,
+            "date": null,
             "date_evidence": null,
             "start_date": null,
             "end_date": null,
+            "source_ref": null,
+            "source_frame_ref": null,
+            "status": "received",
+            "delivery_pattern": null,
+            "evidence": "She underwent lumpectomy with\nsentinel lymph node biopsy",
             "confidence": "certain",
             "cancer_context_ref": "breast-1",
             "received_drugs": [],
@@ -3561,18 +3696,20 @@
             "received_therapies": [
               "cancer surgery",
               "biopsy"
-            ]
+            ],
+            "temporal_evidence": []
           },
           {
-            "temporal_evidence": [],
-            "source_ref": null,
-            "source_frame_ref": "frame-3703065046f8b18d34",
-            "status": "received",
-            "delivery_pattern": "concurrent",
-            "evidence": "followed by adjuvant first-line systemic therapy\nconsisting of docetaxel/cyclophosphamide for 4 cycles",
+            "document_sequence": 3,
+            "date": null,
             "date_evidence": null,
             "start_date": null,
             "end_date": null,
+            "source_ref": null,
+            "source_frame_ref": null,
+            "status": "received",
+            "delivery_pattern": "concurrent",
+            "evidence": "followed by adjuvant first-line systemic therapy\nconsisting of docetaxel/cyclophosphamide for 4 cycles",
             "confidence": "certain",
             "cancer_context_ref": "breast-1",
             "received_drugs": [
@@ -3583,18 +3720,20 @@
             "received_regimens": [],
             "received_therapies": [
               "systemic therapy"
-            ]
+            ],
+            "temporal_evidence": []
           },
           {
-            "temporal_evidence": [],
-            "source_ref": null,
-            "source_frame_ref": "frame-3703065046f8b18d34",
-            "status": "received",
-            "delivery_pattern": null,
-            "evidence": "followed by adjuvant first-line systemic therapy\nconsisting of docetaxel/cyclophosphamide for 4 cycles and adjuvant\nendocrine therapy.",
+            "document_sequence": 3,
+            "date": null,
             "date_evidence": null,
             "start_date": null,
             "end_date": null,
+            "source_ref": null,
+            "source_frame_ref": null,
+            "status": "received",
+            "delivery_pattern": null,
+            "evidence": "followed by adjuvant first-line systemic therapy\nconsisting of docetaxel/cyclophosphamide for 4 cycles and adjuvant\nendocrine therapy.",
             "confidence": "certain",
             "cancer_context_ref": "breast-1",
             "received_drugs": [],
@@ -3602,16 +3741,19 @@
             "received_regimens": [],
             "received_therapies": [
               "endocrine therapy"
-            ]
+            ],
+            "temporal_evidence": []
           }
         ]
       },
       "source_fact_ids": [],
       "components": [
         {
+          "document_sequence": 2,
+          "sequence_chunk": null,
           "temporal_resolution": {},
           "temporal_evidence": [],
-          "component_id": "component-cffa4387fd8b9bd0",
+          "component_id": "component-1c91b0dc6115b85c",
           "concepts": [
             {
               "kind": "tx_ref",
@@ -3643,9 +3785,11 @@
           "temporal_role": null
         },
         {
+          "document_sequence": 3,
+          "sequence_chunk": null,
           "temporal_resolution": {},
           "temporal_evidence": [],
-          "component_id": "component-ea579f62456775bf",
+          "component_id": "component-99d66d2e5fb227e3",
           "concepts": [
             {
               "kind": "tx_ref",
@@ -3682,9 +3826,11 @@
           "temporal_role": null
         },
         {
+          "document_sequence": 3,
+          "sequence_chunk": null,
           "temporal_resolution": {},
           "temporal_evidence": [],
-          "component_id": "component-585e20aa26741519",
+          "component_id": "component-a1f0f24179f390dc",
           "concepts": [
             {
               "kind": "tx_ref",
@@ -3713,58 +3859,11 @@
       ]
     },
     {
+      "document_sequence": 8,
+      "sequence_chunk": null,
       "temporal_resolution": {},
       "temporal_evidence": [],
-      "course_id": "course-f79b01997b9c4f89",
-      "status": "started",
-      "episode_ref": null,
-      "cancer_context_ref": "cancer:colon_cancer",
-      "effective": {
-        "start": null,
-        "end": null,
-        "precision": "unknown",
-        "start_date": null,
-        "end_date": null
-      },
-      "concepts": [
-        {
-          "kind": "tx_ref",
-          "category": "drugs",
-          "term": "bevacizumab"
-        },
-        {
-          "kind": "tx_ref",
-          "category": "regimens",
-          "term": "FOLFIRI"
-        },
-        {
-          "kind": "tx_ref",
-          "category": "therapies",
-          "term": "systemic therapy"
-        },
-        {
-          "kind": "tx_ref",
-          "category": "therapies",
-          "term": "cancer-directed therapy"
-        }
-      ],
-      "delivery_pattern": "concurrent",
-      "delivery_ids": [],
-      "outcomes": [],
-      "evidence": "She subsequently initiated second-line systemic therapy with FOLFIRI plus bevacizumab.",
-      "source_ref": "PlainTextDocument/test_11:PlainTextDocument.text",
-      "source_frame_ref": null,
-      "temporal_role": null,
-      "proposed_temporal": {
-        "source_frame_ref": "frame-136b037b7d439f3022"
-      },
-      "source_fact_ids": [],
-      "components": []
-    },
-    {
-      "temporal_resolution": {},
-      "temporal_evidence": [],
-      "course_id": "course-f8be0d4c60ff1c75",
+      "course_id": "course-4a942b18f36fc7a6",
       "status": "received",
       "episode_ref": null,
       "cancer_context_ref": "cancer:colon_cancer",
@@ -3799,9 +3898,7 @@
       "source_ref": "PlainTextDocument/test_11:PlainTextDocument.text",
       "source_frame_ref": null,
       "temporal_role": null,
-      "proposed_temporal": {
-        "source_frame_ref": "frame-f104966636b587b60c"
-      },
+      "proposed_temporal": {},
       "source_fact_ids": [],
       "components": []
     }
@@ -3815,6 +3912,8 @@
       "history_scope": "episode_lifetime",
       "schema_version": "treatment-count/1",
       "count_id": "count-6a258ae3aa899fe7b7e2",
+      "document_sequence": 11,
+      "sequence_chunk": null,
       "as_of": null,
       "lower_bound": 2,
       "upper_bound": 2,
@@ -3829,6 +3928,8 @@
   ],
   "measurements": [
     {
+      "document_sequence": null,
+      "sequence_chunk": null,
       "temporal_resolution": {},
       "temporal_evidence": [],
       "name": "positive lymph node count",
@@ -3854,15 +3955,17 @@
       "validation": "supported",
       "source_fact_ids": [
         "fact-16b59c744deb8bae",
+        "fact-1e4caf169274faa4",
+        "fact-27849688b2ac4e65",
         "fact-44c215a5832f6614",
-        "fact-4a79b387f182117f",
-        "fact-5419da16677b5da2",
-        "fact-94fa55e303a2140b",
+        "fact-636c700447a372d7",
         "fact-c3b4942f35bfc655"
       ],
       "measurement_id": "measurement-1d8dae00caccafe5"
     },
     {
+      "document_sequence": null,
+      "sequence_chunk": null,
       "temporal_resolution": {},
       "temporal_evidence": [],
       "name": "examined lymph node count",
@@ -3888,10 +3991,10 @@
       "validation": "supported",
       "source_fact_ids": [
         "fact-16b59c744deb8bae",
+        "fact-1e4caf169274faa4",
+        "fact-27849688b2ac4e65",
         "fact-44c215a5832f6614",
-        "fact-4a79b387f182117f",
-        "fact-5419da16677b5da2",
-        "fact-94fa55e303a2140b",
+        "fact-636c700447a372d7",
         "fact-c3b4942f35bfc655"
       ],
       "measurement_id": "measurement-a51a579be6a983ba"
@@ -3906,6 +4009,7 @@
       "source_order": 0,
       "encounter_refs": [],
       "reason_refs": [],
+      "resource_links": {},
       "quote_positions": {
         "58-year-old": [
           2
@@ -3928,38 +4032,29 @@
         "Liver biopsy confirmed metastatic colorectal adenocarcinoma.": [
           1172
         ],
-        "surgical pathology demonstrating pT3N2a disease with 5/18 positive lymph nodes.": [
+        "surgical pathology demonstrating pT3N2a disease with 5/18 positive lymph nodes": [
           883
         ],
         "In 2023, the patient was diagnosed with colon cancer after evaluation of abdominal pain and iron-deficiency anemia. Colonoscopy revealed an ascending colon mass, and biopsy confirmed moderately differentiated adenocarcinoma. Staging CT showed localized disease without distant metastases. She underwent right hemicolectomy, with surgical pathology demonstrating pT3N2a disease with 5/18 positive lymph nodes.": [
           554
         ],
-        "hormone receptor- positive, HER2-negative invasive ductal carcinoma of the left breast.": [
-          105
+        "diagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative invasive ductal carcinoma of the left breast": [
+          72
         ],
         "A 58-year-old woman with a prior history of breast cancer was initially diagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative invasive ductal carcinoma of the left breast.": [
           0
         ],
-        "diagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative invasive ductal carcinoma of the left breast.": [
-          72
-        ],
-        "was initially diagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative invasive ductal carcinoma of the left breast.": [
-          58
-        ],
         "In 2023, the patient was diagnosed with colon cancer": [
           554
         ],
-        "evaluation of abdominal pain and iron-deficiency anemia.": [
-          613
+        "the patient was diagnosed with colon cancer after evaluation of abdominal pain and iron-deficiency anemia": [
+          563
         ],
-        "In 2023, the patient was diagnosed with colon cancer after evaluation of abdominal pain and iron-deficiency anemia.": [
-          554
+        "initially diagnosed in 2021 with stage IIA hormone receptor- positive, HER2-negative invasive ductal carcinoma of the left breast": [
+          62
         ],
         "Approximately 14 months later, surveillance imaging demonstrated multiple hepatic lesions consistent with metastatic recurrence. Liver biopsy confirmed metastatic colorectal adenocarcinoma.": [
           1043
-        ],
-        "invasive ductal carcinoma of the left breast.": [
-          147
         ],
         "Colonoscopy revealed an ascending colon mass, and biopsy confirmed moderately differentiated adenocarcinoma.": [
           670
@@ -3967,8 +4062,8 @@
         "In 2023, the patient was diagnosed with colon cancer after evaluation of abdominal pain and iron-deficiency anemia. Colonoscopy revealed an ascending colon mass, and biopsy confirmed moderately differentiated adenocarcinoma.": [
           554
         ],
-        "adjuvant first-line systemic therapy consisting of docetaxel/cyclophosphamide for 4 cycles": [
-          262
+        "followed by adjuvant first-line systemic therapy consisting of docetaxel/cyclophosphamide for 4 cycles": [
+          250
         ],
         "The patient received first-line adjuvant chemotherapy with FOLFOX for 6 months.": [
           963
@@ -3976,8 +4071,14 @@
         "for 6 months": [
           1029
         ],
-        "subsequently initiated second-line systemic therapy with FOLFIRI plus bevacizumab.": [
-          1237
+        "She subsequently initiated second-line systemic therapy with FOLFIRI plus bevacizumab.": [
+          1233
+        ],
+        "surveillance imaging demonstrated multiple hepatic lesions consistent with metastatic recurrence. Liver biopsy confirmed metastatic colorectal adenocarcinoma.": [
+          1074
+        ],
+        "Follow-up imaging after 8 months of therapy demonstrated interval enlargement of hepatic metastases": [
+          1320
         ],
         "ECOG performance status is 1.": [
           1614
@@ -3991,6 +4092,9 @@
         "She underwent right hemicolectomy, with surgical pathology demonstrating pT3N2a disease with 5/18 positive lymph nodes.": [
           843
         ],
+        "Current assessment is metastatic colon cancer with progression following two prior lines of systemic therapy.": [
+          1504
+        ],
         "Staging CT showed localized disease without distant metastases. She underwent right hemicolectomy, with surgical pathology demonstrating pT3N2a disease with 5/18 positive lymph nodes.": [
           779
         ],
@@ -4000,10 +4104,10 @@
         "initiated second-line systemic therapy with FOLFIRI plus bevacizumab. Follow-up imaging after 8 months of therapy demonstrated interval enlargement of hepatic metastases and new bilateral pulmonary nodules consistent with progressive metastatic disease.": [
           1250
         ],
-        "followed by adjuvant first-line systemic therapy consisting of docetaxel/cyclophosphamide for 4 cycles and adjuvant endocrine therapy.": [
-          250
+        "initiated second-line systemic therapy with FOLFIRI plus bevacizumab": [
+          1250
         ],
-        "followed by adjuvant first-line systemic therapy consisting of docetaxel/cyclophosphamide for 4 cycles": [
+        "followed by adjuvant first-line systemic therapy consisting of docetaxel/cyclophosphamide for 4 cycles and adjuvant endocrine therapy.": [
           250
         ],
         "She underwent lumpectomy with sentinel lymph node biopsy followed by adjuvant first-line systemic therapy consisting of docetaxel/cyclophosphamide for 4 cycles and adjuvant endocrine therapy.": [
@@ -4015,17 +4119,14 @@
         "She underwent lumpectomy with sentinel lymph node biopsy followed by adjuvant first-line systemic therapy consisting of docetaxel/cyclophosphamide for 4 cycles and adjuvant endocrine therapy. Post-treatment imaging and surveillance examinations demonstrated no evidence of residual or recurrent disease, and she remained disease-free for approximately 2 years.": [
           193
         ],
-        "She subsequently initiated second-line systemic therapy with FOLFIRI plus bevacizumab.": [
-          1233
-        ],
-        "Current assessment is metastatic colon cancer with progression following two prior lines of systemic therapy.": [
-          1504
-        ],
         "5/18 positive lymph nodes": [
           936
         ],
         "after evaluation of abdominal pain and iron-deficiency anemia.": [
           607
+        ],
+        "In 2023, the patient was diagnosed with colon cancer after evaluation of abdominal pain and iron-deficiency anemia.": [
+          554
         ],
         "Approximately 14 months later, surveillance imaging demonstrated multiple hepatic lesions consistent with metastatic recurrence.": [
           1043
@@ -4034,6 +4135,9 @@
           193,
           843,
           1233
+        ],
+        "subsequently initiated second-line systemic therapy with FOLFIRI plus bevacizumab.": [
+          1237
         ],
         "Follow-up imaging": [
           1320
@@ -4200,7 +4304,7 @@
       },
       "date_evidence": "In 2023, the patient was diagnosed with colon cancer after evaluation of abdominal pain and iron-deficiency anemia.",
       "documentation_date": null,
-      "cancer_context_ref": "cancer:colon_cancer",
+      "cancer_context_ref": null,
       "parent_frame_ref": "frame-42d1e639fb407c5bc9",
       "validation": "supported",
       "basis": "dated_paragraph"
@@ -4442,7 +4546,7 @@
       },
       "date_evidence": null,
       "documentation_date": null,
-      "cancer_context_ref": null,
+      "cancer_context_ref": "cancer:colon_cancer",
       "parent_frame_ref": null,
       "validation": "unresolved",
       "basis": "unknown"
@@ -4464,7 +4568,7 @@
       },
       "date_evidence": null,
       "documentation_date": null,
-      "cancer_context_ref": null,
+      "cancer_context_ref": "cancer:colon_cancer",
       "parent_frame_ref": null,
       "validation": "unresolved",
       "basis": "unknown"
@@ -4521,11 +4625,11 @@
       "document_model_name": "gpt-6-sol",
       "document_model_reasoning_effort": "xhigh",
       "screen_cancer_text_model_name": "gpt-6-luna",
-      "screen_cancer_text_model_reasoning_effort": "xhigh",
+      "screen_cancer_text_model_reasoning_effort": "medium",
       "screen_cancer_text_batch_max_items": 20,
       "screen_cancer_text_batch_max_chars": 12000,
       "structured_model_name": "gpt-6-sol",
-      "structured_model_reasoning_effort": "xhigh",
+      "structured_model_reasoning_effort": "medium",
       "allow_interpretation": true,
       "enable_document_llm": true,
       "enable_semantic_verification": true,
@@ -4533,8 +4637,10 @@
       "enable_cancer_text_screening_regex": true,
       "enable_cancer_text_screening_llm": true,
       "enable_structured_llm": true,
-      "document_llm_workers": 4,
-      "document_batch_max_items": 1,
+      "document_llm_workers": 8,
+      "document_batch_max_items": 4,
+      "document_batch_max_note_chars": 1500,
+      "document_llm_only_batch_max_items": 6,
       "document_batch_max_chars": 12000,
       "document_max_chars": 0,
       "document_chunk_chars": 12000,
@@ -4548,46 +4654,46 @@
   },
   "llm_usage": {
     "total": {
-      "calls": 2,
-      "input_tokens": 94131,
-      "cached_input_tokens": 61845,
-      "uncached_input_tokens": 32286,
-      "output_tokens": 26358,
-      "total_tokens": 120489,
-      "time_elapsed": 182.7,
-      "estimated_cost_usd": 0.355383,
+      "calls": 3,
+      "input_tokens": 89662,
+      "cached_input_tokens": 60951,
+      "uncached_input_tokens": 28711,
+      "output_tokens": 22547,
+      "total_tokens": 112209,
+      "time_elapsed": 194.1,
+      "estimated_cost_usd": 0.3091892,
       "cost_estimate_available": true,
-      "known_cost_usd": 0.355383,
+      "known_cost_usd": 0.3091892,
       "unpriced_calls": 0,
-      "clock_time_elapsed": 184.3
+      "clock_time_elapsed": 195.4
     },
     "by_model": {
       "gpt-6-sol": {
-        "calls": 2,
-        "input_tokens": 94131,
-        "cached_input_tokens": 61845,
-        "uncached_input_tokens": 32286,
-        "output_tokens": 26358,
-        "total_tokens": 120489,
-        "time_elapsed": 182.7,
-        "estimated_cost_usd": 0.355383,
+        "calls": 3,
+        "input_tokens": 89662,
+        "cached_input_tokens": 60951,
+        "uncached_input_tokens": 28711,
+        "output_tokens": 22547,
+        "total_tokens": 112209,
+        "time_elapsed": 194.1,
+        "estimated_cost_usd": 0.3091892,
         "cost_estimate_available": true,
-        "known_cost_usd": 0.355383,
+        "known_cost_usd": 0.3091892,
         "unpriced_calls": 0
       }
     },
     "provider": "openai",
     "this_run": {
-      "calls": 2,
-      "input_tokens": 94131,
-      "cached_input_tokens": 61845,
-      "uncached_input_tokens": 32286,
-      "output_tokens": 26358,
-      "total_tokens": 120489,
-      "time_elapsed": 182.7,
-      "estimated_cost_usd": 0.355383,
+      "calls": 3,
+      "input_tokens": 89662,
+      "cached_input_tokens": 60951,
+      "uncached_input_tokens": 28711,
+      "output_tokens": 22547,
+      "total_tokens": 112209,
+      "time_elapsed": 194.1,
+      "estimated_cost_usd": 0.3091892,
       "cost_estimate_available": true,
-      "known_cost_usd": 0.355383,
+      "known_cost_usd": 0.3091892,
       "unpriced_calls": 0
     },
     "checkpoint_reuse": {

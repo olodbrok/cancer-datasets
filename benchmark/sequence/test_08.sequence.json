@@ -1,0 +1,80 @@
+{
+  "patient_id": "test_08",
+  "extract_sha256": "989496b1aa3b182f1f4d5d5cc36d90f322f540992f12ad3a0fd8c71049f7150f",
+  "events": [
+    {
+      "document_sequence": 1,
+      "event": "Initial metastatic lung cancer and sites at diagnosis",
+      "members": [
+        "cancer:non_small_cell_lung_cancer",
+        "fact-a65f0d00c9927f50",
+        "fact-58ff2bf92b82e29d",
+        "fact-5ba550479166b630",
+        "fact-00ada06e1ae7b580",
+        "fact-6142765927134b95",
+        "fact-a22f9a313dc2e907",
+        "fact-504aada102766001",
+        "fact-c64b8cd8ad0dd59b",
+        "fact-05120e3c5e4664ca"
+      ]
+    },
+    {
+      "document_sequence": 2,
+      "event": "Baseline molecular results",
+      "members": [
+        "fact-422ffdc88a468336",
+        "fact-74c6352d54f3167d",
+        "fact-96fca73090243fe3",
+        "fact-2c2d5002ce923b9d"
+      ]
+    },
+    {
+      "document_sequence": 3,
+      "event": "First-line osimertinib",
+      "members": [
+        "fact-9e8872b67a19a4b2",
+        "fact-b68c62fd1365b861",
+        "fact-cb38fe21c0a374a6",
+        "fact-3516e64ea3dd5734",
+        "course-ac6959f861a329d5"
+      ]
+    },
+    {
+      "document_sequence": 4,
+      "event": "Partial response during therapy",
+      "members": [
+        "fact-a2b67a73ba696fd8"
+      ]
+    },
+    {
+      "document_sequence": 5,
+      "event": "Restaging CT showing progression and stable bone lesions",
+      "members": [
+        "fact-6112a4957a296e76",
+        "fact-3e045e410d3debca",
+        "fact-2de0f43b6d00ff6a",
+        "fact-5f56ca48dad96135",
+        "fact-c71cfb8123abbf57",
+        "measurement-72666515ff45efce",
+        "measurement-938c49841b7e4724"
+      ]
+    },
+    {
+      "document_sequence": 6,
+      "event": "Current performance status and laboratory findings",
+      "members": [
+        "fact-e0354a7be3b85ee6",
+        "fact-583c1f1455366a11",
+        "fact-e3b08ffb767e98ed"
+      ]
+    },
+    {
+      "document_sequence": 7,
+      "event": "Second-line and trial discussion",
+      "members": [
+        "future_treatment_mentions/0",
+        "future_treatment_mentions/1"
+      ]
+    }
+  ]
+}

@@ -2,65 +2,67 @@ patient_id:	test_13
 bundle_path:	textfiles/test_13.txt
 input_type:	plain_text
 run_time:	2026-12-12T06:25:10Z
+# episode_position orders facts and treatment decisions within each source cancer context. Ties leave order open. Blanks are unplaced.
+# sequence orders observations on one clinical axis within the cancer context (# established, ~ approximate, #? unresolved).
 matched_terms:
-date	documentation_date	cancer	status	category	term	value	source_key
-2022-06	2025-03-08	Bladder Cancer	fact	ajcc_t	pT1		
-2022-06	2025-03-08	Bladder Cancer	fact	broad_disease_stage	early stage		
-2022-06	2025-03-08	Bladder Cancer	fact	cancers	Bladder Cancer		
-2022-06	2025-03-08	Bladder Cancer	fact	clinical_conditions	non-muscle-invasive disease		
-2022-06	2025-03-08	Bladder Cancer	fact	disease_status	newly diagnosed disease		
-2022-06	2025-03-08	Bladder Cancer	fact	histologic_invasiveness	invasive		
-2022-06	2025-03-08	Bladder Cancer	fact	histologies	papillary		
-2022-06	2025-03-08	Bladder Cancer	fact	histologies	transitional cell		
-2022-06	2025-03-08	Bladder Cancer	fact	therapies	tumor resection		
-2022-06	2025-03-08	Bladder Cancer	fact	ajcc_t	T1		
-2024-04-17	2025-03-08	Bladder Cancer	fact	ajcc_m	cM0		
-2024-04-17	2025-03-08	Bladder Cancer	fact	ajcc_n	cN0		
-2024-04-17	2025-03-08	Bladder Cancer	fact	ajcc_t	cT2		
-2024-04-17	2025-03-08	Bladder Cancer	fact	clinical_conditions	muscle-invasive disease		
-2024-04-17	2025-03-08	Bladder Cancer	fact	solid_tumor_extent	no distant metastases		
-2024-04-17	2025-03-08	Bladder Cancer	fact	solid_tumor_extent	regional lymph node(s) negative		
-2024-04-17	2025-03-08	Bladder Cancer	fact	solid_tumor_extent	localized		
-2024-04-17	2025-03-08	Bladder Cancer	fact	stages	Stage II		
-2024-04-17	2025-03-08	Bladder Cancer	fact	therapies	tumor resection		
-2024-04-17	2025-03-08	Bladder Cancer	fact	histologic_invasiveness	invasive		
-2024-04-17	2025-03-08	Bladder Cancer	fact	histologies	transitional cell		
-2024-04-17	2025-03-08	Bladder Cancer	fact	disease_status	recurrent disease		
-2024-04-17	2025-03-08	Bladder Cancer	fact	ajcc_m	M0		
-2024-04-17	2025-03-08	Bladder Cancer	fact	ajcc_n	N0		
-2024-04-17	2025-03-08	Bladder Cancer	fact	ajcc_t	T2		
-2024-05	2025-03-08	Bladder Cancer	fact	treatment_setting	neoadjuvant setting		
-2024-05	2025-03-08	Bladder Cancer	fact	drugs	gemcitabine		
-2024-05	2025-03-08	Bladder Cancer	fact	drugs	cisplatin		
-2024-09-06	2025-03-08	Bladder Cancer	fact	ajcc_n	ypN0		
-2024-09-06	2025-03-08	Bladder Cancer	fact	ajcc_t	ypT3a		
-2024-09-06	2025-03-08	Bladder Cancer	fact	broad_disease_stage	advanced stage		
-2024-09-06	2025-03-08	Bladder Cancer	fact	residual_disease	residual disease		
-2024-09-06	2025-03-08	Bladder Cancer	fact	solid_tumor_extent	regional lymph node(s) negative		
-2024-09-06	2025-03-08	Bladder Cancer	fact	solid_tumor_extent	locally advanced		
-2024-09-06	2025-03-08	Bladder Cancer	fact	therapies	cystectomy		
-2024-09-06	2025-03-08	Bladder Cancer	fact	therapies	lymphadenectomy		
-2024-09-06	2025-03-08	Bladder Cancer	fact	therapies	R0 resection		
-2024-09-06	2025-03-08	Bladder Cancer	fact	ajcc_n	N0		
-2024-09-06	2025-03-08	Bladder Cancer	fact	ajcc_t	T3a		
-2024-11-11	2025-03-08	Bladder Cancer	fact	treatment_setting	adjuvant setting		
-2024-11-11	2025-03-08	Bladder Cancer	fact	drugs	nivolumab		
-2025-02-03	2025-03-08	Bladder Cancer	fact	drugs	nivolumab		
-2025-03-03	2025-03-08	Bladder Cancer	fact	lab_values	WBC value reported	15.1 K/uL	
-2025-03-03	2025-03-08	Bladder Cancer	fact	lab_values	creatinine value reported	2.58 mg/dL	
-unknown	2025-03-08	Bladder Cancer	fact	ajcc_t	pTis		
-unknown	2025-03-08	Bladder Cancer	fact	histologic_invasiveness	in situ		
-unknown	2025-03-08	Bladder Cancer	fact	lab_values	creatinine value reported	0.96 mg/dL	
-unknown	2025-03-08	Bladder Cancer	fact	lab_values	platelet count low		
-2025-03-08	2025-03-08	Bladder Cancer	fact	lab_values	creatinine value reported	1.34	
-unknown	2025-03-08	Bladder Cancer	fact	treatment_setting	maintenance		
-unknown	2025-03-08	Bladder Cancer	fact	drugs	bacillus calmette-guerin		
-unknown	2025-03-08	Bladder Cancer	fact	therapies	tumor resection		
-2025-03-08	2025-03-08	unknown	fact	age	70 <= age < 80		
-2025-03-08	2025-03-08	unknown	fact	gender	male		
-unknown	2025-03-08	Bladder Cancer	fact	lab_values	creatinine value reported	1.23	
-unknown	2025-03-08	Bladder Cancer	fact	ajcc_t	Tis		
-unknown	2025-03-08	Bladder Cancer	not planned	drugs	bacillus calmette-guerin		
-unknown	2025-03-08	Bladder Cancer	not planned	treatment_setting	maintenance		
-unknown	2025-03-08	Bladder Cancer	not planned	drugs	nivolumab		
-unknown	2025-03-08	Bladder Cancer	planned	therapies	biopsy		
+date	end_date	documented	cancer	episode_position	type	category	term	value	sequence	status
+2022-06	unknown	2025-03-08	Bladder Cancer	1	fact	ajcc_t	pT1			
+2022-06	unknown	2025-03-08	Bladder Cancer	1	fact	broad_disease_stage	early stage		#1	
+2022-06	unknown	2025-03-08	Bladder Cancer	1	fact	cancers	Bladder Cancer			
+2022-06	unknown	2025-03-08	Bladder Cancer	1	fact	clinical_conditions	non-muscle-invasive disease		#1	
+2022-06	unknown	2025-03-08	Bladder Cancer	1	fact	disease_status	newly diagnosed disease		#1	
+2022-06	unknown	2025-03-08	Bladder Cancer	1	fact	histologic_invasiveness	invasive		~1	
+2022-06	unknown	2025-03-08	Bladder Cancer	1	fact	histologies	papillary			
+2022-06	unknown	2025-03-08	Bladder Cancer	1	fact	histologies	transitional cell		#1	
+2022-06	unknown	2025-03-08	Bladder Cancer	1	fact	therapies	tumor resection		~1	
+2022-06	unknown	2025-03-08	Bladder Cancer	1	fact	ajcc_t	T1			
+unknown	unknown	2025-03-08	Bladder Cancer	2	fact	ajcc_t	pTis			
+unknown	unknown	2025-03-08	Bladder Cancer	2	fact	histologic_invasiveness	in situ		~2	
+unknown	unknown	2025-03-08	Bladder Cancer	2	fact	therapies	tumor resection		~2	
+unknown	unknown	2025-03-08	Bladder Cancer	2	fact	ajcc_t	Tis			
+unknown	unknown	2025-03-08	Bladder Cancer	3	fact	drugs	bacillus calmette-guerin			received
+unknown	unknown	2025-03-08	Bladder Cancer	4	fact	treatment_setting	maintenance			
+unknown	unknown	2025-03-08	Bladder Cancer	5	not planned	drugs	bacillus calmette-guerin			not planned
+unknown	unknown	2025-03-08	Bladder Cancer	5	not planned	treatment_setting	maintenance			not planned
+2024-04-17	unknown	2025-03-08	Bladder Cancer	6	fact	clinical_conditions	muscle-invasive disease		#2	
+2024-04-17	unknown	2025-03-08	Bladder Cancer	6	fact	therapies	tumor resection		~3	
+2024-04-17	unknown	2025-03-08	Bladder Cancer	6	fact	histologic_invasiveness	invasive		~3	
+2024-04-17	unknown	2025-03-08	Bladder Cancer	6	fact	histologies	transitional cell		#2	
+2024-04-17	unknown	2025-03-08	Bladder Cancer	6	fact	disease_status	recurrent disease		#2	
+2024-04-17	unknown	2025-03-08	Bladder Cancer	7	fact	ajcc_m	cM0			
+2024-04-17	unknown	2025-03-08	Bladder Cancer	7	fact	ajcc_n	cN0			
+2024-04-17	unknown	2025-03-08	Bladder Cancer	7	fact	ajcc_t	cT2			
+2024-04-17	unknown	2025-03-08	Bladder Cancer	7	fact	solid_tumor_extent	no distant metastases			
+2024-04-17	unknown	2025-03-08	Bladder Cancer	7	fact	solid_tumor_extent	regional lymph node(s) negative		#1	
+2024-04-17	unknown	2025-03-08	Bladder Cancer	7	fact	solid_tumor_extent	localized			
+2024-04-17	unknown	2025-03-08	Bladder Cancer	7	fact	stages	Stage II			
+2024-04-17	unknown	2025-03-08	Bladder Cancer	7	fact	ajcc_m	M0			
+2024-04-17	unknown	2025-03-08	Bladder Cancer	7	fact	ajcc_n	N0			
+2024-04-17	unknown	2025-03-08	Bladder Cancer	7	fact	ajcc_t	T2			
+unknown	unknown	2025-03-08	Bladder Cancer	7	fact	lab_values	creatinine value reported	0.96 mg/dL	~1	
+2024-05	2024-07	2025-03-08	Bladder Cancer	8	fact	treatment_setting	neoadjuvant setting			
+2024-05	2024-07	2025-03-08	Bladder Cancer	8	fact	drugs	gemcitabine			received
+2024-05	2024-07	2025-03-08	Bladder Cancer	8	fact	drugs	cisplatin			received
+unknown	unknown	2025-03-08	Bladder Cancer	8	fact	lab_values	platelet count low			
+2024-09-06	unknown	2025-03-08	Bladder Cancer	9	fact	therapies	cystectomy			
+2024-09-06	unknown	2025-03-08	Bladder Cancer	9	fact	therapies	lymphadenectomy			
+2024-09-06	unknown	2025-03-08	Bladder Cancer	10	fact	ajcc_n	ypN0			
+2024-09-06	unknown	2025-03-08	Bladder Cancer	10	fact	ajcc_t	ypT3a			
+2024-09-06	unknown	2025-03-08	Bladder Cancer	10	fact	broad_disease_stage	advanced stage		#2	
+2024-09-06	unknown	2025-03-08	Bladder Cancer	10	fact	residual_disease	residual disease			
+2024-09-06	unknown	2025-03-08	Bladder Cancer	10	fact	solid_tumor_extent	regional lymph node(s) negative		#2	
+2024-09-06	unknown	2025-03-08	Bladder Cancer	10	fact	solid_tumor_extent	locally advanced			
+2024-09-06	unknown	2025-03-08	Bladder Cancer	10	fact	therapies	R0 resection			
+2024-09-06	unknown	2025-03-08	Bladder Cancer	10	fact	ajcc_n	N0			
+2024-09-06	unknown	2025-03-08	Bladder Cancer	10	fact	ajcc_t	T3a			
+2024-11-11	unknown	2025-03-08	Bladder Cancer	11	fact	treatment_setting	adjuvant setting			
+2024-11-11	unknown	2025-03-08	Bladder Cancer	11	fact	drugs	nivolumab		#1	started
+2025-02-03	unknown	2025-03-08	Bladder Cancer	12	fact	drugs	nivolumab		#2	received
+unknown	unknown	2025-03-08	Bladder Cancer	12	fact	lab_values	creatinine value reported	1.23	~2	
+2025-03-03	unknown	2025-03-08	Bladder Cancer	13	fact	lab_values	WBC value reported	15.1 K/uL		
+2025-03-03	unknown	2025-03-08	Bladder Cancer	13	fact	lab_values	creatinine value reported	2.58 mg/dL	~3	
+2025-03-08	unknown	2025-03-08	Bladder Cancer	14	fact	lab_values	creatinine value reported	1.34	~4	
+unknown	unknown	2025-03-08	Bladder Cancer	14	not planned	drugs	nivolumab			not planned
+unknown	unknown	2025-03-08	Bladder Cancer	14	planned	therapies	biopsy			planned
+2025-03-08	unknown	2025-03-08	unknown		fact	age	70 <= age < 80			
+2025-03-08	unknown	2025-03-08	unknown		fact	gender	male			

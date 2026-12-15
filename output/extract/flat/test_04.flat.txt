@@ -18,13 +18,12 @@ regimens	R-CHOP
 residual_disease	no residual disease
 stages	Stage IIIS
 therapeutic_response	complete response
-therapeutic_response	progressive disease
 therapies	biopsy
 therapies	chemotherapy
 therapies	immunotherapy
 proposed_therapies:
-proposed_therapies/treatment_setting	salvage
 proposed_therapies/therapies	systemic therapy
+proposed_therapies/treatment_setting	salvage
 proposed_therapies/regimens	R-ICE
 proposed_therapies/regimens	R-DHAP
 proposed_therapies/therapies	autologous hematopoietic stem cell transplantation

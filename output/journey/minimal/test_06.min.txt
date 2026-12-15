@@ -1,44 +1,49 @@
 patient_id:	test_06
 bundle_path:	textfiles/test_06.txt
 input_type:	plain_text
-run_time:	2026-12-11T18:52:11Z
+run_time:	2026-12-14T06:42:17Z
+# episode_position orders facts and treatment decisions within each episode. Ties leave order open. Blanks are unplaced.
+# sequence orders observations on one clinical axis within the cancer context (# established, ~ approximate, #? unresolved).
+# Planned dates describe intended treatment. The decision position uses note order or documentation time.
+# course_id groups treatment events. course_relationship shows components, ordered steps or alternatives. ? marks unresolved grouping.
 matched_terms:
-date	documentation_date	cancer	status	category	term	sequence	value	source_key
-unknown	unknown	Breast Cancer	fact	age	50 <= age < 60			
-unknown	unknown	Breast Cancer	fact	ajcc_m	M0			
-unknown	unknown	Breast Cancer	fact	ajcc_m	cM0			
-unknown	unknown	Breast Cancer	fact	biomarkers	ER positive		90.0 %	
-unknown	unknown	Breast Cancer	fact	biomarkers	HER2 expression low		1+	
-unknown	unknown	Breast Cancer	fact	biomarkers	HER2 status negative		IHC 1+	
-unknown	unknown	Breast Cancer	fact	biomarkers	HR positive			
-unknown	unknown	Breast Cancer	fact	biomarkers	HR positive		90 %	
-unknown	unknown	Breast Cancer	fact	biomarkers	Ki-67 expression high		35.0 %	
-unknown	unknown	Breast Cancer	fact	biomarkers	No HER2 amplification detected			
-unknown	unknown	Breast Cancer	fact	biomarkers	PR positive		60.0 %	
-unknown	unknown	Breast Cancer	fact	broad_disease_stage	advanced stage			
-unknown	unknown	Breast Cancer	fact	cancers	Breast Cancer			
-unknown	unknown	Breast Cancer	fact	cancers	Solid Tumor			
-unknown	unknown	Breast Cancer	fact	disease_status	newly diagnosed disease			
-unknown	unknown	Breast Cancer	fact	gender	female			
-unknown	unknown	Breast Cancer	fact	histologic_invasiveness	invasive			
-unknown	unknown	Breast Cancer	fact	histologies	carcinoma			
-unknown	unknown	Breast Cancer	fact	histologies	epithelial			
-unknown	unknown	Breast Cancer	fact	lab_values	CA 15-3 value reported		38.0 U/mL	
-unknown	unknown	Breast Cancer	fact	lines_of_therapy	untreated			
-unknown	unknown	Breast Cancer	fact	metastatic_sites	no bone metastases			
-unknown	unknown	Breast Cancer	fact	organ_function	adequate bone marrow function			
-unknown	unknown	Breast Cancer	fact	organ_function	adequate hematologic function			
-unknown	unknown	Breast Cancer	fact	organ_function	adequate organ function			
-unknown	unknown	Breast Cancer	fact	performance	ECOG 1		1.0	
-unknown	unknown	Breast Cancer	fact	solid_tumor_extent	locally advanced			
-unknown	unknown	Breast Cancer	fact	solid_tumor_extent	lymph node(s) positive			
-unknown	unknown	Breast Cancer	fact	solid_tumor_extent	no distant metastases			
-unknown	unknown	Breast Cancer	fact	solid_tumor_extent	regional lymph node(s) positive			
-unknown	unknown	Breast Cancer	fact	stages	Stage III			
-unknown	unknown	Breast Cancer	fact	stages	Stage IIIB			
-unknown	unknown	Breast Cancer	fact	therapies	biopsy			
-unknown	unknown	Breast Cancer	fact	therapies	biopsy			
-unknown	unknown	Breast Cancer	option	therapies	clinical trial			
-unknown	unknown	Breast Cancer	planned	therapies	systemic therapy			
-unknown	unknown	Breast Cancer	planned	treatment_setting	neoadjuvant setting			
-unknown	unknown	Breast Cancer	planned	therapies	cancer-directed therapy			
+date	end_date	documented	cancer	episode_position	type	category	term	value	sequence	status	course_id	course_relationship
+unknown	unknown	unknown	Breast Cancer	1	fact	solid_tumor_extent	locally advanced					
+unknown	unknown	unknown	Breast Cancer	2	fact	ajcc_m	M0					
+unknown	unknown	unknown	Breast Cancer	2	fact	ajcc_m	cM0					
+unknown	unknown	unknown	Breast Cancer	2	fact	solid_tumor_extent	no distant metastases					
+unknown	unknown	unknown	Breast Cancer	3	fact	cancers	Breast Cancer					
+unknown	unknown	unknown	Breast Cancer	3	fact	cancers	Solid Tumor					
+unknown	unknown	unknown	Breast Cancer	3	fact	disease_status	newly diagnosed disease					
+unknown	unknown	unknown	Breast Cancer	3	fact	histologic_invasiveness	invasive					
+unknown	unknown	unknown	Breast Cancer	3	fact	histologies	carcinoma					
+unknown	unknown	unknown	Breast Cancer	3	fact	histologies	epithelial					
+unknown	unknown	unknown	Breast Cancer	3	fact	therapies	biopsy		~1	performed		
+unknown	unknown	unknown	Breast Cancer	4	fact	solid_tumor_extent	lymph node(s) positive					
+unknown	unknown	unknown	Breast Cancer	4	fact	solid_tumor_extent	regional lymph node(s) positive					
+unknown	unknown	unknown	Breast Cancer	4	fact	therapies	biopsy		~2	performed		
+unknown	unknown	unknown	Breast Cancer	5	fact	biomarkers	ER positive	90.0 %				
+unknown	unknown	unknown	Breast Cancer	5	fact	biomarkers	HER2 expression low	1+				
+unknown	unknown	unknown	Breast Cancer	5	fact	biomarkers	HER2 status negative	1+				
+unknown	unknown	unknown	Breast Cancer	5	fact	biomarkers	HR positive	90 %	~1			
+unknown	unknown	unknown	Breast Cancer	5	fact	biomarkers	Ki-67 expression high	35.0 %				
+unknown	unknown	unknown	Breast Cancer	5	fact	biomarkers	No HER2 amplification detected					
+unknown	unknown	unknown	Breast Cancer	5	fact	biomarkers	PR positive	60.0 %				
+unknown	unknown	unknown	Breast Cancer	6	fact	lab_values	CA 15-3 value reported	38.0 U/mL				
+unknown	unknown	unknown	Breast Cancer	6	fact	organ_function	adequate bone marrow function		#?			
+unknown	unknown	unknown	Breast Cancer	6	fact	organ_function	adequate bone marrow function		#?			
+unknown	unknown	unknown	Breast Cancer	6	fact	organ_function	adequate hematologic function		#?			
+unknown	unknown	unknown	Breast Cancer	6	fact	organ_function	adequate hematologic function		#?			
+unknown	unknown	unknown	Breast Cancer	6	fact	organ_function	adequate organ function					
+unknown	unknown	unknown	Breast Cancer	7	fact	biomarkers	HR positive		~2			
+unknown	unknown	unknown	Breast Cancer	7	fact	broad_disease_stage	advanced stage					
+unknown	unknown	unknown	Breast Cancer	7	fact	lines_of_therapy	untreated					
+unknown	unknown	unknown	Breast Cancer	7	fact	performance	ECOG 1	1.0				
+unknown	unknown	unknown	Breast Cancer	7	fact	stages	Stage III					
+unknown	unknown	unknown	Breast Cancer	7	fact	stages	Stage IIIB					
+unknown	unknown	unknown	Breast Cancer	8	option	therapies	clinical trial			under consideration		single
+unknown	unknown	unknown	Breast Cancer	8	planned	therapies	systemic therapy			planned		single
+unknown	unknown	unknown	Breast Cancer	8	planned	treatment_setting	neoadjuvant setting			planned		single
+unknown	unknown	unknown	Breast Cancer	8	planned	therapies	cancer-directed therapy			planned		single
+unknown	unknown	unknown	Breast Cancer		fact	age	50 <= age < 60					
+unknown	unknown	unknown	Breast Cancer		fact	gender	female					

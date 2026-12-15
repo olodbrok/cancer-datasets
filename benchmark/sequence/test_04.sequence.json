@@ -1,0 +1,82 @@
+{
+  "patient_id": "test_04",
+  "extract_sha256": "85abf7d747377a0f7f3e0dae8f0606bd084e434bce96640b9306e48a683ea1db",
+  "events": [
+    {
+      "document_sequence": 1,
+      "event": "Excisional biopsy and diagnostic characterization",
+      "members": [
+        "cancer:diffuse_large_b_cell_lymphoma",
+        "fact-dd99e4f015eaeb6a",
+        "fact-69778e5f4c950aef",
+        "fact-c80f2404963c2d96",
+        "fact-7525595dd2381301",
+        "fact-b5e5437c58786a0d",
+        "fact-be851d98ce80763f"
+      ]
+    },
+    {
+      "document_sequence": 2,
+      "event": "Baseline staging and laboratory workup",
+      "members": [
+        "fact-b4ba2ca03b80e1f2",
+        "fact-7ce929967fba2fe4",
+        "fact-d31db24e243bd4c5",
+        "fact-d0698a4cb29dcfdb",
+        "fact-dee9a61cfe39e947"
+      ]
+    },
+    {
+      "document_sequence": 3,
+      "event": "Ann Arbor stage and prognostic assessment",
+      "members": [
+        "fact-acf57cb46d5a0431",
+        "fact-020510ef54ba526b",
+        "fact-37adb518965b4190"
+      ]
+    },
+    {
+      "document_sequence": 4,
+      "event": "First-line R-CHOP treatment and associated neutropenia",
+      "members": [
+        "fact-99f5ab992cf50472",
+        "fact-5fa44d6d9e1b6f43",
+        "fact-cd30d2cc3e24767f",
+        "fact-10ae91d9f69f6ff3",
+        "fact-5cc6232759b16221",
+        "measurement-c2c47bc3165d8114",
+        "course-eaae686db0a4db34"
+      ]
+    },
+    {
+      "document_sequence": 5,
+      "event": "End-of-treatment metabolic remission",
+      "members": [
+        "fact-96c28215f838d1a9",
+        "fact-53f12360660f4595"
+      ]
+    },
+    {
+      "document_sequence": 6,
+      "event": "Recurrent nodal disease on imaging",
+      "members": [
+        "fact-84888e052b1db7b5"
+      ]
+    },
+    {
+      "document_sequence": 7,
+      "event": "Axillary biopsy confirming relapse",
+      "members": [
+        "fact-f5f1aed123f5ba31",
+        "fact-77fb53991379a4e9"
+      ]
+    },
+    {
+      "document_sequence": 8,
+      "event": "Salvage options discussed together",
+      "members": [
+        "future_treatment_mentions/0"
+      ]
+    }
+  ]
+}

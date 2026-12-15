@@ -1,0 +1,180 @@
+{
+  "patient_id": "test_13",
+  "extract_sha256": "da97284f43262504e7f7970aa948224c67ea8dda35489cea0451f6fc1053e6c4",
+  "events": [
+    {
+      "document_sequence": 1,
+      "event": "Initial June 2022 bladder resection and pathology",
+      "members": [
+        "cancer:bladder_cancer",
+        "fact-83f8f71693feb1a3",
+        "fact-e2aea76f7f1dc701",
+        "fact-26d25ed7950c2365",
+        "fact-c9644620da496cd6",
+        "fact-40b93f4238d43793",
+        "fact-7ed854c440bb07c7",
+        "fact-9fc19999a1f2fbf9",
+        "fact-ed781a632fd7d9bd",
+        "fact-9200d721a20248f7",
+        "fact-9e89243f03e6b0e8"
+      ]
+    },
+    {
+      "document_sequence": 2,
+      "event": "Repeat resection six weeks later with in situ disease",
+      "members": [
+        "fact-0965b39f4a0cb56f",
+        "fact-2a4205ed5cc7737b",
+        "fact-d53e72f2ae72b728",
+        "fact-37281b4c7a814018"
+      ]
+    },
+    {
+      "document_sequence": 3,
+      "event": "Intravesical BCG induction",
+      "members": [
+        "fact-b5cd86820f45f750",
+        "component-a43b783a7a1c898a",
+        "measurement-04290982ba02a4e2"
+      ]
+    },
+    {
+      "document_sequence": 4,
+      "event": "Maintenance BCG",
+      "members": [
+        "fact-ed86cfe04070080d",
+        "component-4d1ef719744a34df",
+        "measurement-05b2662f5bd4b13c"
+      ]
+    },
+    {
+      "document_sequence": 5,
+      "event": "Subsequent maintenance discontinued",
+      "members": [
+        "future_treatment_mentions/0"
+      ]
+    },
+    {
+      "document_sequence": 6,
+      "event": "April 2024 resection confirming recurrent muscle-invasive disease",
+      "members": [
+        "fact-f23e1aa76684ca88",
+        "fact-b8064c50dc1ab293",
+        "fact-3d76978f4ed5a241",
+        "fact-e772241a6c518ce2",
+        "fact-c141d0d2ee95a851"
+      ]
+    },
+    {
+      "document_sequence": 7,
+      "event": "Staging CT, clinical stage and baseline renal assessment",
+      "members": [
+        "fact-58bb32a81323a3d8",
+        "fact-7a2ab25f782217ae",
+        "fact-e66ced77339264ec",
+        "fact-842e379bb82c2c3d",
+        "fact-67b884d4ee104e3f",
+        "fact-6f3acaff2fcaab0e",
+        "fact-2c64fedb08b519de",
+        "fact-e080799b2d9b0706",
+        "fact-ffbbe34c357bd939",
+        "fact-093ff6d2d534afb1",
+        "fact-a53a48d26a83b0df"
+      ]
+    },
+    {
+      "document_sequence": 8,
+      "event": "May to July neoadjuvant chemotherapy and cycle 3 toxicity",
+      "members": [
+        "fact-169e9715aa3f0ea2",
+        "fact-e1566873fb951100",
+        "fact-182c4e77d3fbf68a",
+        "fact-de98e381c3db59b4",
+        "course-1308c0096bb6dbcd",
+        "measurement-41bf093692814ea7"
+      ]
+    },
+    {
+      "document_sequence": 9,
+      "event": "September 6 cystectomy and lymph node dissection",
+      "members": [
+        "fact-eec9e7ea2451fcb4",
+        "fact-12cbb06fc72152da",
+        "course-3b050f204970b27e"
+      ]
+    },
+    {
+      "document_sequence": 10,
+      "event": "Residual tumor, postoperative staging and node counts",
+      "members": [
+        "fact-efc45bc95dad739a",
+        "fact-109407dfe4057dc3",
+        "fact-bbd2bf8f06b81177",
+        "fact-9695360ab7bcc4bf",
+        "fact-da659cfb4e0405f3",
+        "fact-214db481dd578ab2",
+        "fact-4d6c888b347c796e",
+        "fact-5ba9c026537f4958",
+        "fact-4b94e3a24da4695d",
+        "measurement-7cbd3db44981b892",
+        "measurement-385f0b656e5fc382"
+      ]
+    },
+    {
+      "document_sequence": 11,
+      "event": "November 11 nivolumab initiation",
+      "members": [
+        "fact-e2a7284865941db0",
+        "fact-b80e8d55f4fcea89",
+        "course-5785fa1900ca8c3c"
+      ]
+    },
+    {
+      "document_sequence": 12,
+      "event": "February 3 last infusion and creatinine four weeks before admission",
+      "members": [
+        "fact-136e58ff351bea33",
+        "fact-567d593f8811b099"
+      ]
+    },
+    {
+      "document_sequence": 13,
+      "event": "March 3 admission measurements",
+      "members": [
+        "fact-feaa89e3645aeea3",
+        "fact-cce60287f66339d2",
+        "measurement-0cd4708c85586abe"
+      ]
+    },
+    {
+      "document_sequence": 14,
+      "event": "Admission CT and node measurement",
+      "members": [
+        "measurement-eb0a5fc4cffe3ee9"
+      ]
+    },
+    {
+      "document_sequence": 15,
+      "event": "March 8 discharge creatinine and decision to hold therapy pending review",
+      "members": [
+        "fact-74800e3d4743a516",
+        "future_treatment_mentions/1",
+        "future_treatment_mentions/2"
+      ]
+    },
+    {
+      "document_sequence": null,
+      "event": "BCG summary includes induction and maintenance",
+      "members": [
+        "course-59b4fb4550677220"
+      ]
+    },
+    {
+      "document_sequence": null,
+      "event": "The comparison CT predates admission but has no further time reference",
+      "members": [
+        "measurement-e8a17c7c944967a3"
+      ]
+    }
+  ]
+}

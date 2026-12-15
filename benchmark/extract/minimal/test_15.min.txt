@@ -2,50 +2,52 @@ patient_id:	test_15
 bundle_path:	textfiles/test_15.txt
 input_type:	plain_text
 run_time:	2026-12-12T06:30:45Z
+# episode_position orders facts and treatment decisions within each source cancer context. Ties leave order open. Blanks are unplaced.
+# sequence orders observations on one clinical axis within the cancer context (# established, ~ approximate, #? unresolved).
 matched_terms:
-date	documentation_date	cancer	status	category	term	value	source_key
-2024-04	2026-03-06	Rectal Cancer	fact	ajcc_m	cM0		
-2024-04	2026-03-06	Rectal Cancer	fact	ajcc_n	cN1		
-2024-04	2026-03-06	Rectal Cancer	fact	ajcc_t	cT3b		
-2024-04	2026-03-06	Rectal Cancer	fact	biomarkers	pMMR		
-2024-04	2026-03-06	Rectal Cancer	fact	broad_disease_stage	advanced stage		
-2024-04	2026-03-06	Rectal Cancer	fact	cancers	Rectal Cancer		
-2024-04	2026-03-06	Rectal Cancer	fact	disease_status	newly diagnosed disease		
-2024-04	2026-03-06	Rectal Cancer	fact	histologic_invasiveness	invasive		
-2024-04	2026-03-06	Rectal Cancer	fact	histologies	adenocarcinoma		
-2024-04	2026-03-06	Rectal Cancer	fact	lab_values	CEA value reported	8.4 ng/mL	
-2024-04	2026-03-06	Rectal Cancer	fact	solid_tumor_extent	regional lymph node(s) positive		
-2024-04	2026-03-06	Rectal Cancer	fact	solid_tumor_extent	locally advanced		
-2024-04	2026-03-06	Rectal Cancer	fact	solid_tumor_extent	no distant metastases		
-2024-04	2026-03-06	Rectal Cancer	fact	stages	Stage IIIB		
-2024-04	2026-03-06	Rectal Cancer	fact	therapies	biopsy		
-2024-04	2026-03-06	Rectal Cancer	fact	solid_tumor_extent	regionally advanced		
-2024-04	2026-03-06	Rectal Cancer	fact	ajcc_m	M0		
-2024-04	2026-03-06	Rectal Cancer	fact	ajcc_n	N1		
-2024-04	2026-03-06	Rectal Cancer	fact	ajcc_t	T3b		
-2024-07	2026-03-06	Rectal Cancer	fact	regimens	FOLFOX		
-2025-01	2026-03-06	Rectal Cancer	fact	residual_disease	no residual disease		
-2025-01	2026-03-06	Rectal Cancer	fact	solid_tumor_extent	regional lymph node(s) negative		
-2025-01	2026-03-06	Rectal Cancer	fact	therapeutic_response	complete response		
-2026-02-03	2026-03-06	Rectal Cancer	fact	therapies	biopsy		
-2026-02-11	2026-03-06	Rectal Cancer	fact	solid_tumor_extent	regional lymph node(s) negative		
-2026-02-20	2026-03-06	Rectal Cancer	fact	histologic_invasiveness	invasive		
-2026-02-20	2026-03-06	Rectal Cancer	fact	histologies	adenocarcinoma		
-2026-02-20	2026-03-06	Rectal Cancer	fact	therapies	biopsy		
-2026-02-20	2026-03-06	Rectal Cancer	fact	disease_status	recurrent disease		
-2026-02-26	2026-03-06	Rectal Cancer	fact	lab_values	CEA value reported	2.6 ng/mL	
-2026-02-26	2026-03-06	Rectal Cancer	fact	metastatic_sites	no liver metastases		
-2026-03-06	2026-03-06	unknown	fact	age	50 <= age < 60		
-2026-03-06	2026-03-06	unknown	fact	gender	female		
-unknown	2026-03-06	Rectal Cancer	fact	treatment_setting	neoadjuvant setting		
-unknown	2026-03-06	Rectal Cancer	fact	drugs	capecitabine		
-unknown	2026-03-06	Rectal Cancer	fact	drugs	oxaliplatin		
-unknown	2026-03-06	Rectal Cancer	fact	therapies	radiation therapy		
-unknown	2026-03-06	Rectal Cancer	fact	therapies	active surveillance		
-unknown	2026-03-06	Rectal Cancer	planned	therapies	tumor resection		
-unknown	2026-03-06	Rectal Cancer	planned	treatment_setting	salvage		
-unknown	2026-03-06	Rectal Cancer	planned	therapies	cancer surgery		
-unknown	2026-03-06	Rectal Cancer	option	therapies	tumor resection		
-unknown	2026-03-06	Rectal Cancer	option	therapies	cancer surgery		
-unknown	2026-03-06	Rectal Cancer	not planned	therapies	cancer surgery		
-unknown	2026-03-06	Rectal Cancer	option	therapies	systemic therapy		
+date	end_date	documented	cancer	episode_position	type	category	term	value	sequence	status
+2024-04	unknown	2026-03-06	Rectal Cancer	1	fact	biomarkers	pMMR			
+2024-04	unknown	2026-03-06	Rectal Cancer	1	fact	cancers	Rectal Cancer			
+2024-04	unknown	2026-03-06	Rectal Cancer	1	fact	disease_status	newly diagnosed disease		#1	
+2024-04	unknown	2026-03-06	Rectal Cancer	1	fact	histologies	adenocarcinoma		#1	
+2024-04	unknown	2026-03-06	Rectal Cancer	1	fact	therapies	biopsy		#1	
+2024-04	unknown	2026-03-06	Rectal Cancer	2	fact	ajcc_m	cM0			
+2024-04	unknown	2026-03-06	Rectal Cancer	2	fact	ajcc_n	cN1			
+2024-04	unknown	2026-03-06	Rectal Cancer	2	fact	ajcc_t	cT3b			
+2024-04	unknown	2026-03-06	Rectal Cancer	2	fact	broad_disease_stage	advanced stage			
+2024-04	unknown	2026-03-06	Rectal Cancer	2	fact	histologic_invasiveness	invasive		#1	
+2024-04	unknown	2026-03-06	Rectal Cancer	2	fact	lab_values	CEA value reported	8.4 ng/mL	#1	
+2024-04	unknown	2026-03-06	Rectal Cancer	2	fact	solid_tumor_extent	regional lymph node(s) positive		#1	
+2024-04	unknown	2026-03-06	Rectal Cancer	2	fact	solid_tumor_extent	locally advanced			
+2024-04	unknown	2026-03-06	Rectal Cancer	2	fact	solid_tumor_extent	no distant metastases			
+2024-04	unknown	2026-03-06	Rectal Cancer	2	fact	stages	Stage IIIB			
+2024-04	unknown	2026-03-06	Rectal Cancer	2	fact	solid_tumor_extent	regionally advanced			
+2024-04	unknown	2026-03-06	Rectal Cancer	2	fact	ajcc_m	M0			
+2024-04	unknown	2026-03-06	Rectal Cancer	2	fact	ajcc_n	N1			
+2024-04	unknown	2026-03-06	Rectal Cancer	2	fact	ajcc_t	T3b			
+unknown	unknown	2026-03-06	Rectal Cancer	3	fact	treatment_setting	neoadjuvant setting			
+unknown	2024-06-28	2026-03-06	Rectal Cancer	3	fact	drugs	capecitabine			completed
+unknown	2024-06-28	2026-03-06	Rectal Cancer	3	fact	therapies	radiation therapy			completed
+2024-07	2024-11	2026-03-06	Rectal Cancer	4	fact	regimens	FOLFOX			completed
+unknown	unknown	2026-03-06	Rectal Cancer	4	fact	drugs	oxaliplatin			received
+2025-01	unknown	2026-03-06	Rectal Cancer	5	fact	residual_disease	no residual disease			
+2025-01	unknown	2026-03-06	Rectal Cancer	5	fact	solid_tumor_extent	regional lymph node(s) negative		#2	
+2025-01	unknown	2026-03-06	Rectal Cancer	5	fact	therapeutic_response	complete response			
+unknown	unknown	2026-03-06	Rectal Cancer	6	fact	therapies	active surveillance			
+unknown	unknown	2026-03-06	Rectal Cancer	6	not planned	therapies	cancer surgery			not planned
+2026-02-03	unknown	2026-03-06	Rectal Cancer	7	fact	therapies	biopsy		#2	
+2026-02-11	unknown	2026-03-06	Rectal Cancer	8	fact	solid_tumor_extent	regional lymph node(s) negative		#3	
+2026-02-20	unknown	2026-03-06	Rectal Cancer	9	fact	histologic_invasiveness	invasive		#2	
+2026-02-20	unknown	2026-03-06	Rectal Cancer	9	fact	histologies	adenocarcinoma		#2	
+2026-02-20	unknown	2026-03-06	Rectal Cancer	9	fact	therapies	biopsy		#3	
+2026-02-20	unknown	2026-03-06	Rectal Cancer	9	fact	disease_status	recurrent disease		#2	
+2026-02-26	unknown	2026-03-06	Rectal Cancer	10	fact	lab_values	CEA value reported	2.6 ng/mL	#2	
+2026-02-26	unknown	2026-03-06	Rectal Cancer	10	fact	metastatic_sites	no liver metastases			
+unknown	unknown	2026-03-06	Rectal Cancer	11	planned	therapies	tumor resection			planned
+unknown	unknown	2026-03-06	Rectal Cancer	11	planned	treatment_setting	salvage			planned
+unknown	unknown	2026-03-06	Rectal Cancer	11	planned	therapies	cancer surgery			planned
+unknown	unknown	2026-03-06	Rectal Cancer	11	option	therapies	tumor resection			discussed
+unknown	unknown	2026-03-06	Rectal Cancer	11	option	therapies	cancer surgery			discussed
+unknown	unknown	2026-03-06	Rectal Cancer	11	option	therapies	systemic therapy			under consideration
+2026-03-06	unknown	2026-03-06	unknown		fact	age	50 <= age < 60			
+2026-03-06	unknown	2026-03-06	unknown		fact	gender	female			

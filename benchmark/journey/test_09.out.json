@@ -3,13 +3,20 @@
   "bundle_path": "textfiles/test_09.txt",
   "input_type": "plain_text",
   "run_time": "2026-11-02T20:59:29Z",
-  "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+  "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
   "journey_schema_version": "oncojourney/2",
   "journey_rules": {
+    "temporal_object_literal": "Use the extracted calendar date or endpoints with their stated roles.",
+    "temporal_object": "Resolve one source-connected anchor and preserve unknown calendar time.",
+    "direct_calendar_offset": "Derive conservative bounds from one literal anchor and a stated non-approximate offset.",
+    "explicit_relative_time": "Preserve supported order without manufacturing a calendar date.",
+    "transitive_order": "Compose whole-event before/after order with all supporting source facts. Keep offsets and boundaries separate.",
+    "calendar_units": "Month/year windows use anchored calendar arithmetic, with target month-end clamping.",
     "structured_time": "Retain structured clinical time, independently of documentation time.",
-    "literal_time": "Use a single dated source observation; keep explicit start/end roles.",
-    "adjacent_header": "A pure date heading may date the observation immediately after it.",
-    "unknown_time": "Otherwise leave clinical time unknown; retain the source fact.",
+    "extracted_time": "Keep the extracted clinical date or period at its source precision.",
+    "excluded_time": "Preserve the source verdict, intended dates and uncertainty outside established clinical time.",
+    "conflicting_literal_objects": "Leave contradictory calendar evidence unresolved.",
+    "unknown_time": "Otherwise leave clinical time unknown and retain the source fact.",
     "source_group": "Group treatment only inside the same quoted course/component.",
     "source_member_time": "A group can reuse the identical explicit time of all its members.",
     "source_observation": "Separate dated observations never merge through a repeated drug name.",
@@ -22,149 +29,174 @@
     {
       "rule": "unknown_time",
       "source_fact_ids": [
+        "fact-255d3af43b89108d"
+      ],
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
+    },
+    {
+      "rule": "unknown_time",
+      "source_fact_ids": [
         "fact-9bdb1034d969a39c"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
+    },
+    {
+      "rule": "unknown_time",
+      "source_fact_ids": [
+        "fact-149e304599034fa8"
+      ],
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-f55fa022ddd3280a"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
+    },
+    {
+      "rule": "unknown_time",
+      "source_fact_ids": [
+        "fact-999416610405f218"
+      ],
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-24eabdfc5249a9ab"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-31e96ad031b7ff6a"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-21070025e3999204"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
+    },
+    {
+      "rule": "unknown_time",
+      "source_fact_ids": [
+        "fact-b171966890f9367e"
+      ],
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-cd789525546632a9"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-0ea7531ef6ea6b33"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-e84d1df274219cef"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-5c1023bac19242e6"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-678c1d88fe3a13c1"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-ee6412180b04f90b"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-250d152c380d72a8"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
-    },
-    {
-      "rule": "unknown_time",
-      "source_fact_ids": [
-        "fact-2fa2a3ed19115f14"
-      ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-b58cd1812972e115"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-ca555e78038d8bed"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-96d30d5eae4ea446"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-c256396d49370a68"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-9e14964829540a2c"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     }
   ],
   "journey_relations": [],
+  "temporal_relations": [],
   "source_documents": [
     {
       "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
@@ -174,6 +206,7 @@
   "source_frames": [],
   "facts": [
     {
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "age",
       "term": "70 <= age < 80",
@@ -219,17 +252,19 @@
       "fact_id": "fact-95aa8e090ac735ac"
     },
     {
+      "document_sequence": 4,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "ajcc_m",
       "term": "M0",
       "source": "document",
       "evidence": "high-risk, locally advanced prostate cancer (cT3b cN0 cM0)",
-      "rationale": "established by scoped catalog relationships",
+      "rationale": "Unprefixed classification established by the reviewed AJCC TNM hierarchy.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:prostate_cancer",
       "derivation": {
         "action": "catalog_implication",
-        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
         "rule_ids": [
           "a8d979bc7d816485"
         ],
@@ -240,7 +275,7 @@
       "establishment": "derived",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "high-risk, locally advanced prostate cancer (cT3b cN0\ncM0)",
       "concept_ref": {
         "category": "ajcc_m",
         "node": "m0",
@@ -257,6 +292,8 @@
       "fact_id": "fact-255d3af43b89108d"
     },
     {
+      "document_sequence": 4,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "ajcc_m",
       "term": "cM0",
@@ -268,7 +305,7 @@
       "establishment": "direct",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "high-risk, locally advanced prostate cancer (cT3b cN0\ncM0)",
       "concept_ref": {
         "category": "ajcc_m",
         "node": "cm0",
@@ -285,17 +322,19 @@
       "fact_id": "fact-9bdb1034d969a39c"
     },
     {
+      "document_sequence": 4,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "ajcc_n",
       "term": "N0",
       "source": "document",
       "evidence": "high-risk, locally advanced prostate cancer (cT3b cN0 cM0)",
-      "rationale": "established by scoped catalog relationships",
+      "rationale": "Unprefixed classification established by the reviewed AJCC TNM hierarchy.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:prostate_cancer",
       "derivation": {
         "action": "catalog_implication",
-        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
         "rule_ids": [
           "e4793b3c58b43116"
         ],
@@ -306,7 +345,7 @@
       "establishment": "derived",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "high-risk, locally advanced prostate cancer (cT3b cN0\ncM0)",
       "concept_ref": {
         "category": "ajcc_n",
         "node": "n0",
@@ -323,6 +362,8 @@
       "fact_id": "fact-149e304599034fa8"
     },
     {
+      "document_sequence": 4,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "ajcc_n",
       "term": "cN0",
@@ -334,7 +375,7 @@
       "establishment": "direct",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "high-risk, locally advanced prostate cancer (cT3b cN0\ncM0)",
       "concept_ref": {
         "category": "ajcc_n",
         "node": "cn0",
@@ -351,6 +392,8 @@
       "fact_id": "fact-f55fa022ddd3280a"
     },
     {
+      "document_sequence": 4,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "ajcc_t",
       "term": "T3",
@@ -361,19 +404,18 @@
       "cancer_context_ref": "cancer:prostate_cancer",
       "derivation": {
         "action": "catalog_implication",
-        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
         "rule_ids": [
-          "1e2b6c999fcd4eee",
-          "ee710fbc94666944"
+          "2582148a3aeb62d8"
         ],
         "source_fact_ids": [
-          "fact-24eabdfc5249a9ab"
+          "fact-999416610405f218"
         ]
       },
       "establishment": "derived",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "high-risk, locally advanced prostate cancer (cT3b cN0\ncM0)",
       "concept_ref": {
         "category": "ajcc_t",
         "node": "t3",
@@ -387,20 +429,22 @@
         }
       },
       "relative_timing": [],
-      "fact_id": "fact-9c424e7d3e7b03d1"
+      "fact_id": "fact-719c9b37b048e15c"
     },
     {
+      "document_sequence": 4,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "ajcc_t",
       "term": "T3b",
       "source": "document",
       "evidence": "high-risk, locally advanced prostate cancer (cT3b cN0 cM0)",
-      "rationale": "established by scoped catalog relationships",
+      "rationale": "Unprefixed classification established by the reviewed AJCC TNM hierarchy.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:prostate_cancer",
       "derivation": {
         "action": "catalog_implication",
-        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
         "rule_ids": [
           "fee0fd20dee5b878"
         ],
@@ -411,7 +455,7 @@
       "establishment": "derived",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "high-risk, locally advanced prostate cancer (cT3b cN0\ncM0)",
       "concept_ref": {
         "category": "ajcc_t",
         "node": "t3b",
@@ -428,6 +472,8 @@
       "fact_id": "fact-999416610405f218"
     },
     {
+      "document_sequence": 4,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "ajcc_t",
       "term": "cT3",
@@ -438,7 +484,7 @@
       "cancer_context_ref": "cancer:prostate_cancer",
       "derivation": {
         "action": "catalog_implication",
-        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
         "rule_ids": [
           "ee710fbc94666944"
         ],
@@ -449,7 +495,7 @@
       "establishment": "derived",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "high-risk, locally advanced prostate cancer (cT3b cN0\ncM0)",
       "concept_ref": {
         "category": "ajcc_t",
         "node": "ct3",
@@ -466,6 +512,8 @@
       "fact_id": "fact-de8b8742e9c2eb6e"
     },
     {
+      "document_sequence": 4,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "ajcc_t",
       "term": "cT3b",
@@ -477,7 +525,7 @@
       "establishment": "direct",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "high-risk, locally advanced prostate cancer (cT3b cN0\ncM0)",
       "concept_ref": {
         "category": "ajcc_t",
         "node": "ct3b",
@@ -494,6 +542,8 @@
       "fact_id": "fact-24eabdfc5249a9ab"
     },
     {
+      "document_sequence": 4,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "broad_disease_stage",
       "term": "advanced stage",
@@ -505,7 +555,7 @@
       "establishment": "direct",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "high-risk, locally advanced prostate cancer (cT3b cN0\ncM0)",
       "concept_ref": {
         "category": "broad_disease_stage",
         "node": "broad_disease_stage",
@@ -522,6 +572,8 @@
       "fact_id": "fact-31e96ad031b7ff6a"
     },
     {
+      "document_sequence": 4,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "cancers",
       "term": "Prostate Cancer",
@@ -533,7 +585,7 @@
       "establishment": "direct",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "high-risk, locally advanced prostate cancer (cT3b cN0\ncM0)",
       "concept_ref": {
         "category": "cancers",
         "node": "prostate_cancer",
@@ -550,6 +602,8 @@
       "fact_id": "fact-21070025e3999204"
     },
     {
+      "document_sequence": 4,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "cancers",
       "term": "Solid Tumor",
@@ -560,7 +614,7 @@
       "cancer_context_ref": "cancer:prostate_cancer",
       "derivation": {
         "action": "catalog_implication",
-        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
         "rule_ids": [
           "bfbd2f67c1b2e9a5"
         ],
@@ -571,7 +625,7 @@
       "establishment": "derived",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "high-risk, locally advanced prostate cancer (cT3b cN0\ncM0)",
       "concept_ref": {
         "category": "cancers",
         "node": "solid_tumor",
@@ -588,6 +642,46 @@
       "fact_id": "fact-2059152f3169ee22"
     },
     {
+      "document_sequence": 2,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "disease_status",
+      "term": "newly diagnosed disease",
+      "source": "document",
+      "evidence": "Initial laboratory evaluation revealed a PSA level of 48 ng/mL. Multiparametric MRI of the prostate demonstrated a large tumor involving both lobes with extracapsular extension and seminal vesicle invasion. Transrectal biopsy confirmed adenocarcinoma involving 10 out of 12 cores, with a Gleason score of 4+5=9 (Grade Group 5).",
+      "rationale": "The initial evaluation and biopsy confirmed prostate cancer, the patient has received no prior oncologic treatment, and referral is for initiation of therapy. Together these support a newly diagnosed presentation.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:prostate_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
+        "evidence": "Initial laboratory evaluation revealed a PSA level of 48 ng/mL. Multiparametric MRI of the prostate demonstrated a large tumor involving both lobes with extracapsular extension and seminal vesicle invasion. Transrectal biopsy confirmed adenocarcinoma involving 10 out of 12 cores, with a Gleason score of 4+5=9 (Grade Group 5).",
+        "reason": "The initial evaluation and biopsy confirmed prostate cancer, the patient has received no prior oncologic treatment, and referral is for initiation of therapy. Together these support a newly diagnosed presentation.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
+      "date_evidence": "Initial laboratory evaluation revealed a PSA level of 48 ng/mL.\nMultiparametric MRI of the prostate demonstrated a large tumor involving\nboth lobes with extracapsular extension and seminal vesicle invasion.\nTransrectal biopsy confirmed adenocarcinoma involving 10 out of 12 cores,\nwith a Gleason score of 4+5=9 (Grade Group 5).",
+      "concept_ref": {
+        "category": "disease_status",
+        "node": "disease_status",
+        "axis": "results",
+        "state": "newly_diagnosed"
+      },
+      "qualifiers": {
+        "proposed_temporal": {},
+        "validation_method": "semantic_verification",
+        "journey_time": {
+          "rule": "unknown_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-b171966890f9367e"
+    },
+    {
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "gender",
       "term": "male",
@@ -614,6 +708,8 @@
       "fact_id": "fact-f722200c772d938e"
     },
     {
+      "document_sequence": 2,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "gleason",
       "term": "total Gleason score >=8",
@@ -640,7 +736,7 @@
       "establishment": "derived",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "Gleason score of 4+5=9 (Grade Group 5)",
       "concept_ref": {
         "category": "gleason",
         "node": "total_gleason_score",
@@ -658,6 +754,8 @@
       "fact_id": "fact-cd789525546632a9"
     },
     {
+      "document_sequence": 2,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "histologic_invasiveness",
       "term": "invasive",
@@ -677,7 +775,7 @@
       "establishment": "derived",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "Multiparametric MRI of the prostate demonstrated a large tumor involving\nboth lobes with extracapsular extension and seminal vesicle invasion.\nTransrectal biopsy confirmed adenocarcinoma involving 10 out of 12 cores",
       "concept_ref": {
         "category": "histologic_invasiveness",
         "node": "histologic_invasiveness",
@@ -694,6 +792,8 @@
       "fact_id": "fact-0ea7531ef6ea6b33"
     },
     {
+      "document_sequence": 2,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "histologies",
       "term": "adenocarcinoma",
@@ -705,7 +805,7 @@
       "establishment": "direct",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "Transrectal biopsy confirmed adenocarcinoma involving 10 out of 12 cores",
       "concept_ref": {
         "category": "histologies",
         "node": "adenocarcinoma",
@@ -722,6 +822,8 @@
       "fact_id": "fact-e84d1df274219cef"
     },
     {
+      "document_sequence": 2,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "histologies",
       "term": "carcinoma",
@@ -732,7 +834,7 @@
       "cancer_context_ref": "cancer:prostate_cancer",
       "derivation": {
         "action": "catalog_implication",
-        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
         "rule_ids": [
           "a173a27344b9f0de"
         ],
@@ -743,7 +845,7 @@
       "establishment": "derived",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "Transrectal biopsy confirmed adenocarcinoma involving 10 out of 12 cores",
       "concept_ref": {
         "category": "histologies",
         "node": "carcinoma",
@@ -760,6 +862,8 @@
       "fact_id": "fact-20146d2f31934797"
     },
     {
+      "document_sequence": 2,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "histologies",
       "term": "epithelial",
@@ -770,7 +874,7 @@
       "cancer_context_ref": "cancer:prostate_cancer",
       "derivation": {
         "action": "catalog_implication",
-        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
         "rule_ids": [
           "a173a27344b9f0de",
           "rule-eea37d36c45acf3b"
@@ -782,7 +886,7 @@
       "establishment": "derived",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "Transrectal biopsy confirmed adenocarcinoma involving 10 out of 12 cores",
       "concept_ref": {
         "category": "histologies",
         "node": "epithelial",
@@ -799,6 +903,8 @@
       "fact_id": "fact-82261b360938cc0a"
     },
     {
+      "document_sequence": 1,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "lab_values",
       "term": "PSA value reported",
@@ -817,7 +923,7 @@
       "establishment": "direct",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "Initial laboratory evaluation revealed a PSA level of 48 ng/mL.",
       "concept_ref": {
         "category": "lab_values",
         "node": "psa",
@@ -834,6 +940,8 @@
       "fact_id": "fact-5c1023bac19242e6"
     },
     {
+      "document_sequence": 4,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "lines_of_therapy",
       "term": "untreated",
@@ -845,7 +953,7 @@
       "establishment": "direct",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "The patient has not received any prior oncologic\ntreatment.",
       "concept_ref": {
         "category": "lines_of_therapy",
         "node": "untreated",
@@ -862,6 +970,8 @@
       "fact_id": "fact-678c1d88fe3a13c1"
     },
     {
+      "document_sequence": 4,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "organ_function",
       "term": "adequate renal function",
@@ -873,7 +983,7 @@
       "establishment": "direct",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "Routine laboratory values, including renal function and testosterone\nlevels, are within normal limits.",
       "concept_ref": {
         "category": "organ_function",
         "node": "renal_function",
@@ -890,6 +1000,8 @@
       "fact_id": "fact-ee6412180b04f90b"
     },
     {
+      "document_sequence": 4,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "performance",
       "term": "ECOG 0",
@@ -915,7 +1027,7 @@
       "establishment": "derived",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "His ECOG performance status is 0.",
       "concept_ref": {
         "category": "performance",
         "node": "ecog",
@@ -932,34 +1044,8 @@
       "fact_id": "fact-250d152c380d72a8"
     },
     {
-      "polarity": "positive",
-      "group": "recurrence_risk",
-      "term": "high risk of recurrence",
-      "source": "document",
-      "evidence": "high-risk, locally advanced prostate cancer (cT3b cN0 cM0)",
-      "rationale": "“High-risk” describes the prostate cancer risk classification; the quoted assessment does not specifically characterize the risk of recurrence.",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:prostate_cancer",
-      "establishment": "direct",
-      "validation": "unsupported",
-      "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
-      "temporal_role": "unknown",
-      "concept_ref": {
-        "category": "recurrence_risk",
-        "node": "recurrence_only_risk",
-        "axis": "risk_level",
-        "state": "high"
-      },
-      "qualifiers": {
-        "validation_method": "semantic_verification",
-        "journey_time": {
-          "rule": "unknown_time"
-        }
-      },
-      "relative_timing": [],
-      "fact_id": "fact-2fa2a3ed19115f14"
-    },
-    {
+      "document_sequence": 4,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "recurrence_risk",
       "term": "high risk of recurrence or progression",
@@ -979,7 +1065,7 @@
       "establishment": "derived",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "high-risk, locally advanced prostate cancer",
       "concept_ref": {
         "category": "recurrence_risk",
         "node": "recurrence_risk",
@@ -998,6 +1084,8 @@
       "fact_id": "fact-b58cd1812972e115"
     },
     {
+      "document_sequence": 4,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "solid_tumor_extent",
       "term": "locally advanced",
@@ -1009,7 +1097,7 @@
       "establishment": "direct",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "high-risk, locally advanced prostate cancer (cT3b cN0\ncM0)",
       "concept_ref": {
         "category": "solid_tumor_extent",
         "node": "locally_advanced",
@@ -1026,6 +1114,8 @@
       "fact_id": "fact-ca555e78038d8bed"
     },
     {
+      "document_sequence": 3,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "solid_tumor_extent",
       "term": "no distant metastases",
@@ -1037,7 +1127,7 @@
       "establishment": "direct",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "PSMA PET-CT showed no\nevidence of distant metastatic disease or definitive nodal involvement.",
       "concept_ref": {
         "category": "solid_tumor_extent",
         "node": "distant_metastases",
@@ -1054,6 +1144,8 @@
       "fact_id": "fact-96d30d5eae4ea446"
     },
     {
+      "document_sequence": 4,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "solid_tumor_extent",
       "term": "regional lymph node(s) negative",
@@ -1073,7 +1165,7 @@
       "establishment": "derived",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "high-risk, locally advanced prostate cancer (cT3b cN0\ncM0)",
       "concept_ref": {
         "category": "solid_tumor_extent",
         "node": "regional_lymph_nodes",
@@ -1090,6 +1182,8 @@
       "fact_id": "fact-c256396d49370a68"
     },
     {
+      "document_sequence": 2,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapies",
       "term": "biopsy",
@@ -1101,7 +1195,7 @@
       "establishment": "direct",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "Transrectal biopsy confirmed adenocarcinoma involving 10 out of 12 cores",
       "concept_ref": {
         "category": "therapies",
         "node": "biopsy",
@@ -1145,7 +1239,9 @@
       "Solid Tumor"
     ],
     "clinical_conditions": [],
-    "disease_status": [],
+    "disease_status": [
+      "newly diagnosed disease"
+    ],
     "drug_classes": [],
     "drugs": [],
     "gender": [
@@ -1513,11 +1609,8 @@
       }
     },
     "clinical_conditions": {},
-    "disease_status": {},
-    "drug_classes": {},
-    "drugs": {},
-    "gender": {
-      "male": {
+    "disease_status": {
+      "newly diagnosed disease": {
         "first_date": null,
         "last_date": null,
         "occurrence_count": 1,
@@ -1532,6 +1625,35 @@
         "evidence": [
           {
             "matched_term_index": 12,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "Initial laboratory evaluation revealed a PSA level of 48 ng/mL. Multiparametric MRI of the prostate demonstrated a large tumor involving both lobes with extracapsular extension and seminal vesicle invasion. Transrectal biopsy confirmed adenocarcinoma involving 10 out of 12 cores, with a Gleason score of 4+5=9 (Grade Group 5).",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      }
+    },
+    "drug_classes": {},
+    "drugs": {},
+    "gender": {
+      "male": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 1,
+        "source_counts": {
+          "document": 1
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          13
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 13,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -1554,11 +1676,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          13
+          14
         ],
         "evidence": [
           {
-            "matched_term_index": 13,
+            "matched_term_index": 14,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -1582,11 +1704,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          14
+          15
         ],
         "evidence": [
           {
-            "matched_term_index": 14,
+            "matched_term_index": 15,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -1600,31 +1722,6 @@
     },
     "histologies": {
       "adenocarcinoma": {
-        "first_date": null,
-        "last_date": null,
-        "occurrence_count": 1,
-        "source_counts": {
-          "document": 1
-        },
-        "confidence_min": 1.0,
-        "confidence_max": 1.0,
-        "matched_term_indexes": [
-          15
-        ],
-        "evidence": [
-          {
-            "matched_term_index": 15,
-            "date": null,
-            "source": "document",
-            "source_key": null,
-            "evidence": "Transrectal biopsy confirmed adenocarcinoma involving 10 out of 12 cores",
-            "resource_type": null,
-            "resource_id": null,
-            "confidence": 1.0
-          }
-        ]
-      },
-      "carcinoma": {
         "first_date": null,
         "last_date": null,
         "occurrence_count": 1,
@@ -1649,7 +1746,7 @@
           }
         ]
       },
-      "epithelial": {
+      "carcinoma": {
         "first_date": null,
         "last_date": null,
         "occurrence_count": 1,
@@ -1673,10 +1770,8 @@
             "confidence": 1.0
           }
         ]
-      }
-    },
-    "lab_values": {
-      "PSA value reported": {
+      },
+      "epithelial": {
         "first_date": null,
         "last_date": null,
         "occurrence_count": 1,
@@ -1691,6 +1786,33 @@
         "evidence": [
           {
             "matched_term_index": 18,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "Transrectal biopsy confirmed adenocarcinoma involving 10 out of 12 cores",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      }
+    },
+    "lab_values": {
+      "PSA value reported": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 1,
+        "source_counts": {
+          "document": 1
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          19
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 19,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -1713,11 +1835,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          19
+          20
         ],
         "evidence": [
           {
-            "matched_term_index": 19,
+            "matched_term_index": 20,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -1742,11 +1864,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          20
+          21
         ],
         "evidence": [
           {
-            "matched_term_index": 20,
+            "matched_term_index": 21,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -1769,11 +1891,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          21
+          22
         ],
         "evidence": [
           {
-            "matched_term_index": 21,
+            "matched_term_index": 22,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -1928,6 +2050,8 @@
   },
   "cancer_contexts": [
     {
+      "document_sequence": 2,
+      "temporal_evidence": [],
       "context_ref": "cancer:prostate_cancer",
       "cancer_term": "Prostate Cancer",
       "evidence": "high-risk, locally advanced prostate cancer (cT3b cN0 cM0)",
@@ -1936,6 +2060,9 @@
   ],
   "future_treatment_mentions": [
     {
+      "document_sequence": 5,
+      "temporal_resolution": {},
+      "temporal_evidence": [],
       "status": "under consideration",
       "line_of_therapy": "unknown",
       "modality_labels": [
@@ -2083,7 +2210,7 @@
             "rule_ids": [
               "e138b08529024e1c"
             ],
-            "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+            "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
             "group_path": ""
           }
         }
@@ -2095,6 +2222,9 @@
       "context_evidence": []
     },
     {
+      "document_sequence": 5,
+      "temporal_resolution": {},
+      "temporal_evidence": [],
       "status": "possible option",
       "line_of_therapy": "unknown",
       "modality_labels": [
@@ -2204,7 +2334,7 @@
             "rule_ids": [
               "d7307723cc35560f"
             ],
-            "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+            "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
             "group_path": ""
           }
         }
@@ -2216,6 +2346,9 @@
       "context_evidence": []
     },
     {
+      "document_sequence": 5,
+      "temporal_resolution": {},
+      "temporal_evidence": [],
       "status": "planned",
       "line_of_therapy": "unknown",
       "modality_labels": [],
@@ -2358,7 +2491,7 @@
             "rule_ids": [
               "e138b08529024e1c"
             ],
-            "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+            "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
             "group_path": ""
           }
         }
@@ -2371,8 +2504,11 @@
       "confidence": "certain",
       "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
       "source_mentions": [],
+      "document_sequence": 5,
       "cancer_context_ref": "cancer:prostate_cancer",
       "context_evidence": [],
+      "temporal_resolution": {},
+      "temporal_evidence": [],
       "qualifier_verdicts": {
         "status:under consideration": {
           "validation": "supported",
@@ -2498,7 +2634,7 @@
             "rule_ids": [
               "d7307723cc35560f"
             ],
-            "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+            "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
             "group_path": ""
           }
         }
@@ -2511,8 +2647,11 @@
       "confidence": "certain",
       "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
       "source_mentions": [],
+      "document_sequence": 5,
       "cancer_context_ref": "cancer:prostate_cancer",
       "context_evidence": [],
+      "temporal_resolution": {},
+      "temporal_evidence": [],
       "qualifier_verdicts": {
         "status:possible option": {
           "validation": "supported",
@@ -2598,8 +2737,11 @@
       "confidence": "certain",
       "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
       "source_mentions": [],
+      "document_sequence": 5,
       "cancer_context_ref": "cancer:prostate_cancer",
       "context_evidence": [],
+      "temporal_resolution": {},
+      "temporal_evidence": [],
       "qualifier_verdicts": {
         "status:planned": {
           "validation": "supported",
@@ -2653,7 +2795,108 @@
   ],
   "therapy_courses": [],
   "treatment_counts": [],
-  "measurements": [],
+  "measurements": [
+    {
+      "document_sequence": 2,
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "name": "positive prostate biopsy cores",
+      "value": {
+        "type": "Quantity",
+        "value": 10.0,
+        "codings": [],
+        "reference_ranges": []
+      },
+      "evidence": "involving 10 out of 12 cores",
+      "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
+      "cancer_context_ref": "cancer:prostate_cancer",
+      "episode_ref": "episode-95caa9f5c9c723",
+      "approximate": false,
+      "validation": "supported",
+      "source_fact_ids": [],
+      "measurement_id": "measurement-f3fb271ef86e2cc2"
+    },
+    {
+      "document_sequence": 2,
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "name": "examined prostate biopsy cores",
+      "value": {
+        "type": "Quantity",
+        "value": 12.0,
+        "codings": [],
+        "reference_ranges": []
+      },
+      "evidence": "involving 10 out of 12 cores",
+      "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
+      "cancer_context_ref": "cancer:prostate_cancer",
+      "episode_ref": "episode-95caa9f5c9c723",
+      "approximate": false,
+      "validation": "supported",
+      "source_fact_ids": [],
+      "measurement_id": "measurement-3df0918c455a7fd8"
+    },
+    {
+      "document_sequence": 2,
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "name": "Gleason primary pattern",
+      "value": {
+        "type": "Quantity",
+        "value": 4.0,
+        "codings": [],
+        "reference_ranges": []
+      },
+      "evidence": "Gleason score of 4+5=9",
+      "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
+      "cancer_context_ref": "cancer:prostate_cancer",
+      "episode_ref": "episode-95caa9f5c9c723",
+      "approximate": false,
+      "validation": "supported",
+      "source_fact_ids": [],
+      "measurement_id": "measurement-7153f63e2685f15e"
+    },
+    {
+      "document_sequence": 2,
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "name": "Gleason secondary pattern",
+      "value": {
+        "type": "Quantity",
+        "value": 5.0,
+        "codings": [],
+        "reference_ranges": []
+      },
+      "evidence": "Gleason score of 4+5=9",
+      "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
+      "cancer_context_ref": "cancer:prostate_cancer",
+      "episode_ref": "episode-95caa9f5c9c723",
+      "approximate": false,
+      "validation": "supported",
+      "source_fact_ids": [],
+      "measurement_id": "measurement-c8cde299e5a2ac8a"
+    },
+    {
+      "document_sequence": 2,
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "name": "prostate Grade Group",
+      "value": {
+        "type": "Quantity",
+        "value": 5.0,
+        "codings": [],
+        "reference_ranges": []
+      },
+      "evidence": "Grade Group 5",
+      "source_ref": "PlainTextDocument/test_09:PlainTextDocument.text",
+      "cancer_context_ref": "cancer:prostate_cancer",
+      "episode_ref": "episode-95caa9f5c9c723",
+      "approximate": false,
+      "validation": "supported",
+      "source_fact_ids": [],
+      "measurement_id": "measurement-11080d73b564d8dd"
+    }
+  ],
   "therapy_deliveries": [],
   "therapy_history": [],
   "procedure_events": [
@@ -2676,11 +2919,28 @@
       ]
     }
   ],
-  "disease_assessments": [],
-  "disease_states": [],
-  "warnings": [
-    "Semantic evidence review retained 1 unsupported or unresolved proposals for inspection."
+  "disease_assessments": [
+    {
+      "assessment_id": "assessment-5e8e1af165933d",
+      "cancer_context_ref": "cancer:prostate_cancer",
+      "effective": {
+        "precision": "unknown"
+      },
+      "concepts": [
+        {
+          "kind": "tx_ref",
+          "category": "disease_status",
+          "term": "newly diagnosed disease"
+        }
+      ],
+      "explicit_therapy_delivery_refs": [],
+      "source_fact_ids": [
+        "fact-b171966890f9367e"
+      ]
+    }
   ],
+  "disease_states": [],
+  "warnings": [],
   "errors": [],
   "drug_expansions": [
     {
@@ -2695,76 +2955,19 @@
     }
   ],
   "debug_artifacts": {
-    "run_config": {
-      "llm_provider": "openai",
-      "openrouter": {
-        "model_name": "deepseek/deepseek-v4.1-flash",
-        "models": {},
-        "reasoning_effort": "max",
-        "max_output_tokens": 128000,
-        "timeout_seconds": 1800.0,
-        "require_parameters": true,
-        "allow_fallbacks": true,
-        "quantizations": [
-          "fp8",
-          "fp16",
-          "bf16",
-          "fp32"
-        ]
-      },
-      "document_model_name": "gpt-6-sol",
-      "document_model_reasoning_effort": "xhigh",
-      "screen_cancer_text_model_name": "gpt-6-luna",
-      "screen_cancer_text_model_reasoning_effort": "xhigh",
-      "screen_cancer_text_batch_max_items": 20,
-      "screen_cancer_text_batch_max_chars": 12000,
-      "structured_model_name": "gpt-6-sol",
-      "structured_model_reasoning_effort": "xhigh",
-      "allow_interpretation": true,
-      "enable_document_llm": true,
-      "enable_semantic_verification": true,
-      "enable_cancer_text_screening": true,
-      "enable_cancer_text_screening_regex": true,
-      "enable_cancer_text_screening_llm": true,
-      "enable_structured_llm": true,
-      "document_llm_workers": 4,
-      "document_batch_max_items": 1,
-      "document_batch_max_chars": 12000,
-      "document_max_chars": 0,
-      "document_chunk_chars": 12000,
-      "document_chunk_overlap_chars": 1000,
-      "llm_timeout_seconds": 240.0,
-      "llm_connect_timeout_seconds": 5.0,
-      "llm_max_retries": 2,
-      "enable_prompt_cache": true,
-      "prompt_cache_key_prefix": "oncoparser"
-    },
     "benchmark_curation": {
       "kind": "source_curated_text_benchmark",
-      "curated_at": "2026-11-03T18:35:51.286950+00:00",
-      "basis": "OpenAI GPT-6 Sol/xhigh extraction, independently checked against the original note",
-      "original_extraction_sha256": "3c139ec560c2fb212c96f34ce0b88a7ec1860efbd7034eea7204904eac490bb8",
+      "curated_at": "2026-12-12T15:38:04+00:00",
       "source_sha256": "dbaee015650e859dea40036180d43217435cd2fd06c9747702814225c787f2f2",
-      "llm_calls_for_curation": 0,
-      "changes": [
-        "Retain the exact source Gleason total 9 (4+5) alongside the >=8 category.",
-        "Accept the broader progression/recurrence risk interpretation of explicitly high-risk prostate cancer; retain derived establishment and the rejected narrower recurrence-only proposal."
-      ],
-      "preserved": "Original run_time, run_config and llm_usage describe the seed extraction, not this curation."
-    }
-  },
-  "llm_usage": {
-    "total": {
-      "calls": 3,
-      "input_tokens": 71422,
-      "cached_input_tokens": 55711,
-      "uncached_input_tokens": 15711,
-      "output_tokens": 11171,
-      "total_tokens": 82593,
-      "time_elapsed": 85.2,
-      "estimated_cost_usd": 0.1619622,
-      "cost_estimate_available": true,
-      "clock_time_elapsed": 86.7
+      "prior_reference_sha256": "628b8960701c92e1e5c4c0d121965337b820811ad53924768aafb7822ea0293c",
+      "prior_reference": "olodbrok/cancer-datasets@349f188",
+      "extraction_sha256": "890ccad482c705d34483d1837eb0c0d645ed8ecab4098b2d3b37f6ff1d436d81",
+      "review": "Kept directly documented cT3b cN0 cM0, high-risk disease and no prior treatment. The proposed radiation and ADT are a combination under consideration.",
+      "removed_records": []
+    },
+    "sequence_reference": {
+      "file": "test_09.sequence.json",
+      "sha256": "9ce17d1a6e7573edbf998f83ffc78d8d23e90deecdab6e410e2cf6b39062a52b"
     }
   },
   "episodes": [
@@ -2792,13 +2995,14 @@
         "fact-9bdb1034d969a39c",
         "fact-149e304599034fa8",
         "fact-f55fa022ddd3280a",
-        "fact-9c424e7d3e7b03d1",
+        "fact-719c9b37b048e15c",
         "fact-999416610405f218",
         "fact-de8b8742e9c2eb6e",
         "fact-24eabdfc5249a9ab",
         "fact-31e96ad031b7ff6a",
         "fact-21070025e3999204",
         "fact-2059152f3169ee22",
+        "fact-b171966890f9367e",
         "fact-f722200c772d938e",
         "fact-cd789525546632a9",
         "fact-0ea7531ef6ea6b33",
@@ -2820,7 +3024,9 @@
       "procedure_event_ids": [
         "procedure-9ec295c1314c98"
       ],
-      "disease_assessment_ids": [],
+      "disease_assessment_ids": [
+        "assessment-5e8e1af165933d"
+      ],
       "disease_state_ids": [],
       "derivation_method": "explicit_context",
       "derivation_version": "cancer-episode/1",
@@ -2832,5 +3038,327 @@
       "ambiguities": []
     }
   ],
+  "episode_chronology": [
+    {
+      "episode_ref": "episode-95caa9f5c9c723",
+      "observations": [
+        {
+          "fact_id": "fact-5c1023bac19242e6",
+          "category": "lab_values",
+          "term": "PSA value reported",
+          "review_position": 1
+        },
+        {
+          "fact_id": "fact-0ea7531ef6ea6b33",
+          "category": "histologic_invasiveness",
+          "term": "invasive",
+          "review_position": 2
+        },
+        {
+          "fact_id": "fact-20146d2f31934797",
+          "category": "histologies",
+          "term": "carcinoma",
+          "review_position": 2
+        },
+        {
+          "fact_id": "fact-82261b360938cc0a",
+          "category": "histologies",
+          "term": "epithelial",
+          "review_position": 2
+        },
+        {
+          "fact_id": "fact-9e14964829540a2c",
+          "category": "therapies",
+          "term": "biopsy",
+          "review_position": 2
+        },
+        {
+          "fact_id": "fact-b171966890f9367e",
+          "category": "disease_status",
+          "term": "newly diagnosed disease",
+          "review_position": 2
+        },
+        {
+          "fact_id": "fact-cd789525546632a9",
+          "category": "gleason",
+          "term": "total Gleason score >=8",
+          "review_position": 2
+        },
+        {
+          "fact_id": "fact-e84d1df274219cef",
+          "category": "histologies",
+          "term": "adenocarcinoma",
+          "review_position": 2
+        },
+        {
+          "fact_id": "fact-96d30d5eae4ea446",
+          "category": "solid_tumor_extent",
+          "term": "no distant metastases",
+          "review_position": 3
+        },
+        {
+          "fact_id": "fact-149e304599034fa8",
+          "category": "ajcc_n",
+          "term": "N0",
+          "review_position": 4
+        },
+        {
+          "fact_id": "fact-2059152f3169ee22",
+          "category": "cancers",
+          "term": "Solid Tumor",
+          "review_position": 4
+        },
+        {
+          "fact_id": "fact-21070025e3999204",
+          "category": "cancers",
+          "term": "Prostate Cancer",
+          "review_position": 4
+        },
+        {
+          "fact_id": "fact-24eabdfc5249a9ab",
+          "category": "ajcc_t",
+          "term": "cT3b",
+          "review_position": 4
+        },
+        {
+          "fact_id": "fact-250d152c380d72a8",
+          "category": "performance",
+          "term": "ECOG 0",
+          "review_position": 4
+        },
+        {
+          "fact_id": "fact-255d3af43b89108d",
+          "category": "ajcc_m",
+          "term": "M0",
+          "review_position": 4
+        },
+        {
+          "fact_id": "fact-31e96ad031b7ff6a",
+          "category": "broad_disease_stage",
+          "term": "advanced stage",
+          "review_position": 4
+        },
+        {
+          "fact_id": "fact-678c1d88fe3a13c1",
+          "category": "lines_of_therapy",
+          "term": "untreated",
+          "review_position": 4
+        },
+        {
+          "fact_id": "fact-719c9b37b048e15c",
+          "category": "ajcc_t",
+          "term": "T3",
+          "review_position": 4
+        },
+        {
+          "fact_id": "fact-999416610405f218",
+          "category": "ajcc_t",
+          "term": "T3b",
+          "review_position": 4
+        },
+        {
+          "fact_id": "fact-9bdb1034d969a39c",
+          "category": "ajcc_m",
+          "term": "cM0",
+          "review_position": 4
+        },
+        {
+          "fact_id": "fact-b58cd1812972e115",
+          "category": "recurrence_risk",
+          "term": "high risk of recurrence or progression",
+          "review_position": 4
+        },
+        {
+          "fact_id": "fact-c256396d49370a68",
+          "category": "solid_tumor_extent",
+          "term": "regional lymph node(s) negative",
+          "review_position": 4
+        },
+        {
+          "fact_id": "fact-ca555e78038d8bed",
+          "category": "solid_tumor_extent",
+          "term": "locally advanced",
+          "review_position": 4
+        },
+        {
+          "fact_id": "fact-de8b8742e9c2eb6e",
+          "category": "ajcc_t",
+          "term": "cT3",
+          "review_position": 4
+        },
+        {
+          "fact_id": "fact-ee6412180b04f90b",
+          "category": "organ_function",
+          "term": "adequate renal function",
+          "review_position": 4
+        },
+        {
+          "fact_id": "fact-f55fa022ddd3280a",
+          "category": "ajcc_n",
+          "term": "cN0",
+          "review_position": 4
+        }
+      ],
+      "corroboration": [],
+      "order_links": [
+        {
+          "earlier": "fact-0ea7531ef6ea6b33",
+          "later": "fact-96d30d5eae4ea446",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-20146d2f31934797",
+          "later": "fact-96d30d5eae4ea446",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-5c1023bac19242e6",
+          "later": "fact-0ea7531ef6ea6b33",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-5c1023bac19242e6",
+          "later": "fact-20146d2f31934797",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-5c1023bac19242e6",
+          "later": "fact-82261b360938cc0a",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-5c1023bac19242e6",
+          "later": "fact-9e14964829540a2c",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-5c1023bac19242e6",
+          "later": "fact-b171966890f9367e",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-5c1023bac19242e6",
+          "later": "fact-cd789525546632a9",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-5c1023bac19242e6",
+          "later": "fact-e84d1df274219cef",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-82261b360938cc0a",
+          "later": "fact-96d30d5eae4ea446",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-96d30d5eae4ea446",
+          "later": "fact-149e304599034fa8",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-96d30d5eae4ea446",
+          "later": "fact-2059152f3169ee22",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-96d30d5eae4ea446",
+          "later": "fact-21070025e3999204",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-96d30d5eae4ea446",
+          "later": "fact-24eabdfc5249a9ab",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-96d30d5eae4ea446",
+          "later": "fact-250d152c380d72a8",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-96d30d5eae4ea446",
+          "later": "fact-255d3af43b89108d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-96d30d5eae4ea446",
+          "later": "fact-31e96ad031b7ff6a",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-96d30d5eae4ea446",
+          "later": "fact-678c1d88fe3a13c1",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-96d30d5eae4ea446",
+          "later": "fact-719c9b37b048e15c",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-96d30d5eae4ea446",
+          "later": "fact-999416610405f218",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-96d30d5eae4ea446",
+          "later": "fact-9bdb1034d969a39c",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-96d30d5eae4ea446",
+          "later": "fact-b58cd1812972e115",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-96d30d5eae4ea446",
+          "later": "fact-c256396d49370a68",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-96d30d5eae4ea446",
+          "later": "fact-ca555e78038d8bed",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-96d30d5eae4ea446",
+          "later": "fact-de8b8742e9c2eb6e",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-96d30d5eae4ea446",
+          "later": "fact-ee6412180b04f90b",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-96d30d5eae4ea446",
+          "later": "fact-f55fa022ddd3280a",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-9e14964829540a2c",
+          "later": "fact-96d30d5eae4ea446",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-b171966890f9367e",
+          "later": "fact-96d30d5eae4ea446",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-cd789525546632a9",
+          "later": "fact-96d30d5eae4ea446",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-e84d1df274219cef",
+          "later": "fact-96d30d5eae4ea446",
+          "basis": "document_sequence"
+        }
+      ]
+    }
+  ],
+  "observation_sequences": [],
   "source_evidence_path": "benchmark/extract/test_09.evidence.json"
 }

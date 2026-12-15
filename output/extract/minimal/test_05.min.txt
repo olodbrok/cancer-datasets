@@ -1,73 +1,72 @@
 patient_id:	test_05
 bundle_path:	textfiles/test_05.txt
 input_type:	plain_text
-run_time:	2026-12-11T18:49:55Z
+run_time:	2026-12-14T06:40:33Z
+# episode_position orders facts and treatment decisions within each source cancer context. Ties leave order open. Blanks are unplaced.
+# sequence orders observations on one clinical axis within the cancer context (# established, ~ approximate, #? unresolved).
 matched_terms:
-date	documentation_date	cancer	status	category	term	value	source_key
-2023	2026-05-14	Breast Cancer	fact	ajcc_m	M0		
-2023	2026-05-14	Breast Cancer	fact	biomarkers	ER negative		
-2023	2026-05-14	Breast Cancer	fact	biomarkers	PR negative		
-2023	2026-05-14	Breast Cancer	fact	biomarkers	HER2 status negative		
-2023	2026-05-14	Breast Cancer	fact	broad_disease_stage	advanced stage		
-2023	2026-05-14	Breast Cancer	fact	cancers	Breast Cancer		
-2023	2026-05-14	Breast Cancer	fact	disease_status	newly diagnosed disease		
-2023	2026-05-14	Breast Cancer	fact	histologic_invasiveness	invasive		
-2023	2026-05-14	Breast Cancer	fact	histologies	carcinoma		
-2023	2026-05-14	Breast Cancer	fact	solid_tumor_extent	locally advanced		
-2023	2026-05-14	Breast Cancer	fact	solid_tumor_extent	no distant metastases		
-2023	2026-05-14	Breast Cancer	fact	stages	Stage IIIB		
-2024-01	2026-05-14	Breast Cancer	fact	solid_tumor_extent	regional lymph node(s) positive		
-2024-01	2026-05-14	Breast Cancer	fact	therapies	cancer surgery		
-2024-01	2026-05-14	Breast Cancer	fact	therapies	lymphadenectomy		
-2026-05-02	2026-05-14	Breast Cancer	fact	ajcc_m	cM1		
-2026-05-02	2026-05-14	Breast Cancer	fact	metastatic_sites	lung metastases		
-2026-05-02	2026-05-14	Breast Cancer	fact	metastatic_sites	bone metastases		
-2026-05-02	2026-05-14	Breast Cancer	fact	solid_tumor_extent	distant metastases		
-2026-05-02	2026-05-14	Breast Cancer	fact	ajcc_m	M1		
-2026-05-08	2026-05-14	Breast Cancer	fact	ajcc_m	pM1		
-2026-05-08	2026-05-14	Breast Cancer	fact	biomarkers	ER negative	<1.0 %	
-2026-05-08	2026-05-14	Breast Cancer	fact	biomarkers	PR negative	<1.0 %	
-2026-05-08	2026-05-14	Breast Cancer	fact	biomarkers	HER2 status negative	0	
-2026-05-08	2026-05-14	Breast Cancer	fact	biomarkers	HR negative		
-2026-05-08	2026-05-14	Breast Cancer	fact	biomarkers	PD-L1 CPS >= 1 and < 5	3.0	
-2026-05-08	2026-05-14	Breast Cancer	fact	broad_disease_stage	advanced stage		
-2026-05-08	2026-05-14	Breast Cancer	fact	histologies	carcinoma		
-2026-05-08	2026-05-14	Breast Cancer	fact	metastatic_sites	liver metastases		
-2026-05-08	2026-05-14	Breast Cancer	fact	stages	Stage IV		
-2026-05-08	2026-05-14	Breast Cancer	fact	therapies	biopsy		
-2026-05-08	2026-05-14	Breast Cancer	fact	ajcc_m	M1		
-2026-05-10	2026-05-14	Breast Cancer	fact	metastatic_sites	no brain metastases		
-2026-05-14	2026-05-14	unknown	fact	age	50 <= age < 60		
-2026-05-14	2026-05-14	unknown	fact	gender	female		
-unknown	2026-05-14	Breast Cancer	fact	disease_status	recurrent disease		
-unknown	2026-05-14	Breast Cancer	fact	histologic_invasiveness	invasive		
-unknown	2026-05-14	Breast Cancer	fact	lab_values	WBC value reported	5.8	
-unknown	2026-05-14	Breast Cancer	fact	lab_values	Hb value reported	10.4	
-unknown	2026-05-14	Breast Cancer	fact	lab_values	platelet count value reported	242.0	
-unknown	2026-05-14	Breast Cancer	fact	lab_values	AST value reported	68.0	
-unknown	2026-05-14	Breast Cancer	fact	lab_values	ALT value reported	72.0	
-unknown	2026-05-14	Breast Cancer	fact	lab_values	alkaline phosphatase value reported	214.0	
-unknown	2026-05-14	Breast Cancer	fact	lab_values	bilirubin value reported	1.1	
-unknown	2026-05-14	Breast Cancer	fact	lab_values	creatinine value reported	0.8	
-unknown	2026-05-14	Breast Cancer	fact	organ_function	hypertension		
-2026-05-14	2026-05-14	Breast Cancer	fact	performance	ECOG 1	1.0	
-unknown	2026-05-14	Breast Cancer	fact	residual_disease	residual disease		
-unknown	2026-05-14	Breast Cancer	fact	residual_disease	no residual disease		
-unknown	2026-05-14	Breast Cancer	fact	solid_tumor_extent	distant lymph node(s) positive		
-unknown	2026-05-14	Breast Cancer	fact	therapeutic_response	progressive disease		
-unknown	2026-05-14	Breast Cancer	fact	treatment_setting	neoadjuvant setting		
-unknown	2026-05-14	Breast Cancer	fact	treatment_setting	adjuvant setting		
-unknown	2026-05-14	Breast Cancer	fact	treatment_setting	adjuvant setting		
-unknown	2026-05-14	Breast Cancer	fact	drugs	capecitabine		
-unknown	2026-05-14	Breast Cancer	fact	drug_classes	anthracyclines		
-unknown	2026-05-14	Breast Cancer	fact	drug_classes	taxanes		
-unknown	2026-05-14	Breast Cancer	fact	regimens	ddAC-T		
-unknown	2026-05-14	Breast Cancer	fact	therapies	chemotherapy		
-unknown	2026-05-14	Breast Cancer	fact	therapies	radiation therapy		
-unknown	2026-05-14	Breast Cancer	fact	therapies	biopsy		
-unknown	2026-05-14	Breast Cancer	planned	unclassified	Continue supportive care measures including antiemetics and pain management.		
-unknown	2026-05-14	Breast Cancer	planned	lines_of_therapy	second line		
-unknown	2026-05-14	Breast Cancer	planned	therapies	systemic therapy		
-unknown	2026-05-14	Breast Cancer	planned	drugs	sacituzumab govitecan		
-unknown	2026-05-14	Breast Cancer	option	therapies	radiation therapy		
-unknown	2026-05-14	Breast Cancer	planned	drug_classes	bone-targeted		
+date	end_date	documented	cancer	episode_position	type	category	term	value	sequence	status
+2023	unknown	2026-05-14	Breast Cancer	1	fact	biomarkers	ER negative		#1	
+2023	unknown	2026-05-14	Breast Cancer	1	fact	biomarkers	PR negative		#1	
+2023	unknown	2026-05-14	Breast Cancer	1	fact	biomarkers	HER2 status negative		#1	
+2023	unknown	2026-05-14	Breast Cancer	1	fact	broad_disease_stage	advanced stage		#1	
+2023	unknown	2026-05-14	Breast Cancer	1	fact	cancers	Breast Cancer			
+2023	unknown	2026-05-14	Breast Cancer	1	fact	disease_status	newly diagnosed disease		~1	
+2023	unknown	2026-05-14	Breast Cancer	1	fact	histologic_invasiveness	invasive		#1	
+2023	unknown	2026-05-14	Breast Cancer	1	fact	histologies	carcinoma		#1	
+2023	unknown	2026-05-14	Breast Cancer	1	fact	solid_tumor_extent	locally advanced			
+2023	unknown	2026-05-14	Breast Cancer	1	fact	stages	Stage IIIB			
+unknown	unknown	2026-05-14	Breast Cancer	2	fact	treatment_setting	neoadjuvant setting			
+unknown	unknown	2026-05-14	Breast Cancer	2	fact	drug_classes	anthracyclines			received
+unknown	unknown	2026-05-14	Breast Cancer	2	fact	drug_classes	taxanes			received
+unknown	unknown	2026-05-14	Breast Cancer	2	fact	regimens	ddAC-T			received
+unknown	unknown	2026-05-14	Breast Cancer	2	fact	therapies	chemotherapy			received
+2024-01	unknown	2026-05-14	Breast Cancer	3	fact	histologic_invasiveness	invasive		#2	
+2024-01	unknown	2026-05-14	Breast Cancer	3	fact	residual_disease	residual disease		~1	
+2024-01	unknown	2026-05-14	Breast Cancer	3	fact	solid_tumor_extent	regional lymph node(s) positive			
+2024-01	unknown	2026-05-14	Breast Cancer	3	fact	therapies	cancer surgery			
+2024-01	unknown	2026-05-14	Breast Cancer	3	fact	therapies	lymphadenectomy			
+2024-04	unknown	2026-05-14	Breast Cancer	4	fact	treatment_setting	adjuvant setting		#?	
+2024-04	unknown	2026-05-14	Breast Cancer	4	fact	therapies	radiation therapy			completed
+unknown	unknown	2026-05-14	Breast Cancer	4	fact	treatment_setting	adjuvant setting		#?	
+unknown	unknown	2026-05-14	Breast Cancer	4	fact	drugs	capecitabine			received
+unknown	unknown	2026-05-14	Breast Cancer	5	fact	residual_disease	no residual disease		~2	
+2026-05-02	unknown	2026-05-14	Breast Cancer	6	fact	ajcc_m	cM1			
+2026-05-02	unknown	2026-05-14	Breast Cancer	6	fact	broad_disease_stage	advanced stage		#2	
+2026-05-02	unknown	2026-05-14	Breast Cancer	6	fact	metastatic_sites	lung metastases			
+2026-05-02	unknown	2026-05-14	Breast Cancer	6	fact	metastatic_sites	bone metastases			
+2026-05-02	unknown	2026-05-14	Breast Cancer	6	fact	solid_tumor_extent	distant metastases			
+2026-05-02	unknown	2026-05-14	Breast Cancer	6	fact	ajcc_m	M1			
+2026-05-08	unknown	2026-05-14	Breast Cancer	7	fact	ajcc_m	pM1			
+2026-05-08	unknown	2026-05-14	Breast Cancer	7	fact	biomarkers	ER negative	<1.0 %	#2	
+2026-05-08	unknown	2026-05-14	Breast Cancer	7	fact	biomarkers	PR negative	<1.0 %	#2	
+2026-05-08	unknown	2026-05-14	Breast Cancer	7	fact	biomarkers	HER2 status negative	0	#2	
+2026-05-08	unknown	2026-05-14	Breast Cancer	7	fact	biomarkers	PD-L1 CPS >= 1 and < 5	3.0		
+2026-05-08	unknown	2026-05-14	Breast Cancer	7	fact	histologies	carcinoma		#2	
+2026-05-08	unknown	2026-05-14	Breast Cancer	7	fact	metastatic_sites	liver metastases			
+2026-05-08	unknown	2026-05-14	Breast Cancer	7	fact	stages	Stage IV			
+2026-05-08	unknown	2026-05-14	Breast Cancer	7	fact	therapies	biopsy		#?	
+2026-05-08	unknown	2026-05-14	Breast Cancer	7	fact	ajcc_m	M1			
+2026-05-10	unknown	2026-05-14	Breast Cancer	8	fact	metastatic_sites	no brain metastases			
+unknown	unknown	2026-05-14	Breast Cancer	9	fact	disease_status	recurrent disease		~2	
+unknown	unknown	2026-05-14	Breast Cancer	9	fact	lab_values	WBC value reported	5.8		
+unknown	unknown	2026-05-14	Breast Cancer	9	fact	lab_values	Hb value reported	10.4		
+unknown	unknown	2026-05-14	Breast Cancer	9	fact	lab_values	platelet count value reported	242.0		
+unknown	unknown	2026-05-14	Breast Cancer	9	fact	lab_values	AST value reported	68.0		
+unknown	unknown	2026-05-14	Breast Cancer	9	fact	lab_values	ALT value reported	72.0		
+unknown	unknown	2026-05-14	Breast Cancer	9	fact	lab_values	alkaline phosphatase value reported	214.0		
+unknown	unknown	2026-05-14	Breast Cancer	9	fact	lab_values	bilirubin value reported	1.1		
+unknown	unknown	2026-05-14	Breast Cancer	9	fact	lab_values	creatinine value reported	0.8		
+unknown	unknown	2026-05-14	Breast Cancer	9	fact	organ_function	hypertension			
+2026-05-14	unknown	2026-05-14	Breast Cancer	9	fact	performance	ECOG 1	1.0		
+unknown	unknown	2026-05-14	Breast Cancer	9	fact	solid_tumor_extent	distant lymph node(s) positive			
+unknown	unknown	2026-05-14	Breast Cancer	9	fact	therapeutic_response	progressive disease			
+unknown	unknown	2026-05-14	Breast Cancer	9	planned	unclassified	Continue supportive care measures including antiemetics and pain management.			planned
+unknown	unknown	2026-05-14	Breast Cancer	9	planned	lines_of_therapy	second line			planned
+unknown	unknown	2026-05-14	Breast Cancer	9	planned	therapies	systemic therapy			planned
+unknown	unknown	2026-05-14	Breast Cancer	9	planned	drugs	sacituzumab govitecan			planned
+unknown	unknown	2026-05-14	Breast Cancer	9	option	therapies	radiation therapy			possible option
+unknown	unknown	2026-05-14	Breast Cancer	9	planned	drug_classes	bone-targeted			planned
+unknown	unknown	2026-05-14	Breast Cancer		fact	therapies	biopsy		#?	
+2026-05-14	unknown	2026-05-14	unknown		fact	age	50 <= age < 60			
+2026-05-14	unknown	2026-05-14	unknown		fact	gender	female			

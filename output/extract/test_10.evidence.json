@@ -3,10 +3,12 @@
   "patient_id": "test_10",
   "bundle_path": "textfiles/test_10.txt",
   "input_type": "plain_text",
-  "run_time": "2026-12-11T19:01:39Z",
+  "run_time": "2026-12-14T06:49:07Z",
   "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
   "facts": [
     {
+      "document_sequence": null,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "age",
@@ -71,6 +73,8 @@
       "fact_id": "fact-6298fca5a7055820"
     },
     {
+      "document_sequence": null,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "age",
@@ -135,6 +139,8 @@
       "fact_id": "fact-8dd85f82e0f8b1fb"
     },
     {
+      "document_sequence": null,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "gender",
@@ -180,6 +186,8 @@
       "fact_id": "fact-cd40a6a9136faab4"
     },
     {
+      "document_sequence": null,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "gender",
@@ -225,6 +233,8 @@
       "fact_id": "fact-8d1f0220c7fc74c6"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -250,8 +260,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Diagnostic Workup Excisional lymph node biopsy showed follicular lymphoma grade 1–2 with CD20+, CD10+, BCL2+, and BCL6+ markers.",
-      "rationale": "The diagnostic biopsy reports CD20+ follicular lymphoma.",
+      "evidence": "Excisional lymph node biopsy showed follicular lymphoma grade 1–2 with CD20+",
+      "rationale": "CD20+ is documented on the follicular lymphoma biopsy.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
       "source_concept": null,
@@ -278,9 +288,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-ff46a7aed9b4f5dcbd"
-        },
+        "proposed_temporal": {},
         "frame_binding": {
           "validation": "supported",
           "frame_ref": "frame-ff46a7aed9b4f5dcbd",
@@ -294,9 +302,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-fcd996ce04b78527"
+      "fact_id": "fact-9d46c91cc2aa3a23"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -322,8 +332,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Stage Ann Arbor Stage IV FLIPI score: High risk",
-      "rationale": "The follicular lymphoma is documented as Ann Arbor stage IV with marrow involvement; stage IV is advanced-stage lymphoma.",
+      "evidence": "Stage Ann Arbor Stage IV",
+      "rationale": "Ann Arbor stage IV follicular lymphoma, with marrow involvement and widespread nodal disease, is advanced-stage lymphoma at the initial assessment.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
       "source_concept": null,
@@ -331,8 +341,8 @@
       "derivation": {
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_10:PlainTextDocument.text",
-        "evidence": "Stage Ann Arbor Stage IV FLIPI score: High risk",
-        "reason": "The follicular lymphoma is documented as Ann Arbor stage IV with marrow involvement; stage IV is advanced-stage lymphoma.",
+        "evidence": "Stage Ann Arbor Stage IV",
+        "reason": "Ann Arbor stage IV follicular lymphoma, with marrow involvement and widespread nodal disease, is advanced-stage lymphoma at the initial assessment.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -357,9 +367,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-be65129543602a1d03"
-        },
+        "proposed_temporal": {},
         "frame_binding": {
           "validation": "supported",
           "frame_ref": "frame-be65129543602a1d03",
@@ -371,9 +379,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-c64d1b69eb342731"
+      "fact_id": "fact-d7c440a3d50f6d0b"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -399,7 +409,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Diagnostic Workup Excisional lymph node biopsy showed follicular lymphoma grade 1–2 with CD20+, CD10+, BCL2+, and BCL6+ markers.",
+      "evidence": "Excisional lymph node biopsy showed follicular lymphoma grade 1–2",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
@@ -428,7 +438,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-ff46a7aed9b4f5dcbd"
+          "date": "2018-03"
         },
         "frame_binding": {
           "validation": "supported",
@@ -441,14 +451,16 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-e9021a2e99aa246d"
+      "fact_id": "fact-e34ebeb3f2d9964f"
     },
     {
+      "document_sequence": 5,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
-          "role": "diagnosis",
-          "value": "2018-03",
+          "role": "assessment",
+          "value": "2021-06",
           "start": null,
           "end": null,
           "relation": null,
@@ -458,18 +470,18 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "Initial Diagnosis March 2018\n\nPatient presented with progressive cervical and axillary lymphadenopathy,\nfatigue, and intermittent night sweats.\n\nDiagnostic Workup Excisional lymph node biopsy showed follicular lymphoma"
+          "evidence": "First Relapse\n\nJune 2021\n\nPatient developed enlarging inguinal lymph nodes, fatigue, and recurrent\nnight sweats.\n\nPET/CT demonstrated hypermetabolic pelvic and retroperitoneal adenopathy.\n\nBiopsy confirmed recurrent follicular lymphoma grade 2"
         }
       ],
       "polarity": "positive",
       "group": "cancers",
       "term": "Follicular Lymphoma",
-      "date": "2018-03",
+      "date": "2021-06",
       "source": "document",
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Initial Diagnosis March 2018 Patient presented with progressive cervical and axillary lymphadenopathy, fatigue, and intermittent night sweats. Diagnostic Workup Excisional lymph node biopsy showed follicular lymphoma",
+      "evidence": "Biopsy confirmed recurrent follicular lymphoma grade 2",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
@@ -481,9 +493,9 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_10:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "Initial Diagnosis March 2018\n\nPatient presented with progressive cervical and axillary lymphadenopathy,\nfatigue, and intermittent night sweats.\n\nDiagnostic Workup Excisional lymph node biopsy showed follicular lymphoma",
-      "temporal_role": null,
-      "source_frame_ref": null,
+      "date_evidence": "June 2021 Patient developed enlarging inguinal lymph nodes, fatigue, and recurrent night sweats. PET/CT demonstrated hypermetabolic pelvic and retroperitoneal adenopathy. Biopsy confirmed recurrent follicular lymphoma grade 2 without evidence of transformation.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-e9ddbc08df283db862",
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -498,26 +510,51 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "date": "2018-03"
+          "date": "2021-06",
+          "date_evidence": "First Relapse\n\nJune 2021\n\nPatient developed enlarging inguinal lymph nodes, fatigue, and recurrent\nnight sweats.\n\nPET/CT demonstrated hypermetabolic pelvic and retroperitoneal adenopathy.\n\nBiopsy confirmed recurrent follicular lymphoma grade 2"
+        },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-e9ddbc08df283db862",
+          "basis": "dated_section",
+          "temporal_role": "assessment"
         },
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-3e69e6ac83f43f3a"
+      "fact_id": "fact-ba55bc76c2320954"
     },
     {
-      "temporal_evidence": [],
+      "document_sequence": 8,
+      "sequence_chunk": null,
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2023-10",
+          "start": null,
+          "end": null,
+          "relation": null,
+          "anchor_kind": null,
+          "anchor_evidence": null,
+          "anchor_source_ref": null,
+          "anchor_boundary": null,
+          "offset": null,
+          "approximate": false,
+          "evidence": "Second Relapse / Progression\n\nOctober 2023\n\nSymptoms included worsening abdominal fullness, 8-kg unintentional weight\nloss, and drenching night sweats.\n\nPET/CT demonstrated bulky mesenteric mass and new mediastinal adenopathy\nwith SUV concerning for transformation.\n\nRepeat biopsy showed follicular lymphoma grade 3A"
+        }
+      ],
       "polarity": "positive",
-      "group": "clinical_conditions",
-      "term": "neutropenia",
-      "date": null,
+      "group": "cancers",
+      "term": "Follicular Lymphoma",
+      "date": "2023-10",
       "source": "document",
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Complications included grade 2 neutropenia and mild infusion reaction to rituximab.",
+      "evidence": "Repeat biopsy showed follicular lymphoma grade 3A",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
@@ -529,7 +566,64 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_10:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "April 2018 – October 2018\n\nBendamustine + Rituximab (BR) 6 cycles administered. Complications included\ngrade 2 neutropenia and mild infusion reaction to rituximab.",
+      "date_evidence": "October 2023 Symptoms included worsening abdominal fullness, 8-kg unintentional weight loss, and drenching night sweats. PET/CT demonstrated bulky mesenteric mass and new mediastinal adenopathy with SUV concerning for transformation. Repeat biopsy showed follicular lymphoma grade 3A without evidence of diffuse large B-cell lymphoma transformation.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-d605c0fd24b87cfa29",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "cancers",
+        "node": "follicular_lymphoma",
+        "axis": "terms",
+        "state": "follicular_lymphoma"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {
+          "date": "2023-10",
+          "date_evidence": "Second Relapse / Progression\n\nOctober 2023\n\nSymptoms included worsening abdominal fullness, 8-kg unintentional weight\nloss, and drenching night sweats.\n\nPET/CT demonstrated bulky mesenteric mass and new mediastinal adenopathy\nwith SUV concerning for transformation.\n\nRepeat biopsy showed follicular lymphoma grade 3A"
+        },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-d605c0fd24b87cfa29",
+          "basis": "dated_section",
+          "temporal_role": "assessment"
+        },
+        "validation_method": "deterministic_validation"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-aa501888e014fa44"
+    },
+    {
+      "document_sequence": 2,
+      "sequence_chunk": null,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "clinical_conditions",
+      "term": "neutropenia",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "Complications included grade 2 neutropenia",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:follicular_lymphoma",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_10:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "April 2018 – October 2018\n\nBendamustine + Rituximab (BR) 6 cycles administered. Complications included\ngrade 2 neutropenia",
       "temporal_role": "assessment",
       "source_frame_ref": "frame-ebd82cbc9aea6d0383",
       "treatment_period": null,
@@ -545,34 +639,18 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-ebd82cbc9aea6d0383"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-969cc32c8330b303"
+      "fact_id": "fact-060da67a84e6bf34"
     },
     {
-      "temporal_evidence": [
-        {
-          "kind": "relative",
-          "role": "assessment",
-          "value": null,
-          "start": null,
-          "end": null,
-          "relation": "after",
-          "anchor_kind": "event",
-          "anchor_evidence": "cycle 3",
-          "anchor_source_ref": null,
-          "anchor_boundary": "end",
-          "offset": null,
-          "approximate": false,
-          "evidence": "Complications included febrile neutropenia after cycle 3"
-        }
-      ],
+      "document_sequence": 6,
+      "sequence_chunk": null,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "clinical_conditions",
       "term": "neutropenia",
@@ -593,7 +671,7 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_10:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "Complications included febrile neutropenia after cycle 3",
+      "date_evidence": "July 2021 – January 2022\n\nR-CHOP 6 cycles completed.\n\nComplications included febrile neutropenia after cycle 3",
       "temporal_role": "assessment",
       "source_frame_ref": "frame-a3acdbff216978b119",
       "treatment_period": null,
@@ -609,9 +687,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-a3acdbff216978b119"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -620,6 +696,8 @@
       "fact_id": "fact-2ae44978df243507"
     },
     {
+      "document_sequence": 6,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "clinical_conditions",
@@ -629,7 +707,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Complications included febrile neutropenia after cycle 3, grade 1 peripheral neuropathy, and anemia requiring transfusion support.",
+      "evidence": "anemia requiring transfusion support",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
@@ -641,9 +719,9 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_10:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "July 2021 – January 2022\n\nR-CHOP 6 cycles completed.\n\nComplications included febrile neutropenia after cycle 3, grade 1\nperipheral neuropathy, and anemia requiring transfusion support.",
+      "date_evidence": "July 2021 – January 2022\n\nR-CHOP 6 cycles completed.\n\nComplications included febrile neutropenia after cycle 3, grade 1\nperipheral neuropathy, and anemia requiring transfusion support",
       "temporal_role": "assessment",
-      "source_frame_ref": "frame-a3acdbff216978b119",
+      "source_frame_ref": "frame-a150795be1105c0473",
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -657,21 +735,21 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-a3acdbff216978b119"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-1531d9335a9879a5"
+      "fact_id": "fact-d5a76feb83423677"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
-          "role": "diagnosis",
+          "role": "assessment",
           "value": "2018-03",
           "start": null,
           "end": null,
@@ -694,7 +772,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Initial Diagnosis March 2018 Patient presented with progressive cervical and axillary lymphadenopathy, fatigue, and intermittent night sweats. Diagnostic Workup Excisional lymph node biopsy showed follicular lymphoma",
-      "rationale": "The March 2018 section is labeled Initial Diagnosis and documents the diagnostic biopsy.",
+      "rationale": "The March 2018 section identifies this as the initial diagnosis of follicular lymphoma.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
       "source_concept": null,
@@ -721,7 +799,10 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {},
+        "proposed_temporal": {
+          "date": "2018-03",
+          "date_evidence": "Initial Diagnosis March 2018\n\nPatient presented with progressive cervical and axillary lymphadenopathy,\nfatigue, and intermittent night sweats.\n\nDiagnostic Workup Excisional lymph node biopsy showed follicular lymphoma"
+        },
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -730,6 +811,74 @@
       "fact_id": "fact-84f5885947b236b6"
     },
     {
+      "document_sequence": 5,
+      "sequence_chunk": null,
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2021-06",
+          "start": null,
+          "end": null,
+          "relation": null,
+          "anchor_kind": null,
+          "anchor_evidence": null,
+          "anchor_source_ref": null,
+          "anchor_boundary": null,
+          "offset": null,
+          "approximate": false,
+          "evidence": "First Relapse\n\nJune 2021\n\nPatient developed enlarging inguinal lymph nodes, fatigue, and recurrent\nnight sweats.\n\nPET/CT demonstrated hypermetabolic pelvic and retroperitoneal adenopathy.\n\nBiopsy confirmed recurrent follicular lymphoma grade 2"
+        }
+      ],
+      "polarity": "positive",
+      "group": "disease_status",
+      "term": "relapsed disease",
+      "date": "2021-06",
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "First Relapse June 2021 Patient developed enlarging inguinal lymph nodes, fatigue, and recurrent night sweats. PET/CT demonstrated hypermetabolic pelvic and retroperitoneal adenopathy. Biopsy confirmed recurrent follicular lymphoma grade 2",
+      "rationale": "The June 2021 assessment is explicitly labeled the first relapse, and biopsy confirms recurrent follicular lymphoma.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:follicular_lymphoma",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_10:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "First Relapse\n\nJune 2021\n\nPatient developed enlarging inguinal lymph nodes, fatigue, and recurrent\nnight sweats.\n\nPET/CT demonstrated hypermetabolic pelvic and retroperitoneal adenopathy.\n\nBiopsy confirmed recurrent follicular lymphoma grade 2",
+      "temporal_role": null,
+      "source_frame_ref": null,
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "disease_status",
+        "node": "disease_status",
+        "axis": "results",
+        "state": "relapsed"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {
+          "date": "2021-06"
+        },
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-e95ba6ef89d9b357"
+    },
+    {
+      "document_sequence": 5,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -755,8 +904,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Biopsy confirmed recurrent follicular lymphoma grade 2 without evidence of transformation.",
-      "rationale": "The June 2021 biopsy explicitly confirms recurrent follicular lymphoma.",
+      "evidence": "Biopsy confirmed recurrent follicular lymphoma grade 2",
+      "rationale": "The biopsy explicitly confirms recurrent follicular lymphoma.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
       "source_concept": null,
@@ -784,7 +933,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-e9ddbc08df283db862"
+          "date": "2021-06"
         },
         "frame_binding": {
           "validation": "supported",
@@ -797,9 +946,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-f7a66a1482312d60"
+      "fact_id": "fact-e4968b4051a487ca"
     },
     {
+      "document_sequence": 8,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -814,7 +965,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "Second Relapse / Progression\n\nOctober 2023\n\nSymptoms included worsening abdominal fullness, 8-kg unintentional weight\nloss, and drenching night sweats.\n\nPET/CT demonstrated bulky mesenteric mass and new mediastinal adenopathy\nwith SUV concerning for transformation.\n\nRepeat biopsy showed follicular lymphoma grade 3A without evidence of\ndiffuse large B-cell lymphoma transformation."
+          "evidence": "Second Relapse / Progression\n\nOctober 2023\n\nSymptoms included worsening abdominal fullness, 8-kg unintentional weight\nloss, and drenching night sweats.\n\nPET/CT demonstrated bulky mesenteric mass and new mediastinal adenopathy\nwith SUV concerning for transformation.\n\nRepeat biopsy showed follicular lymphoma grade 3A"
         }
       ],
       "polarity": "positive",
@@ -825,8 +976,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Second Relapse / Progression October 2023 Symptoms included worsening abdominal fullness, 8-kg unintentional weight loss, and drenching night sweats. PET/CT demonstrated bulky mesenteric mass and new mediastinal adenopathy with SUV concerning for transformation. Repeat biopsy showed follicular lymphoma grade 3A without evidence of diffuse large B-cell lymphoma transformation.",
-      "rationale": "The October 2023 assessment is explicitly labeled Second Relapse / Progression.",
+      "evidence": "Second Relapse / Progression October 2023 Symptoms included worsening abdominal fullness, 8-kg unintentional weight loss, and drenching night sweats. PET/CT demonstrated bulky mesenteric mass and new mediastinal adenopathy with SUV concerning for transformation. Repeat biopsy showed follicular lymphoma grade 3A",
+      "rationale": "The October 2023 assessment is explicitly labeled the second relapse, with repeat biopsy showing follicular lymphoma.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
       "source_concept": null,
@@ -837,7 +988,7 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_10:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "Second Relapse / Progression\n\nOctober 2023\n\nSymptoms included worsening abdominal fullness, 8-kg unintentional weight\nloss, and drenching night sweats.\n\nPET/CT demonstrated bulky mesenteric mass and new mediastinal adenopathy\nwith SUV concerning for transformation.\n\nRepeat biopsy showed follicular lymphoma grade 3A without evidence of\ndiffuse large B-cell lymphoma transformation.",
+      "date_evidence": "Second Relapse / Progression\n\nOctober 2023\n\nSymptoms included worsening abdominal fullness, 8-kg unintentional weight\nloss, and drenching night sweats.\n\nPET/CT demonstrated bulky mesenteric mass and new mediastinal adenopathy\nwith SUV concerning for transformation.\n\nRepeat biopsy showed follicular lymphoma grade 3A",
       "temporal_role": null,
       "source_frame_ref": null,
       "treatment_period": null,
@@ -853,24 +1004,19 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {},
-        "validation_method": "semantic_verification",
-        "verified_assessment_dates": [
-          {
-            "kind": "calendar",
-            "role": "assessment",
-            "value": "2023-10",
-            "approximate": false,
-            "evidence": "Second Relapse / Progression\n\nOctober 2023\n\nSymptoms included worsening abdominal fullness, 8-kg unintentional weight\nloss, and drenching night sweats.\n\nPET/CT demonstrated bulky mesenteric mass and new mediastinal adenopathy\nwith SUV concerning for transformation.\n\nRepeat biopsy showed follicular lymphoma grade 3A without evidence of\ndiffuse large B-cell lymphoma transformation."
-          }
-        ]
+        "proposed_temporal": {
+          "date": "2023-10"
+        },
+        "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-dc1f1f5a0005f4ea"
+      "fact_id": "fact-bde78bd8b653241e"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -885,7 +1031,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "Initial Diagnosis March 2018 Patient presented with progressive cervical and axillary lymphadenopathy, fatigue, and intermittent night sweats. Diagnostic Workup Excisional lymph node biopsy showed follicular lymphoma grade 1–2 with CD20+, CD10+, BCL2+, and BCL6+ markers. Bone marrow biopsy showed 20% marrow involvement. PET/CT demonstrated diffuse nodal disease above and below the diaphragm with splenic involvement."
+          "evidence": "Initial Diagnosis March 2018\n\nPatient presented with progressive cervical and axillary lymphadenopathy,\nfatigue, and intermittent night sweats.\n\nDiagnostic Workup Excisional lymph node biopsy showed follicular lymphoma\ngrade 1–2 with CD20+, CD10+, BCL2+, and BCL6+ markers.\n\nBone marrow biopsy showed 20% marrow involvement.\n\nPET/CT demonstrated diffuse nodal disease above and below the diaphragm\nwith splenic involvement.\n\nStage Ann Arbor Stage IV"
         }
       ],
       "polarity": "positive",
@@ -896,8 +1042,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "PET/CT demonstrated diffuse nodal disease above and below the diaphragm with splenic involvement.",
-      "rationale": "Diffuse lymphoma in nodes above and below the diaphragm, with splenic and documented marrow involvement, establishes disseminated rather than localized disease.",
+      "evidence": "Bone marrow biopsy showed 20% marrow involvement. PET/CT demonstrated diffuse nodal disease above and below the diaphragm with splenic involvement. Stage Ann Arbor Stage IV",
+      "rationale": "Marrow involvement and diffuse nodal disease on both sides of the diaphragm establish disseminated lymphoma.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
       "source_concept": null,
@@ -905,8 +1051,8 @@
       "derivation": {
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_10:PlainTextDocument.text",
-        "evidence": "PET/CT demonstrated diffuse nodal disease above and below the diaphragm with splenic involvement.",
-        "reason": "Diffuse lymphoma in nodes above and below the diaphragm, with splenic and documented marrow involvement, establishes disseminated rather than localized disease.",
+        "evidence": "Bone marrow biopsy showed 20% marrow involvement. PET/CT demonstrated diffuse nodal disease above and below the diaphragm with splenic involvement. Stage Ann Arbor Stage IV",
+        "reason": "Marrow involvement and diffuse nodal disease on both sides of the diaphragm establish disseminated lymphoma.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -915,9 +1061,9 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_10:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "Initial Diagnosis March 2018 Patient presented with progressive cervical and axillary lymphadenopathy, fatigue, and intermittent night sweats. Diagnostic Workup Excisional lymph node biopsy showed follicular lymphoma grade 1–2 with CD20+, CD10+, BCL2+, and BCL6+ markers. Bone marrow biopsy showed 20% marrow involvement. PET/CT demonstrated diffuse nodal disease above and below the diaphragm with splenic involvement.",
-      "temporal_role": "assessment",
-      "source_frame_ref": "frame-6a3a79384de2a978ca",
+      "date_evidence": "Initial Diagnosis March 2018\n\nPatient presented with progressive cervical and axillary lymphadenopathy,\nfatigue, and intermittent night sweats.\n\nDiagnostic Workup Excisional lymph node biopsy showed follicular lymphoma\ngrade 1–2 with CD20+, CD10+, BCL2+, and BCL6+ markers.\n\nBone marrow biopsy showed 20% marrow involvement.\n\nPET/CT demonstrated diffuse nodal disease above and below the diaphragm\nwith splenic involvement.\n\nStage Ann Arbor Stage IV",
+      "temporal_role": null,
+      "source_frame_ref": null,
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -931,23 +1077,17 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-6a3a79384de2a978ca"
-        },
-        "frame_binding": {
-          "validation": "supported",
-          "frame_ref": "frame-6a3a79384de2a978ca",
-          "basis": "dated_section",
-          "temporal_role": "assessment"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-b18af8969642f3d8"
+      "fact_id": "fact-cba6c7cbb30f5bb4"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -973,7 +1113,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Diagnostic Workup Excisional lymph node biopsy showed follicular lymphoma grade 1–2 with CD20+, CD10+, BCL2+, and BCL6+ markers.",
+      "evidence": "Excisional lymph node biopsy showed follicular lymphoma grade 1–2",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
@@ -1001,9 +1141,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-ff46a7aed9b4f5dcbd"
-        },
+        "proposed_temporal": {},
         "frame_binding": {
           "validation": "supported",
           "frame_ref": "frame-ff46a7aed9b4f5dcbd",
@@ -1015,9 +1153,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-ba707fbe97bfb0ac"
+      "fact_id": "fact-b3227618746f98c0"
     },
     {
+      "document_sequence": 5,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -1043,8 +1183,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Biopsy confirmed recurrent follicular lymphoma grade 2 without evidence of transformation.",
-      "rationale": "The biopsy identifies recurrent follicular lymphoma.",
+      "evidence": "Biopsy confirmed recurrent follicular lymphoma grade 2",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
       "source_concept": null,
@@ -1072,7 +1212,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-e9ddbc08df283db862"
+          "date": "2021-06"
         },
         "frame_binding": {
           "validation": "supported",
@@ -1080,14 +1220,16 @@
           "basis": "dated_section",
           "temporal_role": "assessment"
         },
-        "validation_method": "semantic_verification"
+        "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-1a7efa0b4e4f82d7"
+      "fact_id": "fact-0e5777090a113d40"
     },
     {
+      "document_sequence": 8,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -1113,8 +1255,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Repeat biopsy showed follicular lymphoma grade 3A without evidence of diffuse large B-cell lymphoma transformation.",
-      "rationale": "The repeat biopsy identifies follicular lymphoma grade 3A, without large B-cell transformation.",
+      "evidence": "Repeat biopsy showed follicular lymphoma grade 3A",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
       "source_concept": null,
@@ -1142,7 +1284,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-d605c0fd24b87cfa29"
+          "date": "2023-10"
         },
         "frame_binding": {
           "validation": "supported",
@@ -1150,14 +1292,16 @@
           "basis": "dated_section",
           "temporal_role": "assessment"
         },
-        "validation_method": "semantic_verification"
+        "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-3fe23a1a13a51ace"
+      "fact_id": "fact-1b82e5bbe3245351"
     },
     {
+      "document_sequence": 10,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "lab_values",
@@ -1207,9 +1351,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-dd4cf2873e9e41a4f5"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -1218,6 +1360,8 @@
       "fact_id": "fact-27a6e9388a9936eb"
     },
     {
+      "document_sequence": 10,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "lab_values",
@@ -1267,9 +1411,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-dd4cf2873e9e41a4f5"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -1278,6 +1420,8 @@
       "fact_id": "fact-8ed73078a0f1f65f"
     },
     {
+      "document_sequence": 10,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "lab_values",
@@ -1327,9 +1471,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-dd4cf2873e9e41a4f5"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -1338,6 +1480,8 @@
       "fact_id": "fact-f78bc65f0e161c7a"
     },
     {
+      "document_sequence": 10,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "lab_values",
@@ -1387,9 +1531,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-dd4cf2873e9e41a4f5"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -1398,6 +1540,8 @@
       "fact_id": "fact-8f5feb3ed86ee70c"
     },
     {
+      "document_sequence": 10,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "lab_values",
@@ -1408,7 +1552,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "LDH: Mildly elevated",
-      "rationale": "LDH is reported as mildly elevated, supporting a high result without supplying a numeric value.",
+      "rationale": "The LDH is explicitly described as mildly elevated, supporting a high result.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
       "source_concept": null,
@@ -1435,9 +1579,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-dd4cf2873e9e41a4f5"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -1446,6 +1588,8 @@
       "fact_id": "fact-4757ff0eb6df8795"
     },
     {
+      "document_sequence": 10,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "lab_values",
@@ -1495,9 +1639,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-dd4cf2873e9e41a4f5"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -1506,13 +1648,15 @@
       "fact_id": "fact-7bbadc079020da1e"
     },
     {
+      "document_sequence": 2,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
-          "kind": "period",
-          "role": "therapy_occurrence",
-          "value": null,
-          "start": "2018-04",
-          "end": "2018-10",
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2018-04",
+          "start": null,
+          "end": null,
           "relation": null,
           "anchor_kind": null,
           "anchor_evidence": null,
@@ -1520,7 +1664,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "First-Line Therapy\n\nApril 2018 – October 2018\n\nBendamustine + Rituximab (BR) 6 cycles administered."
+          "evidence": "First-Line Therapy\n\nApril 2018 – October 2018\n\nBendamustine + Rituximab (BR) 6 cycles administered"
         }
       ],
       "polarity": "positive",
@@ -1531,8 +1675,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "First-Line Therapy April 2018 – October 2018 Bendamustine + Rituximab (BR) 6 cycles administered.",
-      "rationale": "The administered BR course is explicitly labeled First-Line Therapy; its stated period is April–October 2018.",
+      "evidence": "First-Line Therapy April 2018 – October 2018 Bendamustine + Rituximab (BR) 6 cycles administered",
+      "rationale": "The administered BR course is explicitly labeled first-line therapy; April 2018 is the stated course start.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
       "source_concept": null,
@@ -1543,16 +1687,10 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_10:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "First-Line Therapy\n\nApril 2018 – October 2018\n\nBendamustine + Rituximab (BR) 6 cycles administered.",
+      "date_evidence": "First-Line Therapy\n\nApril 2018 – October 2018\n\nBendamustine + Rituximab (BR) 6 cycles administered",
       "temporal_role": null,
       "source_frame_ref": null,
-      "treatment_period": {
-        "start": "2018-04-01",
-        "end": "2018-10-31",
-        "precision": "month",
-        "start_date": "2018-04",
-        "end_date": "2018-10"
-      },
+      "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
       "course_ref": null,
@@ -1565,22 +1703,26 @@
       },
       "line_number": 1,
       "qualifiers": {
-        "proposed_temporal": {},
+        "proposed_temporal": {
+          "date": "2018-04"
+        },
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-5292bf776036a3fe"
+      "fact_id": "fact-7e3ef379fb9626a9"
     },
     {
+      "document_sequence": 6,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
-          "kind": "period",
-          "role": "therapy_occurrence",
-          "value": null,
-          "start": "2021-07",
-          "end": "2022-01",
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2021-07",
+          "start": null,
+          "end": null,
           "relation": null,
           "anchor_kind": null,
           "anchor_evidence": null,
@@ -1588,7 +1730,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "Second-Line Therapy\n\nJuly 2021 – January 2022\n\nR-CHOP 6 cycles completed."
+          "evidence": "Second-Line Therapy\n\nJuly 2021 – January 2022\n\nR-CHOP 6 cycles completed"
         }
       ],
       "polarity": "positive",
@@ -1599,8 +1741,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Second-Line Therapy July 2021 – January 2022 R-CHOP 6 cycles completed.",
-      "rationale": "The completed R-CHOP course is explicitly labeled Second-Line Therapy; its stated period is July 2021–January 2022.",
+      "evidence": "Second-Line Therapy July 2021 – January 2022 R-CHOP 6 cycles completed",
+      "rationale": "The completed R-CHOP course is explicitly labeled second-line therapy; July 2021 is the stated course start.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
       "source_concept": null,
@@ -1611,16 +1753,10 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_10:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "Second-Line Therapy\n\nJuly 2021 – January 2022\n\nR-CHOP 6 cycles completed.",
+      "date_evidence": "Second-Line Therapy\n\nJuly 2021 – January 2022\n\nR-CHOP 6 cycles completed",
       "temporal_role": null,
       "source_frame_ref": null,
-      "treatment_period": {
-        "start": "2021-07-01",
-        "end": "2022-01-31",
-        "precision": "month",
-        "start_date": "2021-07",
-        "end_date": "2022-01"
-      },
+      "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
       "course_ref": null,
@@ -1633,26 +1769,46 @@
       },
       "line_number": 2,
       "qualifiers": {
-        "proposed_temporal": {},
+        "proposed_temporal": {
+          "date": "2021-07"
+        },
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-cb5523e69d80dc32"
+      "fact_id": "fact-e0c338fa8135fc80"
     },
     {
-      "temporal_evidence": [],
+      "document_sequence": 9,
+      "sequence_chunk": null,
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-01",
+          "start": null,
+          "end": null,
+          "relation": null,
+          "anchor_kind": null,
+          "anchor_evidence": null,
+          "anchor_source_ref": null,
+          "anchor_boundary": null,
+          "offset": null,
+          "approximate": false,
+          "evidence": "Current Status — Third-Line FL\n\nCurrent therapy initiated January 2024.\n\nRegimen Obinutuzumab + Lenalidomide"
+        }
+      ],
       "polarity": "positive",
       "group": "lines_of_therapy",
       "term": "third line",
-      "date": null,
+      "date": "2024-01",
       "source": "document",
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Current Assessment 63-year-old female with multiply relapsed follicular lymphoma now receiving third-line systemic therapy",
-      "rationale": "The current assessment explicitly says the patient is receiving third-line systemic therapy; it gives no calendar date.",
+      "evidence": "Current Status — Third-Line FL Current therapy initiated January 2024. Regimen Obinutuzumab + Lenalidomide",
+      "rationale": "The current therapy is explicitly identified as third-line and as initiated in January 2024.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
       "source_concept": null,
@@ -1663,9 +1819,9 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_10:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "Current Assessment 63-year-old female with multiply relapsed follicular\nlymphoma now receiving third-line systemic therapy",
-      "temporal_role": "assessment",
-      "source_frame_ref": "frame-04ce8f5b435318a843",
+      "date_evidence": "Current Status — Third-Line FL\n\nCurrent therapy initiated January 2024.\n\nRegimen Obinutuzumab + Lenalidomide",
+      "temporal_role": null,
+      "source_frame_ref": null,
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -1680,16 +1836,18 @@
       "line_number": 3,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-04ce8f5b435318a843"
+          "date": "2024-01"
         },
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-cb68333331e6d9b8"
+      "fact_id": "fact-16c374a85ed00719"
     },
     {
+      "document_sequence": 10,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "organ_function",
@@ -1699,7 +1857,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Relevant Past Medical History Hypertension Type 2 diabetes mellitus Chronic kidney disease stage 2 Remote smoking history",
+      "evidence": "Relevant Past Medical History Hypertension",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
@@ -1711,7 +1869,7 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_10:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "Relevant Past Medical History Hypertension Type 2 diabetes mellitus Chronic\nkidney disease stage 2 Remote smoking history",
+      "date_evidence": "Relevant Past Medical History Hypertension",
       "temporal_role": "assessment",
       "source_frame_ref": "frame-4658ab360c19483381",
       "treatment_period": null,
@@ -1727,17 +1885,17 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-4658ab360c19483381"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-8a9a26917750917b"
+      "fact_id": "fact-4f8400fe6a2f3479"
     },
     {
+      "document_sequence": 10,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "performance",
@@ -1790,9 +1948,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-2449ed5aefc6049850"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -1801,6 +1957,82 @@
       "fact_id": "fact-975a6f54bea87ad4"
     },
     {
+      "document_sequence": 3,
+      "sequence_chunk": null,
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2018-11",
+          "start": null,
+          "end": null,
+          "relation": null,
+          "anchor_kind": null,
+          "anchor_evidence": null,
+          "anchor_source_ref": null,
+          "anchor_boundary": null,
+          "offset": null,
+          "approximate": false,
+          "evidence": "Response PET/CT November 2018 showed complete metabolic response (Deauville\n2)"
+        }
+      ],
+      "polarity": "positive",
+      "group": "residual_disease",
+      "term": "no residual disease",
+      "date": "2018-11",
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "Response PET/CT November 2018 showed complete metabolic response (Deauville 2)",
+      "rationale": "Following treatment, complete metabolic response with Deauville 2 implies no PET-detectable active residual lymphoma at that assessment; it does not establish pathological clearance. The PET/CT is explicitly dated November 2018, separate from the treatment-course interval.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:follicular_lymphoma",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_10:PlainTextDocument.text",
+        "evidence": "Response PET/CT November 2018 showed complete metabolic response (Deauville 2)",
+        "reason": "Following treatment, complete metabolic response with Deauville 2 implies no PET-detectable active residual lymphoma at that assessment; it does not establish pathological clearance. The PET/CT is explicitly dated November 2018, separate from the treatment-course interval.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_10:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "Response PET/CT November 2018 showed complete metabolic response (Deauville\n2)",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-34e85aee2edd8d3a62",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "residual_disease",
+        "node": "residual_disease",
+        "axis": "results",
+        "state": "negative"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {
+          "date": "2018-11",
+          "date_evidence": "Response PET/CT November 2018 showed complete metabolic response (Deauville\n2)"
+        },
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-99dcbf90b8a336c9"
+    },
+    {
+      "document_sequence": 7,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -1815,7 +2047,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "Response PET/CT February 2022 demonstrated partial response with residual\nmesenteric disease."
+          "evidence": "Response PET/CT February 2022 demonstrated partial response with residual\nmesenteric disease"
         }
       ],
       "polarity": "positive",
@@ -1826,8 +2058,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Response PET/CT February 2022 demonstrated partial response with residual mesenteric disease.",
-      "rationale": "The February 2022 post-treatment PET/CT explicitly reports residual mesenteric disease.",
+      "evidence": "Response PET/CT February 2022 demonstrated partial response with residual mesenteric disease",
+      "rationale": "The post-treatment PET/CT explicitly reports residual mesenteric disease in February 2022.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
       "source_concept": null,
@@ -1838,9 +2070,9 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_10:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "Response PET/CT February 2022 demonstrated partial response with residual mesenteric disease.",
+      "date_evidence": "Response PET/CT February 2022 demonstrated partial response with residual\nmesenteric disease",
       "temporal_role": "assessment",
-      "source_frame_ref": "frame-259b25e0b6cb1aebf0",
+      "source_frame_ref": "frame-42c1125ab1fd237286",
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -1855,48 +2087,20 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-259b25e0b6cb1aebf0"
+          "date": "2022-02",
+          "date_evidence": "Response PET/CT February 2022 demonstrated partial response with residual\nmesenteric disease"
         },
-        "frame_binding": {
-          "validation": "supported",
-          "frame_ref": "frame-259b25e0b6cb1aebf0",
-          "basis": "explicit_event",
-          "temporal_role": "assessment"
-        },
-        "validation_method": "semantic_verification",
-        "verified_assessment_dates": [
-          {
-            "kind": "calendar",
-            "role": "assessment",
-            "value": "2022-02",
-            "approximate": false,
-            "evidence": "Response PET/CT February 2022 demonstrated partial response with residual\nmesenteric disease."
-          }
-        ]
+        "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-d1262ee4036eb943"
+      "fact_id": "fact-4a7eb66aa52b7416"
     },
     {
-      "temporal_evidence": [
-        {
-          "kind": "relative",
-          "role": "assessment",
-          "value": null,
-          "start": null,
-          "end": null,
-          "relation": "after",
-          "anchor_kind": "event",
-          "anchor_evidence": "4 cycles",
-          "anchor_source_ref": null,
-          "anchor_boundary": "end",
-          "offset": null,
-          "approximate": false,
-          "evidence": "Current Disease Status Mixed response after 4 cycles with persistent\nabdominal disease and ongoing fatigue."
-        }
-      ],
+      "document_sequence": 10,
+      "sequence_chunk": null,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "residual_disease",
       "term": "residual disease",
@@ -1905,8 +2109,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Current Disease Status Mixed response after 4 cycles with persistent abdominal disease and ongoing fatigue.",
-      "rationale": "Persistent abdominal disease at the assessment after four treatment cycles establishes remaining, or residual, disease. The relative timing is stated, but no calendar date is given.",
+      "evidence": "Current Disease Status Mixed response after 4 cycles with persistent abdominal disease",
+      "rationale": "Persistent abdominal disease after four treatment cycles establishes remaining disease at that current assessment.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
       "source_concept": null,
@@ -1914,8 +2118,8 @@
       "derivation": {
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_10:PlainTextDocument.text",
-        "evidence": "Current Disease Status Mixed response after 4 cycles with persistent abdominal disease and ongoing fatigue.",
-        "reason": "Persistent abdominal disease at the assessment after four treatment cycles establishes remaining, or residual, disease. The relative timing is stated, but no calendar date is given.",
+        "evidence": "Current Disease Status Mixed response after 4 cycles with persistent abdominal disease",
+        "reason": "Persistent abdominal disease after four treatment cycles establishes remaining disease at that current assessment.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -1924,7 +2128,7 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_10:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "Current Disease Status Mixed response after 4 cycles with persistent\nabdominal disease and ongoing fatigue.",
+      "date_evidence": "Current Disease Status Mixed response after 4 cycles with persistent\nabdominal disease",
       "temporal_role": null,
       "source_frame_ref": null,
       "treatment_period": null,
@@ -1946,9 +2150,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-7f9275e7ad884ad7"
+      "fact_id": "fact-cff68db2d2d7cf73"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -1974,7 +2180,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Stage Ann Arbor Stage IV FLIPI score: High risk",
+      "evidence": "Stage Ann Arbor Stage IV",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
@@ -2002,9 +2208,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-be65129543602a1d03"
-        },
+        "proposed_temporal": {},
         "frame_binding": {
           "validation": "supported",
           "frame_ref": "frame-be65129543602a1d03",
@@ -2016,9 +2220,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-01f9b8ff92f9bf54"
+      "fact_id": "fact-60ff4a6cf6639ec8"
     },
     {
+      "document_sequence": 3,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -2033,7 +2239,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "Response PET/CT November 2018 showed complete metabolic response (Deauville\n2)."
+          "evidence": "Response PET/CT November 2018 showed complete metabolic response (Deauville\n2)"
         }
       ],
       "polarity": "positive",
@@ -2044,28 +2250,21 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Response PET/CT November 2018 showed complete metabolic response (Deauville 2).",
-      "rationale": "The post-treatment lymphoma PET/CT reports complete metabolic response with Deauville 2, supporting a complete PET-assessed response.",
+      "evidence": "Response PET/CT November 2018 showed complete metabolic response (Deauville 2)",
+      "rationale": "The November 2018 PET/CT explicitly reports a complete metabolic response.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
       "source_concept": null,
       "source_value": null,
-      "derivation": {
-        "action": "semantic_verification",
-        "source_ref": "PlainTextDocument/test_10:PlainTextDocument.text",
-        "evidence": "Response PET/CT November 2018 showed complete metabolic response (Deauville 2).",
-        "reason": "The post-treatment lymphoma PET/CT reports complete metabolic response with Deauville 2, supporting a complete PET-assessed response.",
-        "source_fact_ids": [],
-        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
-      },
-      "establishment": "derived",
+      "derivation": null,
+      "establishment": "direct",
       "validation": "supported",
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_10:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "Response PET/CT November 2018 showed complete metabolic response (Deauville 2).",
+      "date_evidence": "Response PET/CT November 2018 showed complete metabolic response (Deauville\n2)",
       "temporal_role": "assessment",
-      "source_frame_ref": "frame-530010fdc59a72c42e",
+      "source_frame_ref": "frame-34e85aee2edd8d3a62",
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -2080,31 +2279,19 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-530010fdc59a72c42e"
+          "date": "2018-11",
+          "date_evidence": "Response PET/CT November 2018 showed complete metabolic response (Deauville\n2)"
         },
-        "frame_binding": {
-          "validation": "supported",
-          "frame_ref": "frame-530010fdc59a72c42e",
-          "basis": "explicit_event",
-          "temporal_role": "assessment"
-        },
-        "validation_method": "semantic_verification",
-        "verified_assessment_dates": [
-          {
-            "kind": "calendar",
-            "role": "assessment",
-            "value": "2018-11",
-            "approximate": false,
-            "evidence": "Response PET/CT November 2018 showed complete metabolic response (Deauville\n2)."
-          }
-        ]
+        "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
-      "therapy_evidence": "Bendamustine + Rituximab (BR) 6 cycles administered. Complications included\ngrade 2 neutropenia and mild infusion reaction to rituximab.\n\nResponse PET/CT November 2018 showed complete metabolic response (Deauville\n2).",
-      "fact_id": "fact-28ec22b51f8dca5b"
+      "therapy_evidence": "Response PET/CT November 2018 showed complete metabolic response (Deauville 2).",
+      "fact_id": "fact-78518c003d378f18"
     },
     {
+      "document_sequence": 7,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -2119,7 +2306,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "Response PET/CT February 2022 demonstrated partial response with residual\nmesenteric disease."
+          "evidence": "Response PET/CT February 2022 demonstrated partial response with residual\nmesenteric disease"
         }
       ],
       "polarity": "positive",
@@ -2130,7 +2317,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Response PET/CT February 2022 demonstrated partial response with residual mesenteric disease.",
+      "evidence": "Response PET/CT February 2022 demonstrated partial response with residual mesenteric disease",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
@@ -2142,9 +2329,9 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_10:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "Response PET/CT February 2022 demonstrated partial response with residual mesenteric disease.",
+      "date_evidence": "Response PET/CT February 2022 demonstrated partial response with residual\nmesenteric disease",
       "temporal_role": "assessment",
-      "source_frame_ref": "frame-259b25e0b6cb1aebf0",
+      "source_frame_ref": "frame-42c1125ab1fd237286",
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -2159,22 +2346,19 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-259b25e0b6cb1aebf0"
-        },
-        "frame_binding": {
-          "validation": "supported",
-          "frame_ref": "frame-259b25e0b6cb1aebf0",
-          "basis": "explicit_event",
-          "temporal_role": "assessment"
+          "date": "2022-02",
+          "date_evidence": "Response PET/CT February 2022 demonstrated partial response with residual\nmesenteric disease"
         },
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
-      "therapy_evidence": "R-CHOP 6 cycles completed.\n\nComplications included febrile neutropenia after cycle 3, grade 1\nperipheral neuropathy, and anemia requiring transfusion support.\n\nResponse PET/CT February 2022 demonstrated partial response with residual\nmesenteric disease.",
-      "fact_id": "fact-9e7f82c2abc0a37e"
+      "therapy_evidence": "Response PET/CT February 2022 demonstrated partial response with residual mesenteric disease.",
+      "fact_id": "fact-f75c472b30f07566"
     },
     {
+      "document_sequence": 8,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -2201,7 +2385,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Second Relapse / Progression October 2023 Symptoms included worsening abdominal fullness, 8-kg unintentional weight loss, and drenching night sweats. PET/CT demonstrated bulky mesenteric mass and new mediastinal adenopathy",
-      "rationale": "The October 2023 follow-up is explicitly labeled Progression and documents new mediastinal adenopathy.",
+      "rationale": "The October 2023 assessment explicitly identifies progression and describes new adenopathy.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
       "source_concept": null,
@@ -2228,17 +2412,10 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {},
-        "validation_method": "semantic_verification",
-        "verified_assessment_dates": [
-          {
-            "kind": "calendar",
-            "role": "assessment",
-            "value": "2023-10",
-            "approximate": false,
-            "evidence": "Second Relapse / Progression\n\nOctober 2023\n\nSymptoms included worsening abdominal fullness, 8-kg unintentional weight\nloss, and drenching night sweats.\n\nPET/CT demonstrated bulky mesenteric mass and new mediastinal adenopathy"
-          }
-        ]
+        "proposed_temporal": {
+          "date": "2023-10"
+        },
+        "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
@@ -2246,6 +2423,8 @@
       "fact_id": "fact-9097113067ff82c2"
     },
     {
+      "document_sequence": 10,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapeutic_response",
@@ -2255,8 +2434,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Disease remains indolent but clinically progressive with persistent symptomatic abdominal adenopathy.",
-      "rationale": "The current disease assessment explicitly describes the previously treated lymphoma as clinically progressive. It supplies no calendar date.",
+      "evidence": "Current Assessment 63-year-old female with multiply relapsed follicular lymphoma now receiving third-line systemic therapy following progression after BR and R-CHOP. Disease remains indolent but clinically progressive with persistent symptomatic abdominal adenopathy",
+      "rationale": "The current assessment explicitly describes follicular lymphoma as clinically progressive.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
       "source_concept": null,
@@ -2267,9 +2446,9 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_10:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "Disease remains indolent but clinically progressive with persistent symptomatic abdominal adenopathy.",
-      "temporal_role": "assessment",
-      "source_frame_ref": "frame-31df86efce2a9cb618",
+      "date_evidence": "Current Assessment 63-year-old female with multiply relapsed follicular\nlymphoma now receiving third-line systemic therapy following progression\nafter BR and R-CHOP. Disease remains indolent but clinically progressive\nwith persistent symptomatic abdominal adenopathy",
+      "temporal_role": null,
+      "source_frame_ref": null,
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -2283,21 +2462,21 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-31df86efce2a9cb618"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
-      "therapy_evidence": "Disease remains indolent but clinically progressive with persistent symptomatic abdominal adenopathy.",
-      "fact_id": "fact-94c6769d8afe28ff"
+      "therapy_evidence": "Relevant Past Medical History Hypertension Type 2 diabetes mellitus Chronic kidney disease stage 2 Remote smoking history Current Medications Acyclovir prophylaxis TMP-SMX prophylaxis Metformin Lisinopril Aspirin 81 mg Ondansetron PRN Recent Laboratory Findings Hemoglobin: 10.4 g/dL WBC: 3.2 x10^9/L ANC: 1.4 x10^9/L Platelets: 118 x10^9/L LDH: Mildly elevated Creatinine: 1.1 mg/dL Current Assessment 63-year-old female with multiply relapsed follicular lymphoma now receiving third-line systemic therapy following progression after BR and R-CHOP. Disease remains indolent but clinically progressive with persistent symptomatic abdominal adenopathy.",
+      "fact_id": "fact-0b8a9969cc0e7851"
     },
     {
+      "document_sequence": 4,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "period",
-          "role": "treatment_end",
+          "role": "therapy_occurrence",
           "value": null,
           "start": null,
           "end": "2020-12",
@@ -2308,7 +2487,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "Maintenance Rituximab maintenance every 8 weeks continued until December\n2020."
+          "evidence": "Maintenance Rituximab maintenance every 8 weeks continued until December 2020."
         }
       ],
       "polarity": "positive",
@@ -2319,7 +2498,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Maintenance Rituximab maintenance every 8 weeks continued until December 2020.",
+      "evidence": "Maintenance Rituximab maintenance every 8 weeks continued until December 2020",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
@@ -2354,7 +2533,6 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-49e98aab077455d23b",
           "date": null
         },
         "frame_binding": {
@@ -2368,9 +2546,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-2404210f616fb324"
+      "fact_id": "fact-8710ce44fe08701d"
     },
     {
+      "document_sequence": 8,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -2385,7 +2565,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "October 2023 Symptoms included worsening abdominal fullness, 8-kg unintentional weight loss, and drenching night sweats. PET/CT demonstrated bulky mesenteric mass and new mediastinal adenopathy with SUV concerning for transformation."
+          "evidence": "Second Relapse / Progression\n\nOctober 2023\n\nSymptoms included worsening abdominal fullness, 8-kg unintentional weight\nloss, and drenching night sweats.\n\nPET/CT demonstrated bulky mesenteric mass"
         }
       ],
       "polarity": "positive",
@@ -2396,8 +2576,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "PET/CT demonstrated bulky mesenteric mass and new mediastinal adenopathy with SUV concerning for transformation.",
-      "rationale": "PET/CT explicitly describes a bulky mesenteric lymphoma mass.",
+      "evidence": "PET/CT demonstrated bulky mesenteric mass",
+      "rationale": "The October 2023 PET/CT explicitly describes a bulky mesenteric mass in the lymphoma assessment.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
       "source_concept": null,
@@ -2425,7 +2605,8 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-63140c732af3899219"
+          "date": "2023-10",
+          "date_evidence": "Second Relapse / Progression\n\nOctober 2023\n\nSymptoms included worsening abdominal fullness, 8-kg unintentional weight\nloss, and drenching night sweats.\n\nPET/CT demonstrated bulky mesenteric mass"
         },
         "frame_binding": {
           "validation": "supported",
@@ -2438,9 +2619,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-518670e41bff9c7f"
+      "fact_id": "fact-d8cb3e6a39c8beb5"
     },
     {
+      "document_sequence": 2,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "period",
@@ -2455,7 +2638,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "April 2018 – October 2018 Bendamustine + Rituximab (BR) 6 cycles administered."
+          "evidence": "April 2018 – October 2018\n\nBendamustine + Rituximab (BR) 6 cycles administered"
         }
       ],
       "polarity": "positive",
@@ -2466,7 +2649,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Bendamustine + Rituximab (BR) 6 cycles administered.",
+      "evidence": "Bendamustine + Rituximab (BR) 6 cycles administered",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
@@ -2501,7 +2684,9 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-3087dbc89de2f75eba",
+          "date_evidence": "April 2018 – October 2018\n\nBendamustine + Rituximab (BR) 6 cycles administered",
+          "start_date": "2018-04",
+          "end_date": "2018-10",
           "date": null
         },
         "frame_binding": {
@@ -2515,9 +2700,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-42c86b0ecafc7058"
+      "fact_id": "fact-f96f1bc7479bb3bb"
     },
     {
+      "document_sequence": 2,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "period",
@@ -2532,7 +2719,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "April 2018 – October 2018 Bendamustine + Rituximab (BR) 6 cycles administered."
+          "evidence": "April 2018 – October 2018\n\nBendamustine + Rituximab (BR) 6 cycles administered"
         }
       ],
       "polarity": "positive",
@@ -2543,7 +2730,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Bendamustine + Rituximab (BR) 6 cycles administered.",
+      "evidence": "Bendamustine + Rituximab (BR) 6 cycles administered",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
@@ -2578,7 +2765,9 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-3087dbc89de2f75eba",
+          "date_evidence": "April 2018 – October 2018\n\nBendamustine + Rituximab (BR) 6 cycles administered",
+          "start_date": "2018-04",
+          "end_date": "2018-10",
           "date": null
         },
         "frame_binding": {
@@ -2592,13 +2781,15 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-ed6424bc21f22b98"
+      "fact_id": "fact-e536950cefd4beb7"
     },
     {
+      "document_sequence": 4,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "period",
-          "role": "treatment_end",
+          "role": "therapy_occurrence",
           "value": null,
           "start": null,
           "end": "2020-12",
@@ -2609,7 +2800,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "Maintenance Rituximab maintenance every 8 weeks continued until December\n2020."
+          "evidence": "Maintenance Rituximab maintenance every 8 weeks continued until December\n2020"
         }
       ],
       "polarity": "positive",
@@ -2620,7 +2811,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Maintenance Rituximab maintenance every 8 weeks continued until December 2020.",
+      "evidence": "Maintenance Rituximab maintenance every 8 weeks continued until December 2020",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
@@ -2655,7 +2846,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-49e98aab077455d23b",
+          "end_date": "2020-12",
           "date": null
         },
         "frame_binding": {
@@ -2669,9 +2860,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-31ceb239523d233b"
+      "fact_id": "fact-ab43890b56619649"
     },
     {
+      "document_sequence": 9,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "period",
@@ -2686,7 +2879,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "Current therapy initiated January 2024. Regimen Obinutuzumab + Lenalidomide."
+          "evidence": "Current therapy initiated January 2024.\n\nRegimen Obinutuzumab + Lenalidomide"
         }
       ],
       "polarity": "positive",
@@ -2697,7 +2890,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Current therapy initiated January 2024. Regimen Obinutuzumab + Lenalidomide.",
+      "evidence": "Current therapy initiated January 2024. Regimen Obinutuzumab + Lenalidomide",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
@@ -2709,9 +2902,9 @@
       "treatment_status": "started",
       "source_ref": "PlainTextDocument/test_10:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "Current therapy initiated January 2024. Regimen Obinutuzumab + Lenalidomide.",
+      "date_evidence": "Current therapy initiated January 2024.\n\nRegimen Obinutuzumab + Lenalidomide",
       "temporal_role": "treatment_period",
-      "source_frame_ref": "frame-a511f8dfe62500bbbd",
+      "source_frame_ref": null,
       "treatment_period": {
         "start": "2024-01-01",
         "end": null,
@@ -2732,23 +2925,19 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-a511f8dfe62500bbbd",
-          "date": null
-        },
-        "frame_binding": {
-          "validation": "supported",
-          "frame_ref": "frame-a511f8dfe62500bbbd",
-          "basis": "dated_section",
-          "temporal_role": "treatment_period"
+          "date_evidence": "Current therapy initiated January 2024.\n\nRegimen Obinutuzumab + Lenalidomide",
+          "start_date": "2024-01"
         },
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-040caf6008de7952"
+      "fact_id": "fact-072818d430e4dc6b"
     },
     {
+      "document_sequence": 9,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "period",
@@ -2763,7 +2952,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "Current therapy initiated January 2024. Regimen Obinutuzumab + Lenalidomide."
+          "evidence": "Current therapy initiated January 2024.\n\nRegimen Obinutuzumab + Lenalidomide"
         }
       ],
       "polarity": "positive",
@@ -2774,7 +2963,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Current therapy initiated January 2024. Regimen Obinutuzumab + Lenalidomide.",
+      "evidence": "Current therapy initiated January 2024. Regimen Obinutuzumab + Lenalidomide",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
@@ -2786,9 +2975,9 @@
       "treatment_status": "started",
       "source_ref": "PlainTextDocument/test_10:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "Current therapy initiated January 2024. Regimen Obinutuzumab + Lenalidomide.",
+      "date_evidence": "Current therapy initiated January 2024.\n\nRegimen Obinutuzumab + Lenalidomide",
       "temporal_role": "treatment_period",
-      "source_frame_ref": "frame-a511f8dfe62500bbbd",
+      "source_frame_ref": null,
       "treatment_period": {
         "start": "2024-01-01",
         "end": null,
@@ -2809,24 +2998,19 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-d0764cae6fef1ed5eb",
-          "date": null
-        },
-        "rejected_source_frame_ref": "frame-d0764cae6fef1ed5eb",
-        "frame_binding": {
-          "validation": "supported",
-          "frame_ref": "frame-a511f8dfe62500bbbd",
-          "basis": "dated_section",
-          "temporal_role": "treatment_period"
+          "date_evidence": "Current therapy initiated January 2024.\n\nRegimen Obinutuzumab + Lenalidomide",
+          "start_date": "2024-01"
         },
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-4069c635085cb994"
+      "fact_id": "fact-919c94dd2970f66e"
     },
     {
+      "document_sequence": 2,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "period",
@@ -2841,7 +3025,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "April 2018 – October 2018 Bendamustine + Rituximab (BR) 6 cycles administered."
+          "evidence": "April 2018 – October 2018\n\nBendamustine + Rituximab (BR) 6 cycles administered"
         }
       ],
       "polarity": "positive",
@@ -2852,7 +3036,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Bendamustine + Rituximab (BR) 6 cycles administered.",
+      "evidence": "Bendamustine + Rituximab (BR) 6 cycles administered",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
@@ -2887,7 +3071,9 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-3087dbc89de2f75eba",
+          "date_evidence": "April 2018 – October 2018\n\nBendamustine + Rituximab (BR) 6 cycles administered",
+          "start_date": "2018-04",
+          "end_date": "2018-10",
           "date": null
         },
         "frame_binding": {
@@ -2901,9 +3087,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-e3d559efd4bc5ead"
+      "fact_id": "fact-6143fdff4360cf9f"
     },
     {
+      "document_sequence": 6,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "period",
@@ -2918,7 +3106,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "July 2021 – January 2022 R-CHOP 6 cycles completed."
+          "evidence": "July 2021 – January 2022\n\nR-CHOP 6 cycles completed"
         }
       ],
       "polarity": "positive",
@@ -2929,7 +3117,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "R-CHOP 6 cycles completed.",
+      "evidence": "R-CHOP 6 cycles completed",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
@@ -2964,7 +3152,9 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-9df256d8ddcaed47fb",
+          "date_evidence": "July 2021 – January 2022\n\nR-CHOP 6 cycles completed",
+          "start_date": "2021-07",
+          "end_date": "2022-01",
           "date": null
         },
         "frame_binding": {
@@ -2978,9 +3168,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-116b716017cd1ae9"
+      "fact_id": "fact-64aac9ffb39a81fb"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -3006,7 +3198,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Diagnostic Workup Excisional lymph node biopsy showed follicular lymphoma grade 1–2 with CD20+, CD10+, BCL2+, and BCL6+ markers.",
+      "evidence": "Excisional lymph node biopsy showed follicular lymphoma grade 1–2",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
@@ -3034,9 +3226,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-ff46a7aed9b4f5dcbd"
-        },
+        "proposed_temporal": {},
         "frame_binding": {
           "validation": "supported",
           "frame_ref": "frame-ff46a7aed9b4f5dcbd",
@@ -3048,9 +3238,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-c2973be7f7aaf74a"
+      "fact_id": "fact-4e68eb97e292c52a"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -3076,7 +3268,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Bone marrow biopsy showed 20% marrow involvement.",
+      "evidence": "Bone marrow biopsy showed 20% marrow involvement",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
@@ -3104,9 +3296,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-27520923973766576f"
-        },
+        "proposed_temporal": {},
         "frame_binding": {
           "validation": "supported",
           "frame_ref": "frame-27520923973766576f",
@@ -3118,9 +3308,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-ccaeedcc1656ad0d"
+      "fact_id": "fact-18f57e9bd484f54b"
     },
     {
+      "document_sequence": 5,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -3146,8 +3338,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Biopsy confirmed recurrent follicular lymphoma grade 2 without evidence of transformation.",
-      "rationale": "A biopsy confirmed the recurrent lymphoma; this supports a performed diagnostic procedure, not therapeutic treatment.",
+      "evidence": "Biopsy confirmed recurrent follicular lymphoma grade 2",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
       "source_concept": null,
@@ -3175,7 +3367,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-e9ddbc08df283db862"
+          "date": "2021-06"
         },
         "frame_binding": {
           "validation": "supported",
@@ -3183,14 +3375,16 @@
           "basis": "dated_section",
           "temporal_role": "procedure"
         },
-        "validation_method": "semantic_verification"
+        "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-ee8280408add00bd"
+      "fact_id": "fact-c6130037713a596e"
     },
     {
+      "document_sequence": 8,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -3216,8 +3410,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Repeat biopsy showed follicular lymphoma grade 3A without evidence of diffuse large B-cell lymphoma transformation.",
-      "rationale": "A repeat biopsy produced the grade 3A finding; this supports a performed diagnostic procedure, not therapeutic treatment.",
+      "evidence": "Repeat biopsy showed follicular lymphoma grade 3A",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
       "source_concept": null,
@@ -3245,7 +3439,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-d605c0fd24b87cfa29"
+          "date": "2023-10"
         },
         "frame_binding": {
           "validation": "supported",
@@ -3253,14 +3447,16 @@
           "basis": "dated_section",
           "temporal_role": "procedure"
         },
-        "validation_method": "semantic_verification"
+        "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-d2b25b6d73336816"
+      "fact_id": "fact-348f44a4168a6a53"
     },
     {
+      "document_sequence": 10,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapies",
@@ -3270,7 +3466,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Current Assessment 63-year-old female with multiply relapsed follicular lymphoma now receiving third-line systemic therapy",
+      "evidence": "now receiving third-line systemic therapy",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:follicular_lymphoma",
@@ -3282,7 +3478,7 @@
       "treatment_status": "received",
       "source_ref": "PlainTextDocument/test_10:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "Current Assessment 63-year-old female with multiply relapsed follicular\nlymphoma now receiving third-line systemic therapy",
+      "date_evidence": "now receiving third-line systemic therapy",
       "temporal_role": "unknown",
       "source_frame_ref": "frame-04ce8f5b435318a843",
       "treatment_period": null,
@@ -3298,19 +3494,19 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-04ce8f5b435318a843"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-c5d5445dfc7a08ad"
+      "fact_id": "fact-9669511759840013"
     }
   ],
   "cancer_contexts": [
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -3325,19 +3521,21 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "Initial Diagnosis March 2018\n\nPatient presented with progressive cervical and axillary lymphadenopathy,\nfatigue, and intermittent night sweats.\n\nDiagnostic Workup Excisional lymph node biopsy showed follicular lymphoma"
+          "evidence": "Initial Diagnosis March 2018 Patient presented with progressive cervical and axillary lymphadenopathy, fatigue, and intermittent night sweats. Diagnostic Workup Excisional lymph node biopsy showed follicular lymphoma grade 1–2"
         }
       ],
       "context_ref": "cancer:follicular_lymphoma",
       "cancer_term": "Follicular Lymphoma",
       "episode_key": null,
       "diagnosis_date": "2018-03",
-      "evidence": "Initial Diagnosis March 2018 Patient presented with progressive cervical and axillary lymphadenopathy, fatigue, and intermittent night sweats. Diagnostic Workup Excisional lymph node biopsy showed follicular lymphoma",
+      "evidence": "Initial Diagnosis March 2018 Patient presented with progressive cervical and axillary lymphadenopathy, fatigue, and intermittent night sweats. Diagnostic Workup Excisional lymph node biopsy showed follicular lymphoma grade 1–2",
       "source_ref": "PlainTextDocument/test_10:PlainTextDocument.text"
     }
   ],
   "future_treatment_mentions": [
     {
+      "document_sequence": 10,
+      "sequence_chunk": null,
       "temporal_resolution": {},
       "temporal_evidence": [],
       "status": "under consideration",
@@ -3361,35 +3559,35 @@
         "status:under consideration": {
           "validation": "supported",
           "establishment": "direct",
-          "reason": "“Alternative consideration: CAR-T evaluation underway” explicitly supports consideration of CAR-T, not treatment receipt.",
+          "reason": "“Alternative consideration” and “CAR-T evaluation underway” establish consideration, not treatment receipt.",
           "date_validation": null,
           "source_value_validation": null
         },
         "modality_labels:cellular therapy": {
           "validation": "supported",
           "establishment": "derived",
-          "reason": "CAR-T is a form of cellular therapy; the quote identifies it as an alternative under evaluation.",
+          "reason": "CAR-T is a form of cellular therapy; the quote describes evaluation of that option.",
           "date_validation": null,
           "source_value_validation": null
         },
         "concepts:drug_classes/CAR-T therapy": {
           "validation": "supported",
           "establishment": "direct",
-          "reason": "“CAR-T evaluation underway” explicitly names the treatment being considered, without establishing administration.",
+          "reason": "“CAR-T evaluation underway” names CAR-T as the option, without establishing administration.",
           "date_validation": null,
           "source_value_validation": null
         },
         "concepts:therapies/cellular therapy": {
           "validation": "supported",
           "establishment": "derived",
-          "reason": "The named CAR-T option is a cellular therapy; this is a classification of the considered option, not a separate treatment.",
+          "reason": "The named CAR-T option is cellular therapy.",
           "date_validation": null,
           "source_value_validation": null
         },
         "relationship:single": {
           "validation": "supported",
           "establishment": "derived",
-          "reason": "The quote identifies one considered CAR-T option. “Cellular therapy” classifies that same option rather than adding a concurrent treatment.",
+          "reason": "This mention contains one option, CAR-T, with no concurrent treatment in its proposal.",
           "date_validation": null,
           "source_value_validation": null
         }
@@ -3402,14 +3600,12 @@
           "cellular therapy"
         ],
         "drug_or_regimen_mentions": [],
-        "intent_labels": [
-          "unknown"
-        ],
+        "intent_labels": [],
         "concepts": [
           {
             "group": "drug_classes",
             "term": "CAR-T therapy",
-            "evidence": "Alternative consideration: CAR-T evaluation underway.",
+            "evidence": "CAR-T evaluation underway",
             "concept_ref": {
               "category": "drug_classes",
               "node": "car_t_therapy",
@@ -3422,7 +3618,7 @@
           {
             "group": "therapies",
             "term": "cellular therapy",
-            "evidence": "Alternative consideration: CAR-T evaluation underway.",
+            "evidence": "CAR-T evaluation underway",
             "concept_ref": {
               "category": "therapies",
               "node": "cellular_therapy",
@@ -3430,7 +3626,7 @@
               "state": "cellular_therapy"
             },
             "validation": "unresolved",
-            "establishment": "direct"
+            "establishment": "derived"
           }
         ],
         "alternatives": [],
@@ -3441,7 +3637,7 @@
         {
           "group": "drug_classes",
           "term": "CAR-T therapy",
-          "evidence": "Alternative consideration: CAR-T evaluation underway.",
+          "evidence": "CAR-T evaluation underway",
           "concept_ref": {
             "category": "drug_classes",
             "node": "car_t_therapy",
@@ -3450,13 +3646,13 @@
           },
           "validation": "supported",
           "establishment": "direct",
-          "rationale": "“CAR-T evaluation underway” explicitly names the treatment being considered, without establishing administration.",
+          "rationale": "“CAR-T evaluation underway” names CAR-T as the option, without establishing administration.",
           "derivation": null
         },
         {
           "group": "therapies",
           "term": "cellular therapy",
-          "evidence": "Alternative consideration: CAR-T evaluation underway.",
+          "evidence": "CAR-T evaluation underway",
           "concept_ref": {
             "category": "therapies",
             "node": "cellular_therapy",
@@ -3465,7 +3661,7 @@
           },
           "validation": "supported",
           "establishment": "derived",
-          "rationale": "The named CAR-T option is a cellular therapy; this is a classification of the considered option, not a separate treatment.",
+          "rationale": "The named CAR-T option is cellular therapy.",
           "derivation": null
         }
       ],
@@ -3479,6 +3675,8 @@
       "context_evidence": []
     },
     {
+      "document_sequence": 10,
+      "sequence_chunk": null,
       "temporal_resolution": {},
       "temporal_evidence": [],
       "status": "under consideration",
@@ -3495,7 +3693,7 @@
       "fhir_path": "PlainTextDocument.text",
       "cancer_context_ref": "cancer:follicular_lymphoma",
       "validation": "supported",
-      "establishment": "direct",
+      "establishment": "derived",
       "qualifier_verdicts": {
         "status:under consideration": {
           "validation": "supported",
@@ -3523,22 +3721,22 @@
         },
         "alternatives.0.relationship:single": {
           "validation": "supported",
-          "establishment": "direct",
-          "reason": "“Cellular therapy” is one branch of the explicitly stated “cellular therapy versus bispecific antibody therapy” alternatives, not a combination.",
+          "establishment": "derived",
+          "reason": "The cellular-therapy branch contains one treatment concept; “versus” separates it from the other branch rather than combining them.",
           "date_validation": null,
           "source_value_validation": null
         },
         "alternatives.1.relationship:single": {
           "validation": "supported",
-          "establishment": "direct",
-          "reason": "“Bispecific antibody therapy” is one branch of the explicitly stated alternatives, not a combination.",
+          "establishment": "derived",
+          "reason": "The bispecific-antibody branch contains one treatment concept; “versus” separates it from the cellular-therapy branch.",
           "date_validation": null,
           "source_value_validation": null
         },
         "condition:depending on next response assessment": {
           "validation": "supported",
           "establishment": "direct",
-          "reason": "“Depending on next response assessment” explicitly qualifies the choice between the two therapies; it does not establish that the assessment has occurred.",
+          "reason": "“Depending on next response assessment” explicitly conditions consideration of the two alternatives; it does not say the assessment has occurred.",
           "date_validation": null,
           "source_value_validation": null
         }
@@ -3554,9 +3752,7 @@
         "line_of_therapy": "unknown",
         "modality_labels": [],
         "drug_or_regimen_mentions": [],
-        "intent_labels": [
-          "unknown"
-        ],
+        "intent_labels": [],
         "concepts": [],
         "alternatives": [
           {
@@ -3685,11 +3881,13 @@
   ],
   "therapy_course_mentions": [
     {
+      "document_sequence": 4,
+      "sequence_chunk": null,
       "temporal_resolution": {},
       "temporal_evidence": [
         {
           "kind": "period",
-          "role": "treatment_end",
+          "role": "therapy_occurrence",
           "value": null,
           "start": null,
           "end": "2020-12",
@@ -3700,10 +3898,10 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "Maintenance Rituximab maintenance every 8 weeks continued until December\n2020."
+          "evidence": "Maintenance Rituximab maintenance every 8 weeks continued until December\n2020"
         }
       ],
-      "course_id": "course-d7d31a07bd5e8bd4",
+      "course_id": "course-a43eacf11c3786ce",
       "status": "received",
       "episode_ref": null,
       "cancer_context_ref": "cancer:follicular_lymphoma",
@@ -3729,17 +3927,19 @@
       "delivery_pattern": null,
       "delivery_ids": [],
       "outcomes": [],
-      "evidence": "Maintenance Rituximab maintenance every 8 weeks continued until December 2020.",
+      "evidence": "Maintenance Rituximab maintenance every 8 weeks continued until December 2020",
       "source_ref": "PlainTextDocument/test_10:PlainTextDocument.text",
       "source_frame_ref": "frame-49e98aab077455d23b",
       "temporal_role": "treatment_period",
       "proposed_temporal": {
-        "source_frame_ref": "frame-49e98aab077455d23b"
+        "end_date": "2020-12"
       },
       "source_fact_ids": [],
       "components": []
     },
     {
+      "document_sequence": 2,
+      "sequence_chunk": null,
       "temporal_resolution": {},
       "temporal_evidence": [
         {
@@ -3755,10 +3955,10 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "April 2018 – October 2018\n\nBendamustine + Rituximab (BR) 6 cycles administered."
+          "evidence": "April 2018 – October 2018\n\nBendamustine + Rituximab (BR) 6 cycles administered"
         }
       ],
-      "course_id": "course-4de6a844ae47cd44",
+      "course_id": "course-d82feb96553f3f45",
       "status": "received",
       "episode_ref": null,
       "cancer_context_ref": "cancer:follicular_lymphoma",
@@ -3794,18 +3994,21 @@
       "delivery_pattern": "concurrent",
       "delivery_ids": [],
       "outcomes": [],
-      "evidence": "Bendamustine + Rituximab (BR) 6 cycles administered.",
+      "evidence": "Bendamustine + Rituximab (BR) 6 cycles administered",
       "source_ref": "PlainTextDocument/test_10:PlainTextDocument.text",
       "source_frame_ref": "frame-3087dbc89de2f75eba",
       "temporal_role": "treatment_period",
       "proposed_temporal": {
-        "date_evidence": "April 2018 – October 2018\n\nBendamustine + Rituximab (BR) 6 cycles administered.",
-        "source_frame_ref": "frame-3087dbc89de2f75eba"
+        "start_date": "2018-04",
+        "end_date": "2018-10",
+        "date_evidence": "April 2018 – October 2018\n\nBendamustine + Rituximab (BR) 6 cycles administered"
       },
       "source_fact_ids": [],
       "components": []
     },
     {
+      "document_sequence": 6,
+      "sequence_chunk": null,
       "temporal_resolution": {},
       "temporal_evidence": [
         {
@@ -3821,10 +4024,10 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "July 2021 – January 2022\n\nR-CHOP 6 cycles completed."
+          "evidence": "July 2021 – January 2022\n\nR-CHOP 6 cycles completed"
         }
       ],
-      "course_id": "course-6b41b57613a421af",
+      "course_id": "course-cbf2899c48db81aa",
       "status": "completed",
       "episode_ref": null,
       "cancer_context_ref": "cancer:follicular_lymphoma",
@@ -3850,25 +4053,28 @@
       "delivery_pattern": null,
       "delivery_ids": [],
       "outcomes": [],
-      "evidence": "R-CHOP 6 cycles completed.",
+      "evidence": "R-CHOP 6 cycles completed",
       "source_ref": "PlainTextDocument/test_10:PlainTextDocument.text",
       "source_frame_ref": "frame-9df256d8ddcaed47fb",
       "temporal_role": "treatment_period",
       "proposed_temporal": {
-        "date_evidence": "July 2021 – January 2022\n\nR-CHOP 6 cycles completed.",
-        "source_frame_ref": "frame-9df256d8ddcaed47fb"
+        "start_date": "2021-07",
+        "end_date": "2022-01",
+        "date_evidence": "July 2021 – January 2022\n\nR-CHOP 6 cycles completed"
       },
       "source_fact_ids": [],
       "components": []
     },
     {
+      "document_sequence": 9,
+      "sequence_chunk": null,
       "temporal_resolution": {},
       "temporal_evidence": [
         {
-          "kind": "calendar",
-          "role": "treatment_start",
-          "value": "2024-01",
-          "start": null,
+          "kind": "period",
+          "role": "therapy_occurrence",
+          "value": null,
+          "start": "2024-01",
           "end": null,
           "relation": null,
           "anchor_kind": null,
@@ -3877,10 +4083,10 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "Current therapy initiated January 2024.\n\nRegimen Obinutuzumab + Lenalidomide."
+          "evidence": "Current therapy initiated January 2024.\n\nRegimen Obinutuzumab + Lenalidomide"
         }
       ],
-      "course_id": "course-74ce49dbbbbf00d8",
+      "course_id": "course-b9c03d5875f1d5c6",
       "status": "started",
       "episode_ref": null,
       "cancer_context_ref": "cancer:follicular_lymphoma",
@@ -3911,11 +4117,14 @@
       "delivery_pattern": "concurrent",
       "delivery_ids": [],
       "outcomes": [],
-      "evidence": "Current therapy initiated January 2024. Regimen Obinutuzumab + Lenalidomide.",
+      "evidence": "Current therapy initiated January 2024. Regimen Obinutuzumab + Lenalidomide",
       "source_ref": "PlainTextDocument/test_10:PlainTextDocument.text",
-      "source_frame_ref": "frame-a511f8dfe62500bbbd",
-      "temporal_role": "treatment_period",
-      "proposed_temporal": {},
+      "source_frame_ref": null,
+      "temporal_role": null,
+      "proposed_temporal": {
+        "start_date": "2024-01",
+        "date_evidence": "Current therapy initiated January 2024.\n\nRegimen Obinutuzumab + Lenalidomide"
+      },
       "source_fact_ids": [],
       "components": []
     }
@@ -3923,6 +4132,8 @@
   "treatment_counts": [],
   "measurements": [
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_resolution": {},
       "temporal_evidence": [],
       "name": "marrow involvement",
@@ -3939,7 +4150,7 @@
         "text": "20%",
         "reference_ranges": []
       },
-      "evidence": "Bone marrow biopsy showed 20% marrow involvement.",
+      "evidence": "Bone marrow biopsy showed 20% marrow involvement",
       "source_ref": "PlainTextDocument/test_10:PlainTextDocument.text",
       "date": "2018-03",
       "documentation_date": null,
@@ -3951,7 +4162,7 @@
       "approximate": false,
       "validation": "supported",
       "source_fact_ids": [],
-      "measurement_id": "measurement-e3147a4c60561c82"
+      "measurement_id": "measurement-d61f22e8bbadd9e9"
     }
   ],
   "sources": [
@@ -3963,6 +4174,7 @@
       "source_order": 0,
       "encounter_refs": [],
       "reason_refs": [],
+      "resource_links": {},
       "quote_positions": {
         "63-year-old": [
           2620
@@ -3988,59 +4200,68 @@
         "Current Assessment 63-year-old female": [
           2601
         ],
-        "Diagnostic Workup Excisional lymph node biopsy showed follicular lymphoma grade 1–2 with CD20+, CD10+, BCL2+, and BCL6+ markers.": [
-          329
+        "Excisional lymph node biopsy showed follicular lymphoma grade 1–2 with CD20+": [
+          347
         ],
         "Initial Diagnosis March 2018 Patient presented with progressive cervical and axillary lymphadenopathy, fatigue, and intermittent night sweats. Diagnostic Workup Excisional lymph node biopsy showed follicular lymphoma grade 1–2 with CD20+, CD10+, BCL2+, and BCL6+ markers.": [
           186
         ],
-        "Stage Ann Arbor Stage IV FLIPI score: High risk": [
+        "Diagnostic Workup Excisional lymph node biopsy showed follicular lymphoma grade 1–2 with CD20+, CD10+, BCL2+, and BCL6+ markers.": [
+          329
+        ],
+        "Stage Ann Arbor Stage IV": [
           606
         ],
         "Initial Diagnosis March 2018 Patient presented with progressive cervical and axillary lymphadenopathy, fatigue, and intermittent night sweats. Diagnostic Workup Excisional lymph node biopsy showed follicular lymphoma grade 1–2 with CD20+, CD10+, BCL2+, and BCL6+ markers. Bone marrow biopsy showed 20% marrow involvement. PET/CT demonstrated diffuse nodal disease above and below the diaphragm with splenic involvement. Stage Ann Arbor Stage IV FLIPI score: High risk": [
           186
         ],
-        "Initial Diagnosis March 2018 Patient presented with progressive cervical and axillary lymphadenopathy, fatigue, and intermittent night sweats. Diagnostic Workup Excisional lymph node biopsy showed follicular lymphoma": [
-          186
+        "Excisional lymph node biopsy showed follicular lymphoma grade 1–2": [
+          347
         ],
-        "Complications included grade 2 neutropenia and mild infusion reaction to rituximab.": [
-          752
-        ],
-        "April 2018 – October 2018 Bendamustine + Rituximab (BR) 6 cycles administered. Complications included grade 2 neutropenia and mild infusion reaction to rituximab.": [
-          673
-        ],
-        "Complications included febrile neutropenia after cycle 3": [
-          1343
-        ],
-        "cycle 3": [
-          1392
-        ],
-        "Complications included febrile neutropenia after cycle 3, grade 1 peripheral neuropathy, and anemia requiring transfusion support.": [
-          1343
-        ],
-        "July 2021 – January 2022 R-CHOP 6 cycles completed. Complications included febrile neutropenia after cycle 3, grade 1 peripheral neuropathy, and anemia requiring transfusion support.": [
-          1291
-        ],
-        "Biopsy confirmed recurrent follicular lymphoma grade 2 without evidence of transformation.": [
+        "Biopsy confirmed recurrent follicular lymphoma grade 2": [
           1180
         ],
         "June 2021 Patient developed enlarging inguinal lymph nodes, fatigue, and recurrent night sweats. PET/CT demonstrated hypermetabolic pelvic and retroperitoneal adenopathy. Biopsy confirmed recurrent follicular lymphoma grade 2 without evidence of transformation.": [
           1009
         ],
-        "Second Relapse / Progression October 2023 Symptoms included worsening abdominal fullness, 8-kg unintentional weight loss, and drenching night sweats. PET/CT demonstrated bulky mesenteric mass and new mediastinal adenopathy with SUV concerning for transformation. Repeat biopsy showed follicular lymphoma grade 3A without evidence of diffuse large B-cell lymphoma transformation.": [
-          1568
+        "First Relapse June 2021 Patient developed enlarging inguinal lymph nodes, fatigue, and recurrent night sweats. PET/CT demonstrated hypermetabolic pelvic and retroperitoneal adenopathy. Biopsy confirmed recurrent follicular lymphoma grade 2": [
+          995
         ],
-        "PET/CT demonstrated diffuse nodal disease above and below the diaphragm with splenic involvement.": [
-          508
-        ],
-        "Initial Diagnosis March 2018 Patient presented with progressive cervical and axillary lymphadenopathy, fatigue, and intermittent night sweats. Diagnostic Workup Excisional lymph node biopsy showed follicular lymphoma grade 1–2 with CD20+, CD10+, BCL2+, and BCL6+ markers. Bone marrow biopsy showed 20% marrow involvement. PET/CT demonstrated diffuse nodal disease above and below the diaphragm with splenic involvement.": [
-          186
-        ],
-        "Repeat biopsy showed follicular lymphoma grade 3A without evidence of diffuse large B-cell lymphoma transformation.": [
+        "Repeat biopsy showed follicular lymphoma grade 3A": [
           1831
         ],
         "October 2023 Symptoms included worsening abdominal fullness, 8-kg unintentional weight loss, and drenching night sweats. PET/CT demonstrated bulky mesenteric mass and new mediastinal adenopathy with SUV concerning for transformation. Repeat biopsy showed follicular lymphoma grade 3A without evidence of diffuse large B-cell lymphoma transformation.": [
           1597
+        ],
+        "Second Relapse / Progression October 2023 Symptoms included worsening abdominal fullness, 8-kg unintentional weight loss, and drenching night sweats. PET/CT demonstrated bulky mesenteric mass and new mediastinal adenopathy with SUV concerning for transformation. Repeat biopsy showed follicular lymphoma grade 3A": [
+          1568
+        ],
+        "Complications included grade 2 neutropenia": [
+          752
+        ],
+        "April 2018 – October 2018 Bendamustine + Rituximab (BR) 6 cycles administered. Complications included grade 2 neutropenia": [
+          673
+        ],
+        "Complications included febrile neutropenia after cycle 3": [
+          1343
+        ],
+        "July 2021 – January 2022 R-CHOP 6 cycles completed. Complications included febrile neutropenia after cycle 3": [
+          1291
+        ],
+        "anemia requiring transfusion support": [
+          1436
+        ],
+        "July 2021 – January 2022 R-CHOP 6 cycles completed. Complications included febrile neutropenia after cycle 3, grade 1 peripheral neuropathy, and anemia requiring transfusion support": [
+          1291
+        ],
+        "Initial Diagnosis March 2018 Patient presented with progressive cervical and axillary lymphadenopathy, fatigue, and intermittent night sweats. Diagnostic Workup Excisional lymph node biopsy showed follicular lymphoma": [
+          186
+        ],
+        "Bone marrow biopsy showed 20% marrow involvement. PET/CT demonstrated diffuse nodal disease above and below the diaphragm with splenic involvement. Stage Ann Arbor Stage IV": [
+          458
+        ],
+        "Initial Diagnosis March 2018 Patient presented with progressive cervical and axillary lymphadenopathy, fatigue, and intermittent night sweats. Diagnostic Workup Excisional lymph node biopsy showed follicular lymphoma grade 1–2 with CD20+, CD10+, BCL2+, and BCL6+ markers. Bone marrow biopsy showed 20% marrow involvement. PET/CT demonstrated diffuse nodal disease above and below the diaphragm with splenic involvement. Stage Ann Arbor Stage IV": [
+          186
         ],
         "Hemoglobin: 10.4 g/dL": [
           2479
@@ -4060,38 +4281,35 @@
         "Creatinine: 1.1 mg/dL": [
           2579
         ],
-        "First-Line Therapy April 2018 – October 2018 Bendamustine + Rituximab (BR) 6 cycles administered.": [
+        "First-Line Therapy April 2018 – October 2018 Bendamustine + Rituximab (BR) 6 cycles administered": [
           654
         ],
-        "Second-Line Therapy July 2021 – January 2022 R-CHOP 6 cycles completed.": [
+        "Second-Line Therapy July 2021 – January 2022 R-CHOP 6 cycles completed": [
           1271
         ],
-        "Current Assessment 63-year-old female with multiply relapsed follicular lymphoma now receiving third-line systemic therapy": [
-          2601
+        "Current Status — Third-Line FL Current therapy initiated January 2024. Regimen Obinutuzumab + Lenalidomide": [
+          1947
         ],
-        "Relevant Past Medical History Hypertension Type 2 diabetes mellitus Chronic kidney disease stage 2 Remote smoking history": [
+        "Relevant Past Medical History Hypertension": [
           2217
         ],
         "ECOG Performance Status: 1": [
           128
         ],
-        "Response PET/CT February 2022 demonstrated partial response with residual mesenteric disease.": [
+        "Response PET/CT November 2018 showed complete metabolic response (Deauville 2)": [
+          836
+        ],
+        "Response PET/CT February 2022 demonstrated partial response with residual mesenteric disease": [
           1474
         ],
-        "Current Disease Status Mixed response after 4 cycles with persistent abdominal disease and ongoing fatigue.": [
+        "Current Disease Status Mixed response after 4 cycles with persistent abdominal disease": [
           2109
-        ],
-        "4 cycles": [
-          2153
         ],
         "Response PET/CT November 2018 showed complete metabolic response (Deauville 2).": [
           836
         ],
-        "Bendamustine + Rituximab (BR) 6 cycles administered. Complications included grade 2 neutropenia and mild infusion reaction to rituximab. Response PET/CT November 2018 showed complete metabolic response (Deauville 2).": [
-          699
-        ],
-        "R-CHOP 6 cycles completed. Complications included febrile neutropenia after cycle 3, grade 1 peripheral neuropathy, and anemia requiring transfusion support. Response PET/CT February 2022 demonstrated partial response with residual mesenteric disease.": [
-          1316
+        "Response PET/CT February 2022 demonstrated partial response with residual mesenteric disease.": [
+          1474
         ],
         "Second Relapse / Progression October 2023 Symptoms included worsening abdominal fullness, 8-kg unintentional weight loss, and drenching night sweats. PET/CT demonstrated bulky mesenteric mass and new mediastinal adenopathy": [
           1568
@@ -4099,41 +4317,65 @@
         "Second Relapse / Progression October 2023 Symptoms included worsening abdominal fullness, 8-kg unintentional weight loss, and drenching night sweats. PET/CT demonstrated bulky mesenteric mass and new mediastinal adenopathy with SUV concerning for transformation.": [
           1568
         ],
-        "Disease remains indolent but clinically progressive with persistent symptomatic abdominal adenopathy.": [
-          2767
+        "Current Assessment 63-year-old female with multiply relapsed follicular lymphoma now receiving third-line systemic therapy following progression after BR and R-CHOP. Disease remains indolent but clinically progressive with persistent symptomatic abdominal adenopathy": [
+          2601
+        ],
+        "Relevant Past Medical History Hypertension Type 2 diabetes mellitus Chronic kidney disease stage 2 Remote smoking history Current Medications Acyclovir prophylaxis TMP-SMX prophylaxis Metformin Lisinopril Aspirin 81 mg Ondansetron PRN Recent Laboratory Findings Hemoglobin: 10.4 g/dL WBC: 3.2 x10^9/L ANC: 1.4 x10^9/L Platelets: 118 x10^9/L LDH: Mildly elevated Creatinine: 1.1 mg/dL Current Assessment 63-year-old female with multiply relapsed follicular lymphoma now receiving third-line systemic therapy following progression after BR and R-CHOP. Disease remains indolent but clinically progressive with persistent symptomatic abdominal adenopathy.": [
+          2217
+        ],
+        "Maintenance Rituximab maintenance every 8 weeks continued until December 2020": [
+          916
         ],
         "Maintenance Rituximab maintenance every 8 weeks continued until December 2020.": [
           916
         ],
-        "PET/CT demonstrated bulky mesenteric mass and new mediastinal adenopathy with SUV concerning for transformation.": [
+        "PET/CT demonstrated bulky mesenteric mass": [
           1718
         ],
         "October 2023 Symptoms included worsening abdominal fullness, 8-kg unintentional weight loss, and drenching night sweats. PET/CT demonstrated bulky mesenteric mass and new mediastinal adenopathy with SUV concerning for transformation.": [
           1597
         ],
-        "Bendamustine + Rituximab (BR) 6 cycles administered.": [
+        "Second Relapse / Progression October 2023 Symptoms included worsening abdominal fullness, 8-kg unintentional weight loss, and drenching night sweats. PET/CT demonstrated bulky mesenteric mass": [
+          1568
+        ],
+        "Bendamustine + Rituximab (BR) 6 cycles administered": [
           699
         ],
         "April 2018 – October 2018 Bendamustine + Rituximab (BR) 6 cycles administered.": [
           673
         ],
-        "Current therapy initiated January 2024. Regimen Obinutuzumab + Lenalidomide.": [
+        "April 2018 – October 2018 Bendamustine + Rituximab (BR) 6 cycles administered": [
+          673
+        ],
+        "Current therapy initiated January 2024. Regimen Obinutuzumab + Lenalidomide": [
           1978
         ],
-        "R-CHOP 6 cycles completed.": [
+        "R-CHOP 6 cycles completed": [
           1316
         ],
         "July 2021 – January 2022 R-CHOP 6 cycles completed.": [
           1291
         ],
-        "Bone marrow biopsy showed 20% marrow involvement.": [
+        "July 2021 – January 2022 R-CHOP 6 cycles completed": [
+          1291
+        ],
+        "Bone marrow biopsy showed 20% marrow involvement": [
           458
         ],
         "Initial Diagnosis March 2018 Patient presented with progressive cervical and axillary lymphadenopathy, fatigue, and intermittent night sweats. Diagnostic Workup Excisional lymph node biopsy showed follicular lymphoma grade 1–2 with CD20+, CD10+, BCL2+, and BCL6+ markers. Bone marrow biopsy showed 20% marrow involvement.": [
           186
         ],
+        "now receiving third-line systemic therapy": [
+          2682
+        ],
+        "Initial Diagnosis March 2018 Patient presented with progressive cervical and axillary lymphadenopathy, fatigue, and intermittent night sweats. Diagnostic Workup Excisional lymph node biopsy showed follicular lymphoma grade 1–2": [
+          186
+        ],
         "Alternative consideration: CAR-T evaluation underway.": [
           2055
+        ],
+        "CAR-T evaluation underway": [
+          2082
         ],
         "Patient under consideration for cellular therapy versus bispecific antibody therapy depending on next response assessment.": [
           2869
@@ -4168,6 +4410,18 @@
         "Initial Diagnosis March 2018 Patient presented with progressive cervical and axillary lymphadenopathy, fatigue, and intermittent night sweats.": [
           186
         ],
+        "Bone marrow biopsy showed 20% marrow involvement.": [
+          458
+        ],
+        "PET/CT demonstrated diffuse nodal disease above and below the diaphragm with splenic involvement.": [
+          508
+        ],
+        "Initial Diagnosis March 2018 Patient presented with progressive cervical and axillary lymphadenopathy, fatigue, and intermittent night sweats. Diagnostic Workup Excisional lymph node biopsy showed follicular lymphoma grade 1–2 with CD20+, CD10+, BCL2+, and BCL6+ markers. Bone marrow biopsy showed 20% marrow involvement. PET/CT demonstrated diffuse nodal disease above and below the diaphragm with splenic involvement.": [
+          186
+        ],
+        "Stage Ann Arbor Stage IV FLIPI score: High risk": [
+          606
+        ],
         "First-Line Therapy": [
           654
         ],
@@ -4176,6 +4430,15 @@
         ],
         "Bendamustine + Rituximab (BR) 6 cycles administered. Complications included grade 2 neutropenia and mild infusion reaction to rituximab.": [
           699
+        ],
+        "April 2018 – October 2018 Bendamustine + Rituximab (BR) 6 cycles administered. Complications included grade 2 neutropenia and mild infusion reaction to rituximab.": [
+          673
+        ],
+        "Bendamustine + Rituximab (BR) 6 cycles administered.": [
+          699
+        ],
+        "Complications included grade 2 neutropenia and mild infusion reaction to rituximab.": [
+          752
         ],
         "April 2018 – October 2018 Bendamustine + Rituximab (BR) 6 cycles administered. Complications included grade 2 neutropenia and mild infusion reaction to rituximab. Response PET/CT November 2018 showed complete metabolic response (Deauville 2).": [
           673
@@ -4198,10 +4461,22 @@
         "June 2021 Patient developed enlarging inguinal lymph nodes, fatigue, and recurrent night sweats. PET/CT demonstrated hypermetabolic pelvic and retroperitoneal adenopathy.": [
           1009
         ],
+        "Biopsy confirmed recurrent follicular lymphoma grade 2 without evidence of transformation.": [
+          1180
+        ],
         "Second-Line Therapy": [
           1271
         ],
         "July 2021 – January 2022": [
+          1291
+        ],
+        "R-CHOP 6 cycles completed.": [
+          1316
+        ],
+        "Complications included febrile neutropenia after cycle 3, grade 1 peripheral neuropathy, and anemia requiring transfusion support.": [
+          1343
+        ],
+        "July 2021 – January 2022 R-CHOP 6 cycles completed. Complications included febrile neutropenia after cycle 3, grade 1 peripheral neuropathy, and anemia requiring transfusion support.": [
           1291
         ],
         "Complications included febrile neutropenia": [
@@ -4228,6 +4503,12 @@
         "October 2023 Symptoms included worsening abdominal fullness, 8-kg unintentional weight loss, and drenching night sweats.": [
           1597
         ],
+        "PET/CT demonstrated bulky mesenteric mass and new mediastinal adenopathy with SUV concerning for transformation.": [
+          1718
+        ],
+        "Repeat biopsy showed follicular lymphoma grade 3A without evidence of diffuse large B-cell lymphoma transformation.": [
+          1831
+        ],
         "Current Status — Third-Line FL": [
           1947
         ],
@@ -4237,11 +4518,17 @@
         "Regimen Obinutuzumab + Lenalidomide.": [
           2018
         ],
+        "Current therapy initiated January 2024. Regimen Obinutuzumab + Lenalidomide.": [
+          1978
+        ],
         "Current Disease Status Mixed response": [
           2109
         ],
         "after 4 cycles with persistent abdominal disease and ongoing fatigue.": [
           2147
+        ],
+        "Relevant Past Medical History Hypertension Type 2 diabetes mellitus Chronic kidney disease stage 2 Remote smoking history": [
+          2217
         ],
         "Current Medications Acyclovir prophylaxis TMP-SMX prophylaxis Metformin Lisinopril Aspirin 81 mg Ondansetron PRN": [
           2339
@@ -4249,11 +4536,17 @@
         "Recent Laboratory Findings Hemoglobin: 10.4 g/dL WBC: 3.2 x10^9/L ANC: 1.4 x10^9/L Platelets: 118 x10^9/L LDH: Mildly elevated Creatinine: 1.1 mg/dL": [
           2452
         ],
+        "Current Assessment 63-year-old female with multiply relapsed follicular lymphoma now receiving third-line systemic therapy": [
+          2601
+        ],
         "following progression": [
           2724
         ],
         "after BR and R-CHOP.": [
           2746
+        ],
+        "Disease remains indolent but clinically progressive with persistent symptomatic abdominal adenopathy.": [
+          2767
         ]
       }
     }
@@ -4782,7 +5075,7 @@
       },
       "date_evidence": null,
       "documentation_date": null,
-      "cancer_context_ref": null,
+      "cancer_context_ref": "cancer:follicular_lymphoma",
       "parent_frame_ref": null,
       "validation": "unresolved",
       "basis": "unknown"
@@ -4804,7 +5097,7 @@
       },
       "date_evidence": "June 2021",
       "documentation_date": null,
-      "cancer_context_ref": null,
+      "cancer_context_ref": "cancer:follicular_lymphoma",
       "parent_frame_ref": null,
       "validation": "supported",
       "basis": "dated_section"
@@ -4826,7 +5119,7 @@
       },
       "date_evidence": "June 2021 Patient developed enlarging inguinal lymph nodes, fatigue, and recurrent night sweats.",
       "documentation_date": null,
-      "cancer_context_ref": null,
+      "cancer_context_ref": "cancer:follicular_lymphoma",
       "parent_frame_ref": "frame-784eedd562cb571ec6",
       "validation": "supported",
       "basis": "dated_section"
@@ -4848,7 +5141,7 @@
       },
       "date_evidence": "June 2021 Patient developed enlarging inguinal lymph nodes, fatigue, and recurrent night sweats.",
       "documentation_date": null,
-      "cancer_context_ref": null,
+      "cancer_context_ref": "cancer:follicular_lymphoma",
       "parent_frame_ref": "frame-784eedd562cb571ec6",
       "validation": "supported",
       "basis": "dated_section"
@@ -4870,7 +5163,7 @@
       },
       "date_evidence": "June 2021 Patient developed enlarging inguinal lymph nodes, fatigue, and recurrent night sweats. PET/CT demonstrated hypermetabolic pelvic and retroperitoneal adenopathy.",
       "documentation_date": null,
-      "cancer_context_ref": null,
+      "cancer_context_ref": "cancer:follicular_lymphoma",
       "parent_frame_ref": "frame-784eedd562cb571ec6",
       "validation": "supported",
       "basis": "dated_section"
@@ -4892,7 +5185,7 @@
       },
       "date_evidence": "June 2021 Patient developed enlarging inguinal lymph nodes, fatigue, and recurrent night sweats. PET/CT demonstrated hypermetabolic pelvic and retroperitoneal adenopathy.",
       "documentation_date": null,
-      "cancer_context_ref": null,
+      "cancer_context_ref": "cancer:follicular_lymphoma",
       "parent_frame_ref": "frame-784eedd562cb571ec6",
       "validation": "supported",
       "basis": "dated_section"
@@ -5332,7 +5625,7 @@
       },
       "date_evidence": null,
       "documentation_date": null,
-      "cancer_context_ref": null,
+      "cancer_context_ref": "cancer:follicular_lymphoma",
       "parent_frame_ref": null,
       "validation": "unresolved",
       "basis": "unknown"
@@ -5376,7 +5669,7 @@
       },
       "date_evidence": "Current therapy initiated January 2024. Regimen Obinutuzumab + Lenalidomide.",
       "documentation_date": null,
-      "cancer_context_ref": "cancer:follicular_lymphoma",
+      "cancer_context_ref": null,
       "parent_frame_ref": "frame-c7b57a8957b886a40a",
       "validation": "supported",
       "basis": "dated_section"
@@ -5398,7 +5691,7 @@
       },
       "date_evidence": "Current therapy initiated January 2024. Regimen Obinutuzumab + Lenalidomide.",
       "documentation_date": null,
-      "cancer_context_ref": "cancer:follicular_lymphoma",
+      "cancer_context_ref": null,
       "parent_frame_ref": "frame-c7b57a8957b886a40a",
       "validation": "supported",
       "basis": "dated_section"
@@ -5464,7 +5757,7 @@
       },
       "date_evidence": null,
       "documentation_date": null,
-      "cancer_context_ref": "cancer:follicular_lymphoma",
+      "cancer_context_ref": null,
       "parent_frame_ref": null,
       "validation": "unresolved",
       "basis": "unknown"
@@ -5574,7 +5867,7 @@
       },
       "date_evidence": null,
       "documentation_date": null,
-      "cancer_context_ref": null,
+      "cancer_context_ref": "cancer:follicular_lymphoma",
       "parent_frame_ref": null,
       "validation": "unresolved",
       "basis": "unknown"
@@ -5596,7 +5889,7 @@
       },
       "date_evidence": null,
       "documentation_date": null,
-      "cancer_context_ref": null,
+      "cancer_context_ref": "cancer:follicular_lymphoma",
       "parent_frame_ref": null,
       "validation": "unresolved",
       "basis": "unknown"
@@ -5618,7 +5911,7 @@
       },
       "date_evidence": null,
       "documentation_date": null,
-      "cancer_context_ref": "cancer:follicular_lymphoma",
+      "cancer_context_ref": null,
       "parent_frame_ref": null,
       "validation": "unresolved",
       "basis": "unknown"
@@ -5675,11 +5968,11 @@
       "document_model_name": "gpt-6-sol",
       "document_model_reasoning_effort": "xhigh",
       "screen_cancer_text_model_name": "gpt-6-luna",
-      "screen_cancer_text_model_reasoning_effort": "xhigh",
+      "screen_cancer_text_model_reasoning_effort": "medium",
       "screen_cancer_text_batch_max_items": 20,
       "screen_cancer_text_batch_max_chars": 12000,
       "structured_model_name": "gpt-6-sol",
-      "structured_model_reasoning_effort": "xhigh",
+      "structured_model_reasoning_effort": "medium",
       "allow_interpretation": true,
       "enable_document_llm": true,
       "enable_semantic_verification": true,
@@ -5687,8 +5980,10 @@
       "enable_cancer_text_screening_regex": true,
       "enable_cancer_text_screening_llm": true,
       "enable_structured_llm": true,
-      "document_llm_workers": 4,
-      "document_batch_max_items": 1,
+      "document_llm_workers": 8,
+      "document_batch_max_items": 4,
+      "document_batch_max_note_chars": 1500,
+      "document_llm_only_batch_max_items": 6,
       "document_batch_max_chars": 12000,
       "document_max_chars": 0,
       "document_chunk_chars": 12000,
@@ -5703,45 +5998,45 @@
   "llm_usage": {
     "total": {
       "calls": 3,
-      "input_tokens": 107816,
-      "cached_input_tokens": 61845,
-      "uncached_input_tokens": 45971,
-      "output_tokens": 27516,
-      "total_tokens": 135332,
-      "time_elapsed": 190.5,
-      "estimated_cost_usd": 0.39816,
+      "input_tokens": 85014,
+      "cached_input_tokens": 60547,
+      "uncached_input_tokens": 24467,
+      "output_tokens": 23753,
+      "total_tokens": 108767,
+      "time_elapsed": 132.7,
+      "estimated_cost_usd": 0.3103699,
       "cost_estimate_available": true,
-      "known_cost_usd": 0.39816,
+      "known_cost_usd": 0.3103699,
       "unpriced_calls": 0,
-      "clock_time_elapsed": 191.4
+      "clock_time_elapsed": 133.6
     },
     "by_model": {
       "gpt-6-sol": {
         "calls": 3,
-        "input_tokens": 107816,
-        "cached_input_tokens": 61845,
-        "uncached_input_tokens": 45971,
-        "output_tokens": 27516,
-        "total_tokens": 135332,
-        "time_elapsed": 190.5,
-        "estimated_cost_usd": 0.39816,
+        "input_tokens": 85014,
+        "cached_input_tokens": 60547,
+        "uncached_input_tokens": 24467,
+        "output_tokens": 23753,
+        "total_tokens": 108767,
+        "time_elapsed": 132.7,
+        "estimated_cost_usd": 0.3103699,
         "cost_estimate_available": true,
-        "known_cost_usd": 0.39816,
+        "known_cost_usd": 0.3103699,
         "unpriced_calls": 0
       }
     },
     "provider": "openai",
     "this_run": {
       "calls": 3,
-      "input_tokens": 107816,
-      "cached_input_tokens": 61845,
-      "uncached_input_tokens": 45971,
-      "output_tokens": 27516,
-      "total_tokens": 135332,
-      "time_elapsed": 190.5,
-      "estimated_cost_usd": 0.39816,
+      "input_tokens": 85014,
+      "cached_input_tokens": 60547,
+      "uncached_input_tokens": 24467,
+      "output_tokens": 23753,
+      "total_tokens": 108767,
+      "time_elapsed": 132.7,
+      "estimated_cost_usd": 0.3103699,
       "cost_estimate_available": true,
-      "known_cost_usd": 0.39816,
+      "known_cost_usd": 0.3103699,
       "unpriced_calls": 0
     },
     "checkpoint_reuse": {

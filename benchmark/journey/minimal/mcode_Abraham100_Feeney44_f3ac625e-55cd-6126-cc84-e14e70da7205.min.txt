@@ -2,666 +2,670 @@ patient_id:	f3ac625e-55cd-6126-cc84-e14e70da7205
 bundle_path:	mcode/Abraham100_Feeney44_f3ac625e-55cd-6126-cc84-e14e70da7205.json
 input_type:	fhir_bundle
 run_time:	2026-11-06T19:33:44Z
+# episode_position orders facts and treatment decisions within each episode. Ties leave order open. Blanks are unplaced.
+# sequence orders observations on one clinical axis within the cancer context (# established, ~ approximate, #? unresolved).
+# Planned dates describe intended treatment. The decision position uses note order or documentation time.
+# course_id groups treatment events. course_relationship shows components, ordered steps or alternatives. ? marks unresolved grouping.
 matched_terms:
-date	documentation_date	cancer	status	category	term	value	source_key
-unknown	2010-05-25	unknown	fact	clinical_conditions	BMI high		
-2010-05-29	2010-05-29	unknown	fact	clinical_conditions	BMI high		http://snomed.info/sct|162864005
-2014-08-30	2014-08-30	unknown	fact	clinical_conditions	BMI high	30.26 kg/m2	http://loinc.org|39156-5
-2014-08-30	2014-08-30	unknown	fact	lab_values	HCT normal	44.76 %	http://loinc.org|4544-3
-2014-08-30	2014-08-30	unknown	fact	lab_values	Hb normal	16.509 g/dL	http://loinc.org|718-7
-2014-08-30	2014-08-30	unknown	fact	lab_values	RBC normal	5.3133 10*6/uL	http://loinc.org|789-8
-2014-08-30	2014-08-30	unknown	fact	lab_values	WBC normal	8.513 10*3/uL	http://loinc.org|6690-2
-2014-08-30	2014-08-30	unknown	fact	lab_values	platelet count normal	383.86 10*3/uL	http://loinc.org|777-3
-2014-09-13	2014-09-13	unknown	fact	clinical_conditions	BMI high	30.26 kg/m2	http://loinc.org|39156-5
-2014-10-04	2014-10-04	unknown	fact	clinical_conditions	BMI high	30.13 kg/m2	http://loinc.org|39156-5
-2016-01-09	2016-01-09	unknown	fact	clinical_conditions	BMI high	28.27 kg/m2	http://loinc.org|39156-5
-2016-09-17	2016-09-17	unknown	fact	clinical_conditions	BMI high	28.64 kg/m2	http://loinc.org|39156-5
-2018-09-22	2018-09-22	unknown	fact	clinical_conditions	BMI high	29.73 kg/m2	http://loinc.org|39156-5
-2020-09-26	2020-09-26	unknown	fact	clinical_conditions	BMI high	27.88 kg/m2	http://loinc.org|39156-5
-2020-09-26	2020-09-26	unknown	fact	lab_values	HCT normal	46.388 %	http://loinc.org|4544-3
-2020-09-26	2020-09-26	unknown	fact	lab_values	Hb normal	14.13 g/dL	http://loinc.org|718-7
-2020-09-26	2020-09-26	unknown	fact	lab_values	RBC normal	4.4758 10*6/uL	http://loinc.org|789-8
-2020-09-26	2020-09-26	unknown	fact	lab_values	WBC low	3.7786 10*3/uL	http://loinc.org|6690-2
-2020-09-26	2020-09-26	unknown	fact	lab_values	platelet count normal	153.65 10*3/uL	http://loinc.org|777-3
-2021-02-07	2021-02-07	Non-Small Cell Lung Cancer	fact	cancers	Lung Cancer		http://snomed.info/sct|254637007
-2021-02-07	2021-02-07	Non-Small Cell Lung Cancer	fact	cancers	Non-Small Cell Lung Cancer		http://snomed.info/sct|254637007
-2021-02-07	2021-02-07	Non-Small Cell Lung Cancer	fact	cancers	Solid Tumor		http://snomed.info/sct|254637007
-2021-02-07	2021-02-07	Non-Small Cell Lung Cancer	fact	clinical_conditions	anemia		http://snomed.info/sct|271737000
-2021-02-07	2021-02-07	Non-Small Cell Lung Cancer	fact	histologies	non-small cell		http://snomed.info/sct|254637007
-2021-02-07	2021-02-07	Non-Small Cell Lung Cancer	fact	lab_values	HCT low	31.9 %	http://loinc.org|20570-8
-2021-02-07	2021-02-07	Non-Small Cell Lung Cancer	fact	lab_values	Hb low	10.647 g/dL	http://loinc.org|718-7
-2021-02-07	2021-02-07	Non-Small Cell Lung Cancer	fact	lab_values	RBC normal	4.5536 10*6/uL	http://loinc.org|789-8
-2021-02-07	2021-02-07	Non-Small Cell Lung Cancer	fact	lab_values	WBC low	3.5187 10*3/uL	http://loinc.org|6690-2
-2021-02-07	2021-02-07	Non-Small Cell Lung Cancer	fact	lab_values	platelet count normal	272.31 10*3/uL	http://loinc.org|777-3
-unknown	2021-02-07	Non-Small Cell Lung Cancer	fact	cancers	Lung Cancer		
-unknown	2021-02-07	Non-Small Cell Lung Cancer	fact	cancers	Non-Small Cell Lung Cancer		
-unknown	2021-02-07	Non-Small Cell Lung Cancer	fact	cancers	Solid Tumor		
-unknown	2021-02-07	Non-Small Cell Lung Cancer	fact	clinical_conditions	anemia		
-unknown	2021-02-07	Non-Small Cell Lung Cancer	fact	histologies	non-small cell		
-unknown	2021-02-07	Non-Small Cell Lung Cancer	fact	lab_values	Hb low		
-2021-02-08	2021-02-08	Non-Small Cell Lung Cancer	fact	ajcc_m	M0		http://snomed.info/sct|424132000
-2021-02-08	2021-02-08	Non-Small Cell Lung Cancer	fact	ajcc_n	N0		http://snomed.info/sct|424132000
-2021-02-08	2021-02-08	Non-Small Cell Lung Cancer	fact	cancers	Lung Cancer		http://snomed.info/sct|424132000
-2021-02-08	2021-02-08	Non-Small Cell Lung Cancer	fact	cancers	Non-Small Cell Lung Cancer		http://snomed.info/sct|424132000
-2021-02-08	2021-02-08	Non-Small Cell Lung Cancer	fact	cancers	Solid Tumor		http://snomed.info/sct|424132000
-2021-02-08	2021-02-08	Non-Small Cell Lung Cancer	fact	histologies	non-small cell		http://snomed.info/sct|424132000
-2021-02-08	2021-02-08	Non-Small Cell Lung Cancer	fact	solid_tumor_extent	no distant metastases		http://snomed.info/sct|424132000
-2021-02-08	2021-02-08	Non-Small Cell Lung Cancer	fact	solid_tumor_extent	regional lymph node(s) negative		http://snomed.info/sct|424132000
-2021-02-08	2021-02-08	Non-Small Cell Lung Cancer	fact	stages	Stage I		http://snomed.info/sct|424132000
-unknown	2021-02-08	Non-Small Cell Lung Cancer	fact	broad_disease_stage	early stage		
-unknown	2021-02-08	Non-Small Cell Lung Cancer	fact	cancers	Lung Cancer		
-unknown	2021-02-08	Non-Small Cell Lung Cancer	fact	cancers	Non-Small Cell Lung Cancer		
-unknown	2021-02-08	Non-Small Cell Lung Cancer	fact	cancers	Solid Tumor		
-unknown	2021-02-08	Non-Small Cell Lung Cancer	fact	histologic_invasiveness	invasive		
-unknown	2021-02-08	Non-Small Cell Lung Cancer	fact	histologies	non-small cell		
-unknown	2021-02-08	Non-Small Cell Lung Cancer	fact	solid_tumor_extent	localized		
-unknown	2021-02-08	Non-Small Cell Lung Cancer	fact	stages	Stage I		
-unknown	2021-02-08	Non-Small Cell Lung Cancer	planned	unclassified	The patient was placed on a careplan: - terminal care		
-2021-02-09	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	microtubule inhibitors		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2021-02-09	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	platinum agents		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-02-09	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	taxanes		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2021-02-09	unknown	Non-Small Cell Lung Cancer	fact	drugs	cisplatin		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-02-09	unknown	Non-Small Cell Lung Cancer	fact	drugs	paclitaxel		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2021-02-09	2021-02-09	Non-Small Cell Lung Cancer	fact	lab_values	ALT high	59.609 U/L	http://loinc.org|1742-6
-2021-02-09	2021-02-09	Non-Small Cell Lung Cancer	fact	lab_values	AST normal	15.992 U/L	http://loinc.org|1920-8
-2021-02-09	2021-02-09	Non-Small Cell Lung Cancer	fact	lab_values	HCT normal	39.569 %	http://loinc.org|4544-3
-2021-02-09	2021-02-09	Non-Small Cell Lung Cancer	fact	lab_values	Hb normal	16.037 g/dL	http://loinc.org|718-7
-2021-02-09	2021-02-09	Non-Small Cell Lung Cancer	fact	lab_values	RBC normal	4.0843 10*6/uL	http://loinc.org|789-8
-2021-02-09	2021-02-09	Non-Small Cell Lung Cancer	fact	lab_values	WBC normal	4.962 10*3/uL	http://loinc.org|6690-2
-2021-02-09	2021-02-09	Non-Small Cell Lung Cancer	fact	lab_values	albumin normal	4.3209 g/dL	http://loinc.org|1751-7
-2021-02-09	2021-02-09	Non-Small Cell Lung Cancer	fact	lab_values	alkaline phosphatase value reported	59.336 U/L	http://loinc.org|6768-6
-2021-02-09	2021-02-09	Non-Small Cell Lung Cancer	fact	lab_values	bilirubin normal	1.0695 mg/dL	http://loinc.org|1975-2
-2021-02-09	2021-02-09	Non-Small Cell Lung Cancer	fact	lab_values	creatinine high	2.882 mg/dL	http://loinc.org|38483-4
-2021-02-09	2021-02-09	Non-Small Cell Lung Cancer	fact	lab_values	inadequate GFR	9.5362 mL/min	http://loinc.org|33914-3
-2021-02-09	2021-02-09	Non-Small Cell Lung Cancer	fact	lab_values	platelet count normal	411.88 10*3/uL	http://loinc.org|777-3
-2021-02-09	2021-02-09	Non-Small Cell Lung Cancer	fact	lab_values	urine protein high	284.84 mg/dL	http://loinc.org|5804-0
-2021-02-09	2021-02-09	Non-Small Cell Lung Cancer	fact	lab_values	urine protein high	Urine protein test = +++ (finding)	http://loinc.org|20454-5
-2021-02-09	2021-02-09	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
-2021-02-09	unknown	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-02-09	2021-02-09	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2021-02-09	unknown	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-02-09	2021-02-09	Non-Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2021-02-09	unknown	Non-Small Cell Lung Cancer	fact	therapies	systemic therapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-unknown	2021-02-09	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
-unknown	2021-02-09	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		
-unknown	2021-02-09	Non-Small Cell Lung Cancer	fact	therapies	radiation therapy		
-unknown	2021-02-09	Non-Small Cell Lung Cancer	planned	drugs	cisplatin		
-unknown	2021-02-09	Non-Small Cell Lung Cancer	planned	drug_classes	platinum agents		
-unknown	2021-02-09	Non-Small Cell Lung Cancer	planned	therapies	chemotherapy		
-unknown	2021-02-09	Non-Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
-unknown	2021-02-09	Non-Small Cell Lung Cancer	planned	therapies	systemic therapy		
-unknown	2021-02-09	Non-Small Cell Lung Cancer	planned	drugs	paclitaxel		
-unknown	2021-02-09	Non-Small Cell Lung Cancer	planned	drug_classes	microtubule inhibitors		
-unknown	2021-02-09	Non-Small Cell Lung Cancer	planned	drug_classes	taxanes		
-unknown	2021-02-09	Non-Small Cell Lung Cancer	planned	therapies	chemotherapy		
-unknown	2021-02-09	Non-Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
-unknown	2021-02-09	Non-Small Cell Lung Cancer	planned	therapies	systemic therapy		
-2021-02-20	unknown	Non-Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
-unknown	2021-02-20	Non-Small Cell Lung Cancer	fact	therapies	hospice care		
-2021-02-21	unknown	Non-Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2021-02-22	unknown	Non-Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2021-02-23	unknown	Non-Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2021-02-24	unknown	Non-Small Cell Lung Cancer	fact	therapies	hospice care		http://snomed.info/sct|385763009
-2021-03-10	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	microtubule inhibitors		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2021-03-10	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	platinum agents		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-03-10	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	taxanes		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2021-03-10	unknown	Non-Small Cell Lung Cancer	fact	drugs	cisplatin		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-03-10	unknown	Non-Small Cell Lung Cancer	fact	drugs	paclitaxel		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2021-03-10	2021-03-10	Non-Small Cell Lung Cancer	fact	lab_values	ALT high	52.564 U/L	http://loinc.org|1742-6
-2021-03-10	2021-03-10	Non-Small Cell Lung Cancer	fact	lab_values	AST normal	16.444 U/L	http://loinc.org|1920-8
-2021-03-10	2021-03-10	Non-Small Cell Lung Cancer	fact	lab_values	HCT normal	37.153 %	http://loinc.org|4544-3
-2021-03-10	2021-03-10	Non-Small Cell Lung Cancer	fact	lab_values	Hb normal	17.492 g/dL	http://loinc.org|718-7
-2021-03-10	2021-03-10	Non-Small Cell Lung Cancer	fact	lab_values	RBC normal	4.3729 10*6/uL	http://loinc.org|789-8
-2021-03-10	2021-03-10	Non-Small Cell Lung Cancer	fact	lab_values	WBC low	0.5184 10*3/uL	http://loinc.org|6690-2
-2021-03-10	2021-03-10	Non-Small Cell Lung Cancer	fact	lab_values	albumin normal	4.7564 g/dL	http://loinc.org|1751-7
-2021-03-10	2021-03-10	Non-Small Cell Lung Cancer	fact	lab_values	alkaline phosphatase value reported	103.16 U/L	http://loinc.org|6768-6
-2021-03-10	2021-03-10	Non-Small Cell Lung Cancer	fact	lab_values	bilirubin normal	0.61651 mg/dL	http://loinc.org|1975-2
-2021-03-10	2021-03-10	Non-Small Cell Lung Cancer	fact	lab_values	creatinine high	2.6334 mg/dL	http://loinc.org|38483-4
-2021-03-10	2021-03-10	Non-Small Cell Lung Cancer	fact	lab_values	inadequate GFR	13.036 mL/min	http://loinc.org|33914-3
-2021-03-10	2021-03-10	Non-Small Cell Lung Cancer	fact	lab_values	platelet count normal	432.66 10*3/uL	http://loinc.org|777-3
-2021-03-10	2021-03-10	Non-Small Cell Lung Cancer	fact	lab_values	urine protein high	367.37 mg/dL	http://loinc.org|5804-0
-2021-03-10	2021-03-10	Non-Small Cell Lung Cancer	fact	lab_values	urine protein high	Urine protein test = +++ (finding)	http://loinc.org|20454-5
-2021-03-10	unknown	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-03-10	2021-03-10	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
-2021-03-10	2021-03-10	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2021-03-10	unknown	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-03-10	2021-03-10	Non-Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2021-03-10	unknown	Non-Small Cell Lung Cancer	fact	therapies	systemic therapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-unknown	2021-03-10	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
-unknown	2021-03-10	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		
-unknown	2021-03-10	Non-Small Cell Lung Cancer	fact	therapies	radiation therapy		
-unknown	2021-03-10	Non-Small Cell Lung Cancer	planned	drugs	cisplatin		
-unknown	2021-03-10	Non-Small Cell Lung Cancer	planned	drugs	paclitaxel		
-unknown	2021-03-10	Non-Small Cell Lung Cancer	planned	drug_classes	platinum agents		
-unknown	2021-03-10	Non-Small Cell Lung Cancer	planned	therapies	chemotherapy		
-unknown	2021-03-10	Non-Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
-unknown	2021-03-10	Non-Small Cell Lung Cancer	planned	therapies	systemic therapy		
-unknown	2021-03-10	Non-Small Cell Lung Cancer	planned	drug_classes	microtubule inhibitors		
-unknown	2021-03-10	Non-Small Cell Lung Cancer	planned	drug_classes	taxanes		
-2021-04-07	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	microtubule inhibitors		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2021-04-07	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	platinum agents		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-04-07	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	taxanes		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2021-04-07	unknown	Non-Small Cell Lung Cancer	fact	drugs	cisplatin		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-04-07	unknown	Non-Small Cell Lung Cancer	fact	drugs	paclitaxel		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2021-04-07	2021-04-07	Non-Small Cell Lung Cancer	fact	lab_values	ALT normal	34.222 U/L	http://loinc.org|1742-6
-2021-04-07	2021-04-07	Non-Small Cell Lung Cancer	fact	lab_values	AST normal	10.85 U/L	http://loinc.org|1920-8
-2021-04-07	2021-04-07	Non-Small Cell Lung Cancer	fact	lab_values	HCT normal	45.045 %	http://loinc.org|4544-3
-2021-04-07	2021-04-07	Non-Small Cell Lung Cancer	fact	lab_values	Hb normal	13.641 g/dL	http://loinc.org|718-7
-2021-04-07	2021-04-07	Non-Small Cell Lung Cancer	fact	lab_values	RBC normal	5.0677 10*6/uL	http://loinc.org|789-8
-2021-04-07	2021-04-07	Non-Small Cell Lung Cancer	fact	lab_values	WBC low	0.84738 10*3/uL	http://loinc.org|6690-2
-2021-04-07	2021-04-07	Non-Small Cell Lung Cancer	fact	lab_values	albumin normal	4.0058 g/dL	http://loinc.org|1751-7
-2021-04-07	2021-04-07	Non-Small Cell Lung Cancer	fact	lab_values	alkaline phosphatase value reported	56.204 U/L	http://loinc.org|6768-6
-2021-04-07	2021-04-07	Non-Small Cell Lung Cancer	fact	lab_values	bilirubin normal	1.1329 mg/dL	http://loinc.org|1975-2
-2021-04-07	2021-04-07	Non-Small Cell Lung Cancer	fact	lab_values	creatinine high	3.435 mg/dL	http://loinc.org|38483-4
-2021-04-07	2021-04-07	Non-Small Cell Lung Cancer	fact	lab_values	inadequate GFR	11.08 mL/min	http://loinc.org|33914-3
-2021-04-07	2021-04-07	Non-Small Cell Lung Cancer	fact	lab_values	platelet count normal	176.32 10*3/uL	http://loinc.org|777-3
-2021-04-07	2021-04-07	Non-Small Cell Lung Cancer	fact	lab_values	urine protein high	Urine protein test = +++ (finding)	http://loinc.org|20454-5
-2021-04-07	2021-04-07	Non-Small Cell Lung Cancer	fact	lab_values	urine protein high	313.99 mg/dL	http://loinc.org|5804-0
-2021-04-07	2021-04-07	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
-2021-04-07	unknown	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-04-07	2021-04-07	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2021-04-07	unknown	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-04-07	2021-04-07	Non-Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2021-04-07	unknown	Non-Small Cell Lung Cancer	fact	therapies	systemic therapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-unknown	2021-04-07	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
-unknown	2021-04-07	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		
-unknown	2021-04-07	Non-Small Cell Lung Cancer	fact	therapies	radiation therapy		
-unknown	2021-04-07	Non-Small Cell Lung Cancer	planned	drugs	cisplatin		
-unknown	2021-04-07	Non-Small Cell Lung Cancer	planned	drug_classes	platinum agents		
-unknown	2021-04-07	Non-Small Cell Lung Cancer	planned	therapies	chemotherapy		
-unknown	2021-04-07	Non-Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
-unknown	2021-04-07	Non-Small Cell Lung Cancer	planned	therapies	systemic therapy		
-unknown	2021-04-07	Non-Small Cell Lung Cancer	planned	drugs	paclitaxel		
-unknown	2021-04-07	Non-Small Cell Lung Cancer	planned	drug_classes	microtubule inhibitors		
-unknown	2021-04-07	Non-Small Cell Lung Cancer	planned	drug_classes	taxanes		
-unknown	2021-04-07	Non-Small Cell Lung Cancer	planned	therapies	chemotherapy		
-unknown	2021-04-07	Non-Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
-unknown	2021-04-07	Non-Small Cell Lung Cancer	planned	therapies	systemic therapy		
-2021-05-07	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	microtubule inhibitors		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2021-05-07	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	platinum agents		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-05-07	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	taxanes		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2021-05-07	unknown	Non-Small Cell Lung Cancer	fact	drugs	cisplatin		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-05-07	unknown	Non-Small Cell Lung Cancer	fact	drugs	paclitaxel		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2021-05-07	2021-05-07	Non-Small Cell Lung Cancer	fact	lab_values	ALT normal	22.137 U/L	http://loinc.org|1742-6
-2021-05-07	2021-05-07	Non-Small Cell Lung Cancer	fact	lab_values	AST value reported	7.2235 U/L	http://loinc.org|1920-8
-2021-05-07	2021-05-07	Non-Small Cell Lung Cancer	fact	lab_values	HCT normal	38.097 %	http://loinc.org|4544-3
-2021-05-07	2021-05-07	Non-Small Cell Lung Cancer	fact	lab_values	Hb normal	16.436 g/dL	http://loinc.org|718-7
-2021-05-07	2021-05-07	Non-Small Cell Lung Cancer	fact	lab_values	RBC normal	4.8523 10*6/uL	http://loinc.org|789-8
-2021-05-07	2021-05-07	Non-Small Cell Lung Cancer	fact	lab_values	WBC normal	4.1015 10*3/uL	http://loinc.org|6690-2
-2021-05-07	2021-05-07	Non-Small Cell Lung Cancer	fact	lab_values	albumin normal	3.9395 g/dL	http://loinc.org|1751-7
-2021-05-07	2021-05-07	Non-Small Cell Lung Cancer	fact	lab_values	alkaline phosphatase value reported	124.92 U/L	http://loinc.org|6768-6
-2021-05-07	2021-05-07	Non-Small Cell Lung Cancer	fact	lab_values	bilirubin normal	0.86377 mg/dL	http://loinc.org|1975-2
-2021-05-07	2021-05-07	Non-Small Cell Lung Cancer	fact	lab_values	creatinine high	2.5507 mg/dL	http://loinc.org|38483-4
-2021-05-07	2021-05-07	Non-Small Cell Lung Cancer	fact	lab_values	inadequate GFR	23.565 mL/min	http://loinc.org|33914-3
-2021-05-07	2021-05-07	Non-Small Cell Lung Cancer	fact	lab_values	platelet count normal	163.75 10*3/uL	http://loinc.org|777-3
-2021-05-07	2021-05-07	Non-Small Cell Lung Cancer	fact	lab_values	urine protein high	Urine protein test = +++ (finding)	http://loinc.org|20454-5
-2021-05-07	2021-05-07	Non-Small Cell Lung Cancer	fact	lab_values	urine protein high	432.87 mg/dL	http://loinc.org|5804-0
-2021-05-07	2021-05-07	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
-2021-05-07	unknown	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-05-07	2021-05-07	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2021-05-07	unknown	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-05-07	2021-05-07	Non-Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2021-05-07	unknown	Non-Small Cell Lung Cancer	fact	therapies	systemic therapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-unknown	2021-05-07	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
-unknown	2021-05-07	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		
-unknown	2021-05-07	Non-Small Cell Lung Cancer	fact	therapies	radiation therapy		
-unknown	2021-05-07	Non-Small Cell Lung Cancer	planned	drugs	cisplatin		
-unknown	2021-05-07	Non-Small Cell Lung Cancer	planned	drugs	paclitaxel		
-unknown	2021-05-07	Non-Small Cell Lung Cancer	planned	drug_classes	platinum agents		
-unknown	2021-05-07	Non-Small Cell Lung Cancer	planned	therapies	chemotherapy		
-unknown	2021-05-07	Non-Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
-unknown	2021-05-07	Non-Small Cell Lung Cancer	planned	therapies	systemic therapy		
-unknown	2021-05-07	Non-Small Cell Lung Cancer	planned	drug_classes	microtubule inhibitors		
-unknown	2021-05-07	Non-Small Cell Lung Cancer	planned	drug_classes	taxanes		
-2021-06-07	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	microtubule inhibitors		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2021-06-07	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	platinum agents		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-06-07	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	taxanes		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2021-06-07	unknown	Non-Small Cell Lung Cancer	fact	drugs	cisplatin		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-06-07	unknown	Non-Small Cell Lung Cancer	fact	drugs	paclitaxel		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2021-06-07	2021-06-07	Non-Small Cell Lung Cancer	fact	lab_values	ALT high	43.721 U/L	http://loinc.org|1742-6
-2021-06-07	2021-06-07	Non-Small Cell Lung Cancer	fact	lab_values	AST normal	23.356 U/L	http://loinc.org|1920-8
-2021-06-07	2021-06-07	Non-Small Cell Lung Cancer	fact	lab_values	HCT normal	48.007 %	http://loinc.org|4544-3
-2021-06-07	2021-06-07	Non-Small Cell Lung Cancer	fact	lab_values	Hb low	12.191 g/dL	http://loinc.org|718-7
-2021-06-07	2021-06-07	Non-Small Cell Lung Cancer	fact	lab_values	RBC normal	5.0037 10*6/uL	http://loinc.org|789-8
-2021-06-07	2021-06-07	Non-Small Cell Lung Cancer	fact	lab_values	WBC low	2.8422 10*3/uL	http://loinc.org|6690-2
-2021-06-07	2021-06-07	Non-Small Cell Lung Cancer	fact	lab_values	albumin high	5.2311 g/dL	http://loinc.org|1751-7
-2021-06-07	2021-06-07	Non-Small Cell Lung Cancer	fact	lab_values	alkaline phosphatase value reported	47.314 U/L	http://loinc.org|6768-6
-2021-06-07	2021-06-07	Non-Small Cell Lung Cancer	fact	lab_values	bilirubin normal	0.24422 mg/dL	http://loinc.org|1975-2
-2021-06-07	2021-06-07	Non-Small Cell Lung Cancer	fact	lab_values	creatinine high	3.1285 mg/dL	http://loinc.org|38483-4
-2021-06-07	2021-06-07	Non-Small Cell Lung Cancer	fact	lab_values	inadequate GFR	27.472 mL/min	http://loinc.org|33914-3
-2021-06-07	2021-06-07	Non-Small Cell Lung Cancer	fact	lab_values	platelet count normal	165.36 10*3/uL	http://loinc.org|777-3
-2021-06-07	2021-06-07	Non-Small Cell Lung Cancer	fact	lab_values	urine protein high	388.01 mg/dL	http://loinc.org|5804-0
-2021-06-07	2021-06-07	Non-Small Cell Lung Cancer	fact	lab_values	urine protein high	Urine protein test = +++ (finding)	http://loinc.org|20454-5
-2021-06-07	2021-06-07	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
-2021-06-07	unknown	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-06-07	2021-06-07	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2021-06-07	unknown	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-06-07	2021-06-07	Non-Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2021-06-07	unknown	Non-Small Cell Lung Cancer	fact	therapies	systemic therapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-unknown	2021-06-07	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
-unknown	2021-06-07	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		
-unknown	2021-06-07	Non-Small Cell Lung Cancer	fact	therapies	radiation therapy		
-unknown	2021-06-07	Non-Small Cell Lung Cancer	planned	drugs	cisplatin		
-unknown	2021-06-07	Non-Small Cell Lung Cancer	planned	drugs	paclitaxel		
-unknown	2021-06-07	Non-Small Cell Lung Cancer	planned	drug_classes	platinum agents		
-unknown	2021-06-07	Non-Small Cell Lung Cancer	planned	therapies	chemotherapy		
-unknown	2021-06-07	Non-Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
-unknown	2021-06-07	Non-Small Cell Lung Cancer	planned	therapies	systemic therapy		
-unknown	2021-06-07	Non-Small Cell Lung Cancer	planned	drug_classes	microtubule inhibitors		
-unknown	2021-06-07	Non-Small Cell Lung Cancer	planned	drug_classes	taxanes		
-2021-07-10	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	microtubule inhibitors		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2021-07-10	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	platinum agents		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-07-10	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	taxanes		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2021-07-10	unknown	Non-Small Cell Lung Cancer	fact	drugs	cisplatin		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-07-10	unknown	Non-Small Cell Lung Cancer	fact	drugs	paclitaxel		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2021-07-10	2021-07-10	Non-Small Cell Lung Cancer	fact	lab_values	ALT normal	33.092 U/L	http://loinc.org|1742-6
-2021-07-10	2021-07-10	Non-Small Cell Lung Cancer	fact	lab_values	AST normal	31.292 U/L	http://loinc.org|1920-8
-2021-07-10	2021-07-10	Non-Small Cell Lung Cancer	fact	lab_values	HCT normal	44.772 %	http://loinc.org|4544-3
-2021-07-10	2021-07-10	Non-Small Cell Lung Cancer	fact	lab_values	Hb low	13.302 g/dL	http://loinc.org|718-7
-2021-07-10	2021-07-10	Non-Small Cell Lung Cancer	fact	lab_values	RBC normal	5.3471 10*6/uL	http://loinc.org|789-8
-2021-07-10	2021-07-10	Non-Small Cell Lung Cancer	fact	lab_values	WBC low	3.723 10*3/uL	http://loinc.org|6690-2
-2021-07-10	2021-07-10	Non-Small Cell Lung Cancer	fact	lab_values	albumin normal	3.9416 g/dL	http://loinc.org|1751-7
-2021-07-10	2021-07-10	Non-Small Cell Lung Cancer	fact	lab_values	alkaline phosphatase value reported	110.1 U/L	http://loinc.org|6768-6
-2021-07-10	2021-07-10	Non-Small Cell Lung Cancer	fact	lab_values	bilirubin normal	0.59918 mg/dL	http://loinc.org|1975-2
-2021-07-10	2021-07-10	Non-Small Cell Lung Cancer	fact	lab_values	creatinine high	3.0929 mg/dL	http://loinc.org|38483-4
-2021-07-10	2021-07-10	Non-Small Cell Lung Cancer	fact	lab_values	inadequate GFR	10.221 mL/min	http://loinc.org|33914-3
-2021-07-10	2021-07-10	Non-Small Cell Lung Cancer	fact	lab_values	platelet count normal	409.31 10*3/uL	http://loinc.org|777-3
-2021-07-10	2021-07-10	Non-Small Cell Lung Cancer	fact	lab_values	urine protein high	374.25 mg/dL	http://loinc.org|5804-0
-2021-07-10	2021-07-10	Non-Small Cell Lung Cancer	fact	lab_values	urine protein high	Urine protein test = +++ (finding)	http://loinc.org|20454-5
-2021-07-10	unknown	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-07-10	2021-07-10	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
-2021-07-10	2021-07-10	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2021-07-10	unknown	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-07-10	2021-07-10	Non-Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2021-07-10	unknown	Non-Small Cell Lung Cancer	fact	therapies	systemic therapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-unknown	2021-07-10	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
-unknown	2021-07-10	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		
-unknown	2021-07-10	Non-Small Cell Lung Cancer	fact	therapies	radiation therapy		
-unknown	2021-07-10	Non-Small Cell Lung Cancer	planned	drugs	cisplatin		
-unknown	2021-07-10	Non-Small Cell Lung Cancer	planned	drug_classes	platinum agents		
-unknown	2021-07-10	Non-Small Cell Lung Cancer	planned	therapies	chemotherapy		
-unknown	2021-07-10	Non-Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
-unknown	2021-07-10	Non-Small Cell Lung Cancer	planned	therapies	systemic therapy		
-unknown	2021-07-10	Non-Small Cell Lung Cancer	planned	drugs	paclitaxel		
-unknown	2021-07-10	Non-Small Cell Lung Cancer	planned	drug_classes	microtubule inhibitors		
-unknown	2021-07-10	Non-Small Cell Lung Cancer	planned	drug_classes	taxanes		
-unknown	2021-07-10	Non-Small Cell Lung Cancer	planned	therapies	chemotherapy		
-unknown	2021-07-10	Non-Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
-unknown	2021-07-10	Non-Small Cell Lung Cancer	planned	therapies	systemic therapy		
-2021-08-14	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	microtubule inhibitors		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2021-08-14	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	platinum agents		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-08-14	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	taxanes		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2021-08-14	unknown	Non-Small Cell Lung Cancer	fact	drugs	cisplatin		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-08-14	unknown	Non-Small Cell Lung Cancer	fact	drugs	paclitaxel		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2021-08-14	2021-08-14	Non-Small Cell Lung Cancer	fact	lab_values	ALT high	58.084 U/L	http://loinc.org|1742-6
-2021-08-14	2021-08-14	Non-Small Cell Lung Cancer	fact	lab_values	AST normal	34.299 U/L	http://loinc.org|1920-8
-2021-08-14	2021-08-14	Non-Small Cell Lung Cancer	fact	lab_values	HCT low	35.574 %	http://loinc.org|4544-3
-2021-08-14	2021-08-14	Non-Small Cell Lung Cancer	fact	lab_values	Hb low	13.474 g/dL	http://loinc.org|718-7
-2021-08-14	2021-08-14	Non-Small Cell Lung Cancer	fact	lab_values	RBC normal	5.3336 10*6/uL	http://loinc.org|789-8
-2021-08-14	2021-08-14	Non-Small Cell Lung Cancer	fact	lab_values	WBC low	3.0879 10*3/uL	http://loinc.org|6690-2
-2021-08-14	2021-08-14	Non-Small Cell Lung Cancer	fact	lab_values	albumin high	5.0693 g/dL	http://loinc.org|1751-7
-2021-08-14	2021-08-14	Non-Small Cell Lung Cancer	fact	lab_values	alkaline phosphatase value reported	132.44 U/L	http://loinc.org|6768-6
-2021-08-14	2021-08-14	Non-Small Cell Lung Cancer	fact	lab_values	bilirubin normal	0.98222 mg/dL	http://loinc.org|1975-2
-2021-08-14	2021-08-14	Non-Small Cell Lung Cancer	fact	lab_values	creatinine high	3.2973 mg/dL	http://loinc.org|38483-4
-2021-08-14	2021-08-14	Non-Small Cell Lung Cancer	fact	lab_values	inadequate GFR	21.653 mL/min	http://loinc.org|33914-3
-2021-08-14	2021-08-14	Non-Small Cell Lung Cancer	fact	lab_values	platelet count normal	264.77 10*3/uL	http://loinc.org|777-3
-2021-08-14	2021-08-14	Non-Small Cell Lung Cancer	fact	lab_values	urine protein high	Urine protein test = +++ (finding)	http://loinc.org|20454-5
-2021-08-14	2021-08-14	Non-Small Cell Lung Cancer	fact	lab_values	urine protein high	337.59 mg/dL	http://loinc.org|5804-0
-2021-08-14	2021-08-14	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
-2021-08-14	unknown	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-08-14	unknown	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-08-14	2021-08-14	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2021-08-14	2021-08-14	Non-Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2021-08-14	unknown	Non-Small Cell Lung Cancer	fact	therapies	systemic therapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-unknown	2021-08-14	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
-unknown	2021-08-14	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		
-unknown	2021-08-14	Non-Small Cell Lung Cancer	fact	therapies	radiation therapy		
-unknown	2021-08-14	Non-Small Cell Lung Cancer	planned	drugs	cisplatin		
-unknown	2021-08-14	Non-Small Cell Lung Cancer	planned	drug_classes	platinum agents		
-unknown	2021-08-14	Non-Small Cell Lung Cancer	planned	therapies	chemotherapy		
-unknown	2021-08-14	Non-Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
-unknown	2021-08-14	Non-Small Cell Lung Cancer	planned	therapies	systemic therapy		
-unknown	2021-08-14	Non-Small Cell Lung Cancer	planned	drugs	paclitaxel		
-unknown	2021-08-14	Non-Small Cell Lung Cancer	planned	drug_classes	microtubule inhibitors		
-unknown	2021-08-14	Non-Small Cell Lung Cancer	planned	drug_classes	taxanes		
-unknown	2021-08-14	Non-Small Cell Lung Cancer	planned	therapies	chemotherapy		
-unknown	2021-08-14	Non-Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
-unknown	2021-08-14	Non-Small Cell Lung Cancer	planned	therapies	systemic therapy		
-2021-09-14	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	microtubule inhibitors		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2021-09-14	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	platinum agents		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-09-14	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	taxanes		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2021-09-14	unknown	Non-Small Cell Lung Cancer	fact	drugs	cisplatin		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-09-14	unknown	Non-Small Cell Lung Cancer	fact	drugs	paclitaxel		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2021-09-14	2021-09-14	Non-Small Cell Lung Cancer	fact	lab_values	ALT high	55.932 U/L	http://loinc.org|1742-6
-2021-09-14	2021-09-14	Non-Small Cell Lung Cancer	fact	lab_values	AST normal	23.299 U/L	http://loinc.org|1920-8
-2021-09-14	2021-09-14	Non-Small Cell Lung Cancer	fact	lab_values	HCT normal	48.062 %	http://loinc.org|4544-3
-2021-09-14	2021-09-14	Non-Small Cell Lung Cancer	fact	lab_values	Hb low	12.336 g/dL	http://loinc.org|718-7
-2021-09-14	2021-09-14	Non-Small Cell Lung Cancer	fact	lab_values	RBC normal	5.2152 10*6/uL	http://loinc.org|789-8
-2021-09-14	2021-09-14	Non-Small Cell Lung Cancer	fact	lab_values	WBC low	1.5242 10*3/uL	http://loinc.org|6690-2
-2021-09-14	2021-09-14	Non-Small Cell Lung Cancer	fact	lab_values	albumin normal	4.0183 g/dL	http://loinc.org|1751-7
-2021-09-14	2021-09-14	Non-Small Cell Lung Cancer	fact	lab_values	alkaline phosphatase value reported	46.17 U/L	http://loinc.org|6768-6
-2021-09-14	2021-09-14	Non-Small Cell Lung Cancer	fact	lab_values	bilirubin normal	0.35478 mg/dL	http://loinc.org|1975-2
-2021-09-14	2021-09-14	Non-Small Cell Lung Cancer	fact	lab_values	creatinine high	2.7069 mg/dL	http://loinc.org|38483-4
-2021-09-14	2021-09-14	Non-Small Cell Lung Cancer	fact	lab_values	inadequate GFR	23.451 mL/min	http://loinc.org|33914-3
-2021-09-14	2021-09-14	Non-Small Cell Lung Cancer	fact	lab_values	platelet count normal	269.8 10*3/uL	http://loinc.org|777-3
-2021-09-14	2021-09-14	Non-Small Cell Lung Cancer	fact	lab_values	urine protein high	382.77 mg/dL	http://loinc.org|5804-0
-2021-09-14	2021-09-14	Non-Small Cell Lung Cancer	fact	lab_values	urine protein high	Urine protein test = +++ (finding)	http://loinc.org|20454-5
-2021-09-14	unknown	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-09-14	2021-09-14	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
-2021-09-14	2021-09-14	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2021-09-14	unknown	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-09-14	2021-09-14	Non-Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2021-09-14	unknown	Non-Small Cell Lung Cancer	fact	therapies	systemic therapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-unknown	2021-09-14	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
-unknown	2021-09-14	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		
-unknown	2021-09-14	Non-Small Cell Lung Cancer	fact	therapies	radiation therapy		
-unknown	2021-09-14	Non-Small Cell Lung Cancer	planned	drugs	cisplatin		
-unknown	2021-09-14	Non-Small Cell Lung Cancer	planned	drugs	paclitaxel		
-unknown	2021-09-14	Non-Small Cell Lung Cancer	planned	drug_classes	platinum agents		
-unknown	2021-09-14	Non-Small Cell Lung Cancer	planned	therapies	chemotherapy		
-unknown	2021-09-14	Non-Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
-unknown	2021-09-14	Non-Small Cell Lung Cancer	planned	therapies	systemic therapy		
-unknown	2021-09-14	Non-Small Cell Lung Cancer	planned	drug_classes	microtubule inhibitors		
-unknown	2021-09-14	Non-Small Cell Lung Cancer	planned	drug_classes	taxanes		
-2021-10-15	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	microtubule inhibitors		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2021-10-15	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	platinum agents		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-10-15	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	taxanes		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2021-10-15	unknown	Non-Small Cell Lung Cancer	fact	drugs	cisplatin		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-10-15	unknown	Non-Small Cell Lung Cancer	fact	drugs	paclitaxel		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2021-10-15	2021-10-15	Non-Small Cell Lung Cancer	fact	lab_values	ALT high	43.148 U/L	http://loinc.org|1742-6
-2021-10-15	2021-10-15	Non-Small Cell Lung Cancer	fact	lab_values	AST normal	22.349 U/L	http://loinc.org|1920-8
-2021-10-15	2021-10-15	Non-Small Cell Lung Cancer	fact	lab_values	HCT normal	46.479 %	http://loinc.org|4544-3
-2021-10-15	2021-10-15	Non-Small Cell Lung Cancer	fact	lab_values	Hb normal	14.038 g/dL	http://loinc.org|718-7
-2021-10-15	2021-10-15	Non-Small Cell Lung Cancer	fact	lab_values	RBC normal	4.7413 10*6/uL	http://loinc.org|789-8
-2021-10-15	2021-10-15	Non-Small Cell Lung Cancer	fact	lab_values	WBC normal	4.4184 10*3/uL	http://loinc.org|6690-2
-2021-10-15	2021-10-15	Non-Small Cell Lung Cancer	fact	lab_values	albumin normal	3.8081 g/dL	http://loinc.org|1751-7
-2021-10-15	2021-10-15	Non-Small Cell Lung Cancer	fact	lab_values	alkaline phosphatase value reported	70.475 U/L	http://loinc.org|6768-6
-2021-10-15	2021-10-15	Non-Small Cell Lung Cancer	fact	lab_values	bilirubin normal	0.70203 mg/dL	http://loinc.org|1975-2
-2021-10-15	2021-10-15	Non-Small Cell Lung Cancer	fact	lab_values	creatinine high	2.8067 mg/dL	http://loinc.org|38483-4
-2021-10-15	2021-10-15	Non-Small Cell Lung Cancer	fact	lab_values	inadequate GFR	20.011 mL/min	http://loinc.org|33914-3
-2021-10-15	2021-10-15	Non-Small Cell Lung Cancer	fact	lab_values	platelet count normal	329.54 10*3/uL	http://loinc.org|777-3
-2021-10-15	2021-10-15	Non-Small Cell Lung Cancer	fact	lab_values	urine protein high	Urine protein test = +++ (finding)	http://loinc.org|20454-5
-2021-10-15	2021-10-15	Non-Small Cell Lung Cancer	fact	lab_values	urine protein high	381.59 mg/dL	http://loinc.org|5804-0
-2021-10-15	unknown	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-10-15	2021-10-15	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
-2021-10-15	unknown	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-10-15	2021-10-15	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2021-10-15	2021-10-15	Non-Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2021-10-15	unknown	Non-Small Cell Lung Cancer	fact	therapies	systemic therapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-unknown	2021-10-15	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
-unknown	2021-10-15	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		
-unknown	2021-10-15	Non-Small Cell Lung Cancer	fact	therapies	radiation therapy		
-unknown	2021-10-15	Non-Small Cell Lung Cancer	planned	drugs	cisplatin		
-unknown	2021-10-15	Non-Small Cell Lung Cancer	planned	drugs	paclitaxel		
-unknown	2021-10-15	Non-Small Cell Lung Cancer	planned	drug_classes	platinum agents		
-unknown	2021-10-15	Non-Small Cell Lung Cancer	planned	therapies	chemotherapy		
-unknown	2021-10-15	Non-Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
-unknown	2021-10-15	Non-Small Cell Lung Cancer	planned	therapies	systemic therapy		
-unknown	2021-10-15	Non-Small Cell Lung Cancer	planned	drug_classes	microtubule inhibitors		
-unknown	2021-10-15	Non-Small Cell Lung Cancer	planned	drug_classes	taxanes		
-2021-11-17	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	microtubule inhibitors		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2021-11-17	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	platinum agents		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-11-17	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	taxanes		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2021-11-17	unknown	Non-Small Cell Lung Cancer	fact	drugs	cisplatin		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-11-17	unknown	Non-Small Cell Lung Cancer	fact	drugs	paclitaxel		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2021-11-17	2021-11-17	Non-Small Cell Lung Cancer	fact	lab_values	ALT normal	31.103 U/L	http://loinc.org|1742-6
-2021-11-17	2021-11-17	Non-Small Cell Lung Cancer	fact	lab_values	AST normal	28.55 U/L	http://loinc.org|1920-8
-2021-11-17	2021-11-17	Non-Small Cell Lung Cancer	fact	lab_values	HCT normal	46.144 %	http://loinc.org|4544-3
-2021-11-17	2021-11-17	Non-Small Cell Lung Cancer	fact	lab_values	Hb normal	15.811 g/dL	http://loinc.org|718-7
-2021-11-17	2021-11-17	Non-Small Cell Lung Cancer	fact	lab_values	RBC normal	4.7423 10*6/uL	http://loinc.org|789-8
-2021-11-17	2021-11-17	Non-Small Cell Lung Cancer	fact	lab_values	WBC low	0.6058 10*3/uL	http://loinc.org|6690-2
-2021-11-17	2021-11-17	Non-Small Cell Lung Cancer	fact	lab_values	albumin normal	4.7075 g/dL	http://loinc.org|1751-7
-2021-11-17	2021-11-17	Non-Small Cell Lung Cancer	fact	lab_values	alkaline phosphatase value reported	139.73 U/L	http://loinc.org|6768-6
-2021-11-17	2021-11-17	Non-Small Cell Lung Cancer	fact	lab_values	bilirubin normal	0.77895 mg/dL	http://loinc.org|1975-2
-2021-11-17	2021-11-17	Non-Small Cell Lung Cancer	fact	lab_values	creatinine high	3.4559 mg/dL	http://loinc.org|38483-4
-2021-11-17	2021-11-17	Non-Small Cell Lung Cancer	fact	lab_values	inadequate GFR	26.816 mL/min	http://loinc.org|33914-3
-2021-11-17	2021-11-17	Non-Small Cell Lung Cancer	fact	lab_values	platelet count normal	310.73 10*3/uL	http://loinc.org|777-3
-2021-11-17	2021-11-17	Non-Small Cell Lung Cancer	fact	lab_values	urine protein high	Urine protein test = +++ (finding)	http://loinc.org|20454-5
-2021-11-17	2021-11-17	Non-Small Cell Lung Cancer	fact	lab_values	urine protein high	332.28 mg/dL	http://loinc.org|5804-0
-2021-11-17	2021-11-17	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
-2021-11-17	unknown	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-11-17	unknown	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-11-17	2021-11-17	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2021-11-17	2021-11-17	Non-Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2021-11-17	unknown	Non-Small Cell Lung Cancer	fact	therapies	systemic therapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-unknown	2021-11-17	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
-unknown	2021-11-17	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		
-unknown	2021-11-17	Non-Small Cell Lung Cancer	fact	therapies	radiation therapy		
-unknown	2021-11-17	Non-Small Cell Lung Cancer	planned	drugs	cisplatin		
-unknown	2021-11-17	Non-Small Cell Lung Cancer	planned	drug_classes	platinum agents		
-unknown	2021-11-17	Non-Small Cell Lung Cancer	planned	therapies	chemotherapy		
-unknown	2021-11-17	Non-Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
-unknown	2021-11-17	Non-Small Cell Lung Cancer	planned	therapies	systemic therapy		
-unknown	2021-11-17	Non-Small Cell Lung Cancer	planned	drugs	paclitaxel		
-unknown	2021-11-17	Non-Small Cell Lung Cancer	planned	drug_classes	microtubule inhibitors		
-unknown	2021-11-17	Non-Small Cell Lung Cancer	planned	drug_classes	taxanes		
-unknown	2021-11-17	Non-Small Cell Lung Cancer	planned	therapies	chemotherapy		
-unknown	2021-11-17	Non-Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
-unknown	2021-11-17	Non-Small Cell Lung Cancer	planned	therapies	systemic therapy		
-2021-12-16	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	microtubule inhibitors		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2021-12-16	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	platinum agents		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-12-16	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	taxanes		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2021-12-16	unknown	Non-Small Cell Lung Cancer	fact	drugs	cisplatin		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-12-16	unknown	Non-Small Cell Lung Cancer	fact	drugs	paclitaxel		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2021-12-16	2021-12-16	Non-Small Cell Lung Cancer	fact	lab_values	ALT high	48.397 U/L	http://loinc.org|1742-6
-2021-12-16	2021-12-16	Non-Small Cell Lung Cancer	fact	lab_values	AST normal	37.983 U/L	http://loinc.org|1920-8
-2021-12-16	2021-12-16	Non-Small Cell Lung Cancer	fact	lab_values	HCT normal	39.433 %	http://loinc.org|4544-3
-2021-12-16	2021-12-16	Non-Small Cell Lung Cancer	fact	lab_values	Hb normal	15.968 g/dL	http://loinc.org|718-7
-2021-12-16	2021-12-16	Non-Small Cell Lung Cancer	fact	lab_values	RBC normal	4.8157 10*6/uL	http://loinc.org|789-8
-2021-12-16	2021-12-16	Non-Small Cell Lung Cancer	fact	lab_values	WBC low	3.4147 10*3/uL	http://loinc.org|6690-2
-2021-12-16	2021-12-16	Non-Small Cell Lung Cancer	fact	lab_values	albumin normal	4.7809 g/dL	http://loinc.org|1751-7
-2021-12-16	2021-12-16	Non-Small Cell Lung Cancer	fact	lab_values	alkaline phosphatase value reported	61.024 U/L	http://loinc.org|6768-6
-2021-12-16	2021-12-16	Non-Small Cell Lung Cancer	fact	lab_values	bilirubin normal	1.0206 mg/dL	http://loinc.org|1975-2
-2021-12-16	2021-12-16	Non-Small Cell Lung Cancer	fact	lab_values	creatinine high	3.0079 mg/dL	http://loinc.org|38483-4
-2021-12-16	2021-12-16	Non-Small Cell Lung Cancer	fact	lab_values	inadequate GFR	13.298 mL/min	http://loinc.org|33914-3
-2021-12-16	2021-12-16	Non-Small Cell Lung Cancer	fact	lab_values	platelet count normal	253.04 10*3/uL	http://loinc.org|777-3
-2021-12-16	2021-12-16	Non-Small Cell Lung Cancer	fact	lab_values	urine protein high	445.03 mg/dL	http://loinc.org|5804-0
-2021-12-16	2021-12-16	Non-Small Cell Lung Cancer	fact	lab_values	urine protein high	Urine protein test = +++ (finding)	http://loinc.org|20454-5
-2021-12-16	2021-12-16	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
-2021-12-16	unknown	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-12-16	2021-12-16	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2021-12-16	unknown	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2021-12-16	2021-12-16	Non-Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2021-12-16	unknown	Non-Small Cell Lung Cancer	fact	therapies	systemic therapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-unknown	2021-12-16	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
-unknown	2021-12-16	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		
-unknown	2021-12-16	Non-Small Cell Lung Cancer	fact	therapies	radiation therapy		
-unknown	2021-12-16	Non-Small Cell Lung Cancer	planned	drugs	cisplatin		
-unknown	2021-12-16	Non-Small Cell Lung Cancer	planned	drug_classes	platinum agents		
-unknown	2021-12-16	Non-Small Cell Lung Cancer	planned	therapies	chemotherapy		
-unknown	2021-12-16	Non-Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
-unknown	2021-12-16	Non-Small Cell Lung Cancer	planned	therapies	systemic therapy		
-unknown	2021-12-16	Non-Small Cell Lung Cancer	planned	drugs	paclitaxel		
-unknown	2021-12-16	Non-Small Cell Lung Cancer	planned	drug_classes	microtubule inhibitors		
-unknown	2021-12-16	Non-Small Cell Lung Cancer	planned	drug_classes	taxanes		
-unknown	2021-12-16	Non-Small Cell Lung Cancer	planned	therapies	chemotherapy		
-unknown	2021-12-16	Non-Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
-unknown	2021-12-16	Non-Small Cell Lung Cancer	planned	therapies	systemic therapy		
-2022-01-14	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	microtubule inhibitors		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2022-01-14	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	platinum agents		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2022-01-14	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	taxanes		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2022-01-14	unknown	Non-Small Cell Lung Cancer	fact	drugs	cisplatin		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2022-01-14	unknown	Non-Small Cell Lung Cancer	fact	drugs	paclitaxel		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2022-01-14	2022-01-14	Non-Small Cell Lung Cancer	fact	lab_values	ALT normal	32.044 U/L	http://loinc.org|1742-6
-2022-01-14	2022-01-14	Non-Small Cell Lung Cancer	fact	lab_values	AST normal	23.416 U/L	http://loinc.org|1920-8
-2022-01-14	2022-01-14	Non-Small Cell Lung Cancer	fact	lab_values	HCT normal	46.817 %	http://loinc.org|4544-3
-2022-01-14	2022-01-14	Non-Small Cell Lung Cancer	fact	lab_values	Hb low	13.345 g/dL	http://loinc.org|718-7
-2022-01-14	2022-01-14	Non-Small Cell Lung Cancer	fact	lab_values	RBC normal	4.4875 10*6/uL	http://loinc.org|789-8
-2022-01-14	2022-01-14	Non-Small Cell Lung Cancer	fact	lab_values	WBC low	1.298 10*3/uL	http://loinc.org|6690-2
-2022-01-14	2022-01-14	Non-Small Cell Lung Cancer	fact	lab_values	albumin high	5.0997 g/dL	http://loinc.org|1751-7
-2022-01-14	2022-01-14	Non-Small Cell Lung Cancer	fact	lab_values	alkaline phosphatase value reported	105.41 U/L	http://loinc.org|6768-6
-2022-01-14	2022-01-14	Non-Small Cell Lung Cancer	fact	lab_values	bilirubin normal	0.75109 mg/dL	http://loinc.org|1975-2
-2022-01-14	2022-01-14	Non-Small Cell Lung Cancer	fact	lab_values	creatinine high	3.3606 mg/dL	http://loinc.org|38483-4
-2022-01-14	2022-01-14	Non-Small Cell Lung Cancer	fact	lab_values	inadequate GFR	17.632 mL/min	http://loinc.org|33914-3
-2022-01-14	2022-01-14	Non-Small Cell Lung Cancer	fact	lab_values	platelet count normal	312.34 10*3/uL	http://loinc.org|777-3
-2022-01-14	2022-01-14	Non-Small Cell Lung Cancer	fact	lab_values	urine protein high	Urine protein test = +++ (finding)	http://loinc.org|20454-5
-2022-01-14	2022-01-14	Non-Small Cell Lung Cancer	fact	lab_values	urine protein high	270.31 mg/dL	http://loinc.org|5804-0
-2022-01-14	2022-01-14	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
-2022-01-14	unknown	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2022-01-14	2022-01-14	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2022-01-14	unknown	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2022-01-14	2022-01-14	Non-Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2022-01-14	unknown	Non-Small Cell Lung Cancer	fact	therapies	systemic therapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-unknown	2022-01-14	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
-unknown	2022-01-14	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		
-unknown	2022-01-14	Non-Small Cell Lung Cancer	fact	therapies	radiation therapy		
-unknown	2022-01-14	Non-Small Cell Lung Cancer	planned	drugs	cisplatin		
-unknown	2022-01-14	Non-Small Cell Lung Cancer	planned	drugs	paclitaxel		
-unknown	2022-01-14	Non-Small Cell Lung Cancer	planned	drug_classes	platinum agents		
-unknown	2022-01-14	Non-Small Cell Lung Cancer	planned	therapies	chemotherapy		
-unknown	2022-01-14	Non-Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
-unknown	2022-01-14	Non-Small Cell Lung Cancer	planned	therapies	systemic therapy		
-unknown	2022-01-14	Non-Small Cell Lung Cancer	planned	drug_classes	microtubule inhibitors		
-unknown	2022-01-14	Non-Small Cell Lung Cancer	planned	drug_classes	taxanes		
-2022-02-13	2022-02-13	Non-Small Cell Lung Cancer	fact	lab_values	ALT normal	24.239 U/L	http://loinc.org|1742-6
-2022-02-13	2022-02-13	Non-Small Cell Lung Cancer	fact	lab_values	AST normal	21.436 U/L	http://loinc.org|1920-8
-2022-02-13	2022-02-13	Non-Small Cell Lung Cancer	fact	lab_values	HCT low	35.377 %	http://loinc.org|4544-3
-2022-02-13	2022-02-13	Non-Small Cell Lung Cancer	fact	lab_values	Hb low	13.177 g/dL	http://loinc.org|718-7
-2022-02-13	2022-02-13	Non-Small Cell Lung Cancer	fact	lab_values	RBC low	3.962 10*6/uL	http://loinc.org|789-8
-2022-02-13	2022-02-13	Non-Small Cell Lung Cancer	fact	lab_values	WBC normal	4.6269 10*3/uL	http://loinc.org|6690-2
-2022-02-13	2022-02-13	Non-Small Cell Lung Cancer	fact	lab_values	albumin high	5.1283 g/dL	http://loinc.org|1751-7
-2022-02-13	2022-02-13	Non-Small Cell Lung Cancer	fact	lab_values	alkaline phosphatase value reported	107.13 U/L	http://loinc.org|6768-6
-2022-02-13	2022-02-13	Non-Small Cell Lung Cancer	fact	lab_values	bilirubin normal	0.83161 mg/dL	http://loinc.org|1975-2
-2022-02-13	2022-02-13	Non-Small Cell Lung Cancer	fact	lab_values	creatinine high	2.6371 mg/dL	http://loinc.org|38483-4
-2022-02-13	2022-02-13	Non-Small Cell Lung Cancer	fact	lab_values	inadequate GFR	14.503 mL/min	http://loinc.org|33914-3
-2022-02-13	2022-02-13	Non-Small Cell Lung Cancer	fact	lab_values	platelet count normal	185.16 10*3/uL	http://loinc.org|777-3
-2022-02-13	2022-02-13	Non-Small Cell Lung Cancer	fact	lab_values	urine protein high	379.78 mg/dL	http://loinc.org|5804-0
-2022-02-13	2022-02-13	Non-Small Cell Lung Cancer	fact	lab_values	urine protein high	Urine protein test = +++ (finding)	http://loinc.org|20454-5
-unknown	2022-02-13	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
-unknown	2022-02-13	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		
-unknown	2022-02-13	Non-Small Cell Lung Cancer	fact	therapies	radiation therapy		
-unknown	2022-02-13	Non-Small Cell Lung Cancer	planned	drugs	cisplatin		
-unknown	2022-02-13	Non-Small Cell Lung Cancer	planned	drugs	paclitaxel		
-unknown	2022-02-13	Non-Small Cell Lung Cancer	planned	drug_classes	platinum agents		
-unknown	2022-02-13	Non-Small Cell Lung Cancer	planned	therapies	chemotherapy		
-unknown	2022-02-13	Non-Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
-unknown	2022-02-13	Non-Small Cell Lung Cancer	planned	therapies	systemic therapy		
-unknown	2022-02-13	Non-Small Cell Lung Cancer	planned	drug_classes	microtubule inhibitors		
-unknown	2022-02-13	Non-Small Cell Lung Cancer	planned	drug_classes	taxanes		
-2022-02-14	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	microtubule inhibitors		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2022-02-14	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	platinum agents		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2022-02-14	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	taxanes		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2022-02-14	unknown	Non-Small Cell Lung Cancer	fact	drugs	cisplatin		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2022-02-14	unknown	Non-Small Cell Lung Cancer	fact	drugs	paclitaxel		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2022-02-14	unknown	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2022-02-14	2022-02-14	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
-2022-02-14	unknown	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2022-02-14	2022-02-14	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2022-02-14	2022-02-14	Non-Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2022-02-14	unknown	Non-Small Cell Lung Cancer	fact	therapies	systemic therapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2022-03-14	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	microtubule inhibitors		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2022-03-14	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	platinum agents		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2022-03-14	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	taxanes		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2022-03-14	unknown	Non-Small Cell Lung Cancer	fact	drugs	cisplatin		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2022-03-14	unknown	Non-Small Cell Lung Cancer	fact	drugs	paclitaxel		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2022-03-14	2022-03-14	Non-Small Cell Lung Cancer	fact	lab_values	ALT normal	35.294 U/L	http://loinc.org|1742-6
-2022-03-14	2022-03-14	Non-Small Cell Lung Cancer	fact	lab_values	AST normal	33.839 U/L	http://loinc.org|1920-8
-2022-03-14	2022-03-14	Non-Small Cell Lung Cancer	fact	lab_values	HCT normal	47.452 %	http://loinc.org|4544-3
-2022-03-14	2022-03-14	Non-Small Cell Lung Cancer	fact	lab_values	Hb normal	15.712 g/dL	http://loinc.org|718-7
-2022-03-14	2022-03-14	Non-Small Cell Lung Cancer	fact	lab_values	RBC normal	4.558 10*6/uL	http://loinc.org|789-8
-2022-03-14	2022-03-14	Non-Small Cell Lung Cancer	fact	lab_values	WBC normal	4.5382 10*3/uL	http://loinc.org|6690-2
-2022-03-14	2022-03-14	Non-Small Cell Lung Cancer	fact	lab_values	albumin normal	3.8219 g/dL	http://loinc.org|1751-7
-2022-03-14	2022-03-14	Non-Small Cell Lung Cancer	fact	lab_values	alkaline phosphatase value reported	71.356 U/L	http://loinc.org|6768-6
-2022-03-14	2022-03-14	Non-Small Cell Lung Cancer	fact	lab_values	bilirubin normal	0.50294 mg/dL	http://loinc.org|1975-2
-2022-03-14	2022-03-14	Non-Small Cell Lung Cancer	fact	lab_values	creatinine high	3.491 mg/dL	http://loinc.org|38483-4
-2022-03-14	2022-03-14	Non-Small Cell Lung Cancer	fact	lab_values	inadequate GFR	13.649 mL/min	http://loinc.org|33914-3
-2022-03-14	2022-03-14	Non-Small Cell Lung Cancer	fact	lab_values	platelet count normal	372.9 10*3/uL	http://loinc.org|777-3
-2022-03-14	2022-03-14	Non-Small Cell Lung Cancer	fact	lab_values	urine protein high	435.84 mg/dL	http://loinc.org|5804-0
-2022-03-14	2022-03-14	Non-Small Cell Lung Cancer	fact	lab_values	urine protein high	Urine protein test = +++ (finding)	http://loinc.org|20454-5
-2022-03-14	2022-03-14	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
-2022-03-14	unknown	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2022-03-14	unknown	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2022-03-14	2022-03-14	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2022-03-14	2022-03-14	Non-Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2022-03-14	unknown	Non-Small Cell Lung Cancer	fact	therapies	systemic therapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-unknown	2022-03-14	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
-unknown	2022-03-14	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		
-unknown	2022-03-14	Non-Small Cell Lung Cancer	fact	therapies	radiation therapy		
-unknown	2022-03-14	Non-Small Cell Lung Cancer	planned	drugs	cisplatin		
-unknown	2022-03-14	Non-Small Cell Lung Cancer	planned	drugs	paclitaxel		
-unknown	2022-03-14	Non-Small Cell Lung Cancer	planned	drug_classes	platinum agents		
-unknown	2022-03-14	Non-Small Cell Lung Cancer	planned	therapies	chemotherapy		
-unknown	2022-03-14	Non-Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
-unknown	2022-03-14	Non-Small Cell Lung Cancer	planned	therapies	systemic therapy		
-unknown	2022-03-14	Non-Small Cell Lung Cancer	planned	drug_classes	microtubule inhibitors		
-unknown	2022-03-14	Non-Small Cell Lung Cancer	planned	drug_classes	taxanes		
-2022-04-14	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	microtubule inhibitors		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2022-04-14	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	platinum agents		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2022-04-14	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	taxanes		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2022-04-14	unknown	Non-Small Cell Lung Cancer	fact	drugs	cisplatin		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2022-04-14	unknown	Non-Small Cell Lung Cancer	fact	drugs	paclitaxel		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2022-04-14	2022-04-14	Non-Small Cell Lung Cancer	fact	lab_values	ALT high	53.214 U/L	http://loinc.org|1742-6
-2022-04-14	2022-04-14	Non-Small Cell Lung Cancer	fact	lab_values	AST normal	19.488 U/L	http://loinc.org|1920-8
-2022-04-14	2022-04-14	Non-Small Cell Lung Cancer	fact	lab_values	HCT normal	43.463 %	http://loinc.org|4544-3
-2022-04-14	2022-04-14	Non-Small Cell Lung Cancer	fact	lab_values	Hb low	13.168 g/dL	http://loinc.org|718-7
-2022-04-14	2022-04-14	Non-Small Cell Lung Cancer	fact	lab_values	RBC normal	4.9932 10*6/uL	http://loinc.org|789-8
-2022-04-14	2022-04-14	Non-Small Cell Lung Cancer	fact	lab_values	WBC low	3.5445 10*3/uL	http://loinc.org|6690-2
-2022-04-14	2022-04-14	Non-Small Cell Lung Cancer	fact	lab_values	albumin normal	4.4599 g/dL	http://loinc.org|1751-7
-2022-04-14	2022-04-14	Non-Small Cell Lung Cancer	fact	lab_values	alkaline phosphatase value reported	134.41 U/L	http://loinc.org|6768-6
-2022-04-14	2022-04-14	Non-Small Cell Lung Cancer	fact	lab_values	bilirubin normal	0.9274 mg/dL	http://loinc.org|1975-2
-2022-04-14	2022-04-14	Non-Small Cell Lung Cancer	fact	lab_values	creatinine high	3.05 mg/dL	http://loinc.org|38483-4
-2022-04-14	2022-04-14	Non-Small Cell Lung Cancer	fact	lab_values	inadequate GFR	24.357 mL/min	http://loinc.org|33914-3
-2022-04-14	2022-04-14	Non-Small Cell Lung Cancer	fact	lab_values	platelet count normal	381.76 10*3/uL	http://loinc.org|777-3
-2022-04-14	2022-04-14	Non-Small Cell Lung Cancer	fact	lab_values	urine protein high	430.25 mg/dL	http://loinc.org|5804-0
-2022-04-14	2022-04-14	Non-Small Cell Lung Cancer	fact	lab_values	urine protein high	Urine protein test = +++ (finding)	http://loinc.org|20454-5
-2022-04-14	2022-04-14	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
-2022-04-14	unknown	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2022-04-14	2022-04-14	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2022-04-14	unknown	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2022-04-14	2022-04-14	Non-Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2022-04-14	unknown	Non-Small Cell Lung Cancer	fact	therapies	systemic therapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-unknown	2022-04-14	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
-unknown	2022-04-14	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		
-unknown	2022-04-14	Non-Small Cell Lung Cancer	fact	therapies	radiation therapy		
-unknown	2022-04-14	Non-Small Cell Lung Cancer	planned	drugs	cisplatin		
-unknown	2022-04-14	Non-Small Cell Lung Cancer	planned	drug_classes	platinum agents		
-unknown	2022-04-14	Non-Small Cell Lung Cancer	planned	therapies	chemotherapy		
-unknown	2022-04-14	Non-Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
-unknown	2022-04-14	Non-Small Cell Lung Cancer	planned	therapies	systemic therapy		
-unknown	2022-04-14	Non-Small Cell Lung Cancer	planned	drugs	paclitaxel		
-unknown	2022-04-14	Non-Small Cell Lung Cancer	planned	drug_classes	microtubule inhibitors		
-unknown	2022-04-14	Non-Small Cell Lung Cancer	planned	drug_classes	taxanes		
-unknown	2022-04-14	Non-Small Cell Lung Cancer	planned	therapies	chemotherapy		
-unknown	2022-04-14	Non-Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
-unknown	2022-04-14	Non-Small Cell Lung Cancer	planned	therapies	systemic therapy		
-2022-05-15	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	microtubule inhibitors		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2022-05-15	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	platinum agents		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2022-05-15	unknown	Non-Small Cell Lung Cancer	fact	drug_classes	taxanes		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2022-05-15	unknown	Non-Small Cell Lung Cancer	fact	drugs	cisplatin		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2022-05-15	unknown	Non-Small Cell Lung Cancer	fact	drugs	paclitaxel		http://www.nlm.nih.gov/research/umls/rxnorm|583214
-2022-05-15	2022-05-15	Non-Small Cell Lung Cancer	fact	lab_values	ALT normal	31.936 U/L	http://loinc.org|1742-6
-2022-05-15	2022-05-15	Non-Small Cell Lung Cancer	fact	lab_values	AST normal	16.793 U/L	http://loinc.org|1920-8
-2022-05-15	2022-05-15	Non-Small Cell Lung Cancer	fact	lab_values	HCT normal	47.296 %	http://loinc.org|4544-3
-2022-05-15	2022-05-15	Non-Small Cell Lung Cancer	fact	lab_values	Hb normal	13.614 g/dL	http://loinc.org|718-7
-2022-05-15	2022-05-15	Non-Small Cell Lung Cancer	fact	lab_values	RBC normal	4.6475 10*6/uL	http://loinc.org|789-8
-2022-05-15	2022-05-15	Non-Small Cell Lung Cancer	fact	lab_values	WBC low	1.9627 10*3/uL	http://loinc.org|6690-2
-2022-05-15	2022-05-15	Non-Small Cell Lung Cancer	fact	lab_values	albumin normal	3.5272 g/dL	http://loinc.org|1751-7
-2022-05-15	2022-05-15	Non-Small Cell Lung Cancer	fact	lab_values	alkaline phosphatase value reported	110.97 U/L	http://loinc.org|6768-6
-2022-05-15	2022-05-15	Non-Small Cell Lung Cancer	fact	lab_values	bilirubin normal	0.97382 mg/dL	http://loinc.org|1975-2
-2022-05-15	2022-05-15	Non-Small Cell Lung Cancer	fact	lab_values	creatinine high	2.9645 mg/dL	http://loinc.org|38483-4
-2022-05-15	2022-05-15	Non-Small Cell Lung Cancer	fact	lab_values	inadequate GFR	18.198 mL/min	http://loinc.org|33914-3
-2022-05-15	2022-05-15	Non-Small Cell Lung Cancer	fact	lab_values	platelet count normal	265.66 10*3/uL	http://loinc.org|777-3
-2022-05-15	2022-05-15	Non-Small Cell Lung Cancer	fact	lab_values	urine protein high	Urine protein test = +++ (finding)	http://loinc.org|20454-5
-2022-05-15	2022-05-15	Non-Small Cell Lung Cancer	fact	lab_values	urine protein high	388.61 mg/dL	http://loinc.org|5804-0
-2022-05-15	2022-05-15	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://snomed.info/sct|703423002
-2022-05-15	unknown	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2022-05-15	unknown	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-2022-05-15	2022-05-15	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		http://snomed.info/sct|703423002
-2022-05-15	2022-05-15	Non-Small Cell Lung Cancer	fact	therapies	radiation therapy		http://snomed.info/sct|703423002
-2022-05-15	unknown	Non-Small Cell Lung Cancer	fact	therapies	systemic therapy		http://www.nlm.nih.gov/research/umls/rxnorm|1736854
-unknown	2022-05-15	Non-Small Cell Lung Cancer	fact	therapies	cancer-directed therapy		
-unknown	2022-05-15	Non-Small Cell Lung Cancer	fact	therapies	chemotherapy		
-unknown	2022-05-15	Non-Small Cell Lung Cancer	fact	therapies	radiation therapy		
-unknown	2022-05-15	Non-Small Cell Lung Cancer	planned	drugs	cisplatin		
-unknown	2022-05-15	Non-Small Cell Lung Cancer	planned	drug_classes	platinum agents		
-unknown	2022-05-15	Non-Small Cell Lung Cancer	planned	therapies	chemotherapy		
-unknown	2022-05-15	Non-Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
-unknown	2022-05-15	Non-Small Cell Lung Cancer	planned	therapies	systemic therapy		
-unknown	2022-05-15	Non-Small Cell Lung Cancer	planned	drugs	paclitaxel		
-unknown	2022-05-15	Non-Small Cell Lung Cancer	planned	drug_classes	microtubule inhibitors		
-unknown	2022-05-15	Non-Small Cell Lung Cancer	planned	drug_classes	taxanes		
-unknown	2022-05-15	Non-Small Cell Lung Cancer	planned	therapies	chemotherapy		
-unknown	2022-05-15	Non-Small Cell Lung Cancer	planned	therapies	cancer-directed therapy		
-unknown	2022-05-15	Non-Small Cell Lung Cancer	planned	therapies	systemic therapy		
-2022-05-20	2022-05-20	Non-Small Cell Lung Cancer	fact	age	age < 50		
-2022-05-20	2022-05-20	Non-Small Cell Lung Cancer	fact	gender	male		
+date	end_date	documented	cancer	episode_position	type	category	term	value	sequence	status	course_id	course_relationship
+2010-05-29	unknown	2010-05-29	unknown	1	fact	clinical_conditions	BMI high		~1			
+unknown	unknown	2021-06-07	Non-Small Cell Lung Cancer	1	fact	therapies	cancer-directed therapy		~1	received	C6	concurrent
+unknown	unknown	2021-06-07	Non-Small Cell Lung Cancer	1	fact	therapies	chemotherapy		~1	received	C6	concurrent
+unknown	unknown	2021-06-07	Non-Small Cell Lung Cancer	1	fact	therapies	radiation therapy		~1	received	C6	concurrent
+unknown	unknown	2022-02-13	Non-Small Cell Lung Cancer	1	fact	therapies	cancer-directed therapy		~1	received	C7	
+unknown	unknown	2022-02-13	Non-Small Cell Lung Cancer	1	fact	therapies	chemotherapy		~1	received	C7	
+unknown	unknown	2022-02-13	Non-Small Cell Lung Cancer	1	fact	therapies	radiation therapy		~1	received	C7	
+2014-08-30	unknown	2014-08-30	unknown	2	fact	clinical_conditions	BMI high	30.26 kg/m2	~2			
+2014-08-30	unknown	2014-08-30	unknown	2	fact	lab_values	HCT normal	44.76 %				
+2014-08-30	unknown	2014-08-30	unknown	2	fact	lab_values	Hb normal	16.509 g/dL				
+2014-08-30	unknown	2014-08-30	unknown	2	fact	lab_values	RBC normal	5.3133 10*6/uL				
+2014-08-30	unknown	2014-08-30	unknown	2	fact	lab_values	WBC normal	8.513 10*3/uL				
+2014-08-30	unknown	2014-08-30	unknown	2	fact	lab_values	platelet count normal	383.86 10*3/uL				
+2014-09-13	unknown	2014-09-13	unknown	3	fact	clinical_conditions	BMI high	30.26 kg/m2	~3			
+2014-10-04	unknown	2014-10-04	unknown	4	fact	clinical_conditions	BMI high	30.13 kg/m2	~4			
+2016-01-09	unknown	2016-01-09	unknown	5	fact	clinical_conditions	BMI high	28.27 kg/m2	~5			
+2016-09-17	unknown	2016-09-17	unknown	6	fact	clinical_conditions	BMI high	28.64 kg/m2	~6			
+2018-09-22	unknown	2018-09-22	unknown	7	fact	clinical_conditions	BMI high	29.73 kg/m2	~7			
+2020-09-26	unknown	2020-09-26	unknown	8	fact	clinical_conditions	BMI high	27.88 kg/m2	~8			
+2020-09-26	unknown	2020-09-26	unknown	8	fact	lab_values	HCT normal	46.388 %				
+2020-09-26	unknown	2020-09-26	unknown	8	fact	lab_values	Hb normal	14.13 g/dL				
+2020-09-26	unknown	2020-09-26	unknown	8	fact	lab_values	RBC normal	4.4758 10*6/uL				
+2020-09-26	unknown	2020-09-26	unknown	8	fact	lab_values	WBC low	3.7786 10*3/uL				
+2020-09-26	unknown	2020-09-26	unknown	8	fact	lab_values	platelet count normal	153.65 10*3/uL				
+2021-02-07	unknown	2021-02-07	Non-Small Cell Lung Cancer	9	fact	cancers	Lung Cancer					
+2021-02-07	unknown	2021-02-07	Non-Small Cell Lung Cancer	9	fact	cancers	Non-Small Cell Lung Cancer					
+2021-02-07	unknown	2021-02-07	Non-Small Cell Lung Cancer	9	fact	cancers	Solid Tumor					
+2021-02-07	unknown	2021-02-07	Non-Small Cell Lung Cancer	9	fact	clinical_conditions	anemia		#?			
+2021-02-07	unknown	2021-02-07	Non-Small Cell Lung Cancer	9	fact	histologies	non-small cell					
+2021-02-07	unknown	2021-02-07	Non-Small Cell Lung Cancer	9	fact	lab_values	HCT low	31.9 %				
+2021-02-07	unknown	2021-02-07	Non-Small Cell Lung Cancer	9	fact	lab_values	Hb low	10.647 g/dL				
+2021-02-07	unknown	2021-02-07	Non-Small Cell Lung Cancer	9	fact	lab_values	RBC normal	4.5536 10*6/uL				
+2021-02-07	unknown	2021-02-07	Non-Small Cell Lung Cancer	9	fact	lab_values	WBC low	3.5187 10*3/uL				
+2021-02-07	unknown	2021-02-07	Non-Small Cell Lung Cancer	9	fact	lab_values	platelet count normal	272.31 10*3/uL				
+2021-02-08	unknown	2021-02-08	Non-Small Cell Lung Cancer	10	fact	ajcc_m	M0					
+2021-02-08	unknown	2021-02-08	Non-Small Cell Lung Cancer	10	fact	ajcc_n	N0					
+2021-02-08	unknown	2021-02-08	Non-Small Cell Lung Cancer	10	fact	cancers	Lung Cancer					
+2021-02-08	unknown	2021-02-08	Non-Small Cell Lung Cancer	10	fact	cancers	Non-Small Cell Lung Cancer					
+2021-02-08	unknown	2021-02-08	Non-Small Cell Lung Cancer	10	fact	cancers	Solid Tumor					
+2021-02-08	unknown	2021-02-08	Non-Small Cell Lung Cancer	10	fact	histologies	non-small cell					
+2021-02-08	unknown	2021-02-08	Non-Small Cell Lung Cancer	10	fact	solid_tumor_extent	no distant metastases					
+2021-02-08	unknown	2021-02-08	Non-Small Cell Lung Cancer	10	fact	solid_tumor_extent	regional lymph node(s) negative					
+2021-02-08	unknown	2021-02-08	Non-Small Cell Lung Cancer	10	fact	stages	Stage I					
+unknown	unknown	2021-02-08	Non-Small Cell Lung Cancer	10	planned	unclassified	The patient was placed on a careplan: - terminal care			planned		single
+2021-02-09	unknown	2021-02-09	Non-Small Cell Lung Cancer	11	fact	lab_values	ALT high	59.609 U/L				
+2021-02-09	unknown	2021-02-09	Non-Small Cell Lung Cancer	11	fact	lab_values	AST normal	15.992 U/L				
+2021-02-09	unknown	2021-02-09	Non-Small Cell Lung Cancer	11	fact	lab_values	HCT normal	39.569 %				
+2021-02-09	unknown	2021-02-09	Non-Small Cell Lung Cancer	11	fact	lab_values	Hb normal	16.037 g/dL				
+2021-02-09	unknown	2021-02-09	Non-Small Cell Lung Cancer	11	fact	lab_values	RBC normal	4.0843 10*6/uL				
+2021-02-09	unknown	2021-02-09	Non-Small Cell Lung Cancer	11	fact	lab_values	WBC normal	4.962 10*3/uL				
+2021-02-09	unknown	2021-02-09	Non-Small Cell Lung Cancer	11	fact	lab_values	albumin normal	4.3209 g/dL				
+2021-02-09	unknown	2021-02-09	Non-Small Cell Lung Cancer	11	fact	lab_values	alkaline phosphatase value reported	59.336 U/L				
+2021-02-09	unknown	2021-02-09	Non-Small Cell Lung Cancer	11	fact	lab_values	bilirubin normal	1.0695 mg/dL				
+2021-02-09	unknown	2021-02-09	Non-Small Cell Lung Cancer	11	fact	lab_values	creatinine high	2.882 mg/dL				
+2021-02-09	unknown	2021-02-09	Non-Small Cell Lung Cancer	11	fact	lab_values	inadequate GFR	9.5362 mL/min				
+2021-02-09	unknown	2021-02-09	Non-Small Cell Lung Cancer	11	fact	lab_values	platelet count normal	411.88 10*3/uL				
+2021-02-09	unknown	2021-02-09	Non-Small Cell Lung Cancer	11	fact	lab_values	urine protein high	284.84 mg/dL				
+2021-02-09	unknown	2021-02-09	Non-Small Cell Lung Cancer	11	fact	lab_values	urine protein high	Urine protein test = +++ (finding)				
+2021-02-09	2021-02-09	2021-02-09	Non-Small Cell Lung Cancer	11	fact	therapies	cancer-directed therapy		~1	received		
+2021-02-09	2021-02-09	2021-02-09	Non-Small Cell Lung Cancer	11	fact	therapies	chemotherapy		~1	received		
+2021-02-09	2021-02-09	2021-02-09	Non-Small Cell Lung Cancer	11	fact	therapies	radiation therapy		~1	received		
+unknown	unknown	2021-02-09	Non-Small Cell Lung Cancer	11	fact	therapies	cancer-directed therapy		~1	received	C14	
+unknown	unknown	2021-02-09	Non-Small Cell Lung Cancer	11	fact	therapies	chemotherapy		~1	received	C14	
+unknown	unknown	2021-02-09	Non-Small Cell Lung Cancer	11	fact	therapies	radiation therapy		~1	received	C14	
+unknown	unknown	2021-02-09	Non-Small Cell Lung Cancer	11	planned	drugs	cisplatin			planned		
+unknown	unknown	2021-02-09	Non-Small Cell Lung Cancer	11	planned	drug_classes	platinum agents			planned		
+unknown	unknown	2021-02-09	Non-Small Cell Lung Cancer	11	planned	therapies	chemotherapy			planned		
+unknown	unknown	2021-02-09	Non-Small Cell Lung Cancer	11	planned	therapies	cancer-directed therapy			planned		
+unknown	unknown	2021-02-09	Non-Small Cell Lung Cancer	11	planned	therapies	systemic therapy			planned		
+unknown	unknown	2021-02-09	Non-Small Cell Lung Cancer	11	planned	drugs	paclitaxel			planned		
+unknown	unknown	2021-02-09	Non-Small Cell Lung Cancer	11	planned	drug_classes	microtubule inhibitors			planned		
+unknown	unknown	2021-02-09	Non-Small Cell Lung Cancer	11	planned	drug_classes	taxanes			planned		
+unknown	unknown	2021-02-09	Non-Small Cell Lung Cancer	11	planned	therapies	chemotherapy			planned		
+unknown	unknown	2021-02-09	Non-Small Cell Lung Cancer	11	planned	therapies	cancer-directed therapy			planned		
+unknown	unknown	2021-02-09	Non-Small Cell Lung Cancer	11	planned	therapies	systemic therapy			planned		
+2021-02-09	unknown	unknown	Non-Small Cell Lung Cancer	11	fact	drug_classes	microtubule inhibitors			completed		
+2021-02-09	unknown	unknown	Non-Small Cell Lung Cancer	11	fact	drug_classes	platinum agents			completed		
+2021-02-09	unknown	unknown	Non-Small Cell Lung Cancer	11	fact	drug_classes	taxanes			completed		
+2021-02-09	unknown	unknown	Non-Small Cell Lung Cancer	11	fact	drugs	cisplatin			completed		
+2021-02-09	unknown	unknown	Non-Small Cell Lung Cancer	11	fact	drugs	paclitaxel			completed		
+2021-02-09	unknown	unknown	Non-Small Cell Lung Cancer	11	fact	therapies	cancer-directed therapy			completed		
+2021-02-09	unknown	unknown	Non-Small Cell Lung Cancer	11	fact	therapies	chemotherapy		~1	completed		
+2021-02-09	unknown	unknown	Non-Small Cell Lung Cancer	11	fact	therapies	systemic therapy			completed		
+unknown	unknown	2021-02-20	Non-Small Cell Lung Cancer	12	fact	therapies	hospice care		~1	received		
+2021-02-20	2021-02-20	unknown	Non-Small Cell Lung Cancer	12	fact	therapies	hospice care		~1	completed		
+2021-02-21	2021-02-21	unknown	Non-Small Cell Lung Cancer	13	fact	therapies	hospice care		~2	completed		
+2021-02-22	2021-02-22	unknown	Non-Small Cell Lung Cancer	14	fact	therapies	hospice care		~3	completed		
+2021-02-23	2021-02-23	unknown	Non-Small Cell Lung Cancer	15	fact	therapies	hospice care		~4	completed		
+2021-02-24	2021-02-24	unknown	Non-Small Cell Lung Cancer	16	fact	therapies	hospice care		~5	completed		
+2021-03-10	unknown	2021-03-10	Non-Small Cell Lung Cancer	17	fact	lab_values	ALT high	52.564 U/L				
+2021-03-10	unknown	2021-03-10	Non-Small Cell Lung Cancer	17	fact	lab_values	AST normal	16.444 U/L				
+2021-03-10	unknown	2021-03-10	Non-Small Cell Lung Cancer	17	fact	lab_values	HCT normal	37.153 %				
+2021-03-10	unknown	2021-03-10	Non-Small Cell Lung Cancer	17	fact	lab_values	Hb normal	17.492 g/dL				
+2021-03-10	unknown	2021-03-10	Non-Small Cell Lung Cancer	17	fact	lab_values	RBC normal	4.3729 10*6/uL				
+2021-03-10	unknown	2021-03-10	Non-Small Cell Lung Cancer	17	fact	lab_values	WBC low	0.5184 10*3/uL				
+2021-03-10	unknown	2021-03-10	Non-Small Cell Lung Cancer	17	fact	lab_values	albumin normal	4.7564 g/dL				
+2021-03-10	unknown	2021-03-10	Non-Small Cell Lung Cancer	17	fact	lab_values	alkaline phosphatase value reported	103.16 U/L				
+2021-03-10	unknown	2021-03-10	Non-Small Cell Lung Cancer	17	fact	lab_values	bilirubin normal	0.61651 mg/dL				
+2021-03-10	unknown	2021-03-10	Non-Small Cell Lung Cancer	17	fact	lab_values	creatinine high	2.6334 mg/dL				
+2021-03-10	unknown	2021-03-10	Non-Small Cell Lung Cancer	17	fact	lab_values	inadequate GFR	13.036 mL/min				
+2021-03-10	unknown	2021-03-10	Non-Small Cell Lung Cancer	17	fact	lab_values	platelet count normal	432.66 10*3/uL				
+2021-03-10	unknown	2021-03-10	Non-Small Cell Lung Cancer	17	fact	lab_values	urine protein high	367.37 mg/dL				
+2021-03-10	unknown	2021-03-10	Non-Small Cell Lung Cancer	17	fact	lab_values	urine protein high	Urine protein test = +++ (finding)				
+2021-03-10	2021-03-10	2021-03-10	Non-Small Cell Lung Cancer	17	fact	therapies	cancer-directed therapy		~2	received		
+2021-03-10	2021-03-10	2021-03-10	Non-Small Cell Lung Cancer	17	fact	therapies	chemotherapy		~2	received		
+2021-03-10	2021-03-10	2021-03-10	Non-Small Cell Lung Cancer	17	fact	therapies	radiation therapy		~2	received		
+unknown	unknown	2021-03-10	Non-Small Cell Lung Cancer	17	fact	therapies	cancer-directed therapy		~2	received	C11	concurrent
+unknown	unknown	2021-03-10	Non-Small Cell Lung Cancer	17	fact	therapies	chemotherapy		~2	received	C11	concurrent
+unknown	unknown	2021-03-10	Non-Small Cell Lung Cancer	17	fact	therapies	radiation therapy		~2	received	C11	concurrent
+unknown	unknown	2021-03-10	Non-Small Cell Lung Cancer	17	planned	drugs	cisplatin			planned		
+unknown	unknown	2021-03-10	Non-Small Cell Lung Cancer	17	planned	drugs	paclitaxel			planned		
+unknown	unknown	2021-03-10	Non-Small Cell Lung Cancer	17	planned	drug_classes	platinum agents			planned		
+unknown	unknown	2021-03-10	Non-Small Cell Lung Cancer	17	planned	therapies	chemotherapy			planned		
+unknown	unknown	2021-03-10	Non-Small Cell Lung Cancer	17	planned	therapies	cancer-directed therapy			planned		
+unknown	unknown	2021-03-10	Non-Small Cell Lung Cancer	17	planned	therapies	systemic therapy			planned		
+unknown	unknown	2021-03-10	Non-Small Cell Lung Cancer	17	planned	drug_classes	microtubule inhibitors			planned		
+unknown	unknown	2021-03-10	Non-Small Cell Lung Cancer	17	planned	drug_classes	taxanes			planned		
+2021-03-10	unknown	unknown	Non-Small Cell Lung Cancer	17	fact	drug_classes	microtubule inhibitors			completed		
+2021-03-10	unknown	unknown	Non-Small Cell Lung Cancer	17	fact	drug_classes	platinum agents			completed		
+2021-03-10	unknown	unknown	Non-Small Cell Lung Cancer	17	fact	drug_classes	taxanes			completed		
+2021-03-10	unknown	unknown	Non-Small Cell Lung Cancer	17	fact	drugs	cisplatin			completed		
+2021-03-10	unknown	unknown	Non-Small Cell Lung Cancer	17	fact	drugs	paclitaxel			completed		
+2021-03-10	unknown	unknown	Non-Small Cell Lung Cancer	17	fact	therapies	cancer-directed therapy			completed		
+2021-03-10	unknown	unknown	Non-Small Cell Lung Cancer	17	fact	therapies	chemotherapy		~2	completed		
+2021-03-10	unknown	unknown	Non-Small Cell Lung Cancer	17	fact	therapies	systemic therapy			completed		
+2021-04-07	unknown	2021-04-07	Non-Small Cell Lung Cancer	18	fact	lab_values	ALT normal	34.222 U/L				
+2021-04-07	unknown	2021-04-07	Non-Small Cell Lung Cancer	18	fact	lab_values	AST normal	10.85 U/L				
+2021-04-07	unknown	2021-04-07	Non-Small Cell Lung Cancer	18	fact	lab_values	HCT normal	45.045 %				
+2021-04-07	unknown	2021-04-07	Non-Small Cell Lung Cancer	18	fact	lab_values	Hb normal	13.641 g/dL				
+2021-04-07	unknown	2021-04-07	Non-Small Cell Lung Cancer	18	fact	lab_values	RBC normal	5.0677 10*6/uL				
+2021-04-07	unknown	2021-04-07	Non-Small Cell Lung Cancer	18	fact	lab_values	WBC low	0.84738 10*3/uL				
+2021-04-07	unknown	2021-04-07	Non-Small Cell Lung Cancer	18	fact	lab_values	albumin normal	4.0058 g/dL				
+2021-04-07	unknown	2021-04-07	Non-Small Cell Lung Cancer	18	fact	lab_values	alkaline phosphatase value reported	56.204 U/L				
+2021-04-07	unknown	2021-04-07	Non-Small Cell Lung Cancer	18	fact	lab_values	bilirubin normal	1.1329 mg/dL				
+2021-04-07	unknown	2021-04-07	Non-Small Cell Lung Cancer	18	fact	lab_values	creatinine high	3.435 mg/dL				
+2021-04-07	unknown	2021-04-07	Non-Small Cell Lung Cancer	18	fact	lab_values	inadequate GFR	11.08 mL/min				
+2021-04-07	unknown	2021-04-07	Non-Small Cell Lung Cancer	18	fact	lab_values	platelet count normal	176.32 10*3/uL				
+2021-04-07	unknown	2021-04-07	Non-Small Cell Lung Cancer	18	fact	lab_values	urine protein high	Urine protein test = +++ (finding)				
+2021-04-07	unknown	2021-04-07	Non-Small Cell Lung Cancer	18	fact	lab_values	urine protein high	313.99 mg/dL				
+2021-04-07	2021-04-07	2021-04-07	Non-Small Cell Lung Cancer	18	fact	therapies	cancer-directed therapy		~3	received		
+2021-04-07	2021-04-07	2021-04-07	Non-Small Cell Lung Cancer	18	fact	therapies	chemotherapy		~3	received		
+2021-04-07	2021-04-07	2021-04-07	Non-Small Cell Lung Cancer	18	fact	therapies	radiation therapy		~3	received		
+unknown	unknown	2021-04-07	Non-Small Cell Lung Cancer	18	fact	therapies	cancer-directed therapy		~3	received	C2	concurrent
+unknown	unknown	2021-04-07	Non-Small Cell Lung Cancer	18	fact	therapies	chemotherapy		~3	received	C2	concurrent
+unknown	unknown	2021-04-07	Non-Small Cell Lung Cancer	18	fact	therapies	radiation therapy		~3	received	C2	concurrent
+unknown	unknown	2021-04-07	Non-Small Cell Lung Cancer	18	planned	drugs	cisplatin			planned		
+unknown	unknown	2021-04-07	Non-Small Cell Lung Cancer	18	planned	drug_classes	platinum agents			planned		
+unknown	unknown	2021-04-07	Non-Small Cell Lung Cancer	18	planned	therapies	chemotherapy			planned		
+unknown	unknown	2021-04-07	Non-Small Cell Lung Cancer	18	planned	therapies	cancer-directed therapy			planned		
+unknown	unknown	2021-04-07	Non-Small Cell Lung Cancer	18	planned	therapies	systemic therapy			planned		
+unknown	unknown	2021-04-07	Non-Small Cell Lung Cancer	18	planned	drugs	paclitaxel			planned		
+unknown	unknown	2021-04-07	Non-Small Cell Lung Cancer	18	planned	drug_classes	microtubule inhibitors			planned		
+unknown	unknown	2021-04-07	Non-Small Cell Lung Cancer	18	planned	drug_classes	taxanes			planned		
+unknown	unknown	2021-04-07	Non-Small Cell Lung Cancer	18	planned	therapies	chemotherapy			planned		
+unknown	unknown	2021-04-07	Non-Small Cell Lung Cancer	18	planned	therapies	cancer-directed therapy			planned		
+unknown	unknown	2021-04-07	Non-Small Cell Lung Cancer	18	planned	therapies	systemic therapy			planned		
+2021-04-07	unknown	unknown	Non-Small Cell Lung Cancer	18	fact	drug_classes	microtubule inhibitors			completed		
+2021-04-07	unknown	unknown	Non-Small Cell Lung Cancer	18	fact	drug_classes	platinum agents			completed		
+2021-04-07	unknown	unknown	Non-Small Cell Lung Cancer	18	fact	drug_classes	taxanes			completed		
+2021-04-07	unknown	unknown	Non-Small Cell Lung Cancer	18	fact	drugs	cisplatin			completed		
+2021-04-07	unknown	unknown	Non-Small Cell Lung Cancer	18	fact	drugs	paclitaxel			completed		
+2021-04-07	unknown	unknown	Non-Small Cell Lung Cancer	18	fact	therapies	cancer-directed therapy			completed		
+2021-04-07	unknown	unknown	Non-Small Cell Lung Cancer	18	fact	therapies	chemotherapy		~3	completed		
+2021-04-07	unknown	unknown	Non-Small Cell Lung Cancer	18	fact	therapies	systemic therapy			completed		
+2021-05-07	unknown	2021-05-07	Non-Small Cell Lung Cancer	19	fact	lab_values	ALT normal	22.137 U/L				
+2021-05-07	unknown	2021-05-07	Non-Small Cell Lung Cancer	19	fact	lab_values	AST value reported	7.2235 U/L				
+2021-05-07	unknown	2021-05-07	Non-Small Cell Lung Cancer	19	fact	lab_values	HCT normal	38.097 %				
+2021-05-07	unknown	2021-05-07	Non-Small Cell Lung Cancer	19	fact	lab_values	Hb normal	16.436 g/dL				
+2021-05-07	unknown	2021-05-07	Non-Small Cell Lung Cancer	19	fact	lab_values	RBC normal	4.8523 10*6/uL				
+2021-05-07	unknown	2021-05-07	Non-Small Cell Lung Cancer	19	fact	lab_values	WBC normal	4.1015 10*3/uL				
+2021-05-07	unknown	2021-05-07	Non-Small Cell Lung Cancer	19	fact	lab_values	albumin normal	3.9395 g/dL				
+2021-05-07	unknown	2021-05-07	Non-Small Cell Lung Cancer	19	fact	lab_values	alkaline phosphatase value reported	124.92 U/L				
+2021-05-07	unknown	2021-05-07	Non-Small Cell Lung Cancer	19	fact	lab_values	bilirubin normal	0.86377 mg/dL				
+2021-05-07	unknown	2021-05-07	Non-Small Cell Lung Cancer	19	fact	lab_values	creatinine high	2.5507 mg/dL				
+2021-05-07	unknown	2021-05-07	Non-Small Cell Lung Cancer	19	fact	lab_values	inadequate GFR	23.565 mL/min				
+2021-05-07	unknown	2021-05-07	Non-Small Cell Lung Cancer	19	fact	lab_values	platelet count normal	163.75 10*3/uL				
+2021-05-07	unknown	2021-05-07	Non-Small Cell Lung Cancer	19	fact	lab_values	urine protein high	Urine protein test = +++ (finding)				
+2021-05-07	unknown	2021-05-07	Non-Small Cell Lung Cancer	19	fact	lab_values	urine protein high	432.87 mg/dL				
+2021-05-07	2021-05-07	2021-05-07	Non-Small Cell Lung Cancer	19	fact	therapies	cancer-directed therapy		~4	received		
+2021-05-07	2021-05-07	2021-05-07	Non-Small Cell Lung Cancer	19	fact	therapies	chemotherapy		~4	received		
+2021-05-07	2021-05-07	2021-05-07	Non-Small Cell Lung Cancer	19	fact	therapies	radiation therapy		~4	received		
+unknown	unknown	2021-05-07	Non-Small Cell Lung Cancer	19	fact	therapies	cancer-directed therapy		~4	received	C8	concurrent
+unknown	unknown	2021-05-07	Non-Small Cell Lung Cancer	19	fact	therapies	chemotherapy		~4	received	C8	concurrent
+unknown	unknown	2021-05-07	Non-Small Cell Lung Cancer	19	fact	therapies	radiation therapy		~4	received	C8	concurrent
+unknown	unknown	2021-05-07	Non-Small Cell Lung Cancer	19	planned	drugs	cisplatin			planned		
+unknown	unknown	2021-05-07	Non-Small Cell Lung Cancer	19	planned	drugs	paclitaxel			planned		
+unknown	unknown	2021-05-07	Non-Small Cell Lung Cancer	19	planned	drug_classes	platinum agents			planned		
+unknown	unknown	2021-05-07	Non-Small Cell Lung Cancer	19	planned	therapies	chemotherapy			planned		
+unknown	unknown	2021-05-07	Non-Small Cell Lung Cancer	19	planned	therapies	cancer-directed therapy			planned		
+unknown	unknown	2021-05-07	Non-Small Cell Lung Cancer	19	planned	therapies	systemic therapy			planned		
+unknown	unknown	2021-05-07	Non-Small Cell Lung Cancer	19	planned	drug_classes	microtubule inhibitors			planned		
+unknown	unknown	2021-05-07	Non-Small Cell Lung Cancer	19	planned	drug_classes	taxanes			planned		
+2021-05-07	unknown	unknown	Non-Small Cell Lung Cancer	19	fact	drug_classes	microtubule inhibitors			completed		
+2021-05-07	unknown	unknown	Non-Small Cell Lung Cancer	19	fact	drug_classes	platinum agents			completed		
+2021-05-07	unknown	unknown	Non-Small Cell Lung Cancer	19	fact	drug_classes	taxanes			completed		
+2021-05-07	unknown	unknown	Non-Small Cell Lung Cancer	19	fact	drugs	cisplatin			completed		
+2021-05-07	unknown	unknown	Non-Small Cell Lung Cancer	19	fact	drugs	paclitaxel			completed		
+2021-05-07	unknown	unknown	Non-Small Cell Lung Cancer	19	fact	therapies	cancer-directed therapy			completed		
+2021-05-07	unknown	unknown	Non-Small Cell Lung Cancer	19	fact	therapies	chemotherapy		~4	completed		
+2021-05-07	unknown	unknown	Non-Small Cell Lung Cancer	19	fact	therapies	systemic therapy			completed		
+2021-06-07	unknown	2021-06-07	Non-Small Cell Lung Cancer	20	fact	lab_values	ALT high	43.721 U/L				
+2021-06-07	unknown	2021-06-07	Non-Small Cell Lung Cancer	20	fact	lab_values	AST normal	23.356 U/L				
+2021-06-07	unknown	2021-06-07	Non-Small Cell Lung Cancer	20	fact	lab_values	HCT normal	48.007 %				
+2021-06-07	unknown	2021-06-07	Non-Small Cell Lung Cancer	20	fact	lab_values	Hb low	12.191 g/dL				
+2021-06-07	unknown	2021-06-07	Non-Small Cell Lung Cancer	20	fact	lab_values	RBC normal	5.0037 10*6/uL				
+2021-06-07	unknown	2021-06-07	Non-Small Cell Lung Cancer	20	fact	lab_values	WBC low	2.8422 10*3/uL				
+2021-06-07	unknown	2021-06-07	Non-Small Cell Lung Cancer	20	fact	lab_values	albumin high	5.2311 g/dL				
+2021-06-07	unknown	2021-06-07	Non-Small Cell Lung Cancer	20	fact	lab_values	alkaline phosphatase value reported	47.314 U/L				
+2021-06-07	unknown	2021-06-07	Non-Small Cell Lung Cancer	20	fact	lab_values	bilirubin normal	0.24422 mg/dL				
+2021-06-07	unknown	2021-06-07	Non-Small Cell Lung Cancer	20	fact	lab_values	creatinine high	3.1285 mg/dL				
+2021-06-07	unknown	2021-06-07	Non-Small Cell Lung Cancer	20	fact	lab_values	inadequate GFR	27.472 mL/min				
+2021-06-07	unknown	2021-06-07	Non-Small Cell Lung Cancer	20	fact	lab_values	platelet count normal	165.36 10*3/uL				
+2021-06-07	unknown	2021-06-07	Non-Small Cell Lung Cancer	20	fact	lab_values	urine protein high	388.01 mg/dL				
+2021-06-07	unknown	2021-06-07	Non-Small Cell Lung Cancer	20	fact	lab_values	urine protein high	Urine protein test = +++ (finding)				
+2021-06-07	2021-06-08	2021-06-07	Non-Small Cell Lung Cancer	20	fact	therapies	cancer-directed therapy		~5	received		
+2021-06-07	2021-06-08	2021-06-07	Non-Small Cell Lung Cancer	20	fact	therapies	chemotherapy		~5	received		
+2021-06-07	2021-06-08	2021-06-07	Non-Small Cell Lung Cancer	20	fact	therapies	radiation therapy		~5	received		
+unknown	unknown	2021-06-07	Non-Small Cell Lung Cancer	20	planned	drugs	cisplatin			planned		
+unknown	unknown	2021-06-07	Non-Small Cell Lung Cancer	20	planned	drugs	paclitaxel			planned		
+unknown	unknown	2021-06-07	Non-Small Cell Lung Cancer	20	planned	drug_classes	platinum agents			planned		
+unknown	unknown	2021-06-07	Non-Small Cell Lung Cancer	20	planned	therapies	chemotherapy			planned		
+unknown	unknown	2021-06-07	Non-Small Cell Lung Cancer	20	planned	therapies	cancer-directed therapy			planned		
+unknown	unknown	2021-06-07	Non-Small Cell Lung Cancer	20	planned	therapies	systemic therapy			planned		
+unknown	unknown	2021-06-07	Non-Small Cell Lung Cancer	20	planned	drug_classes	microtubule inhibitors			planned		
+unknown	unknown	2021-06-07	Non-Small Cell Lung Cancer	20	planned	drug_classes	taxanes			planned		
+2021-06-07	unknown	unknown	Non-Small Cell Lung Cancer	20	fact	drug_classes	microtubule inhibitors			completed		
+2021-06-07	unknown	unknown	Non-Small Cell Lung Cancer	20	fact	drug_classes	platinum agents			completed		
+2021-06-07	unknown	unknown	Non-Small Cell Lung Cancer	20	fact	drug_classes	taxanes			completed		
+2021-06-07	unknown	unknown	Non-Small Cell Lung Cancer	20	fact	drugs	cisplatin			completed		
+2021-06-07	unknown	unknown	Non-Small Cell Lung Cancer	20	fact	drugs	paclitaxel			completed		
+2021-06-07	unknown	unknown	Non-Small Cell Lung Cancer	20	fact	therapies	cancer-directed therapy			completed		
+2021-06-07	unknown	unknown	Non-Small Cell Lung Cancer	20	fact	therapies	chemotherapy		~5	completed		
+2021-06-07	unknown	unknown	Non-Small Cell Lung Cancer	20	fact	therapies	systemic therapy			completed		
+2021-07-10	unknown	2021-07-10	Non-Small Cell Lung Cancer	21	fact	lab_values	ALT normal	33.092 U/L				
+2021-07-10	unknown	2021-07-10	Non-Small Cell Lung Cancer	21	fact	lab_values	AST normal	31.292 U/L				
+2021-07-10	unknown	2021-07-10	Non-Small Cell Lung Cancer	21	fact	lab_values	HCT normal	44.772 %				
+2021-07-10	unknown	2021-07-10	Non-Small Cell Lung Cancer	21	fact	lab_values	Hb low	13.302 g/dL				
+2021-07-10	unknown	2021-07-10	Non-Small Cell Lung Cancer	21	fact	lab_values	RBC normal	5.3471 10*6/uL				
+2021-07-10	unknown	2021-07-10	Non-Small Cell Lung Cancer	21	fact	lab_values	WBC low	3.723 10*3/uL				
+2021-07-10	unknown	2021-07-10	Non-Small Cell Lung Cancer	21	fact	lab_values	albumin normal	3.9416 g/dL				
+2021-07-10	unknown	2021-07-10	Non-Small Cell Lung Cancer	21	fact	lab_values	alkaline phosphatase value reported	110.1 U/L				
+2021-07-10	unknown	2021-07-10	Non-Small Cell Lung Cancer	21	fact	lab_values	bilirubin normal	0.59918 mg/dL				
+2021-07-10	unknown	2021-07-10	Non-Small Cell Lung Cancer	21	fact	lab_values	creatinine high	3.0929 mg/dL				
+2021-07-10	unknown	2021-07-10	Non-Small Cell Lung Cancer	21	fact	lab_values	inadequate GFR	10.221 mL/min				
+2021-07-10	unknown	2021-07-10	Non-Small Cell Lung Cancer	21	fact	lab_values	platelet count normal	409.31 10*3/uL				
+2021-07-10	unknown	2021-07-10	Non-Small Cell Lung Cancer	21	fact	lab_values	urine protein high	374.25 mg/dL				
+2021-07-10	unknown	2021-07-10	Non-Small Cell Lung Cancer	21	fact	lab_values	urine protein high	Urine protein test = +++ (finding)				
+2021-07-10	2021-07-10	2021-07-10	Non-Small Cell Lung Cancer	21	fact	therapies	cancer-directed therapy		~6	received		
+2021-07-10	2021-07-10	2021-07-10	Non-Small Cell Lung Cancer	21	fact	therapies	chemotherapy		~6	received		
+2021-07-10	2021-07-10	2021-07-10	Non-Small Cell Lung Cancer	21	fact	therapies	radiation therapy		~6	received		
+unknown	unknown	2021-07-10	Non-Small Cell Lung Cancer	21	fact	therapies	cancer-directed therapy		~6	received	C12	concurrent
+unknown	unknown	2021-07-10	Non-Small Cell Lung Cancer	21	fact	therapies	chemotherapy		~6	received	C12	concurrent
+unknown	unknown	2021-07-10	Non-Small Cell Lung Cancer	21	fact	therapies	radiation therapy		~6	received	C12	concurrent
+unknown	unknown	2021-07-10	Non-Small Cell Lung Cancer	21	planned	drugs	cisplatin			planned		
+unknown	unknown	2021-07-10	Non-Small Cell Lung Cancer	21	planned	drug_classes	platinum agents			planned		
+unknown	unknown	2021-07-10	Non-Small Cell Lung Cancer	21	planned	therapies	chemotherapy			planned		
+unknown	unknown	2021-07-10	Non-Small Cell Lung Cancer	21	planned	therapies	cancer-directed therapy			planned		
+unknown	unknown	2021-07-10	Non-Small Cell Lung Cancer	21	planned	therapies	systemic therapy			planned		
+unknown	unknown	2021-07-10	Non-Small Cell Lung Cancer	21	planned	drugs	paclitaxel			planned		
+unknown	unknown	2021-07-10	Non-Small Cell Lung Cancer	21	planned	drug_classes	microtubule inhibitors			planned		
+unknown	unknown	2021-07-10	Non-Small Cell Lung Cancer	21	planned	drug_classes	taxanes			planned		
+unknown	unknown	2021-07-10	Non-Small Cell Lung Cancer	21	planned	therapies	chemotherapy			planned		
+unknown	unknown	2021-07-10	Non-Small Cell Lung Cancer	21	planned	therapies	cancer-directed therapy			planned		
+unknown	unknown	2021-07-10	Non-Small Cell Lung Cancer	21	planned	therapies	systemic therapy			planned		
+2021-07-10	unknown	unknown	Non-Small Cell Lung Cancer	21	fact	drug_classes	microtubule inhibitors			completed		
+2021-07-10	unknown	unknown	Non-Small Cell Lung Cancer	21	fact	drug_classes	platinum agents			completed		
+2021-07-10	unknown	unknown	Non-Small Cell Lung Cancer	21	fact	drug_classes	taxanes			completed		
+2021-07-10	unknown	unknown	Non-Small Cell Lung Cancer	21	fact	drugs	cisplatin			completed		
+2021-07-10	unknown	unknown	Non-Small Cell Lung Cancer	21	fact	drugs	paclitaxel			completed		
+2021-07-10	unknown	unknown	Non-Small Cell Lung Cancer	21	fact	therapies	cancer-directed therapy			completed		
+2021-07-10	unknown	unknown	Non-Small Cell Lung Cancer	21	fact	therapies	chemotherapy		~6	completed		
+2021-07-10	unknown	unknown	Non-Small Cell Lung Cancer	21	fact	therapies	systemic therapy			completed		
+2021-08-14	unknown	2021-08-14	Non-Small Cell Lung Cancer	22	fact	lab_values	ALT high	58.084 U/L				
+2021-08-14	unknown	2021-08-14	Non-Small Cell Lung Cancer	22	fact	lab_values	AST normal	34.299 U/L				
+2021-08-14	unknown	2021-08-14	Non-Small Cell Lung Cancer	22	fact	lab_values	HCT low	35.574 %				
+2021-08-14	unknown	2021-08-14	Non-Small Cell Lung Cancer	22	fact	lab_values	Hb low	13.474 g/dL				
+2021-08-14	unknown	2021-08-14	Non-Small Cell Lung Cancer	22	fact	lab_values	RBC normal	5.3336 10*6/uL				
+2021-08-14	unknown	2021-08-14	Non-Small Cell Lung Cancer	22	fact	lab_values	WBC low	3.0879 10*3/uL				
+2021-08-14	unknown	2021-08-14	Non-Small Cell Lung Cancer	22	fact	lab_values	albumin high	5.0693 g/dL				
+2021-08-14	unknown	2021-08-14	Non-Small Cell Lung Cancer	22	fact	lab_values	alkaline phosphatase value reported	132.44 U/L				
+2021-08-14	unknown	2021-08-14	Non-Small Cell Lung Cancer	22	fact	lab_values	bilirubin normal	0.98222 mg/dL				
+2021-08-14	unknown	2021-08-14	Non-Small Cell Lung Cancer	22	fact	lab_values	creatinine high	3.2973 mg/dL				
+2021-08-14	unknown	2021-08-14	Non-Small Cell Lung Cancer	22	fact	lab_values	inadequate GFR	21.653 mL/min				
+2021-08-14	unknown	2021-08-14	Non-Small Cell Lung Cancer	22	fact	lab_values	platelet count normal	264.77 10*3/uL				
+2021-08-14	unknown	2021-08-14	Non-Small Cell Lung Cancer	22	fact	lab_values	urine protein high	Urine protein test = +++ (finding)				
+2021-08-14	unknown	2021-08-14	Non-Small Cell Lung Cancer	22	fact	lab_values	urine protein high	337.59 mg/dL				
+2021-08-14	2021-08-14	2021-08-14	Non-Small Cell Lung Cancer	22	fact	therapies	cancer-directed therapy		~7	received		
+2021-08-14	2021-08-14	2021-08-14	Non-Small Cell Lung Cancer	22	fact	therapies	chemotherapy		~7	received		
+2021-08-14	2021-08-14	2021-08-14	Non-Small Cell Lung Cancer	22	fact	therapies	radiation therapy		~7	received		
+unknown	unknown	2021-08-14	Non-Small Cell Lung Cancer	22	fact	therapies	cancer-directed therapy		~7	received	C10	
+unknown	unknown	2021-08-14	Non-Small Cell Lung Cancer	22	fact	therapies	chemotherapy		~7	received	C10	
+unknown	unknown	2021-08-14	Non-Small Cell Lung Cancer	22	fact	therapies	radiation therapy		~7	received	C10	
+unknown	unknown	2021-08-14	Non-Small Cell Lung Cancer	22	planned	drugs	cisplatin			planned		
+unknown	unknown	2021-08-14	Non-Small Cell Lung Cancer	22	planned	drug_classes	platinum agents			planned		
+unknown	unknown	2021-08-14	Non-Small Cell Lung Cancer	22	planned	therapies	chemotherapy			planned		
+unknown	unknown	2021-08-14	Non-Small Cell Lung Cancer	22	planned	therapies	cancer-directed therapy			planned		
+unknown	unknown	2021-08-14	Non-Small Cell Lung Cancer	22	planned	therapies	systemic therapy			planned		
+unknown	unknown	2021-08-14	Non-Small Cell Lung Cancer	22	planned	drugs	paclitaxel			planned		
+unknown	unknown	2021-08-14	Non-Small Cell Lung Cancer	22	planned	drug_classes	microtubule inhibitors			planned		
+unknown	unknown	2021-08-14	Non-Small Cell Lung Cancer	22	planned	drug_classes	taxanes			planned		
+unknown	unknown	2021-08-14	Non-Small Cell Lung Cancer	22	planned	therapies	chemotherapy			planned		
+unknown	unknown	2021-08-14	Non-Small Cell Lung Cancer	22	planned	therapies	cancer-directed therapy			planned		
+unknown	unknown	2021-08-14	Non-Small Cell Lung Cancer	22	planned	therapies	systemic therapy			planned		
+2021-08-14	unknown	unknown	Non-Small Cell Lung Cancer	22	fact	drug_classes	microtubule inhibitors			completed		
+2021-08-14	unknown	unknown	Non-Small Cell Lung Cancer	22	fact	drug_classes	platinum agents			completed		
+2021-08-14	unknown	unknown	Non-Small Cell Lung Cancer	22	fact	drug_classes	taxanes			completed		
+2021-08-14	unknown	unknown	Non-Small Cell Lung Cancer	22	fact	drugs	cisplatin			completed		
+2021-08-14	unknown	unknown	Non-Small Cell Lung Cancer	22	fact	drugs	paclitaxel			completed		
+2021-08-14	unknown	unknown	Non-Small Cell Lung Cancer	22	fact	therapies	cancer-directed therapy			completed		
+2021-08-14	unknown	unknown	Non-Small Cell Lung Cancer	22	fact	therapies	chemotherapy		~7	completed		
+2021-08-14	unknown	unknown	Non-Small Cell Lung Cancer	22	fact	therapies	systemic therapy			completed		
+2021-09-14	unknown	2021-09-14	Non-Small Cell Lung Cancer	23	fact	lab_values	ALT high	55.932 U/L				
+2021-09-14	unknown	2021-09-14	Non-Small Cell Lung Cancer	23	fact	lab_values	AST normal	23.299 U/L				
+2021-09-14	unknown	2021-09-14	Non-Small Cell Lung Cancer	23	fact	lab_values	HCT normal	48.062 %				
+2021-09-14	unknown	2021-09-14	Non-Small Cell Lung Cancer	23	fact	lab_values	Hb low	12.336 g/dL				
+2021-09-14	unknown	2021-09-14	Non-Small Cell Lung Cancer	23	fact	lab_values	RBC normal	5.2152 10*6/uL				
+2021-09-14	unknown	2021-09-14	Non-Small Cell Lung Cancer	23	fact	lab_values	WBC low	1.5242 10*3/uL				
+2021-09-14	unknown	2021-09-14	Non-Small Cell Lung Cancer	23	fact	lab_values	albumin normal	4.0183 g/dL				
+2021-09-14	unknown	2021-09-14	Non-Small Cell Lung Cancer	23	fact	lab_values	alkaline phosphatase value reported	46.17 U/L				
+2021-09-14	unknown	2021-09-14	Non-Small Cell Lung Cancer	23	fact	lab_values	bilirubin normal	0.35478 mg/dL				
+2021-09-14	unknown	2021-09-14	Non-Small Cell Lung Cancer	23	fact	lab_values	creatinine high	2.7069 mg/dL				
+2021-09-14	unknown	2021-09-14	Non-Small Cell Lung Cancer	23	fact	lab_values	inadequate GFR	23.451 mL/min				
+2021-09-14	unknown	2021-09-14	Non-Small Cell Lung Cancer	23	fact	lab_values	platelet count normal	269.8 10*3/uL				
+2021-09-14	unknown	2021-09-14	Non-Small Cell Lung Cancer	23	fact	lab_values	urine protein high	382.77 mg/dL				
+2021-09-14	unknown	2021-09-14	Non-Small Cell Lung Cancer	23	fact	lab_values	urine protein high	Urine protein test = +++ (finding)				
+2021-09-14	2021-09-14	2021-09-14	Non-Small Cell Lung Cancer	23	fact	therapies	cancer-directed therapy		~8	received		
+2021-09-14	2021-09-14	2021-09-14	Non-Small Cell Lung Cancer	23	fact	therapies	chemotherapy		~8	received		
+2021-09-14	2021-09-14	2021-09-14	Non-Small Cell Lung Cancer	23	fact	therapies	radiation therapy		~8	received		
+unknown	unknown	2021-09-14	Non-Small Cell Lung Cancer	23	fact	therapies	cancer-directed therapy		~8	received	C5	concurrent
+unknown	unknown	2021-09-14	Non-Small Cell Lung Cancer	23	fact	therapies	chemotherapy		~8	received	C5	concurrent
+unknown	unknown	2021-09-14	Non-Small Cell Lung Cancer	23	fact	therapies	radiation therapy		~8	received	C5	concurrent
+unknown	unknown	2021-09-14	Non-Small Cell Lung Cancer	23	planned	drugs	cisplatin			planned		
+unknown	unknown	2021-09-14	Non-Small Cell Lung Cancer	23	planned	drugs	paclitaxel			planned		
+unknown	unknown	2021-09-14	Non-Small Cell Lung Cancer	23	planned	drug_classes	platinum agents			planned		
+unknown	unknown	2021-09-14	Non-Small Cell Lung Cancer	23	planned	therapies	chemotherapy			planned		
+unknown	unknown	2021-09-14	Non-Small Cell Lung Cancer	23	planned	therapies	cancer-directed therapy			planned		
+unknown	unknown	2021-09-14	Non-Small Cell Lung Cancer	23	planned	therapies	systemic therapy			planned		
+unknown	unknown	2021-09-14	Non-Small Cell Lung Cancer	23	planned	drug_classes	microtubule inhibitors			planned		
+unknown	unknown	2021-09-14	Non-Small Cell Lung Cancer	23	planned	drug_classes	taxanes			planned		
+2021-09-14	unknown	unknown	Non-Small Cell Lung Cancer	23	fact	drug_classes	microtubule inhibitors			completed		
+2021-09-14	unknown	unknown	Non-Small Cell Lung Cancer	23	fact	drug_classes	platinum agents			completed		
+2021-09-14	unknown	unknown	Non-Small Cell Lung Cancer	23	fact	drug_classes	taxanes			completed		
+2021-09-14	unknown	unknown	Non-Small Cell Lung Cancer	23	fact	drugs	cisplatin			completed		
+2021-09-14	unknown	unknown	Non-Small Cell Lung Cancer	23	fact	drugs	paclitaxel			completed		
+2021-09-14	unknown	unknown	Non-Small Cell Lung Cancer	23	fact	therapies	cancer-directed therapy			completed		
+2021-09-14	unknown	unknown	Non-Small Cell Lung Cancer	23	fact	therapies	chemotherapy		~8	completed		
+2021-09-14	unknown	unknown	Non-Small Cell Lung Cancer	23	fact	therapies	systemic therapy			completed		
+2021-10-15	unknown	2021-10-15	Non-Small Cell Lung Cancer	24	fact	lab_values	ALT high	43.148 U/L				
+2021-10-15	unknown	2021-10-15	Non-Small Cell Lung Cancer	24	fact	lab_values	AST normal	22.349 U/L				
+2021-10-15	unknown	2021-10-15	Non-Small Cell Lung Cancer	24	fact	lab_values	HCT normal	46.479 %				
+2021-10-15	unknown	2021-10-15	Non-Small Cell Lung Cancer	24	fact	lab_values	Hb normal	14.038 g/dL				
+2021-10-15	unknown	2021-10-15	Non-Small Cell Lung Cancer	24	fact	lab_values	RBC normal	4.7413 10*6/uL				
+2021-10-15	unknown	2021-10-15	Non-Small Cell Lung Cancer	24	fact	lab_values	WBC normal	4.4184 10*3/uL				
+2021-10-15	unknown	2021-10-15	Non-Small Cell Lung Cancer	24	fact	lab_values	albumin normal	3.8081 g/dL				
+2021-10-15	unknown	2021-10-15	Non-Small Cell Lung Cancer	24	fact	lab_values	alkaline phosphatase value reported	70.475 U/L				
+2021-10-15	unknown	2021-10-15	Non-Small Cell Lung Cancer	24	fact	lab_values	bilirubin normal	0.70203 mg/dL				
+2021-10-15	unknown	2021-10-15	Non-Small Cell Lung Cancer	24	fact	lab_values	creatinine high	2.8067 mg/dL				
+2021-10-15	unknown	2021-10-15	Non-Small Cell Lung Cancer	24	fact	lab_values	inadequate GFR	20.011 mL/min				
+2021-10-15	unknown	2021-10-15	Non-Small Cell Lung Cancer	24	fact	lab_values	platelet count normal	329.54 10*3/uL				
+2021-10-15	unknown	2021-10-15	Non-Small Cell Lung Cancer	24	fact	lab_values	urine protein high	Urine protein test = +++ (finding)				
+2021-10-15	unknown	2021-10-15	Non-Small Cell Lung Cancer	24	fact	lab_values	urine protein high	381.59 mg/dL				
+2021-10-15	2021-10-15	2021-10-15	Non-Small Cell Lung Cancer	24	fact	therapies	cancer-directed therapy		~9	received		
+2021-10-15	2021-10-15	2021-10-15	Non-Small Cell Lung Cancer	24	fact	therapies	chemotherapy		~9	received		
+2021-10-15	2021-10-15	2021-10-15	Non-Small Cell Lung Cancer	24	fact	therapies	radiation therapy		~9	received		
+unknown	unknown	2021-10-15	Non-Small Cell Lung Cancer	24	fact	therapies	cancer-directed therapy		~9	received	C9	concurrent
+unknown	unknown	2021-10-15	Non-Small Cell Lung Cancer	24	fact	therapies	chemotherapy		~9	received	C9	concurrent
+unknown	unknown	2021-10-15	Non-Small Cell Lung Cancer	24	fact	therapies	radiation therapy		~9	received	C9	concurrent
+unknown	unknown	2021-10-15	Non-Small Cell Lung Cancer	24	planned	drugs	cisplatin			planned		
+unknown	unknown	2021-10-15	Non-Small Cell Lung Cancer	24	planned	drugs	paclitaxel			planned		
+unknown	unknown	2021-10-15	Non-Small Cell Lung Cancer	24	planned	drug_classes	platinum agents			planned		
+unknown	unknown	2021-10-15	Non-Small Cell Lung Cancer	24	planned	therapies	chemotherapy			planned		
+unknown	unknown	2021-10-15	Non-Small Cell Lung Cancer	24	planned	therapies	cancer-directed therapy			planned		
+unknown	unknown	2021-10-15	Non-Small Cell Lung Cancer	24	planned	therapies	systemic therapy			planned		
+unknown	unknown	2021-10-15	Non-Small Cell Lung Cancer	24	planned	drug_classes	microtubule inhibitors			planned		
+unknown	unknown	2021-10-15	Non-Small Cell Lung Cancer	24	planned	drug_classes	taxanes			planned		
+2021-10-15	unknown	unknown	Non-Small Cell Lung Cancer	24	fact	drug_classes	microtubule inhibitors			completed		
+2021-10-15	unknown	unknown	Non-Small Cell Lung Cancer	24	fact	drug_classes	platinum agents			completed		
+2021-10-15	unknown	unknown	Non-Small Cell Lung Cancer	24	fact	drug_classes	taxanes			completed		
+2021-10-15	unknown	unknown	Non-Small Cell Lung Cancer	24	fact	drugs	cisplatin			completed		
+2021-10-15	unknown	unknown	Non-Small Cell Lung Cancer	24	fact	drugs	paclitaxel			completed		
+2021-10-15	unknown	unknown	Non-Small Cell Lung Cancer	24	fact	therapies	cancer-directed therapy			completed		
+2021-10-15	unknown	unknown	Non-Small Cell Lung Cancer	24	fact	therapies	chemotherapy		~9	completed		
+2021-10-15	unknown	unknown	Non-Small Cell Lung Cancer	24	fact	therapies	systemic therapy			completed		
+2021-11-17	unknown	2021-11-17	Non-Small Cell Lung Cancer	25	fact	lab_values	ALT normal	31.103 U/L				
+2021-11-17	unknown	2021-11-17	Non-Small Cell Lung Cancer	25	fact	lab_values	AST normal	28.55 U/L				
+2021-11-17	unknown	2021-11-17	Non-Small Cell Lung Cancer	25	fact	lab_values	HCT normal	46.144 %				
+2021-11-17	unknown	2021-11-17	Non-Small Cell Lung Cancer	25	fact	lab_values	Hb normal	15.811 g/dL				
+2021-11-17	unknown	2021-11-17	Non-Small Cell Lung Cancer	25	fact	lab_values	RBC normal	4.7423 10*6/uL				
+2021-11-17	unknown	2021-11-17	Non-Small Cell Lung Cancer	25	fact	lab_values	WBC low	0.6058 10*3/uL				
+2021-11-17	unknown	2021-11-17	Non-Small Cell Lung Cancer	25	fact	lab_values	albumin normal	4.7075 g/dL				
+2021-11-17	unknown	2021-11-17	Non-Small Cell Lung Cancer	25	fact	lab_values	alkaline phosphatase value reported	139.73 U/L				
+2021-11-17	unknown	2021-11-17	Non-Small Cell Lung Cancer	25	fact	lab_values	bilirubin normal	0.77895 mg/dL				
+2021-11-17	unknown	2021-11-17	Non-Small Cell Lung Cancer	25	fact	lab_values	creatinine high	3.4559 mg/dL				
+2021-11-17	unknown	2021-11-17	Non-Small Cell Lung Cancer	25	fact	lab_values	inadequate GFR	26.816 mL/min				
+2021-11-17	unknown	2021-11-17	Non-Small Cell Lung Cancer	25	fact	lab_values	platelet count normal	310.73 10*3/uL				
+2021-11-17	unknown	2021-11-17	Non-Small Cell Lung Cancer	25	fact	lab_values	urine protein high	Urine protein test = +++ (finding)				
+2021-11-17	unknown	2021-11-17	Non-Small Cell Lung Cancer	25	fact	lab_values	urine protein high	332.28 mg/dL				
+2021-11-17	2021-11-17	2021-11-17	Non-Small Cell Lung Cancer	25	fact	therapies	cancer-directed therapy		~10	received		
+2021-11-17	2021-11-17	2021-11-17	Non-Small Cell Lung Cancer	25	fact	therapies	chemotherapy		~10	received		
+2021-11-17	2021-11-17	2021-11-17	Non-Small Cell Lung Cancer	25	fact	therapies	radiation therapy		~10	received		
+unknown	unknown	2021-11-17	Non-Small Cell Lung Cancer	25	fact	therapies	cancer-directed therapy		~10	received	C3	
+unknown	unknown	2021-11-17	Non-Small Cell Lung Cancer	25	fact	therapies	chemotherapy		~10	received	C3	
+unknown	unknown	2021-11-17	Non-Small Cell Lung Cancer	25	fact	therapies	radiation therapy		~10	received	C3	
+unknown	unknown	2021-11-17	Non-Small Cell Lung Cancer	25	planned	drugs	cisplatin			planned		
+unknown	unknown	2021-11-17	Non-Small Cell Lung Cancer	25	planned	drug_classes	platinum agents			planned		
+unknown	unknown	2021-11-17	Non-Small Cell Lung Cancer	25	planned	therapies	chemotherapy			planned		
+unknown	unknown	2021-11-17	Non-Small Cell Lung Cancer	25	planned	therapies	cancer-directed therapy			planned		
+unknown	unknown	2021-11-17	Non-Small Cell Lung Cancer	25	planned	therapies	systemic therapy			planned		
+unknown	unknown	2021-11-17	Non-Small Cell Lung Cancer	25	planned	drugs	paclitaxel			planned		
+unknown	unknown	2021-11-17	Non-Small Cell Lung Cancer	25	planned	drug_classes	microtubule inhibitors			planned		
+unknown	unknown	2021-11-17	Non-Small Cell Lung Cancer	25	planned	drug_classes	taxanes			planned		
+unknown	unknown	2021-11-17	Non-Small Cell Lung Cancer	25	planned	therapies	chemotherapy			planned		
+unknown	unknown	2021-11-17	Non-Small Cell Lung Cancer	25	planned	therapies	cancer-directed therapy			planned		
+unknown	unknown	2021-11-17	Non-Small Cell Lung Cancer	25	planned	therapies	systemic therapy			planned		
+2021-11-17	unknown	unknown	Non-Small Cell Lung Cancer	25	fact	drug_classes	microtubule inhibitors			completed		
+2021-11-17	unknown	unknown	Non-Small Cell Lung Cancer	25	fact	drug_classes	platinum agents			completed		
+2021-11-17	unknown	unknown	Non-Small Cell Lung Cancer	25	fact	drug_classes	taxanes			completed		
+2021-11-17	unknown	unknown	Non-Small Cell Lung Cancer	25	fact	drugs	cisplatin			completed		
+2021-11-17	unknown	unknown	Non-Small Cell Lung Cancer	25	fact	drugs	paclitaxel			completed		
+2021-11-17	unknown	unknown	Non-Small Cell Lung Cancer	25	fact	therapies	cancer-directed therapy			completed		
+2021-11-17	unknown	unknown	Non-Small Cell Lung Cancer	25	fact	therapies	chemotherapy		~10	completed		
+2021-11-17	unknown	unknown	Non-Small Cell Lung Cancer	25	fact	therapies	systemic therapy			completed		
+2021-12-16	unknown	2021-12-16	Non-Small Cell Lung Cancer	26	fact	lab_values	ALT high	48.397 U/L				
+2021-12-16	unknown	2021-12-16	Non-Small Cell Lung Cancer	26	fact	lab_values	AST normal	37.983 U/L				
+2021-12-16	unknown	2021-12-16	Non-Small Cell Lung Cancer	26	fact	lab_values	HCT normal	39.433 %				
+2021-12-16	unknown	2021-12-16	Non-Small Cell Lung Cancer	26	fact	lab_values	Hb normal	15.968 g/dL				
+2021-12-16	unknown	2021-12-16	Non-Small Cell Lung Cancer	26	fact	lab_values	RBC normal	4.8157 10*6/uL				
+2021-12-16	unknown	2021-12-16	Non-Small Cell Lung Cancer	26	fact	lab_values	WBC low	3.4147 10*3/uL				
+2021-12-16	unknown	2021-12-16	Non-Small Cell Lung Cancer	26	fact	lab_values	albumin normal	4.7809 g/dL				
+2021-12-16	unknown	2021-12-16	Non-Small Cell Lung Cancer	26	fact	lab_values	alkaline phosphatase value reported	61.024 U/L				
+2021-12-16	unknown	2021-12-16	Non-Small Cell Lung Cancer	26	fact	lab_values	bilirubin normal	1.0206 mg/dL				
+2021-12-16	unknown	2021-12-16	Non-Small Cell Lung Cancer	26	fact	lab_values	creatinine high	3.0079 mg/dL				
+2021-12-16	unknown	2021-12-16	Non-Small Cell Lung Cancer	26	fact	lab_values	inadequate GFR	13.298 mL/min				
+2021-12-16	unknown	2021-12-16	Non-Small Cell Lung Cancer	26	fact	lab_values	platelet count normal	253.04 10*3/uL				
+2021-12-16	unknown	2021-12-16	Non-Small Cell Lung Cancer	26	fact	lab_values	urine protein high	445.03 mg/dL				
+2021-12-16	unknown	2021-12-16	Non-Small Cell Lung Cancer	26	fact	lab_values	urine protein high	Urine protein test = +++ (finding)				
+2021-12-16	2021-12-16	2021-12-16	Non-Small Cell Lung Cancer	26	fact	therapies	cancer-directed therapy		~11	received		
+2021-12-16	2021-12-16	2021-12-16	Non-Small Cell Lung Cancer	26	fact	therapies	chemotherapy		~11	received		
+2021-12-16	2021-12-16	2021-12-16	Non-Small Cell Lung Cancer	26	fact	therapies	radiation therapy		~11	received		
+unknown	unknown	2021-12-16	Non-Small Cell Lung Cancer	26	fact	therapies	cancer-directed therapy		~11	received	C13	concurrent
+unknown	unknown	2021-12-16	Non-Small Cell Lung Cancer	26	fact	therapies	chemotherapy		~11	received	C13	concurrent
+unknown	unknown	2021-12-16	Non-Small Cell Lung Cancer	26	fact	therapies	radiation therapy		~11	received	C13	concurrent
+unknown	unknown	2021-12-16	Non-Small Cell Lung Cancer	26	planned	drugs	cisplatin			planned		
+unknown	unknown	2021-12-16	Non-Small Cell Lung Cancer	26	planned	drug_classes	platinum agents			planned		
+unknown	unknown	2021-12-16	Non-Small Cell Lung Cancer	26	planned	therapies	chemotherapy			planned		
+unknown	unknown	2021-12-16	Non-Small Cell Lung Cancer	26	planned	therapies	cancer-directed therapy			planned		
+unknown	unknown	2021-12-16	Non-Small Cell Lung Cancer	26	planned	therapies	systemic therapy			planned		
+unknown	unknown	2021-12-16	Non-Small Cell Lung Cancer	26	planned	drugs	paclitaxel			planned		
+unknown	unknown	2021-12-16	Non-Small Cell Lung Cancer	26	planned	drug_classes	microtubule inhibitors			planned		
+unknown	unknown	2021-12-16	Non-Small Cell Lung Cancer	26	planned	drug_classes	taxanes			planned		
+unknown	unknown	2021-12-16	Non-Small Cell Lung Cancer	26	planned	therapies	chemotherapy			planned		
+unknown	unknown	2021-12-16	Non-Small Cell Lung Cancer	26	planned	therapies	cancer-directed therapy			planned		
+unknown	unknown	2021-12-16	Non-Small Cell Lung Cancer	26	planned	therapies	systemic therapy			planned		
+2021-12-16	unknown	unknown	Non-Small Cell Lung Cancer	26	fact	drug_classes	microtubule inhibitors			completed		
+2021-12-16	unknown	unknown	Non-Small Cell Lung Cancer	26	fact	drug_classes	platinum agents			completed		
+2021-12-16	unknown	unknown	Non-Small Cell Lung Cancer	26	fact	drug_classes	taxanes			completed		
+2021-12-16	unknown	unknown	Non-Small Cell Lung Cancer	26	fact	drugs	cisplatin			completed		
+2021-12-16	unknown	unknown	Non-Small Cell Lung Cancer	26	fact	drugs	paclitaxel			completed		
+2021-12-16	unknown	unknown	Non-Small Cell Lung Cancer	26	fact	therapies	cancer-directed therapy			completed		
+2021-12-16	unknown	unknown	Non-Small Cell Lung Cancer	26	fact	therapies	chemotherapy		~11	completed		
+2021-12-16	unknown	unknown	Non-Small Cell Lung Cancer	26	fact	therapies	systemic therapy			completed		
+2022-01-14	unknown	2022-01-14	Non-Small Cell Lung Cancer	27	fact	lab_values	ALT normal	32.044 U/L				
+2022-01-14	unknown	2022-01-14	Non-Small Cell Lung Cancer	27	fact	lab_values	AST normal	23.416 U/L				
+2022-01-14	unknown	2022-01-14	Non-Small Cell Lung Cancer	27	fact	lab_values	HCT normal	46.817 %				
+2022-01-14	unknown	2022-01-14	Non-Small Cell Lung Cancer	27	fact	lab_values	Hb low	13.345 g/dL				
+2022-01-14	unknown	2022-01-14	Non-Small Cell Lung Cancer	27	fact	lab_values	RBC normal	4.4875 10*6/uL				
+2022-01-14	unknown	2022-01-14	Non-Small Cell Lung Cancer	27	fact	lab_values	WBC low	1.298 10*3/uL				
+2022-01-14	unknown	2022-01-14	Non-Small Cell Lung Cancer	27	fact	lab_values	albumin high	5.0997 g/dL				
+2022-01-14	unknown	2022-01-14	Non-Small Cell Lung Cancer	27	fact	lab_values	alkaline phosphatase value reported	105.41 U/L				
+2022-01-14	unknown	2022-01-14	Non-Small Cell Lung Cancer	27	fact	lab_values	bilirubin normal	0.75109 mg/dL				
+2022-01-14	unknown	2022-01-14	Non-Small Cell Lung Cancer	27	fact	lab_values	creatinine high	3.3606 mg/dL				
+2022-01-14	unknown	2022-01-14	Non-Small Cell Lung Cancer	27	fact	lab_values	inadequate GFR	17.632 mL/min				
+2022-01-14	unknown	2022-01-14	Non-Small Cell Lung Cancer	27	fact	lab_values	platelet count normal	312.34 10*3/uL				
+2022-01-14	unknown	2022-01-14	Non-Small Cell Lung Cancer	27	fact	lab_values	urine protein high	Urine protein test = +++ (finding)				
+2022-01-14	unknown	2022-01-14	Non-Small Cell Lung Cancer	27	fact	lab_values	urine protein high	270.31 mg/dL				
+2022-01-14	2022-01-14	2022-01-14	Non-Small Cell Lung Cancer	27	fact	therapies	cancer-directed therapy		~12	received		
+2022-01-14	2022-01-14	2022-01-14	Non-Small Cell Lung Cancer	27	fact	therapies	chemotherapy		~12	received		
+2022-01-14	2022-01-14	2022-01-14	Non-Small Cell Lung Cancer	27	fact	therapies	radiation therapy		~12	received		
+unknown	unknown	2022-01-14	Non-Small Cell Lung Cancer	27	fact	therapies	cancer-directed therapy		~12	received	C15	concurrent
+unknown	unknown	2022-01-14	Non-Small Cell Lung Cancer	27	fact	therapies	chemotherapy		~12	received	C15	concurrent
+unknown	unknown	2022-01-14	Non-Small Cell Lung Cancer	27	fact	therapies	radiation therapy		~12	received	C15	concurrent
+unknown	unknown	2022-01-14	Non-Small Cell Lung Cancer	27	planned	drugs	cisplatin			planned		
+unknown	unknown	2022-01-14	Non-Small Cell Lung Cancer	27	planned	drugs	paclitaxel			planned		
+unknown	unknown	2022-01-14	Non-Small Cell Lung Cancer	27	planned	drug_classes	platinum agents			planned		
+unknown	unknown	2022-01-14	Non-Small Cell Lung Cancer	27	planned	therapies	chemotherapy			planned		
+unknown	unknown	2022-01-14	Non-Small Cell Lung Cancer	27	planned	therapies	cancer-directed therapy			planned		
+unknown	unknown	2022-01-14	Non-Small Cell Lung Cancer	27	planned	therapies	systemic therapy			planned		
+unknown	unknown	2022-01-14	Non-Small Cell Lung Cancer	27	planned	drug_classes	microtubule inhibitors			planned		
+unknown	unknown	2022-01-14	Non-Small Cell Lung Cancer	27	planned	drug_classes	taxanes			planned		
+2022-01-14	unknown	unknown	Non-Small Cell Lung Cancer	27	fact	drug_classes	microtubule inhibitors			completed		
+2022-01-14	unknown	unknown	Non-Small Cell Lung Cancer	27	fact	drug_classes	platinum agents			completed		
+2022-01-14	unknown	unknown	Non-Small Cell Lung Cancer	27	fact	drug_classes	taxanes			completed		
+2022-01-14	unknown	unknown	Non-Small Cell Lung Cancer	27	fact	drugs	cisplatin			completed		
+2022-01-14	unknown	unknown	Non-Small Cell Lung Cancer	27	fact	drugs	paclitaxel			completed		
+2022-01-14	unknown	unknown	Non-Small Cell Lung Cancer	27	fact	therapies	cancer-directed therapy			completed		
+2022-01-14	unknown	unknown	Non-Small Cell Lung Cancer	27	fact	therapies	chemotherapy		~12	completed		
+2022-01-14	unknown	unknown	Non-Small Cell Lung Cancer	27	fact	therapies	systemic therapy			completed		
+2022-02-13	unknown	2022-02-13	Non-Small Cell Lung Cancer	28	fact	lab_values	ALT normal	24.239 U/L				
+2022-02-13	unknown	2022-02-13	Non-Small Cell Lung Cancer	28	fact	lab_values	AST normal	21.436 U/L				
+2022-02-13	unknown	2022-02-13	Non-Small Cell Lung Cancer	28	fact	lab_values	HCT low	35.377 %				
+2022-02-13	unknown	2022-02-13	Non-Small Cell Lung Cancer	28	fact	lab_values	Hb low	13.177 g/dL				
+2022-02-13	unknown	2022-02-13	Non-Small Cell Lung Cancer	28	fact	lab_values	RBC low	3.962 10*6/uL				
+2022-02-13	unknown	2022-02-13	Non-Small Cell Lung Cancer	28	fact	lab_values	WBC normal	4.6269 10*3/uL				
+2022-02-13	unknown	2022-02-13	Non-Small Cell Lung Cancer	28	fact	lab_values	albumin high	5.1283 g/dL				
+2022-02-13	unknown	2022-02-13	Non-Small Cell Lung Cancer	28	fact	lab_values	alkaline phosphatase value reported	107.13 U/L				
+2022-02-13	unknown	2022-02-13	Non-Small Cell Lung Cancer	28	fact	lab_values	bilirubin normal	0.83161 mg/dL				
+2022-02-13	unknown	2022-02-13	Non-Small Cell Lung Cancer	28	fact	lab_values	creatinine high	2.6371 mg/dL				
+2022-02-13	unknown	2022-02-13	Non-Small Cell Lung Cancer	28	fact	lab_values	inadequate GFR	14.503 mL/min				
+2022-02-13	unknown	2022-02-13	Non-Small Cell Lung Cancer	28	fact	lab_values	platelet count normal	185.16 10*3/uL				
+2022-02-13	unknown	2022-02-13	Non-Small Cell Lung Cancer	28	fact	lab_values	urine protein high	379.78 mg/dL				
+2022-02-13	unknown	2022-02-13	Non-Small Cell Lung Cancer	28	fact	lab_values	urine protein high	Urine protein test = +++ (finding)				
+unknown	unknown	2022-02-13	Non-Small Cell Lung Cancer	28	planned	drugs	cisplatin			planned		
+unknown	unknown	2022-02-13	Non-Small Cell Lung Cancer	28	planned	drugs	paclitaxel			planned		
+unknown	unknown	2022-02-13	Non-Small Cell Lung Cancer	28	planned	drug_classes	platinum agents			planned		
+unknown	unknown	2022-02-13	Non-Small Cell Lung Cancer	28	planned	therapies	chemotherapy			planned		
+unknown	unknown	2022-02-13	Non-Small Cell Lung Cancer	28	planned	therapies	cancer-directed therapy			planned		
+unknown	unknown	2022-02-13	Non-Small Cell Lung Cancer	28	planned	therapies	systemic therapy			planned		
+unknown	unknown	2022-02-13	Non-Small Cell Lung Cancer	28	planned	drug_classes	microtubule inhibitors			planned		
+unknown	unknown	2022-02-13	Non-Small Cell Lung Cancer	28	planned	drug_classes	taxanes			planned		
+2022-02-14	2022-02-14	2022-02-14	Non-Small Cell Lung Cancer	29	fact	therapies	cancer-directed therapy		~13	received		
+2022-02-14	2022-02-14	2022-02-14	Non-Small Cell Lung Cancer	29	fact	therapies	chemotherapy		~13	received		
+2022-02-14	2022-02-14	2022-02-14	Non-Small Cell Lung Cancer	29	fact	therapies	radiation therapy		~13	received		
+2022-02-14	unknown	unknown	Non-Small Cell Lung Cancer	29	fact	drug_classes	microtubule inhibitors			completed		
+2022-02-14	unknown	unknown	Non-Small Cell Lung Cancer	29	fact	drug_classes	platinum agents			completed		
+2022-02-14	unknown	unknown	Non-Small Cell Lung Cancer	29	fact	drug_classes	taxanes			completed		
+2022-02-14	unknown	unknown	Non-Small Cell Lung Cancer	29	fact	drugs	cisplatin			completed		
+2022-02-14	unknown	unknown	Non-Small Cell Lung Cancer	29	fact	drugs	paclitaxel			completed		
+2022-02-14	unknown	unknown	Non-Small Cell Lung Cancer	29	fact	therapies	cancer-directed therapy			completed		
+2022-02-14	unknown	unknown	Non-Small Cell Lung Cancer	29	fact	therapies	chemotherapy		~13	completed		
+2022-02-14	unknown	unknown	Non-Small Cell Lung Cancer	29	fact	therapies	systemic therapy			completed		
+2022-03-14	unknown	2022-03-14	Non-Small Cell Lung Cancer	30	fact	lab_values	ALT normal	35.294 U/L				
+2022-03-14	unknown	2022-03-14	Non-Small Cell Lung Cancer	30	fact	lab_values	AST normal	33.839 U/L				
+2022-03-14	unknown	2022-03-14	Non-Small Cell Lung Cancer	30	fact	lab_values	HCT normal	47.452 %				
+2022-03-14	unknown	2022-03-14	Non-Small Cell Lung Cancer	30	fact	lab_values	Hb normal	15.712 g/dL				
+2022-03-14	unknown	2022-03-14	Non-Small Cell Lung Cancer	30	fact	lab_values	RBC normal	4.558 10*6/uL				
+2022-03-14	unknown	2022-03-14	Non-Small Cell Lung Cancer	30	fact	lab_values	WBC normal	4.5382 10*3/uL				
+2022-03-14	unknown	2022-03-14	Non-Small Cell Lung Cancer	30	fact	lab_values	albumin normal	3.8219 g/dL				
+2022-03-14	unknown	2022-03-14	Non-Small Cell Lung Cancer	30	fact	lab_values	alkaline phosphatase value reported	71.356 U/L				
+2022-03-14	unknown	2022-03-14	Non-Small Cell Lung Cancer	30	fact	lab_values	bilirubin normal	0.50294 mg/dL				
+2022-03-14	unknown	2022-03-14	Non-Small Cell Lung Cancer	30	fact	lab_values	creatinine high	3.491 mg/dL				
+2022-03-14	unknown	2022-03-14	Non-Small Cell Lung Cancer	30	fact	lab_values	inadequate GFR	13.649 mL/min				
+2022-03-14	unknown	2022-03-14	Non-Small Cell Lung Cancer	30	fact	lab_values	platelet count normal	372.9 10*3/uL				
+2022-03-14	unknown	2022-03-14	Non-Small Cell Lung Cancer	30	fact	lab_values	urine protein high	435.84 mg/dL				
+2022-03-14	unknown	2022-03-14	Non-Small Cell Lung Cancer	30	fact	lab_values	urine protein high	Urine protein test = +++ (finding)				
+2022-03-14	2022-03-14	2022-03-14	Non-Small Cell Lung Cancer	30	fact	therapies	cancer-directed therapy		~14	received		
+2022-03-14	2022-03-14	2022-03-14	Non-Small Cell Lung Cancer	30	fact	therapies	chemotherapy		~14	received		
+2022-03-14	2022-03-14	2022-03-14	Non-Small Cell Lung Cancer	30	fact	therapies	radiation therapy		~14	received		
+unknown	unknown	2022-03-14	Non-Small Cell Lung Cancer	30	fact	therapies	cancer-directed therapy		~14	received	C4	
+unknown	unknown	2022-03-14	Non-Small Cell Lung Cancer	30	fact	therapies	chemotherapy		~14	received	C4	
+unknown	unknown	2022-03-14	Non-Small Cell Lung Cancer	30	fact	therapies	radiation therapy		~14	received	C4	
+unknown	unknown	2022-03-14	Non-Small Cell Lung Cancer	30	planned	drugs	cisplatin			planned		
+unknown	unknown	2022-03-14	Non-Small Cell Lung Cancer	30	planned	drugs	paclitaxel			planned		
+unknown	unknown	2022-03-14	Non-Small Cell Lung Cancer	30	planned	drug_classes	platinum agents			planned		
+unknown	unknown	2022-03-14	Non-Small Cell Lung Cancer	30	planned	therapies	chemotherapy			planned		
+unknown	unknown	2022-03-14	Non-Small Cell Lung Cancer	30	planned	therapies	cancer-directed therapy			planned		
+unknown	unknown	2022-03-14	Non-Small Cell Lung Cancer	30	planned	therapies	systemic therapy			planned		
+unknown	unknown	2022-03-14	Non-Small Cell Lung Cancer	30	planned	drug_classes	microtubule inhibitors			planned		
+unknown	unknown	2022-03-14	Non-Small Cell Lung Cancer	30	planned	drug_classes	taxanes			planned		
+2022-03-14	unknown	unknown	Non-Small Cell Lung Cancer	30	fact	drug_classes	microtubule inhibitors			completed		
+2022-03-14	unknown	unknown	Non-Small Cell Lung Cancer	30	fact	drug_classes	platinum agents			completed		
+2022-03-14	unknown	unknown	Non-Small Cell Lung Cancer	30	fact	drug_classes	taxanes			completed		
+2022-03-14	unknown	unknown	Non-Small Cell Lung Cancer	30	fact	drugs	cisplatin			completed		
+2022-03-14	unknown	unknown	Non-Small Cell Lung Cancer	30	fact	drugs	paclitaxel			completed		
+2022-03-14	unknown	unknown	Non-Small Cell Lung Cancer	30	fact	therapies	cancer-directed therapy			completed		
+2022-03-14	unknown	unknown	Non-Small Cell Lung Cancer	30	fact	therapies	chemotherapy		~14	completed		
+2022-03-14	unknown	unknown	Non-Small Cell Lung Cancer	30	fact	therapies	systemic therapy			completed		
+2022-04-14	unknown	2022-04-14	Non-Small Cell Lung Cancer	31	fact	lab_values	ALT high	53.214 U/L				
+2022-04-14	unknown	2022-04-14	Non-Small Cell Lung Cancer	31	fact	lab_values	AST normal	19.488 U/L				
+2022-04-14	unknown	2022-04-14	Non-Small Cell Lung Cancer	31	fact	lab_values	HCT normal	43.463 %				
+2022-04-14	unknown	2022-04-14	Non-Small Cell Lung Cancer	31	fact	lab_values	Hb low	13.168 g/dL				
+2022-04-14	unknown	2022-04-14	Non-Small Cell Lung Cancer	31	fact	lab_values	RBC normal	4.9932 10*6/uL				
+2022-04-14	unknown	2022-04-14	Non-Small Cell Lung Cancer	31	fact	lab_values	WBC low	3.5445 10*3/uL				
+2022-04-14	unknown	2022-04-14	Non-Small Cell Lung Cancer	31	fact	lab_values	albumin normal	4.4599 g/dL				
+2022-04-14	unknown	2022-04-14	Non-Small Cell Lung Cancer	31	fact	lab_values	alkaline phosphatase value reported	134.41 U/L				
+2022-04-14	unknown	2022-04-14	Non-Small Cell Lung Cancer	31	fact	lab_values	bilirubin normal	0.9274 mg/dL				
+2022-04-14	unknown	2022-04-14	Non-Small Cell Lung Cancer	31	fact	lab_values	creatinine high	3.05 mg/dL				
+2022-04-14	unknown	2022-04-14	Non-Small Cell Lung Cancer	31	fact	lab_values	inadequate GFR	24.357 mL/min				
+2022-04-14	unknown	2022-04-14	Non-Small Cell Lung Cancer	31	fact	lab_values	platelet count normal	381.76 10*3/uL				
+2022-04-14	unknown	2022-04-14	Non-Small Cell Lung Cancer	31	fact	lab_values	urine protein high	430.25 mg/dL				
+2022-04-14	unknown	2022-04-14	Non-Small Cell Lung Cancer	31	fact	lab_values	urine protein high	Urine protein test = +++ (finding)				
+2022-04-14	2022-04-14	2022-04-14	Non-Small Cell Lung Cancer	31	fact	therapies	cancer-directed therapy		~15	received		
+2022-04-14	2022-04-14	2022-04-14	Non-Small Cell Lung Cancer	31	fact	therapies	chemotherapy		~15	received		
+2022-04-14	2022-04-14	2022-04-14	Non-Small Cell Lung Cancer	31	fact	therapies	radiation therapy		~15	received		
+unknown	unknown	2022-04-14	Non-Small Cell Lung Cancer	31	fact	therapies	cancer-directed therapy		~15	received	C1	
+unknown	unknown	2022-04-14	Non-Small Cell Lung Cancer	31	fact	therapies	chemotherapy		~15	received	C1	
+unknown	unknown	2022-04-14	Non-Small Cell Lung Cancer	31	fact	therapies	radiation therapy		~15	received	C1	
+unknown	unknown	2022-04-14	Non-Small Cell Lung Cancer	31	planned	drugs	cisplatin			planned		
+unknown	unknown	2022-04-14	Non-Small Cell Lung Cancer	31	planned	drug_classes	platinum agents			planned		
+unknown	unknown	2022-04-14	Non-Small Cell Lung Cancer	31	planned	therapies	chemotherapy			planned		
+unknown	unknown	2022-04-14	Non-Small Cell Lung Cancer	31	planned	therapies	cancer-directed therapy			planned		
+unknown	unknown	2022-04-14	Non-Small Cell Lung Cancer	31	planned	therapies	systemic therapy			planned		
+unknown	unknown	2022-04-14	Non-Small Cell Lung Cancer	31	planned	drugs	paclitaxel			planned		
+unknown	unknown	2022-04-14	Non-Small Cell Lung Cancer	31	planned	drug_classes	microtubule inhibitors			planned		
+unknown	unknown	2022-04-14	Non-Small Cell Lung Cancer	31	planned	drug_classes	taxanes			planned		
+unknown	unknown	2022-04-14	Non-Small Cell Lung Cancer	31	planned	therapies	chemotherapy			planned		
+unknown	unknown	2022-04-14	Non-Small Cell Lung Cancer	31	planned	therapies	cancer-directed therapy			planned		
+unknown	unknown	2022-04-14	Non-Small Cell Lung Cancer	31	planned	therapies	systemic therapy			planned		
+2022-04-14	unknown	unknown	Non-Small Cell Lung Cancer	31	fact	drug_classes	microtubule inhibitors			completed		
+2022-04-14	unknown	unknown	Non-Small Cell Lung Cancer	31	fact	drug_classes	platinum agents			completed		
+2022-04-14	unknown	unknown	Non-Small Cell Lung Cancer	31	fact	drug_classes	taxanes			completed		
+2022-04-14	unknown	unknown	Non-Small Cell Lung Cancer	31	fact	drugs	cisplatin			completed		
+2022-04-14	unknown	unknown	Non-Small Cell Lung Cancer	31	fact	drugs	paclitaxel			completed		
+2022-04-14	unknown	unknown	Non-Small Cell Lung Cancer	31	fact	therapies	cancer-directed therapy			completed		
+2022-04-14	unknown	unknown	Non-Small Cell Lung Cancer	31	fact	therapies	chemotherapy		~15	completed		
+2022-04-14	unknown	unknown	Non-Small Cell Lung Cancer	31	fact	therapies	systemic therapy			completed		
+2022-05-15	unknown	2022-05-15	Non-Small Cell Lung Cancer	32	fact	lab_values	ALT normal	31.936 U/L				
+2022-05-15	unknown	2022-05-15	Non-Small Cell Lung Cancer	32	fact	lab_values	AST normal	16.793 U/L				
+2022-05-15	unknown	2022-05-15	Non-Small Cell Lung Cancer	32	fact	lab_values	HCT normal	47.296 %				
+2022-05-15	unknown	2022-05-15	Non-Small Cell Lung Cancer	32	fact	lab_values	Hb normal	13.614 g/dL				
+2022-05-15	unknown	2022-05-15	Non-Small Cell Lung Cancer	32	fact	lab_values	RBC normal	4.6475 10*6/uL				
+2022-05-15	unknown	2022-05-15	Non-Small Cell Lung Cancer	32	fact	lab_values	WBC low	1.9627 10*3/uL				
+2022-05-15	unknown	2022-05-15	Non-Small Cell Lung Cancer	32	fact	lab_values	albumin normal	3.5272 g/dL				
+2022-05-15	unknown	2022-05-15	Non-Small Cell Lung Cancer	32	fact	lab_values	alkaline phosphatase value reported	110.97 U/L				
+2022-05-15	unknown	2022-05-15	Non-Small Cell Lung Cancer	32	fact	lab_values	bilirubin normal	0.97382 mg/dL				
+2022-05-15	unknown	2022-05-15	Non-Small Cell Lung Cancer	32	fact	lab_values	creatinine high	2.9645 mg/dL				
+2022-05-15	unknown	2022-05-15	Non-Small Cell Lung Cancer	32	fact	lab_values	inadequate GFR	18.198 mL/min				
+2022-05-15	unknown	2022-05-15	Non-Small Cell Lung Cancer	32	fact	lab_values	platelet count normal	265.66 10*3/uL				
+2022-05-15	unknown	2022-05-15	Non-Small Cell Lung Cancer	32	fact	lab_values	urine protein high	Urine protein test = +++ (finding)				
+2022-05-15	unknown	2022-05-15	Non-Small Cell Lung Cancer	32	fact	lab_values	urine protein high	388.61 mg/dL				
+2022-05-15	2022-05-16	2022-05-15	Non-Small Cell Lung Cancer	32	fact	therapies	cancer-directed therapy		~16	received		
+2022-05-15	2022-05-16	2022-05-15	Non-Small Cell Lung Cancer	32	fact	therapies	chemotherapy		~16	received		
+2022-05-15	2022-05-16	2022-05-15	Non-Small Cell Lung Cancer	32	fact	therapies	radiation therapy		~16	received		
+unknown	unknown	2022-05-15	Non-Small Cell Lung Cancer	32	planned	drugs	cisplatin			planned		
+unknown	unknown	2022-05-15	Non-Small Cell Lung Cancer	32	planned	drug_classes	platinum agents			planned		
+unknown	unknown	2022-05-15	Non-Small Cell Lung Cancer	32	planned	therapies	chemotherapy			planned		
+unknown	unknown	2022-05-15	Non-Small Cell Lung Cancer	32	planned	therapies	cancer-directed therapy			planned		
+unknown	unknown	2022-05-15	Non-Small Cell Lung Cancer	32	planned	therapies	systemic therapy			planned		
+unknown	unknown	2022-05-15	Non-Small Cell Lung Cancer	32	planned	drugs	paclitaxel			planned		
+unknown	unknown	2022-05-15	Non-Small Cell Lung Cancer	32	planned	drug_classes	microtubule inhibitors			planned		
+unknown	unknown	2022-05-15	Non-Small Cell Lung Cancer	32	planned	drug_classes	taxanes			planned		
+unknown	unknown	2022-05-15	Non-Small Cell Lung Cancer	32	planned	therapies	chemotherapy			planned		
+unknown	unknown	2022-05-15	Non-Small Cell Lung Cancer	32	planned	therapies	cancer-directed therapy			planned		
+unknown	unknown	2022-05-15	Non-Small Cell Lung Cancer	32	planned	therapies	systemic therapy			planned		
+2022-05-15	unknown	unknown	Non-Small Cell Lung Cancer	32	fact	drug_classes	microtubule inhibitors			completed		
+2022-05-15	unknown	unknown	Non-Small Cell Lung Cancer	32	fact	drug_classes	platinum agents			completed		
+2022-05-15	unknown	unknown	Non-Small Cell Lung Cancer	32	fact	drug_classes	taxanes			completed		
+2022-05-15	unknown	unknown	Non-Small Cell Lung Cancer	32	fact	drugs	cisplatin			completed		
+2022-05-15	unknown	unknown	Non-Small Cell Lung Cancer	32	fact	drugs	paclitaxel			completed		
+2022-05-15	unknown	unknown	Non-Small Cell Lung Cancer	32	fact	therapies	cancer-directed therapy			completed		
+2022-05-15	unknown	unknown	Non-Small Cell Lung Cancer	32	fact	therapies	chemotherapy		~16	completed		
+2022-05-15	unknown	unknown	Non-Small Cell Lung Cancer	32	fact	therapies	systemic therapy			completed		
+unknown	unknown	2010-05-25	unknown		fact	clinical_conditions	BMI high		#?			
+unknown	unknown	2021-02-07	Non-Small Cell Lung Cancer		fact	cancers	Lung Cancer					
+unknown	unknown	2021-02-07	Non-Small Cell Lung Cancer		fact	cancers	Non-Small Cell Lung Cancer					
+unknown	unknown	2021-02-07	Non-Small Cell Lung Cancer		fact	cancers	Solid Tumor					
+unknown	unknown	2021-02-07	Non-Small Cell Lung Cancer		fact	clinical_conditions	anemia		#?			
+unknown	unknown	2021-02-07	Non-Small Cell Lung Cancer		fact	histologies	non-small cell					
+unknown	unknown	2021-02-07	Non-Small Cell Lung Cancer		fact	lab_values	Hb low					
+unknown	unknown	2021-02-08	Non-Small Cell Lung Cancer		fact	broad_disease_stage	early stage					
+unknown	unknown	2021-02-08	Non-Small Cell Lung Cancer		fact	cancers	Lung Cancer					
+unknown	unknown	2021-02-08	Non-Small Cell Lung Cancer		fact	cancers	Non-Small Cell Lung Cancer					
+unknown	unknown	2021-02-08	Non-Small Cell Lung Cancer		fact	cancers	Solid Tumor					
+unknown	unknown	2021-02-08	Non-Small Cell Lung Cancer		fact	histologic_invasiveness	invasive					
+unknown	unknown	2021-02-08	Non-Small Cell Lung Cancer		fact	histologies	non-small cell					
+unknown	unknown	2021-02-08	Non-Small Cell Lung Cancer		fact	solid_tumor_extent	localized					
+unknown	unknown	2021-02-08	Non-Small Cell Lung Cancer		fact	stages	Stage I					
+unknown	unknown	2022-05-15	Non-Small Cell Lung Cancer		fact	therapies	cancer-directed therapy		#?	received	C16	concurrent
+unknown	unknown	2022-05-15	Non-Small Cell Lung Cancer		fact	therapies	chemotherapy		#?	received	C16	concurrent
+unknown	unknown	2022-05-15	Non-Small Cell Lung Cancer		fact	therapies	radiation therapy		#?	received	C16	concurrent
+2022-05-20	unknown	2022-05-20	Non-Small Cell Lung Cancer		fact	age	age < 50					
+2022-05-20	unknown	2022-05-20	Non-Small Cell Lung Cancer		fact	gender	male					

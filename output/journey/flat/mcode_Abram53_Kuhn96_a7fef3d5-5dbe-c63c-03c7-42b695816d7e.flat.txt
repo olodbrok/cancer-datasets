@@ -1,6 +1,4 @@
 age	70 <= age < 80
-ajcc_m	M0
-ajcc_n	N0
 broad_disease_stage	early stage
 cancers	Lung Cancer
 cancers	Prostate Cancer
@@ -36,10 +34,7 @@ lab_values	WBC low
 lab_values	WBC normal
 organ_function	coronary heart disease
 performance	deceased
-solid_tumor_extent	limited stage
 solid_tumor_extent	localized
-solid_tumor_extent	no distant metastases
-solid_tumor_extent	regional lymph node(s) negative
 stages	Stage I
 therapies	biopsy
 therapies	cancer surgery
@@ -60,8 +55,7 @@ proposed_therapies/drugs	leuprolide
 proposed_therapies/drug_classes	GnRH agonists
 proposed_therapies/drug_classes	hormonal therapy
 proposed_therapies/therapies	endocrine therapy
-proposed_therapies/treatment_intent	palliative intent
 proposed_therapies/drugs	cisplatin
-proposed_therapies/drugs	etoposide
 proposed_therapies/drug_classes	platinum agents
+proposed_therapies/drugs	etoposide
 proposed_therapies/drug_classes	topoisomerase inhibitors

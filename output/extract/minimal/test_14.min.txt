@@ -1,0 +1,47 @@
+patient_id:	test_14
+bundle_path:	textfiles/test_14.txt
+input_type:	plain_text
+run_time:	2026-12-13T21:14:58Z
+# episode_position orders facts and treatment decisions within each source cancer context. Ties leave order open. Blanks are unplaced.
+# sequence orders observations on one clinical axis within the cancer context (# established, ~ approximate, #? unresolved).
+matched_terms:
+date	end_date	documented	cancer	episode_position	type	category	term	value	sequence	status
+unknown	unknown	unknown	Multiple Myeloma	1	fact	lab_values	Hb value reported	8.7 g/dL	~1	
+unknown	unknown	unknown	Multiple Myeloma	1	fact	lab_values	creatinine value reported	1.1 mg/dL	~1	
+2021-12-02	unknown	unknown	Multiple Myeloma	2	fact	myeloma_extent	systemic myeloma		~1	
+2021-12-02	unknown	unknown	Multiple Myeloma	2	fact	therapies	biopsy		~1	
+unknown	unknown	unknown	Multiple Myeloma	2	fact	biomarkers	No del(17p) deletion detected			
+unknown	unknown	unknown	Multiple Myeloma	2	fact	cancers	Multiple Myeloma			
+unknown	unknown	unknown	Multiple Myeloma	2	fact	disease_status	newly diagnosed disease		~1	
+unknown	unknown	unknown	Multiple Myeloma	3	fact	treatment_intent	palliative intent			
+unknown	unknown	unknown	Multiple Myeloma	3	fact	therapies	radiation therapy			started
+unknown	unknown	unknown	Multiple Myeloma	4	fact	regimens	VRd			started
+unknown	unknown	unknown	Multiple Myeloma	5	fact	drugs	bortezomib			received
+unknown	unknown	unknown	Multiple Myeloma	6	fact	therapeutic_response	partial response		~1	
+unknown	unknown	unknown	Multiple Myeloma	7	fact	drugs	melphalan			received
+2022-05-20	unknown	unknown	Multiple Myeloma	8	fact	therapies	autologous hematopoietic stem cell transplantation			
+unknown	unknown	unknown	Multiple Myeloma	9	fact	therapies	biopsy		~2	
+unknown	unknown	unknown	Multiple Myeloma	10	fact	treatment_setting	maintenance			
+unknown	unknown	unknown	Multiple Myeloma	10	fact	drugs	lenalidomide		~1	started
+unknown	unknown	unknown	Multiple Myeloma	11	fact	clinical_conditions	neutropenia			
+2024	unknown	unknown	Multiple Myeloma	12	fact	disease_status	relapsed disease		~2	
+2025-03	unknown	unknown	Multiple Myeloma	13	fact	disease_status	lenalidomide refractory disease		~3	
+2025-03	unknown	unknown	Multiple Myeloma	13	fact	drugs	lenalidomide		~2	received
+2025-03	unknown	unknown	Multiple Myeloma	13	fact	therapies	biopsy		~3	
+unknown	unknown	unknown	Multiple Myeloma	13	fact	myeloma_extent	systemic myeloma		~2	
+unknown	unknown	unknown	Multiple Myeloma	13	fact	therapeutic_response	progressive disease		~2	
+unknown	unknown	unknown	Multiple Myeloma	14	fact	drugs	lenalidomide		~3	documented
+2025-04-15	unknown	unknown	Multiple Myeloma	15	fact	drugs	daratumumab			started
+2025-04-15	unknown	unknown	Multiple Myeloma	15	fact	drugs	dexamethasone			started
+unknown	unknown	unknown	Multiple Myeloma	16	fact	drugs	pomalidomide			started
+unknown	unknown	unknown	Multiple Myeloma	17	fact	clinical_conditions	current or history of interstitial lung disease (ILD) or pneumonia			
+unknown	unknown	unknown	Multiple Myeloma	18	fact	lab_values	Hb value reported	11.6 g/dL	~2	
+unknown	unknown	unknown	Multiple Myeloma	18	fact	lab_values	ANC value reported	1.4 x 10^9/L		
+unknown	unknown	unknown	Multiple Myeloma	18	fact	lab_values	platelet count value reported	134.0 x 10^9/L		
+unknown	unknown	unknown	Multiple Myeloma	18	fact	lab_values	creatinine value reported	1.02 mg/dL	~2	
+unknown	unknown	unknown	Multiple Myeloma	19	option	therapies	biopsy			under consideration
+unknown	unknown	unknown	Multiple Myeloma	19	planned	therapies	systemic therapy			scheduled
+unknown	unknown	unknown	Multiple Myeloma	19	planned	drugs	dexamethasone			planned
+unknown	unknown	unknown	Multiple Myeloma	19	planned	therapies	systemic therapy			planned
+unknown	unknown	unknown	unknown		fact	age	60 <= age < 70			
+unknown	unknown	unknown	unknown		fact	gender	male			

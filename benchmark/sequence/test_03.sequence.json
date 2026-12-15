@@ -1,0 +1,119 @@
+{
+  "patient_id": "test_03",
+  "extract_sha256": "d5aeebc167f9b70f7c90a227bdafaa31910ffb1b841f053d2ec1d25c7a73e0fc",
+  "events": [
+    {
+      "document_sequence": 1,
+      "event": "Diagnostic biopsy and baseline CEA",
+      "members": [
+        "cancer:colon_cancer",
+        "fact-21613917a58b3708",
+        "fact-0a9056777fa58e47",
+        "fact-5e3056424394bb85",
+        "fact-3d4c0d7e044e25b1",
+        "fact-8bc0be1490ab0d8a"
+      ]
+    },
+    {
+      "document_sequence": 2,
+      "event": "Initial staging CT",
+      "members": [
+        "fact-939f16e27babd01d",
+        "fact-fb02d8ab81f550bc",
+        "fact-e0cb8d2a59d82e5c"
+      ]
+    },
+    {
+      "document_sequence": 3,
+      "event": "Curative colectomy and lymphadenectomy",
+      "members": [
+        "fact-83cdbd084966d004",
+        "fact-bc6f8bf8cf60717f",
+        "fact-89301065ca429f94",
+        "fact-97c76318ba853b96",
+        "course-611546a833a1048c"
+      ]
+    },
+    {
+      "document_sequence": 4,
+      "event": "Resection pathology and postoperative staging",
+      "members": [
+        "fact-acd177eb47d838d2",
+        "fact-9b1c87269f9e6832",
+        "fact-dbfe781e3bd2eb2f",
+        "fact-0e2d9a645a2c3373",
+        "fact-931cbc44a9a88bf9",
+        "fact-612c4614d4aa7e83",
+        "fact-e35025f1174c6ea6",
+        "fact-e376015430dd0f03",
+        "fact-c7ddfaa599691040",
+        "fact-30e042dd0438da6c",
+        "fact-8b55f716ed8858b6",
+        "measurement-44fcedffd1ccaae6",
+        "measurement-017ab936989500d5"
+      ]
+    },
+    {
+      "document_sequence": 5,
+      "event": "Molecular characterization of the primary",
+      "members": [
+        "fact-ad0cb05b9e3fa1f4",
+        "fact-9684c8179e34dfe3",
+        "fact-3a70b39a9135821f",
+        "fact-6c759baff46610e8",
+        "fact-ddee74c6fd180c06",
+        "fact-2c50d95cec921835"
+      ]
+    },
+    {
+      "document_sequence": 6,
+      "event": "Adjuvant CAPOX course",
+      "members": [
+        "fact-78642ed0196c0add",
+        "fact-c8f5eddc0eae86a6",
+        "fact-b25c96b93fad9eb2",
+        "fact-109737c3a530e9b6",
+        "fact-d106acc20dd7f5e9",
+        "fact-ef5c1790004b6a62",
+        "course-ae68d963ac275145"
+      ]
+    },
+    {
+      "document_sequence": 7,
+      "event": "Surveillance CEA rise after treatment",
+      "members": [
+        "fact-45a6d1ea3caf5d5a"
+      ]
+    },
+    {
+      "document_sequence": 8,
+      "event": "Liver biopsy and metastatic staging",
+      "members": [
+        "fact-412aa82c5c4ee8a4",
+        "fact-e3d59c7ea30ecb1f",
+        "fact-d44f7d6baf65c8dd",
+        "fact-d1311bfe75a0d9e5",
+        "fact-3891b46549bd9c03",
+        "fact-5be914957040b3c0"
+      ]
+    },
+    {
+      "document_sequence": 9,
+      "event": "Current assessment of recurrent progressive disease",
+      "members": [
+        "fact-2e1bc8d3c048edf6",
+        "fact-21c466d69bf10bf9",
+        "fact-e0a3c65d3ef276f5",
+        "fact-f9fe024e02d841a9",
+        "fact-c5bfea267898f37b"
+      ]
+    },
+    {
+      "document_sequence": 10,
+      "event": "Second-line treatment discussion",
+      "members": [
+        "future_treatment_mentions/0"
+      ]
+    }
+  ]
+}

@@ -3,10 +3,12 @@
   "patient_id": "test_08",
   "bundle_path": "textfiles/test_08.txt",
   "input_type": "plain_text",
-  "run_time": "2026-12-11T18:56:22Z",
+  "run_time": "2026-12-14T06:45:25Z",
   "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
   "facts": [
     {
+      "document_sequence": null,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "age",
@@ -71,6 +73,8 @@
       "fact_id": "fact-824f01cb8cadffff"
     },
     {
+      "document_sequence": null,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "gender",
@@ -116,6 +120,8 @@
       "fact_id": "fact-abe8be5c266ead88"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -130,7 +136,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024."
+          "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024. At diagnosis, disease involved bilateral pulmonary\nlesions and osseous metastases."
         }
       ],
       "polarity": "positive",
@@ -141,8 +147,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024.",
-      "rationale": "At diagnosis, the lung cancer involved osseous metastases; distant spread establishes M1.",
+      "evidence": "At diagnosis, disease involved bilateral pulmonary lesions and osseous metastases.",
+      "rationale": "Osseous metastases at diagnosis establish distant metastatic spread (M1) in non-small cell lung cancer. The diagnosis assessment is anchored to 2024.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
       "source_concept": null,
@@ -150,8 +156,8 @@
       "derivation": {
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-        "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024.",
-        "reason": "At diagnosis, the lung cancer involved osseous metastases; distant spread establishes M1.",
+        "evidence": "At diagnosis, disease involved bilateral pulmonary lesions and osseous metastases.",
+        "reason": "Osseous metastases at diagnosis establish distant metastatic spread (M1) in non-small cell lung cancer. The diagnosis assessment is anchored to 2024.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -160,11 +166,11 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "This is a 68-year-old male, former smoker with a 40 pack-year history, diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024.",
+      "date_evidence": "This is a 68-year-old male, former smoker with a 40 pack-year history, diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024. At diagnosis, disease involved bilateral pulmonary lesions and osseous metastases.",
       "temporal_role": "assessment",
-      "source_frame_ref": "frame-7ffd70a0fb95ee2833",
+      "source_frame_ref": "frame-4c29a4494b2458e96d",
       "treatment_period": null,
-      "assessment_ref": null,
+      "assessment_ref": "frame-7ffd70a0fb95ee2833",
       "specimen_ref": null,
       "course_ref": null,
       "occurrence_ref": null,
@@ -177,31 +183,25 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-7ffd70a0fb95ee2833"
+          "date": "2024",
+          "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024. At diagnosis, disease involved bilateral pulmonary\nlesions and osseous metastases."
         },
         "frame_binding": {
           "validation": "supported",
-          "frame_ref": "frame-7ffd70a0fb95ee2833",
-          "basis": "explicit_event",
+          "frame_ref": "frame-4c29a4494b2458e96d",
+          "basis": "diagnosis_assessment",
           "temporal_role": "assessment"
         },
-        "validation_method": "semantic_verification",
-        "verified_assessment_dates": [
-          {
-            "kind": "calendar",
-            "role": "assessment",
-            "value": "2024",
-            "approximate": false,
-            "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024."
-          }
-        ]
+        "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-8741e1d0f4f14f70"
+      "fact_id": "fact-ba60f42dfe775aa6"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -216,7 +216,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "This is a 68-year-old male, former smoker with a 40 pack-year history, diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024. At diagnosis, disease involved bilateral pulmonary lesions and osseous metastases. His ECOG performance status is currently 1. Molecular testing at diagnosis demonstrated an EGFR exon 19 deletion."
+          "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024. At diagnosis, disease involved bilateral pulmonary\nlesions and osseous metastases. His ECOG performance status is currently 1.\nMolecular testing at diagnosis demonstrated an EGFR exon 19 deletion."
         }
       ],
       "polarity": "positive",
@@ -256,7 +256,8 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-698b71e57406ba47b3"
+          "date": "2024",
+          "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024. At diagnosis, disease involved bilateral pulmonary\nlesions and osseous metastases. His ECOG performance status is currently 1.\nMolecular testing at diagnosis demonstrated an EGFR exon 19 deletion."
         },
         "frame_binding": {
           "validation": "supported",
@@ -272,7 +273,25 @@
       "fact_id": "fact-808d93453e5e2f17"
     },
     {
-      "temporal_evidence": [],
+      "document_sequence": 1,
+      "sequence_chunk": null,
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024",
+          "start": null,
+          "end": null,
+          "relation": null,
+          "anchor_kind": null,
+          "anchor_evidence": null,
+          "anchor_source_ref": null,
+          "anchor_boundary": null,
+          "offset": null,
+          "approximate": false,
+          "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024. At diagnosis, disease involved bilateral pulmonary\nlesions and osseous metastases. His ECOG performance status is currently 1.\nMolecular testing at diagnosis demonstrated an EGFR exon 19 deletion. PD-L1\nexpression was 20%"
+        }
+      ],
       "polarity": "positive",
       "group": "biomarkers",
       "term": "PD-L1 value reported",
@@ -322,7 +341,8 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-e68f0b3d1e9957c7ba"
+          "date": "2024",
+          "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024. At diagnosis, disease involved bilateral pulmonary\nlesions and osseous metastases. His ECOG performance status is currently 1.\nMolecular testing at diagnosis demonstrated an EGFR exon 19 deletion. PD-L1\nexpression was 20%"
         },
         "frame_binding": {
           "validation": "supported",
@@ -338,7 +358,25 @@
       "fact_id": "fact-be11b427aa61b5ef"
     },
     {
-      "temporal_evidence": [],
+      "document_sequence": 1,
+      "sequence_chunk": null,
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024",
+          "start": null,
+          "end": null,
+          "relation": null,
+          "anchor_kind": null,
+          "anchor_evidence": null,
+          "anchor_source_ref": null,
+          "anchor_boundary": null,
+          "offset": null,
+          "approximate": false,
+          "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024. At diagnosis, disease involved bilateral pulmonary\nlesions and osseous metastases. His ECOG performance status is currently 1.\nMolecular testing at diagnosis demonstrated an EGFR exon 19 deletion. PD-L1\nexpression was 20%, with negative testing for ALK and ROS1 rearrangements."
+        }
+      ],
       "polarity": "positive",
       "group": "biomarkers",
       "term": "No ALK rearrangement detected",
@@ -348,7 +386,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "negative testing for ALK and ROS1 rearrangements.",
-      "rationale": "Testing at diagnosis was negative for ALK rearrangements.",
+      "rationale": "Testing at diagnosis was negative for ALK rearrangements; the diagnosis was in 2024.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
       "source_concept": null,
@@ -376,7 +414,8 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-e68f0b3d1e9957c7ba"
+          "date": "2024",
+          "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024. At diagnosis, disease involved bilateral pulmonary\nlesions and osseous metastases. His ECOG performance status is currently 1.\nMolecular testing at diagnosis demonstrated an EGFR exon 19 deletion. PD-L1\nexpression was 20%, with negative testing for ALK and ROS1 rearrangements."
         },
         "frame_binding": {
           "validation": "supported",
@@ -392,7 +431,25 @@
       "fact_id": "fact-d46b99f4b8103d6c"
     },
     {
-      "temporal_evidence": [],
+      "document_sequence": 1,
+      "sequence_chunk": null,
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024",
+          "start": null,
+          "end": null,
+          "relation": null,
+          "anchor_kind": null,
+          "anchor_evidence": null,
+          "anchor_source_ref": null,
+          "anchor_boundary": null,
+          "offset": null,
+          "approximate": false,
+          "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024. At diagnosis, disease involved bilateral pulmonary\nlesions and osseous metastases. His ECOG performance status is currently 1.\nMolecular testing at diagnosis demonstrated an EGFR exon 19 deletion. PD-L1\nexpression was 20%, with negative testing for ALK and ROS1 rearrangements."
+        }
+      ],
       "polarity": "positive",
       "group": "biomarkers",
       "term": "No ROS1 rearrangement detected",
@@ -402,7 +459,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "negative testing for ALK and ROS1 rearrangements.",
-      "rationale": "Testing at diagnosis was negative for ROS1 rearrangements.",
+      "rationale": "Testing at diagnosis was negative for ROS1 rearrangements; the diagnosis was in 2024.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
       "source_concept": null,
@@ -430,7 +487,8 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-e68f0b3d1e9957c7ba"
+          "date": "2024",
+          "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024. At diagnosis, disease involved bilateral pulmonary\nlesions and osseous metastases. His ECOG performance status is currently 1.\nMolecular testing at diagnosis demonstrated an EGFR exon 19 deletion. PD-L1\nexpression was 20%, with negative testing for ALK and ROS1 rearrangements."
         },
         "frame_binding": {
           "validation": "supported",
@@ -446,6 +504,8 @@
       "fact_id": "fact-50e72cf8cfc33e36"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -460,7 +520,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024."
+          "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024. At diagnosis, disease involved bilateral pulmonary\nlesions and osseous metastases."
         }
       ],
       "polarity": "positive",
@@ -471,8 +531,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024.",
-      "rationale": "Non-small cell lung cancer with osseous metastases at diagnosis supports an advanced-stage classification for that cancer.",
+      "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024. At diagnosis, disease involved bilateral pulmonary lesions and osseous metastases.",
+      "rationale": "The documented metastatic non-small cell lung cancer with osseous metastases at diagnosis supports advanced-stage lung cancer. That assessment is anchored to 2024.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
       "source_concept": null,
@@ -480,8 +540,8 @@
       "derivation": {
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-        "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024.",
-        "reason": "Non-small cell lung cancer with osseous metastases at diagnosis supports an advanced-stage classification for that cancer.",
+        "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024. At diagnosis, disease involved bilateral pulmonary lesions and osseous metastases.",
+        "reason": "The documented metastatic non-small cell lung cancer with osseous metastases at diagnosis supports advanced-stage lung cancer. That assessment is anchored to 2024.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -490,9 +550,9 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "This is a 68-year-old male, former smoker with a 40 pack-year history, diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024.",
-      "temporal_role": "assessment",
-      "source_frame_ref": "frame-7ffd70a0fb95ee2833",
+      "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024. At diagnosis, disease involved bilateral pulmonary\nlesions and osseous metastases.",
+      "temporal_role": null,
+      "source_frame_ref": null,
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -507,35 +567,23 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-7ffd70a0fb95ee2833"
+          "date": "2024",
+          "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024. At diagnosis, disease involved bilateral pulmonary\nlesions and osseous metastases."
         },
-        "frame_binding": {
-          "validation": "supported",
-          "frame_ref": "frame-7ffd70a0fb95ee2833",
-          "basis": "explicit_event",
-          "temporal_role": "assessment"
-        },
-        "validation_method": "semantic_verification",
-        "verified_assessment_dates": [
-          {
-            "kind": "calendar",
-            "role": "assessment",
-            "value": "2024",
-            "approximate": false,
-            "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024."
-          }
-        ]
+        "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-24f1bf43950da82d"
+      "fact_id": "fact-58ff2bf92b82e29d"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
-          "role": "diagnosis",
+          "role": "assessment",
           "value": "2024",
           "start": null,
           "end": null,
@@ -586,7 +634,8 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-7ffd70a0fb95ee2833"
+          "date": "2024",
+          "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024."
         },
         "frame_binding": {
           "validation": "supported",
@@ -602,6 +651,8 @@
       "fact_id": "fact-248211dae80d545b"
     },
     {
+      "document_sequence": 4,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "clinical_conditions",
@@ -611,7 +662,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "mild anemia",
+      "evidence": "Laboratory evaluation shows mild anemia",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
@@ -623,7 +674,7 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "mild anemia",
+      "date_evidence": "Laboratory\nevaluation shows mild anemia",
       "temporal_role": "assessment",
       "source_frame_ref": "frame-635f0eee9e29977452",
       "treatment_period": null,
@@ -639,21 +690,21 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-635f0eee9e29977452"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-62dfdef644188d8a"
+      "fact_id": "fact-a342f11ba5c83cc3"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
-          "role": "diagnosis",
+          "role": "assessment",
           "value": "2024",
           "start": null,
           "end": null,
@@ -676,7 +727,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024.",
-      "rationale": "The documented diagnosis in 2024 establishes newly diagnosed disease in that historical diagnostic scope, not at the later progression assessment.",
+      "rationale": "The documented diagnosis in 2024 supports newly diagnosed disease at that historical diagnosis assessment, not at the later progression assessment.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
       "source_concept": null,
@@ -685,7 +736,7 @@
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
         "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024.",
-        "reason": "The documented diagnosis in 2024 establishes newly diagnosed disease in that historical diagnostic scope, not at the later progression assessment.",
+        "reason": "The documented diagnosis in 2024 supports newly diagnosed disease at that historical diagnosis assessment, not at the later progression assessment.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -711,7 +762,8 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-7ffd70a0fb95ee2833"
+          "date": "2024",
+          "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024."
         },
         "frame_binding": {
           "validation": "supported",
@@ -727,6 +779,8 @@
       "fact_id": "fact-e6e6af833a93e500"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -741,7 +795,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "This is a 68-year-old male, former smoker with a 40 pack-year history, diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024."
+          "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024."
         }
       ],
       "polarity": "positive",
@@ -753,7 +807,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024.",
-      "rationale": "The lung adenocarcinoma had osseous metastases at diagnosis; metastatic carcinoma is invasive rather than in situ.",
+      "rationale": "The documented metastatic non-small cell lung adenocarcinoma implies invasive, rather than in-situ, carcinoma at the 2024 diagnosis.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
       "source_concept": null,
@@ -762,7 +816,7 @@
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
         "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024.",
-        "reason": "The lung adenocarcinoma had osseous metastases at diagnosis; metastatic carcinoma is invasive rather than in situ.",
+        "reason": "The documented metastatic non-small cell lung adenocarcinoma implies invasive, rather than in-situ, carcinoma at the 2024 diagnosis.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -788,7 +842,8 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-7ffd70a0fb95ee2833"
+          "date": "2024",
+          "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024."
         },
         "frame_binding": {
           "validation": "supported",
@@ -804,6 +859,8 @@
       "fact_id": "fact-ddb1eef59e40bad3"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -818,7 +875,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "This is a 68-year-old male, former smoker with a 40 pack-year history, diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024."
+          "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024."
         }
       ],
       "polarity": "positive",
@@ -829,7 +886,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "non-small cell lung cancer (adenocarcinoma subtype)",
+      "evidence": "metastatic non-small cell lung cancer (adenocarcinoma subtype)",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
@@ -858,7 +915,8 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-7ffd70a0fb95ee2833"
+          "date": "2024",
+          "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024."
         },
         "frame_binding": {
           "validation": "supported",
@@ -871,9 +929,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-772d2db913b69cce"
+      "fact_id": "fact-8138865f4d612387"
     },
     {
+      "document_sequence": 4,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "lab_values",
@@ -884,7 +944,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "elevated LDH",
-      "rationale": "The laboratory evaluation explicitly describes elevated LDH.",
+      "rationale": "The laboratory evaluation explicitly reports elevated LDH.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
       "source_concept": null,
@@ -911,9 +971,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-635f0eee9e29977452"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -922,6 +980,8 @@
       "fact_id": "fact-dd50583e6fbfcfdb"
     },
     {
+      "document_sequence": 2,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "lines_of_therapy",
@@ -959,17 +1019,17 @@
       },
       "line_number": 1,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-04569865d13cd1ab5c"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
-      "therapy_evidence": "He was started on first-line osimertinib",
+      "therapy_evidence": null,
       "fact_id": "fact-a33951ed878dee6c"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -984,7 +1044,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "This is a 68-year-old male, former smoker with a 40 pack-year history, diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024. At diagnosis, disease involved bilateral pulmonary lesions and osseous metastases."
+          "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024. At diagnosis, disease involved bilateral pulmonary\nlesions and osseous metastases."
         }
       ],
       "polarity": "positive",
@@ -996,7 +1056,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "At diagnosis, disease involved bilateral pulmonary lesions and osseous metastases.",
-      "rationale": "Osseous metastases are bone metastases, documented at diagnosis.",
+      "rationale": "Osseous metastases are bone metastases, documented at the diagnosis assessment anchored to 2024.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
       "source_concept": null,
@@ -1024,7 +1084,8 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-4c29a4494b2458e96d"
+          "date": "2024",
+          "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024. At diagnosis, disease involved bilateral pulmonary\nlesions and osseous metastases."
         },
         "frame_binding": {
           "validation": "supported",
@@ -1040,6 +1101,8 @@
       "fact_id": "fact-5a8d6588c8defa39"
     },
     {
+      "document_sequence": 4,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "metastatic_sites",
@@ -1050,7 +1113,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "progression of pulmonary metastases",
-      "rationale": "Pulmonary metastases are explicitly documented.",
+      "rationale": "Pulmonary metastases are lung metastases.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
       "source_concept": null,
@@ -1077,9 +1140,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-5e6ec56bc18bbac260"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -1088,6 +1149,8 @@
       "fact_id": "fact-43364b9143c7c95e"
     },
     {
+      "document_sequence": 4,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "metastatic_sites",
@@ -1125,9 +1188,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-52692ce1acd1cecb5e"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -1136,23 +1197,9 @@
       "fact_id": "fact-2663268f7bd2e5a3"
     },
     {
-      "temporal_evidence": [
-        {
-          "kind": "unknown",
-          "role": "assessment",
-          "value": null,
-          "start": null,
-          "end": null,
-          "relation": null,
-          "anchor_kind": null,
-          "anchor_evidence": null,
-          "anchor_source_ref": null,
-          "anchor_boundary": null,
-          "offset": null,
-          "approximate": false,
-          "evidence": "His ECOG performance status is currently 1."
-        }
-      ],
+      "document_sequence": 4,
+      "sequence_chunk": null,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "performance",
       "term": "ECOG 1",
@@ -1162,7 +1209,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "His ECOG performance status is currently 1.",
-      "rationale": "The current ECOG performance status is explicitly 1.",
+      "rationale": "ECOG performance status is explicitly 1, matching the supplied value.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
       "source_concept": null,
@@ -1197,9 +1244,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-fa051d4d1bd5fde10d"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -1208,6 +1253,8 @@
       "fact_id": "fact-e3b08ffb767e98ed"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -1222,7 +1269,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "This is a 68-year-old male, former smoker with a 40 pack-year history, diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024."
+          "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024. At diagnosis, disease involved bilateral pulmonary\nlesions and osseous metastases."
         }
       ],
       "polarity": "positive",
@@ -1233,7 +1280,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024.",
+      "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024. At diagnosis, disease involved bilateral pulmonary lesions and osseous metastases.",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
@@ -1245,9 +1292,9 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "This is a 68-year-old male, former smoker with a 40 pack-year history, diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024.",
-      "temporal_role": "assessment",
-      "source_frame_ref": "frame-7ffd70a0fb95ee2833",
+      "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024. At diagnosis, disease involved bilateral pulmonary\nlesions and osseous metastases.",
+      "temporal_role": null,
+      "source_frame_ref": null,
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -1262,22 +1309,19 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-7ffd70a0fb95ee2833"
-        },
-        "frame_binding": {
-          "validation": "supported",
-          "frame_ref": "frame-7ffd70a0fb95ee2833",
-          "basis": "explicit_event",
-          "temporal_role": "assessment"
+          "date": "2024",
+          "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024. At diagnosis, disease involved bilateral pulmonary\nlesions and osseous metastases."
         },
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-c15b3e298a87bc89"
+      "fact_id": "fact-c64b8cd8ad0dd59b"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -1292,7 +1336,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024."
+          "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024. At diagnosis, disease involved bilateral pulmonary\nlesions and osseous metastases."
         }
       ],
       "polarity": "positive",
@@ -1303,8 +1347,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024.",
-      "rationale": "Non-small cell lung cancer with osseous metastases at diagnosis meets the lung-cancer staging basis for Stage IV.",
+      "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024. At diagnosis, disease involved bilateral pulmonary lesions and osseous metastases.",
+      "rationale": "Non-small cell lung cancer with osseous metastases at diagnosis implies Stage IV disease. The diagnosis assessment is anchored to 2024.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
       "source_concept": null,
@@ -1312,8 +1356,8 @@
       "derivation": {
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-        "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024.",
-        "reason": "Non-small cell lung cancer with osseous metastases at diagnosis meets the lung-cancer staging basis for Stage IV.",
+        "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024. At diagnosis, disease involved bilateral pulmonary lesions and osseous metastases.",
+        "reason": "Non-small cell lung cancer with osseous metastases at diagnosis implies Stage IV disease. The diagnosis assessment is anchored to 2024.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -1322,9 +1366,9 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "This is a 68-year-old male, former smoker with a 40 pack-year history, diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024.",
-      "temporal_role": "assessment",
-      "source_frame_ref": "frame-7ffd70a0fb95ee2833",
+      "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024. At diagnosis, disease involved bilateral pulmonary\nlesions and osseous metastases.",
+      "temporal_role": null,
+      "source_frame_ref": null,
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -1339,31 +1383,19 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-7ffd70a0fb95ee2833"
+          "date": "2024",
+          "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024. At diagnosis, disease involved bilateral pulmonary\nlesions and osseous metastases."
         },
-        "frame_binding": {
-          "validation": "supported",
-          "frame_ref": "frame-7ffd70a0fb95ee2833",
-          "basis": "explicit_event",
-          "temporal_role": "assessment"
-        },
-        "validation_method": "semantic_verification",
-        "verified_assessment_dates": [
-          {
-            "kind": "calendar",
-            "role": "assessment",
-            "value": "2024",
-            "approximate": false,
-            "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024."
-          }
-        ]
+        "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-fd0b71f4422d44c5"
+      "fact_id": "fact-05120e3c5e4664ca"
     },
     {
+      "document_sequence": 3,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapeutic_response",
@@ -1401,9 +1433,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-04569865d13cd1ab5c"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -1414,27 +1444,13 @@
         "comparator": null,
         "evidence": "lasted approximately 10 months"
       },
-      "therapy_evidence": "He was started on first-line osimertinib, achieving a good partial response that lasted approximately 10 months.",
+      "therapy_evidence": "He was started on first-line osimertinib, achieving a good partial response\nthat lasted approximately 10 months.",
       "fact_id": "fact-1f3c2bef3072b89f"
     },
     {
-      "temporal_evidence": [
-        {
-          "kind": "unknown",
-          "role": "assessment",
-          "value": null,
-          "start": null,
-          "end": null,
-          "relation": null,
-          "anchor_kind": null,
-          "anchor_evidence": null,
-          "anchor_source_ref": null,
-          "anchor_boundary": null,
-          "offset": null,
-          "approximate": false,
-          "evidence": "Recent CT imaging demonstrates\nprogression of the primary right upper lobe tumor, now measuring 4.5 cm,\nprogression of pulmonary metastases, and the appearance of new liver\nlesions up to 2.0 cm."
-        }
-      ],
+      "document_sequence": 4,
+      "sequence_chunk": null,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapeutic_response",
       "term": "progressive disease",
@@ -1444,7 +1460,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Recent CT imaging demonstrates progression of the primary right upper lobe tumor, now measuring 4.5 cm, progression of pulmonary metastases, and the appearance of new liver lesions up to 2.0 cm.",
-      "rationale": "After osimertinib treatment, CT explicitly shows tumor and pulmonary-metastasis progression, with new liver lesions.",
+      "rationale": "Recent CT explicitly documents tumor and pulmonary-metastasis progression, with new liver lesions, following treatment.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
       "source_concept": null,
@@ -1471,9 +1487,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-5e6ec56bc18bbac260"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -1482,23 +1496,9 @@
       "fact_id": "fact-d7f29aa79df3d81e"
     },
     {
-      "temporal_evidence": [
-        {
-          "kind": "unknown",
-          "role": "treatment_start",
-          "value": null,
-          "start": null,
-          "end": null,
-          "relation": null,
-          "anchor_kind": null,
-          "anchor_evidence": null,
-          "anchor_source_ref": null,
-          "anchor_boundary": null,
-          "offset": null,
-          "approximate": false,
-          "evidence": "He was started on first-line osimertinib"
-        }
-      ],
+      "document_sequence": 2,
+      "sequence_chunk": null,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "drugs",
       "term": "osimertinib",
@@ -1535,17 +1535,17 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-04569865d13cd1ab5c"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
-      "therapy_evidence": "He was started on first-line osimertinib",
+      "therapy_evidence": null,
       "fact_id": "fact-9535d00f7933e4a7"
     },
     {
+      "document_sequence": 4,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "drug_classes",
@@ -1555,8 +1555,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "disease progression on first-line EGFR-targeted therapy",
-      "rationale": "The patient received osimertinib, and the later assessment calls that first-line treatment EGFR-targeted therapy; osimertinib is an EGFR inhibitor.",
+      "evidence": "Given disease progression on first-line EGFR-targeted therapy",
+      "rationale": "Progression on first-line EGFR-targeted therapy establishes receipt of EGFR-directed treatment, supporting the EGFR-inhibitor class; the proposed second-line treatment is separate.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
       "source_concept": null,
@@ -1564,17 +1564,17 @@
       "derivation": {
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-        "evidence": "disease progression on first-line EGFR-targeted therapy",
-        "reason": "The patient received osimertinib, and the later assessment calls that first-line treatment EGFR-targeted therapy; osimertinib is an EGFR inhibitor.",
+        "evidence": "Given disease progression on first-line EGFR-targeted therapy",
+        "reason": "Progression on first-line EGFR-targeted therapy establishes receipt of EGFR-directed treatment, supporting the EGFR-inhibitor class; the proposed second-line treatment is separate.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
       "establishment": "derived",
       "validation": "supported",
-      "treatment_status": "documented",
+      "treatment_status": "received",
       "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "disease progression on first-line EGFR-targeted therapy",
+      "date_evidence": "Given disease progression on first-line EGFR-targeted therapy",
       "temporal_role": "unknown",
       "source_frame_ref": "frame-fa5fdd9e0465722f04",
       "treatment_period": null,
@@ -1590,17 +1590,17 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-fa5fdd9e0465722f04"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
-      "therapy_evidence": "disease progression on first-line EGFR-targeted therapy",
-      "fact_id": "fact-e2897187f8898806"
+      "therapy_evidence": null,
+      "fact_id": "fact-0c26b82d7191652c"
     },
     {
+      "document_sequence": 4,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapies",
@@ -1610,8 +1610,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "disease progression on first-line EGFR-targeted therapy",
-      "rationale": "The received first-line treatment is explicitly described as EGFR-targeted therapy.",
+      "evidence": "Given disease progression on first-line EGFR-targeted therapy",
+      "rationale": "The patient is described as having progression on first-line EGFR-targeted therapy, establishing receipt of targeted therapy.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
       "source_concept": null,
@@ -1619,10 +1619,10 @@
       "derivation": null,
       "establishment": "direct",
       "validation": "supported",
-      "treatment_status": "documented",
+      "treatment_status": "received",
       "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "disease progression on first-line EGFR-targeted therapy",
+      "date_evidence": "Given disease progression on first-line EGFR-targeted therapy",
       "temporal_role": "unknown",
       "source_frame_ref": "frame-fa5fdd9e0465722f04",
       "treatment_period": null,
@@ -1638,19 +1638,19 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-fa5fdd9e0465722f04"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
-      "therapy_evidence": "disease progression on first-line EGFR-targeted therapy",
-      "fact_id": "fact-79d7de3fe6dc8a34"
+      "therapy_evidence": null,
+      "fact_id": "fact-d80955defbe98889"
     }
   ],
   "cancer_contexts": [
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -1665,7 +1665,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024."
+          "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024."
         }
       ],
       "context_ref": "cancer:non_small_cell_lung_cancer",
@@ -1678,150 +1678,8 @@
   ],
   "future_treatment_mentions": [
     {
-      "temporal_resolution": {},
-      "temporal_evidence": [],
-      "status": "under consideration",
-      "line_of_therapy": "second line",
-      "line_number": 2,
-      "modality_labels": [
-        "systemic therapy"
-      ],
-      "drug_or_regimen_mentions": [],
-      "intent_labels": [],
-      "evidence": "Given disease progression on first-line EGFR-targeted therapy, we are referring the patient for further evaluation, including repeat molecular profiling to assess for resistance mechanisms and determination of appropriate second-line systemic therapy",
-      "confidence": "certain",
-      "date": null,
-      "resource_type": "PlainTextDocument",
-      "resource_id": "test_08",
-      "fhir_path": "PlainTextDocument.text",
-      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-      "validation": "supported",
-      "establishment": "direct",
-      "qualifier_verdicts": {
-        "status:under consideration": {
-          "validation": "supported",
-          "establishment": "direct",
-          "reason": "Determining appropriate second-line systemic therapy during further evaluation supports under consideration, not treatment receipt.",
-          "date_validation": null,
-          "source_value_validation": null
-        },
-        "line_of_therapy:second line": {
-          "validation": "supported",
-          "establishment": "direct",
-          "reason": "The proposed systemic therapy is explicitly described as second-line.",
-          "date_validation": null,
-          "source_value_validation": null
-        },
-        "modality_labels:systemic therapy": {
-          "validation": "supported",
-          "establishment": "direct",
-          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
-          "action": "deterministic_validation"
-        },
-        "concepts:therapies/systemic therapy": {
-          "validation": "supported",
-          "establishment": "direct",
-          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
-          "action": "deterministic_validation"
-        },
-        "concepts:lines_of_therapy/second line": {
-          "validation": "supported",
-          "establishment": "direct",
-          "reason": "The phrase “second-line systemic therapy” explicitly supports the second-line concept.",
-          "date_validation": null,
-          "source_value_validation": null
-        },
-        "relationship:single": {
-          "validation": "supported",
-          "establishment": "direct",
-          "reason": "This group contains one treatment option, systemic therapy; repeat molecular profiling is testing, not another therapy.",
-          "date_validation": null,
-          "source_value_validation": null
-        }
-      },
-      "proposed_labels": {
-        "extracted_conditions": [],
-        "status": "under consideration",
-        "line_of_therapy": "second line",
-        "modality_labels": [
-          "systemic therapy"
-        ],
-        "drug_or_regimen_mentions": [],
-        "intent_labels": [],
-        "concepts": [
-          {
-            "group": "therapies",
-            "term": "systemic therapy",
-            "evidence": "determination\nof appropriate second-line systemic therapy",
-            "concept_ref": {
-              "category": "therapies",
-              "node": "systemic_therapy",
-              "axis": "terms",
-              "state": "systemic_therapy"
-            },
-            "validation": "unresolved",
-            "establishment": "direct"
-          },
-          {
-            "group": "lines_of_therapy",
-            "term": "second line",
-            "evidence": "appropriate second-line systemic therapy",
-            "concept_ref": {
-              "category": "lines_of_therapy",
-              "node": "second_line",
-              "axis": "terms",
-              "state": "second_line"
-            },
-            "validation": "unresolved",
-            "establishment": "direct"
-          }
-        ],
-        "alternatives": [],
-        "relationship": "single",
-        "steps": []
-      },
-      "concepts": [
-        {
-          "group": "therapies",
-          "term": "systemic therapy",
-          "evidence": "determination\nof appropriate second-line systemic therapy",
-          "concept_ref": {
-            "category": "therapies",
-            "node": "systemic_therapy",
-            "axis": "terms",
-            "state": "systemic_therapy"
-          },
-          "validation": "supported",
-          "establishment": "direct",
-          "rationale": "Future option or qualifier stated explicitly or by a reviewed alias.",
-          "derivation": null
-        },
-        {
-          "group": "lines_of_therapy",
-          "term": "second line",
-          "evidence": "appropriate second-line systemic therapy",
-          "concept_ref": {
-            "category": "lines_of_therapy",
-            "node": "second_line",
-            "axis": "terms",
-            "state": "second_line"
-          },
-          "validation": "supported",
-          "establishment": "direct",
-          "rationale": "The phrase “second-line systemic therapy” explicitly supports the second-line concept.",
-          "derivation": null
-        }
-      ],
-      "alternatives": [],
-      "steps": [],
-      "relationship": "single",
-      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "documentation_date": null,
-      "date_evidence": null,
-      "condition_evidence": null,
-      "context_evidence": []
-    },
-    {
+      "document_sequence": 5,
+      "sequence_chunk": null,
       "temporal_resolution": {},
       "temporal_evidence": [],
       "status": "under consideration",
@@ -1840,12 +1698,12 @@
       "fhir_path": "PlainTextDocument.text",
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
       "validation": "supported",
-      "establishment": "direct",
+      "establishment": "derived",
       "qualifier_verdicts": {
         "status:under consideration": {
           "validation": "supported",
           "establishment": "direct",
-          "reason": "“Consideration of clinical trial participation” explicitly supports under-consideration status.",
+          "reason": "The quotation explicitly says clinical trial participation is under consideration; it does not indicate participation has occurred.",
           "date_validation": null,
           "source_value_validation": null
         },
@@ -1863,8 +1721,8 @@
         },
         "relationship:single": {
           "validation": "supported",
-          "establishment": "direct",
-          "reason": "Clinical trial participation is the sole concept in this proposed group.",
+          "establishment": "derived",
+          "reason": "This mention identifies one option, clinical trial participation. The separate consideration of second-line systemic therapy does not make trial participation a combination treatment.",
           "date_validation": null,
           "source_value_validation": null
         }
@@ -1922,13 +1780,161 @@
       "date_evidence": null,
       "condition_evidence": null,
       "context_evidence": []
+    },
+    {
+      "document_sequence": 5,
+      "sequence_chunk": null,
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "status": "under consideration",
+      "line_of_therapy": "second line",
+      "line_number": 2,
+      "modality_labels": [
+        "systemic therapy"
+      ],
+      "drug_or_regimen_mentions": [],
+      "intent_labels": [],
+      "evidence": "we are referring the patient for further evaluation, including repeat molecular profiling to assess for resistance mechanisms and determination of appropriate second-line systemic therapy",
+      "confidence": "certain",
+      "date": null,
+      "resource_type": "PlainTextDocument",
+      "resource_id": "test_08",
+      "fhir_path": "PlainTextDocument.text",
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "validation": "supported",
+      "establishment": "derived",
+      "qualifier_verdicts": {
+        "status:under consideration": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Appropriate systemic therapy remains to be determined after further evaluation, supporting under-consideration status rather than treatment receipt.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "line_of_therapy:second line": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "The proposed systemic therapy is explicitly described as second-line.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "modality_labels:systemic therapy": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        },
+        "concepts:lines_of_therapy/second line": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "“Second-line systemic therapy” explicitly supports the second-line concept as a line-of-therapy qualifier.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "concepts:therapies/systemic therapy": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        },
+        "relationship:single": {
+          "validation": "supported",
+          "establishment": "derived",
+          "reason": "The option is a single proposed systemic therapy; repeat molecular profiling is an evaluation, not a concurrent treatment.",
+          "date_validation": null,
+          "source_value_validation": null
+        }
+      },
+      "proposed_labels": {
+        "extracted_conditions": [],
+        "status": "under consideration",
+        "line_of_therapy": "second line",
+        "modality_labels": [
+          "systemic therapy"
+        ],
+        "drug_or_regimen_mentions": [],
+        "intent_labels": [],
+        "concepts": [
+          {
+            "group": "lines_of_therapy",
+            "term": "second line",
+            "evidence": "determination\nof appropriate second-line systemic therapy",
+            "concept_ref": {
+              "category": "lines_of_therapy",
+              "node": "second_line",
+              "axis": "terms",
+              "state": "second_line"
+            },
+            "validation": "unresolved",
+            "establishment": "direct"
+          },
+          {
+            "group": "therapies",
+            "term": "systemic therapy",
+            "evidence": "determination\nof appropriate second-line systemic therapy",
+            "concept_ref": {
+              "category": "therapies",
+              "node": "systemic_therapy",
+              "axis": "terms",
+              "state": "systemic_therapy"
+            },
+            "validation": "unresolved",
+            "establishment": "direct"
+          }
+        ],
+        "alternatives": [],
+        "relationship": "single",
+        "steps": []
+      },
+      "concepts": [
+        {
+          "group": "lines_of_therapy",
+          "term": "second line",
+          "evidence": "determination\nof appropriate second-line systemic therapy",
+          "concept_ref": {
+            "category": "lines_of_therapy",
+            "node": "second_line",
+            "axis": "terms",
+            "state": "second_line"
+          },
+          "validation": "supported",
+          "establishment": "direct",
+          "rationale": "“Second-line systemic therapy” explicitly supports the second-line concept as a line-of-therapy qualifier.",
+          "derivation": null
+        },
+        {
+          "group": "therapies",
+          "term": "systemic therapy",
+          "evidence": "determination\nof appropriate second-line systemic therapy",
+          "concept_ref": {
+            "category": "therapies",
+            "node": "systemic_therapy",
+            "axis": "terms",
+            "state": "systemic_therapy"
+          },
+          "validation": "supported",
+          "establishment": "direct",
+          "rationale": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "derivation": null
+        }
+      ],
+      "alternatives": [],
+      "steps": [],
+      "relationship": "single",
+      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": null,
+      "condition_evidence": null,
+      "context_evidence": []
     }
   ],
   "therapy_course_mentions": [
     {
+      "document_sequence": 2,
+      "sequence_chunk": null,
       "temporal_resolution": {},
       "temporal_evidence": [],
-      "course_id": "course-88d8a9924e61bead",
+      "course_id": "course-ac6959f861a329d5",
       "status": "started",
       "episode_ref": null,
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
@@ -1958,9 +1964,7 @@
       "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
       "source_frame_ref": null,
       "temporal_role": null,
-      "proposed_temporal": {
-        "source_frame_ref": "frame-04569865d13cd1ab5c"
-      },
+      "proposed_temporal": {},
       "source_fact_ids": [],
       "components": []
     }
@@ -1968,6 +1972,8 @@
   "treatment_counts": [],
   "measurements": [
     {
+      "document_sequence": 4,
+      "sequence_chunk": null,
       "temporal_resolution": {},
       "temporal_evidence": [],
       "name": "primary right upper lobe tumor",
@@ -1984,7 +1990,7 @@
         "text": "4.5 cm",
         "reference_ranges": []
       },
-      "evidence": "primary right upper lobe tumor, now measuring 4.5 cm",
+      "evidence": "progression of the primary right upper lobe tumor, now measuring 4.5 cm",
       "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
       "date": null,
       "documentation_date": null,
@@ -1998,9 +2004,11 @@
       "source_fact_ids": [
         "fact-d7f29aa79df3d81e"
       ],
-      "measurement_id": "measurement-42954674ca71d99e"
+      "measurement_id": "measurement-62bffc5f3fcb28cd"
     },
     {
+      "document_sequence": 4,
+      "sequence_chunk": null,
       "temporal_resolution": {},
       "temporal_evidence": [],
       "name": "new liver lesions",
@@ -2017,7 +2025,7 @@
         "text": "up to 2.0 cm",
         "reference_ranges": []
       },
-      "evidence": "new liver\nlesions up to 2.0 cm",
+      "evidence": "appearance of new liver\nlesions up to 2.0 cm",
       "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
       "date": null,
       "documentation_date": null,
@@ -2031,7 +2039,7 @@
       "source_fact_ids": [
         "fact-d7f29aa79df3d81e"
       ],
-      "measurement_id": "measurement-bb0d8f61bc0b8013"
+      "measurement_id": "measurement-04f77b9eff3333ea"
     }
   ],
   "sources": [
@@ -2043,6 +2051,7 @@
       "source_order": 0,
       "encounter_refs": [],
       "reason_refs": [],
+      "resource_links": {},
       "quote_positions": {
         "68-year-old": [
           10
@@ -2056,11 +2065,14 @@
         "This is a 68-year-old male": [
           0
         ],
-        "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024.": [
-          71
+        "At diagnosis, disease involved bilateral pulmonary lesions and osseous metastases.": [
+          158
         ],
-        "This is a 68-year-old male, former smoker with a 40 pack-year history, diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024.": [
+        "This is a 68-year-old male, former smoker with a 40 pack-year history, diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024. At diagnosis, disease involved bilateral pulmonary lesions and osseous metastases.": [
           0
+        ],
+        "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024. At diagnosis, disease involved bilateral pulmonary lesions and osseous metastases.": [
+          71
         ],
         "Molecular testing at diagnosis demonstrated an EGFR exon 19 deletion.": [
           285
@@ -2068,32 +2080,41 @@
         "This is a 68-year-old male, former smoker with a 40 pack-year history, diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024. At diagnosis, disease involved bilateral pulmonary lesions and osseous metastases. His ECOG performance status is currently 1. Molecular testing at diagnosis demonstrated an EGFR exon 19 deletion.": [
           0
         ],
+        "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024. At diagnosis, disease involved bilateral pulmonary lesions and osseous metastases. His ECOG performance status is currently 1. Molecular testing at diagnosis demonstrated an EGFR exon 19 deletion.": [
+          71
+        ],
         "PD-L1 expression was 20%": [
           355
         ],
         "Molecular testing at diagnosis demonstrated an EGFR exon 19 deletion. PD-L1 expression was 20%, with negative testing for ALK and ROS1 rearrangements.": [
           285
         ],
+        "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024. At diagnosis, disease involved bilateral pulmonary lesions and osseous metastases. His ECOG performance status is currently 1. Molecular testing at diagnosis demonstrated an EGFR exon 19 deletion. PD-L1 expression was 20%": [
+          71
+        ],
         "negative testing for ALK and ROS1 rearrangements.": [
           386
         ],
-        "mild anemia": [
-          879
+        "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024. At diagnosis, disease involved bilateral pulmonary lesions and osseous metastases. His ECOG performance status is currently 1. Molecular testing at diagnosis demonstrated an EGFR exon 19 deletion. PD-L1 expression was 20%, with negative testing for ALK and ROS1 rearrangements.": [
+          71
         ],
-        "non-small cell lung cancer (adenocarcinoma subtype)": [
-          97
+        "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024.": [
+          71
+        ],
+        "This is a 68-year-old male, former smoker with a 40 pack-year history, diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024.": [
+          0
+        ],
+        "Laboratory evaluation shows mild anemia": [
+          851
+        ],
+        "metastatic non-small cell lung cancer (adenocarcinoma subtype)": [
+          86
         ],
         "elevated LDH": [
           892
         ],
         "He was started on first-line osimertinib": [
           436
-        ],
-        "At diagnosis, disease involved bilateral pulmonary lesions and osseous metastases.": [
-          158
-        ],
-        "This is a 68-year-old male, former smoker with a 40 pack-year history, diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024. At diagnosis, disease involved bilateral pulmonary lesions and osseous metastases.": [
-          0
         ],
         "progression of pulmonary metastases": [
           723
@@ -2113,17 +2134,8 @@
         "Recent CT imaging demonstrates progression of the primary right upper lobe tumor, now measuring 4.5 cm, progression of pulmonary metastases, and the appearance of new liver lesions up to 2.0 cm.": [
           619
         ],
-        "disease progression on first-line EGFR-targeted therapy": [
-          1026
-        ],
-        "Given disease progression on first-line EGFR-targeted therapy, we are referring the patient for further evaluation, including repeat molecular profiling to assess for resistance mechanisms and determination of appropriate second-line systemic therapy": [
+        "Given disease progression on first-line EGFR-targeted therapy": [
           1020
-        ],
-        "determination of appropriate second-line systemic therapy": [
-          1213
-        ],
-        "appropriate second-line systemic therapy": [
-          1230
         ],
         "as well as consideration of clinical trial participation.": [
           1272
@@ -2131,11 +2143,17 @@
         "consideration of clinical trial participation": [
           1283
         ],
-        "primary right upper lobe tumor, now measuring 4.5 cm": [
-          669
+        "we are referring the patient for further evaluation, including repeat molecular profiling to assess for resistance mechanisms and determination of appropriate second-line systemic therapy": [
+          1083
         ],
-        "new liver lesions up to 2.0 cm": [
-          782
+        "determination of appropriate second-line systemic therapy": [
+          1213
+        ],
+        "progression of the primary right upper lobe tumor, now measuring 4.5 cm": [
+          650
+        ],
+        "appearance of new liver lesions up to 2.0 cm": [
+          768
         ],
         "PD-L1 expression was 20%, with negative testing for ALK and ROS1 rearrangements.": [
           355
@@ -2450,11 +2468,11 @@
       "document_model_name": "gpt-6-sol",
       "document_model_reasoning_effort": "xhigh",
       "screen_cancer_text_model_name": "gpt-6-luna",
-      "screen_cancer_text_model_reasoning_effort": "xhigh",
+      "screen_cancer_text_model_reasoning_effort": "medium",
       "screen_cancer_text_batch_max_items": 20,
       "screen_cancer_text_batch_max_chars": 12000,
       "structured_model_name": "gpt-6-sol",
-      "structured_model_reasoning_effort": "xhigh",
+      "structured_model_reasoning_effort": "medium",
       "allow_interpretation": true,
       "enable_document_llm": true,
       "enable_semantic_verification": true,
@@ -2462,8 +2480,10 @@
       "enable_cancer_text_screening_regex": true,
       "enable_cancer_text_screening_llm": true,
       "enable_structured_llm": true,
-      "document_llm_workers": 4,
-      "document_batch_max_items": 1,
+      "document_llm_workers": 8,
+      "document_batch_max_items": 4,
+      "document_batch_max_note_chars": 1500,
+      "document_llm_only_batch_max_items": 6,
       "document_batch_max_chars": 12000,
       "document_max_chars": 0,
       "document_chunk_chars": 12000,
@@ -2478,45 +2498,45 @@
   "llm_usage": {
     "total": {
       "calls": 3,
-      "input_tokens": 85721,
-      "cached_input_tokens": 61845,
-      "uncached_input_tokens": 23876,
-      "output_tokens": 17957,
-      "total_tokens": 103678,
-      "time_elapsed": 132.6,
-      "estimated_cost_usd": 0.2507605,
+      "input_tokens": 77366,
+      "cached_input_tokens": 60547,
+      "uncached_input_tokens": 16819,
+      "output_tokens": 16908,
+      "total_tokens": 94274,
+      "time_elapsed": 101.0,
+      "estimated_cost_usd": 0.2230369,
       "cost_estimate_available": true,
-      "known_cost_usd": 0.2507605,
+      "known_cost_usd": 0.2230369,
       "unpriced_calls": 0,
-      "clock_time_elapsed": 133.3
+      "clock_time_elapsed": 101.7
     },
     "by_model": {
       "gpt-6-sol": {
         "calls": 3,
-        "input_tokens": 85721,
-        "cached_input_tokens": 61845,
-        "uncached_input_tokens": 23876,
-        "output_tokens": 17957,
-        "total_tokens": 103678,
-        "time_elapsed": 132.6,
-        "estimated_cost_usd": 0.2507605,
+        "input_tokens": 77366,
+        "cached_input_tokens": 60547,
+        "uncached_input_tokens": 16819,
+        "output_tokens": 16908,
+        "total_tokens": 94274,
+        "time_elapsed": 101.0,
+        "estimated_cost_usd": 0.2230369,
         "cost_estimate_available": true,
-        "known_cost_usd": 0.2507605,
+        "known_cost_usd": 0.2230369,
         "unpriced_calls": 0
       }
     },
     "provider": "openai",
     "this_run": {
       "calls": 3,
-      "input_tokens": 85721,
-      "cached_input_tokens": 61845,
-      "uncached_input_tokens": 23876,
-      "output_tokens": 17957,
-      "total_tokens": 103678,
-      "time_elapsed": 132.6,
-      "estimated_cost_usd": 0.2507605,
+      "input_tokens": 77366,
+      "cached_input_tokens": 60547,
+      "uncached_input_tokens": 16819,
+      "output_tokens": 16908,
+      "total_tokens": 94274,
+      "time_elapsed": 101.0,
+      "estimated_cost_usd": 0.2230369,
       "cost_estimate_available": true,
-      "known_cost_usd": 0.2507605,
+      "known_cost_usd": 0.2230369,
       "unpriced_calls": 0
     },
     "checkpoint_reuse": {

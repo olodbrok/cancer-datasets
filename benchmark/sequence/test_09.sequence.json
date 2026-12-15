@@ -1,0 +1,66 @@
+{
+  "patient_id": "test_09",
+  "extract_sha256": "1ecde6a530abcfc5648371b1c9802c303468fc2d0e3a284fee18fe0829f3817a",
+  "events": [
+    {
+      "document_sequence": 1,
+      "event": "Initial PSA",
+      "members": [
+        "fact-5c1023bac19242e6"
+      ]
+    },
+    {
+      "document_sequence": 2,
+      "event": "Biopsy diagnosis and grading after MRI",
+      "members": [
+        "cancer:prostate_cancer",
+        "fact-cd789525546632a9",
+        "fact-0ea7531ef6ea6b33",
+        "fact-e84d1df274219cef",
+        "fact-9e14964829540a2c",
+        "fact-b171966890f9367e",
+        "measurement-f3fb271ef86e2cc2",
+        "measurement-3df0918c455a7fd8",
+        "measurement-7153f63e2685f15e",
+        "measurement-c8cde299e5a2ac8a",
+        "measurement-11080d73b564d8dd"
+      ]
+    },
+    {
+      "document_sequence": 3,
+      "event": "Staging PET and CT",
+      "members": [
+        "fact-96d30d5eae4ea446"
+      ]
+    },
+    {
+      "document_sequence": 4,
+      "event": "Pretreatment clinical stage, risk and functional assessment",
+      "members": [
+        "fact-9bdb1034d969a39c",
+        "fact-f55fa022ddd3280a",
+        "fact-24eabdfc5249a9ab",
+        "fact-31e96ad031b7ff6a",
+        "fact-21070025e3999204",
+        "fact-678c1d88fe3a13c1",
+        "fact-ee6412180b04f90b",
+        "fact-250d152c380d72a8",
+        "fact-c256396d49370a68",
+        "fact-ca555e78038d8bed",
+        "fact-b58cd1812972e115",
+        "fact-255d3af43b89108d",
+        "fact-149e304599034fa8",
+        "fact-999416610405f218"
+      ]
+    },
+    {
+      "document_sequence": 5,
+      "event": "Definitive treatment and intensification discussion",
+      "members": [
+        "future_treatment_mentions/0",
+        "future_treatment_mentions/1",
+        "future_treatment_mentions/2"
+      ]
+    }
+  ]
+}

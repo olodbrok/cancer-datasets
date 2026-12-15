@@ -1,55 +1,56 @@
 patient_id:	test_02
 bundle_path:	textfiles/test_02.txt
 input_type:	plain_text
-run_time:	2026-12-11T18:39:39Z
+run_time:	2026-12-14T06:32:46Z
+# episode_position orders facts and treatment decisions within each source cancer context. Ties leave order open. Blanks are unplaced.
+# sequence orders observations on one clinical axis within the cancer context (# established, ~ approximate, #? unresolved).
 matched_terms:
-date	documentation_date	cancer	status	category	term	value	source_key
-2019	unknown	Prostate Cancer	fact	ajcc_m	cM1b		
-2019	unknown	Prostate Cancer	fact	broad_disease_stage	advanced stage		
-2019	unknown	Prostate Cancer	fact	cancers	Prostate Cancer		
-2019	unknown	Prostate Cancer	fact	disease_status	newly diagnosed disease		
-2019	unknown	Prostate Cancer	fact	gleason	total Gleason score >=8	9.0	
-2019	unknown	Prostate Cancer	fact	histologic_invasiveness	invasive		
-2019	unknown	Prostate Cancer	fact	histologies	adenocarcinoma		
-2019	unknown	Prostate Cancer	fact	lab_values	PSA value reported	68.0 ng/mL	
-2019	unknown	Prostate Cancer	fact	metastatic_sites	bone metastases		
-2019	unknown	Prostate Cancer	fact	solid_tumor_extent	distant metastases		
-2019	unknown	Prostate Cancer	fact	stages	Stage IV		
-2019	unknown	Prostate Cancer	fact	ajcc_m	M1b		
-2021	unknown	Prostate Cancer	fact	clinical_conditions	castration-resistant		
-2021	unknown	Prostate Cancer	fact	lab_values	PSA value reported	18.0 ng/mL	
-2021	unknown	Prostate Cancer	fact	metastatic_sites	bone metastases		
-2021	unknown	Prostate Cancer	fact	solid_tumor_extent	distant metastases		
-2021	unknown	Prostate Cancer	fact	therapeutic_response	PSA increase		
-2021	unknown	Prostate Cancer	fact	therapeutic_response	progressive disease		
-2023	unknown	Prostate Cancer	fact	therapeutic_response	stable disease		
-2023	unknown	Prostate Cancer	fact	drugs	cabazitaxel		
-2023	unknown	Prostate Cancer	fact	therapies	chemotherapy		
-2024	unknown	Prostate Cancer	fact	drugs	olaparib		
-2026	unknown	Prostate Cancer	fact	drugs	leuprolide		
-2026	unknown	Prostate Cancer	fact	drugs	olaparib		
-2026	unknown	Prostate Cancer	fact	therapies	endocrine therapy		
-2026	unknown	Prostate Cancer	fact	drugs	leuprolide		
-2026	unknown	Prostate Cancer	fact	drugs	olaparib		
-unknown	unknown	unknown	fact	age	70 <= age < 80		
-unknown	unknown	unknown	fact	gender	male		
-unknown	unknown	Prostate Cancer	fact	biomarkers	BRCA2 mutation detected		
-unknown	unknown	Prostate Cancer	fact	lab_values	PSA value reported	2.1 ng/mL	
-unknown	unknown	Prostate Cancer	fact	lab_values	PSA value reported	9.4 ng/mL	
-unknown	unknown	Prostate Cancer	fact	metastatic_sites	bone metastases		
-unknown	unknown	Prostate Cancer	fact	metastatic_sites	no visceral metastases		
-unknown	unknown	Prostate Cancer	fact	performance	ECOG 1	1.0	
-unknown	unknown	Prostate Cancer	fact	solid_tumor_extent	distant metastases		
-unknown	unknown	Prostate Cancer	fact	therapeutic_response	PSA decline		
-unknown	unknown	Prostate Cancer	fact	therapeutic_response	progressive disease		
-unknown	unknown	Prostate Cancer	fact	therapeutic_response	PSA increase		
-unknown	unknown	Prostate Cancer	fact	therapeutic_response	PSA decline		
-unknown	unknown	Prostate Cancer	fact	therapeutic_response	PSA decline		
-unknown	unknown	Prostate Cancer	fact	therapeutic_response	stable disease		
-unknown	unknown	Prostate Cancer	fact	drugs	leuprolide		
-unknown	unknown	Prostate Cancer	fact	drugs	docetaxel		
-unknown	unknown	Prostate Cancer	fact	drugs	abiraterone		
-unknown	unknown	Prostate Cancer	fact	drugs	prednisone		
-unknown	unknown	Prostate Cancer	fact	drugs	enzalutamide		
-unknown	unknown	Prostate Cancer	fact	therapies	endocrine therapy		
-unknown	unknown	Prostate Cancer	fact	therapies	chemotherapy		
+date	end_date	documented	cancer	episode_position	type	category	term	value	sequence	status
+2019	unknown	unknown	Prostate Cancer	1	fact	ajcc_m	cM1b			
+2019	unknown	unknown	Prostate Cancer	1	fact	broad_disease_stage	advanced stage			
+2019	unknown	unknown	Prostate Cancer	1	fact	cancers	Prostate Cancer			
+2019	unknown	unknown	Prostate Cancer	1	fact	disease_status	newly diagnosed disease			
+2019	unknown	unknown	Prostate Cancer	1	fact	gleason	total Gleason score >=8	9.0		
+2019	unknown	unknown	Prostate Cancer	1	fact	histologic_invasiveness	invasive			
+2019	unknown	unknown	Prostate Cancer	1	fact	histologies	adenocarcinoma			
+2019	unknown	unknown	Prostate Cancer	1	fact	lab_values	PSA value reported	68.0 ng/mL	~1	
+2019	unknown	unknown	Prostate Cancer	1	fact	metastatic_sites	bone metastases		~1	
+2019	unknown	unknown	Prostate Cancer	1	fact	solid_tumor_extent	distant metastases		~1	
+2019	unknown	unknown	Prostate Cancer	1	fact	stages	Stage IV			
+2019	unknown	unknown	Prostate Cancer	1	fact	ajcc_m	M1b			
+unknown	unknown	unknown	Prostate Cancer	2	fact	drugs	leuprolide		~1	started
+unknown	unknown	unknown	Prostate Cancer	2	fact	drugs	docetaxel			started
+unknown	unknown	unknown	Prostate Cancer	2	fact	therapies	endocrine therapy		~1	started
+unknown	unknown	unknown	Prostate Cancer	2	fact	therapies	chemotherapy		~1	started
+unknown	unknown	unknown	Prostate Cancer	3	fact	lab_values	PSA value reported	2.1 ng/mL	~2	
+unknown	unknown	unknown	Prostate Cancer	3	fact	therapeutic_response	PSA decline		~1	
+2021	unknown	unknown	Prostate Cancer	4	fact	clinical_conditions	castration-resistant			
+2021	unknown	unknown	Prostate Cancer	4	fact	lab_values	PSA value reported	18.0 ng/mL	~3	
+2021	unknown	unknown	Prostate Cancer	4	fact	metastatic_sites	bone metastases		~2	
+2021	unknown	unknown	Prostate Cancer	4	fact	solid_tumor_extent	distant metastases		~2	
+2021	unknown	unknown	Prostate Cancer	4	fact	therapeutic_response	PSA increase		~1	
+2021	unknown	unknown	Prostate Cancer	4	fact	therapeutic_response	progressive disease		~1	
+unknown	unknown	unknown	Prostate Cancer	5	fact	drugs	abiraterone			received
+unknown	unknown	unknown	Prostate Cancer	5	fact	drugs	prednisone			received
+unknown	unknown	unknown	Prostate Cancer	6	fact	therapeutic_response	PSA decline		~2	
+unknown	unknown	unknown	Prostate Cancer	7	fact	therapeutic_response	progressive disease		~2	
+unknown	unknown	unknown	Prostate Cancer	8	fact	drugs	enzalutamide			received
+unknown	unknown	unknown	Prostate Cancer	9	fact	therapeutic_response	PSA increase		~2	
+2023	unknown	unknown	Prostate Cancer	10	fact	drugs	cabazitaxel			received
+2023	unknown	unknown	Prostate Cancer	10	fact	therapies	chemotherapy		~2	received
+2023	unknown	unknown	Prostate Cancer	11	fact	therapeutic_response	stable disease		~3	
+unknown	unknown	unknown	Prostate Cancer	12	fact	biomarkers	BRCA2 mutation detected			
+unknown	unknown	unknown	Prostate Cancer	13	fact	lab_values	PSA value reported	15.0 ng/mL	~4	
+2024	unknown	unknown	Prostate Cancer	14	fact	drugs	olaparib		~1	started
+2026	unknown	unknown	Prostate Cancer	15	fact	lab_values	PSA value reported	9.4 ng/mL	~5	
+2026	unknown	unknown	Prostate Cancer	15	fact	performance	ECOG 1	1.0		
+2026	unknown	unknown	Prostate Cancer	15	fact	drugs	leuprolide		~2	received
+2026	unknown	unknown	Prostate Cancer	15	fact	drugs	olaparib		~2	received
+2026	unknown	unknown	Prostate Cancer	15	fact	therapies	endocrine therapy		~2	received
+unknown	unknown	unknown	Prostate Cancer	15	fact	metastatic_sites	bone metastases		~3	
+unknown	unknown	unknown	Prostate Cancer	15	fact	metastatic_sites	no visceral metastases			
+unknown	unknown	unknown	Prostate Cancer	15	fact	solid_tumor_extent	distant metastases		~3	
+unknown	unknown	unknown	Prostate Cancer	15	fact	therapeutic_response	PSA decline		~3	
+unknown	unknown	unknown	Prostate Cancer	15	fact	therapeutic_response	stable disease		~4	
+unknown	unknown	unknown	unknown		fact	age	70 <= age < 80			
+unknown	unknown	unknown	unknown		fact	gender	male			

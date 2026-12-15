@@ -1,0 +1,90 @@
+{
+  "patient_id": "test_01",
+  "extract_sha256": "9af40a19a6398dfd12f85106e86456d0e012c042ebe8546c077e429ae3511a44",
+  "events": [
+    {
+      "document_sequence": 1,
+      "event": "Diagnosis and initial lung cancer classification",
+      "members": [
+        "cancer:non_small_cell_lung_cancer",
+        "fact-d5ba9313a6cb3fdb",
+        "fact-24b0255b69f2780f",
+        "fact-81b12dcaaff6d380",
+        "fact-99e2e22b780834fd",
+        "fact-30a0e5225631a02b"
+      ]
+    },
+    {
+      "document_sequence": 2,
+      "event": "Preoperative imaging classification and pulmonary reserve",
+      "members": [
+        "fact-b7eef44ab53037bc",
+        "fact-d3520a6becf67dd4",
+        "fact-17a9aa60934ec0d6"
+      ]
+    },
+    {
+      "document_sequence": 3,
+      "event": "Curative resection",
+      "members": [
+        "fact-3182a3cdb4ae2f87",
+        "fact-0168c8783523f7f0",
+        "fact-b036a3402ec188f9",
+        "fact-b155dd6a9a567b28"
+      ]
+    },
+    {
+      "document_sequence": 4,
+      "event": "Resection pathology and margin assessment",
+      "members": [
+        "fact-378c9cbdd5b1a396",
+        "fact-9e90f38fcc66bd70",
+        "fact-f03c31dd30189879"
+      ]
+    },
+    {
+      "document_sequence": 5,
+      "event": "Postoperative assessment of residual disease",
+      "members": [
+        "fact-c95f129537c3e56d"
+      ]
+    },
+    {
+      "document_sequence": 6,
+      "event": "Postoperative baseline laboratory panel",
+      "members": [
+        "fact-b93f26a98aaeee86",
+        "fact-b606a5a6b6df9cc4",
+        "fact-ef88be4d138f639b",
+        "fact-65ff64fa1de2d40b",
+        "fact-aac85def331523a3",
+        "fact-2ef024dc8352a70e",
+        "measurement-092b380054a7a0a1",
+        "measurement-1fc945e91c27f4a2"
+      ]
+    },
+    {
+      "document_sequence": 7,
+      "event": "Adjuvant evaluation and treatment discussion",
+      "members": [
+        "fact-f22422b7e85e47e5",
+        "future_treatment_mentions/0",
+        "future_treatment_mentions/1"
+      ]
+    },
+    {
+      "document_sequence": null,
+      "event": "The general negative imaging finding covers both sides of surgery",
+      "members": [
+        "fact-8551882ddb8fa6d9"
+      ]
+    },
+    {
+      "document_sequence": null,
+      "event": "Brain MRI timing relative to surgery is unspecified",
+      "members": [
+        "fact-4666b023ab8fa945"
+      ]
+    }
+  ]
+}

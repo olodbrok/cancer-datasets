@@ -1,0 +1,179 @@
+{
+  "patient_id": "test_12",
+  "extract_sha256": "7501992a1f73153e37d1044497537c5db4edac0137eada5107e809ed742fc546",
+  "events": [
+    {
+      "document_sequence": 1,
+      "event": "Breast diagnosis, lumpectomy and sentinel nodes in 2015",
+      "members": [
+        "cancer:breast_cancer",
+        "fact-407b1d63d291926c",
+        "fact-cb60312f64cfdd48",
+        "fact-575f6fd591fd894c",
+        "fact-1a29aba6c9dbd6d4",
+        "fact-c442b565a62d17c5",
+        "fact-da872e7f6922d14b",
+        "fact-5698192bacc5b8b6",
+        "fact-025cc7db796b720a",
+        "fact-0308d6cdc37d9c62",
+        "fact-1403cc2fba632a4d",
+        "fact-9565b01c86955365",
+        "fact-af238b84acda683c",
+        "fact-f2644b11ed7f1a10",
+        "course-e938c0b65506c691",
+        "measurement-7dcecc7ae8d8eebe",
+        "measurement-0d21e3b19c2aef34",
+        "measurement-bd49a77fd891eb53"
+      ]
+    },
+    {
+      "document_sequence": 2,
+      "event": "Original breast receptor results",
+      "members": [
+        "fact-82e580fc95e1263a",
+        "fact-8cb370a80bafa89e",
+        "fact-ee0e35c238f04edc",
+        "fact-c00e0d899ea5c187",
+        "fact-be37d597e121dafe"
+      ]
+    },
+    {
+      "document_sequence": 3,
+      "event": "Clear margins after re-excision",
+      "members": [
+        "fact-fe07369a388c035b",
+        "fact-485e531506b26d5f"
+      ]
+    },
+    {
+      "document_sequence": 4,
+      "event": "Breast adjuvant treatment with radiation and anastrozole",
+      "members": [
+        "fact-a9704b31f515a51a",
+        "fact-de7fdc8adc03d601",
+        "fact-f7b441cf667630fa",
+        "course-9f2ba63c815122de",
+        "course-f79bfe48566dc32d"
+      ]
+    },
+    {
+      "document_sequence": 5,
+      "event": "Separate lung primary and lobectomy in November 2022",
+      "members": [
+        "cancer:non_small_cell_lung_cancer",
+        "fact-ef0e26865de630ed",
+        "fact-a8ed244e388cf22d",
+        "fact-4ff549f7e07b2818",
+        "fact-6bd051820bc52ec9",
+        "fact-78b1dcb5d6269a77",
+        "fact-6734c9c754037c99",
+        "fact-9900e5c47414c59d",
+        "fact-e9bd6e2cb9473ad1",
+        "fact-34d5053c69f62355",
+        "fact-5120441c7d6d52d3",
+        "fact-400380173d223c90",
+        "fact-68a68b29a651e64f",
+        "fact-36656449a4551ec2",
+        "fact-0dc43544f612a25d",
+        "fact-9e4afa284f74f63b",
+        "course-b407a48cba612e26",
+        "measurement-23e855ae68ba2a7e"
+      ]
+    },
+    {
+      "document_sequence": 6,
+      "event": "Molecular testing on the resected lung specimen",
+      "members": [
+        "fact-f1c8fd66c695f7d9"
+      ]
+    },
+    {
+      "document_sequence": 7,
+      "event": "Lung surveillance",
+      "members": [
+        "fact-d3168f960d6fd0e8"
+      ]
+    },
+    {
+      "document_sequence": 8,
+      "event": "Initial pleural drainage after the August 2025 CT",
+      "members": [
+        "measurement-1f76aa19c89810f6"
+      ]
+    },
+    {
+      "document_sequence": 9,
+      "event": "September 5 pleural biopsy and metastatic breast pathology",
+      "members": [
+        "fact-43d1133c7c90d807",
+        "fact-cf7a013d14e2c19c",
+        "fact-9b068fb952720a79",
+        "fact-02a1eca636bc11be",
+        "fact-9ee98b3bb2326034",
+        "fact-317184b6cd2a5cec",
+        "fact-823500530ebd0738"
+      ]
+    },
+    {
+      "document_sequence": 10,
+      "event": "Receptor profile on the pleural specimen",
+      "members": [
+        "fact-8662a0ad2d731c86",
+        "fact-e8af36ce863991d4",
+        "fact-1a85ecd7b1f0c1e9"
+      ]
+    },
+    {
+      "document_sequence": 11,
+      "event": "Letrozole started September 12",
+      "members": [
+        "fact-32ff7158e9fef78c",
+        "course-5505ab21b5fdf6a0"
+      ]
+    },
+    {
+      "document_sequence": 12,
+      "event": "September 18 ISH addendum and resulting HER2 classification",
+      "members": [
+        "fact-b64709355107a04f",
+        "fact-bbe7b21459e9a129",
+        "fact-bbbb24b07f228cf0"
+      ]
+    },
+    {
+      "document_sequence": 13,
+      "event": "Current examination and review of both cancers",
+      "members": [
+        "fact-cbf3399e3a2ac1f7",
+        "fact-d19c115f6389802b",
+        "fact-bdbacde9417be934",
+        "fact-a16ce703ea77c98e",
+        "fact-aaece2675c82e380",
+        "fact-71b3dd70a1129f86",
+        "measurement-b3e646be07a33f93"
+      ]
+    },
+    {
+      "document_sequence": 14,
+      "event": "Ribociclib prescription and conditional catheter discussion",
+      "members": [
+        "future_treatment_mentions/0",
+        "future_treatment_mentions/1"
+      ]
+    },
+    {
+      "document_sequence": null,
+      "event": "Undated restaging scan relative to letrozole initiation",
+      "members": [
+        "fact-06ce7effed9598e4"
+      ]
+    },
+    {
+      "document_sequence": null,
+      "event": "Negative lifetime breast chemotherapy history spans several phases",
+      "members": [
+        "fact-d380baf200a2bf82"
+      ]
+    }
+  ]
+}

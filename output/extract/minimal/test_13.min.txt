@@ -1,0 +1,69 @@
+patient_id:	test_13
+bundle_path:	textfiles/test_13.txt
+input_type:	plain_text
+run_time:	2026-12-13T21:11:36Z
+# episode_position orders facts and treatment decisions within each source cancer context. Ties leave order open. Blanks are unplaced.
+# sequence orders observations on one clinical axis within the cancer context (# established, ~ approximate, #? unresolved).
+matched_terms:
+date	end_date	documented	cancer	episode_position	type	category	term	value	sequence	status
+2022-06	unknown	unknown	Bladder Cancer	1	fact	ajcc_t	pT1			
+2022-06	unknown	unknown	Bladder Cancer	1	fact	broad_disease_stage	early stage		#1	
+2022-06	unknown	unknown	Bladder Cancer	1	fact	cancers	Bladder Cancer			
+2022-06	unknown	unknown	Bladder Cancer	1	fact	disease_status	newly diagnosed disease			
+2022-06	unknown	unknown	Bladder Cancer	1	fact	therapies	tumor resection		~1	
+2022-06	unknown	unknown	Bladder Cancer	1	fact	ajcc_t	T1			
+unknown	unknown	unknown	Bladder Cancer	1	fact	clinical_conditions	non-muscle-invasive disease		~1	
+unknown	unknown	unknown	Bladder Cancer	1	fact	histologic_invasiveness	invasive		~1	
+unknown	unknown	unknown	Bladder Cancer	1	fact	histologic_invasiveness	in situ		~1	
+unknown	unknown	unknown	Bladder Cancer	1	fact	histologies	papillary			
+unknown	unknown	unknown	Bladder Cancer	1	fact	histologies	transitional cell		~1	
+unknown	unknown	unknown	Bladder Cancer	2	fact	ajcc_t	pTis			
+unknown	unknown	unknown	Bladder Cancer	2	fact	histologic_invasiveness	in situ		~2	
+unknown	unknown	unknown	Bladder Cancer	2	fact	therapies	tumor resection		~2	
+unknown	unknown	unknown	Bladder Cancer	2	fact	ajcc_t	Tis			
+unknown	unknown	unknown	Bladder Cancer	3	fact	drugs	bacillus calmette-guerin			received
+unknown	unknown	unknown	Bladder Cancer	4	fact	treatment_setting	maintenance			
+unknown	unknown	unknown	Bladder Cancer	5	not planned	drugs	bacillus calmette-guerin			not planned
+unknown	unknown	unknown	Bladder Cancer	5	not planned	treatment_setting	maintenance			not planned
+unknown	unknown	unknown	Bladder Cancer	5	not planned	therapies	immunotherapy			not planned
+2024-04-17	unknown	unknown	Bladder Cancer	6	fact	clinical_conditions	muscle-invasive disease		~2	
+2024-04-17	unknown	unknown	Bladder Cancer	6	fact	histologic_invasiveness	invasive		~3	
+2024-04-17	unknown	unknown	Bladder Cancer	6	fact	histologies	transitional cell		~2	
+2024-04-17	unknown	unknown	Bladder Cancer	6	fact	lab_values	creatinine value reported	0.96 mg/dL	~1	
+2024-04-17	unknown	unknown	Bladder Cancer	6	fact	therapies	tumor resection		~3	
+unknown	unknown	unknown	Bladder Cancer	6	fact	ajcc_m	cM0			
+unknown	unknown	unknown	Bladder Cancer	6	fact	ajcc_n	cN0			
+unknown	unknown	unknown	Bladder Cancer	6	fact	ajcc_t	cT2			
+unknown	unknown	unknown	Bladder Cancer	6	fact	solid_tumor_extent	no distant metastases			
+unknown	unknown	unknown	Bladder Cancer	6	fact	solid_tumor_extent	regional lymph node(s) negative		~1	
+unknown	unknown	unknown	Bladder Cancer	6	fact	solid_tumor_extent	localized			
+unknown	unknown	unknown	Bladder Cancer	6	fact	stages	Stage II			
+unknown	unknown	unknown	Bladder Cancer	6	fact	ajcc_m	M0			
+unknown	unknown	unknown	Bladder Cancer	6	fact	ajcc_n	N0			
+unknown	unknown	unknown	Bladder Cancer	6	fact	ajcc_t	T2			
+2024-07	unknown	unknown	Bladder Cancer	7	fact	treatment_setting	neoadjuvant setting			
+2024-07	unknown	unknown	Bladder Cancer	7	fact	drugs	gemcitabine			documented
+2024-07	unknown	unknown	Bladder Cancer	7	fact	drugs	cisplatin			documented
+2024-07	unknown	unknown	Bladder Cancer	7	fact	therapies	chemotherapy			documented
+2024-09-06	unknown	unknown	Bladder Cancer	8	fact	ajcc_n	ypN0			
+2024-09-06	unknown	unknown	Bladder Cancer	8	fact	ajcc_t	ypT3a			
+2024-09-06	unknown	unknown	Bladder Cancer	8	fact	broad_disease_stage	advanced stage		#2	
+2024-09-06	unknown	unknown	Bladder Cancer	8	fact	residual_disease	residual disease			
+2024-09-06	unknown	unknown	Bladder Cancer	8	fact	solid_tumor_extent	locally advanced			
+2024-09-06	unknown	unknown	Bladder Cancer	8	fact	solid_tumor_extent	regional lymph node(s) negative		~2	
+2024-09-06	unknown	unknown	Bladder Cancer	8	fact	therapies	cystectomy			
+2024-09-06	unknown	unknown	Bladder Cancer	8	fact	therapies	lymphadenectomy			
+2024-09-06	unknown	unknown	Bladder Cancer	8	fact	ajcc_n	N0			
+2024-09-06	unknown	unknown	Bladder Cancer	8	fact	ajcc_t	T3a			
+2024-11-11	unknown	unknown	Bladder Cancer	9	fact	treatment_setting	adjuvant setting			
+2024-11-11	unknown	unknown	Bladder Cancer	9	fact	drugs	nivolumab		~1	started
+2024-11-11	unknown	unknown	Bladder Cancer	10	fact	drugs	nivolumab		~2	started
+unknown	unknown	unknown	Bladder Cancer	11	fact	lab_values	WBC value reported	15.1		
+unknown	unknown	unknown	Bladder Cancer	11	fact	lab_values	creatinine value reported	2.58 mg/dL	~2	
+unknown	unknown	unknown	Bladder Cancer	12	fact	lab_values	creatinine value reported	1.34	~3	
+unknown	unknown	unknown	Bladder Cancer	12	not planned	drugs	nivolumab			not planned
+unknown	unknown	unknown	Bladder Cancer	12	not planned	therapies	immunotherapy			not planned
+unknown	unknown	unknown	Bladder Cancer	12	planned	therapies	biopsy			planned
+unknown	unknown	unknown	Bladder Cancer		fact	lab_values	creatinine value reported	1.23	#?	
+unknown	unknown	unknown	unknown		fact	age	unknown			
+unknown	unknown	unknown	unknown		fact	gender	unknown			

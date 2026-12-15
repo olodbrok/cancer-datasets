@@ -1,0 +1,165 @@
+{
+  "patient_id": "test_11",
+  "extract_sha256": "f6339d001c6d1ddb3d282be9e391f2695f421c7620e360d0757679165f5ffca3",
+  "events": [
+    {
+      "document_sequence": 1,
+      "event": "Breast cancer diagnosis and receptor status in 2021",
+      "members": [
+        "cancer:breast_cancer",
+        "fact-7778412ed34648e8",
+        "fact-38482950159e1949",
+        "fact-ad1f1a0e814f7e82",
+        "fact-3b02b782018bfa66",
+        "fact-eee2a5526b95fe5b",
+        "fact-751e0ce9aafa8542",
+        "fact-186f53d6cac0d4f9",
+        "fact-c9e5f625126e2c90",
+        "fact-0c19fefe4434513f",
+        "fact-dc707cb89c9c880b"
+      ]
+    },
+    {
+      "document_sequence": 2,
+      "event": "Lumpectomy and sentinel node biopsy",
+      "members": [
+        "fact-b613ca0e6081274c",
+        "fact-82ac1e7bdc3531c0",
+        "component-0badb8dd5cc95448"
+      ]
+    },
+    {
+      "document_sequence": 3,
+      "event": "Adjuvant breast systemic treatment",
+      "members": [
+        "fact-2939287fae32380b",
+        "fact-48e7101e0594f11f",
+        "fact-55cc52547cc494a5",
+        "fact-4b2decf7094f683c",
+        "fact-1f7bbde9ec876fe4",
+        "fact-b1aad6ff9103f998",
+        "component-230125b2c25764bf",
+        "component-5012d46ae4142d69"
+      ]
+    },
+    {
+      "document_sequence": 4,
+      "event": "Disease-free breast surveillance",
+      "members": [
+        "fact-bb531c53875afd50"
+      ]
+    },
+    {
+      "document_sequence": 5,
+      "event": "Iron deficiency anemia before colon diagnosis",
+      "members": [
+        "fact-c74e1e648e06bdff"
+      ]
+    },
+    {
+      "document_sequence": 6,
+      "event": "Colon diagnosis and biopsy in 2023",
+      "members": [
+        "cancer:colon_cancer",
+        "fact-bbc287e3a0e4cb8c",
+        "fact-363bda8e2bc3c5b1",
+        "fact-1a57b3a6a335e7d2",
+        "fact-e414a6d6c3b81084"
+      ]
+    },
+    {
+      "document_sequence": 7,
+      "event": "Initial colon staging CT",
+      "members": [
+        "fact-5259d07fa1c7f963",
+        "fact-f28eaf8fc8c0aa6e",
+        "fact-985155e2b6f823a5",
+        "fact-b07366ddf4bf65d1"
+      ]
+    },
+    {
+      "document_sequence": 8,
+      "event": "Right hemicolectomy",
+      "members": [
+        "fact-3276f2db6e81295d"
+      ]
+    },
+    {
+      "document_sequence": 9,
+      "event": "Surgical pathology and node-positive staging",
+      "members": [
+        "fact-7edfe83f06ed5ae0",
+        "fact-b147c357979f2bc6",
+        "fact-b2e92f86d8b86e2c",
+        "fact-aa7d745910a594eb",
+        "fact-a57f025876396f99",
+        "fact-616581a5421ea257",
+        "fact-3165c0dbfbe616af",
+        "fact-c8c932bc1847d047",
+        "measurement-8b3bbf8e7441d563",
+        "measurement-df393bdbc8005c0e"
+      ]
+    },
+    {
+      "document_sequence": 10,
+      "event": "Adjuvant FOLFOX",
+      "members": [
+        "fact-ad2dd29b57faf03c",
+        "fact-8e1a4badbc395d5a",
+        "fact-8e09c8af8b1b5c38",
+        "fact-742491524a6deb5b",
+        "course-4a942b18f36fc7a6"
+      ]
+    },
+    {
+      "document_sequence": 11,
+      "event": "Liver recurrence on surveillance and biopsy",
+      "members": [
+        "fact-87fead68f1f2136c",
+        "fact-9e5ac287559938c6",
+        "fact-08b331940d20e703",
+        "fact-0f79a87b8ae1db58",
+        "fact-e7d895a9db37464a",
+        "fact-f28783b754a12470",
+        "fact-6a78362adfa0b79d",
+        "fact-2437474e9aecef5b",
+        "fact-394d3036f6fb44b2"
+      ]
+    },
+    {
+      "document_sequence": 12,
+      "event": "Second-line FOLFIRI and bevacizumab",
+      "members": [
+        "fact-3b4b9cb30253a3b2",
+        "fact-52f63082caffeebe",
+        "fact-e404b99ab1e60859",
+        "fact-0ecf398d8d79998a",
+        "course-169ed6f2f18c753c"
+      ]
+    },
+    {
+      "document_sequence": 13,
+      "event": "Hepatic progression and new lung nodules after eight months",
+      "members": [
+        "fact-028d9d5f6fed4281",
+        "fact-aac39be6a29d80d9",
+        "fact-f5ea34d9ee256c62"
+      ]
+    },
+    {
+      "document_sequence": 14,
+      "event": "Current performance and cumulative treatment count",
+      "members": [
+        "fact-4a5144fc237053bc",
+        "count-6a258ae3aa899fe7b7e2"
+      ]
+    },
+    {
+      "document_sequence": null,
+      "event": "A single breast course covers surgery and later systemic treatment",
+      "members": [
+        "course-5dd235197a0b37da"
+      ]
+    }
+  ]
+}

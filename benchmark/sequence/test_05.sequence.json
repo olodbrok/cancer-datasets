@@ -1,0 +1,167 @@
+{
+  "patient_id": "test_05",
+  "extract_sha256": "bd7d856cbb65c7db2e57db4a3d69e2a84263f1bfaabf652fd8f20c10988a8ae4",
+  "events": [
+    {
+      "document_sequence": 1,
+      "event": "Initial breast cancer diagnosis and receptor profile in 2023",
+      "members": [
+        "cancer:breast_cancer",
+        "fact-f07c0769ec8da023",
+        "fact-8eb4a328c2ab6370",
+        "fact-5652106732d381b1",
+        "fact-7d20b49b8f794c47",
+        "fact-e3a33b71e3be7550",
+        "fact-921ee630cf6dae9e",
+        "fact-3b86d382984a4a0a",
+        "fact-3dd11bc6cf502bc0",
+        "fact-4e3bc4fe8714a546",
+        "fact-e90860cfa2d0b4a6",
+        "fact-1fcede4203d9f129",
+        "fact-e74df7af2fca7ecb"
+      ]
+    },
+    {
+      "document_sequence": 2,
+      "event": "Neoadjuvant chemotherapy before surgery",
+      "members": [
+        "fact-7a1dc42ae9fb35ae",
+        "fact-cee5c93ecf077c65",
+        "fact-00066c1fe8be4a36",
+        "fact-5e85715a9112d89a",
+        "fact-17b6aa968c90b0c8",
+        "component-58e51ab5143825d0"
+      ]
+    },
+    {
+      "document_sequence": 3,
+      "event": "January 2024 mastectomy and node dissection",
+      "members": [
+        "fact-16ae2aa3d3702cae",
+        "fact-cd13ccb35897c293",
+        "fact-b6b35402adfb3c44",
+        "component-6e11b54b63bb5fcd"
+      ]
+    },
+    {
+      "document_sequence": 4,
+      "event": "Residual disease and lymph node pathology",
+      "members": [
+        "fact-5c0fce7a50051c06",
+        "fact-44bddf508ccf7f9f",
+        "fact-002230a3bfcdd2c2",
+        "measurement-a34883cc8379a3c6",
+        "measurement-30d253cffb50e74c",
+        "measurement-d10ea28545223c7a"
+      ]
+    },
+    {
+      "document_sequence": 5,
+      "event": "Adjuvant radiation and capecitabine phase",
+      "members": [
+        "fact-c81d62c3dad1d674",
+        "fact-cb7d4c6c24e62fe2",
+        "fact-b1ce42ffccf14b2b",
+        "fact-a8b39f7d4c65c3f7",
+        "course-11c78a5b0bf9cb20"
+      ]
+    },
+    {
+      "document_sequence": 6,
+      "event": "Disease-free surveillance interval",
+      "members": [
+        "fact-ca672e62f505c788"
+      ]
+    },
+    {
+      "document_sequence": 7,
+      "event": "Symptomatic change with weight loss",
+      "members": [
+        "measurement-bf510bda0ec2b35f"
+      ]
+    },
+    {
+      "document_sequence": 8,
+      "event": "May 2 PET and CT findings",
+      "members": [
+        "fact-a6257e62ca50b27c",
+        "fact-51605cf8a35694a4",
+        "fact-5aa02d9f3f63650a",
+        "fact-8ccadd608213a587"
+      ]
+    },
+    {
+      "document_sequence": 9,
+      "event": "May 8 biopsy and metastatic staging",
+      "members": [
+        "fact-160dec4b0052be0f",
+        "fact-7c4aa7a92e414102",
+        "fact-2ce192e5a7617c7f",
+        "fact-8530c6b2f758677d",
+        "fact-d180ba88aa25fce8",
+        "fact-0e9db2d924f805e8",
+        "fact-76abb6aa753c49eb",
+        "fact-2b907cb7d90b5e7d"
+      ]
+    },
+    {
+      "document_sequence": 10,
+      "event": "May 10 brain MRI",
+      "members": [
+        "fact-cd8be3239a0cde94"
+      ]
+    },
+    {
+      "document_sequence": 11,
+      "event": "Current assessment, laboratory results and performance status",
+      "members": [
+        "fact-386f0d73818f1724",
+        "fact-db2474296c3c05b7",
+        "fact-71fce87c00734880",
+        "fact-82c4b99ffbd16edb",
+        "fact-76533535e6cb7d00",
+        "fact-61171ffbd53c257c",
+        "fact-0abac6a71c8883aa",
+        "fact-1fba8757e3440fbb",
+        "fact-94e772f2321b9c37",
+        "fact-ccb3f23b2c4883c2",
+        "fact-09691faeea9e1117"
+      ]
+    },
+    {
+      "document_sequence": 12,
+      "event": "Treatment decisions at the May 14 visit",
+      "members": [
+        "future_treatment_mentions/0",
+        "future_treatment_mentions/1",
+        "future_treatment_mentions/2",
+        "future_treatment_mentions/3"
+      ]
+    },
+    {
+      "document_sequence": null,
+      "event": "Past hypertension has no placement in the cancer history",
+      "members": [
+        "fact-567e19bb8f7b49ec"
+      ]
+    },
+    {
+      "document_sequence": null,
+      "event": "The course spans neoadjuvant therapy and surgery",
+      "members": [
+        "course-ac055e8ff2b87c66"
+      ]
+    },
+    {
+      "document_sequence": null,
+      "event": "Repeat testing follows biopsy but the report date relative to MRI is unclear",
+      "members": [
+        "fact-4d6219eae6f0f1d5",
+        "fact-55f743f1eebbe9e3",
+        "fact-dbac79b94556aa81",
+        "fact-62bef368fd947c3c",
+        "fact-0823fd5d2699c516"
+      ]
+    }
+  ]
+}

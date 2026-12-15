@@ -1,0 +1,4682 @@
+{
+  "schema_version": "onco-source-evidence/1",
+  "patient_id": "test_16",
+  "bundle_path": "textfiles/test_16.txt",
+  "input_type": "plain_text",
+  "run_time": "2026-12-14T07:00:35Z",
+  "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+  "facts": [
+    {
+      "document_sequence": null,
+      "sequence_chunk": null,
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2025-08-07",
+          "start": null,
+          "end": null,
+          "relation": null,
+          "anchor_kind": null,
+          "anchor_evidence": null,
+          "anchor_source_ref": null,
+          "anchor_boundary": null,
+          "offset": null,
+          "approximate": false,
+          "evidence": "Gynecologic oncology - second opinion\nVisit date 08/07/2025\n\n63-year-old"
+        }
+      ],
+      "polarity": "positive",
+      "group": "age",
+      "term": "60 <= age < 70",
+      "date": "2025-08-07",
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "63-year-old",
+      "rationale": "Explicit patient demographic mapped deterministically to reviewed terminology.",
+      "confidence": 1.0,
+      "cancer_context_ref": null,
+      "source_concept": null,
+      "source_value": {
+        "type": "Quantity",
+        "value": 63.0,
+        "comparator": null,
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "a",
+          "display": "a"
+        },
+        "codings": [],
+        "text": null,
+        "reference_ranges": []
+      },
+      "derivation": {
+        "action": "deterministic_validation",
+        "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+        "evidence": "63-year-old",
+        "reason": "Explicit patient demographic mapped deterministically to reviewed terminology.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": "Gynecologic oncology - second opinion\nVisit date 08/07/2025\n\n63-year-old",
+      "temporal_role": null,
+      "source_frame_ref": null,
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "age",
+        "node": "age",
+        "axis": "value_bucket",
+        "state": "60_age_70"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "deterministic_validation"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-7135ef939b0e15cd"
+    },
+    {
+      "document_sequence": null,
+      "sequence_chunk": null,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "gender",
+      "term": "female",
+      "date": "2025-08-07",
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "woman",
+      "rationale": "Explicit patient demographic mapped deterministically to reviewed terminology.",
+      "confidence": 1.0,
+      "cancer_context_ref": null,
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": "63-year-old woman",
+      "temporal_role": null,
+      "source_frame_ref": null,
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "gender",
+        "node": "female",
+        "axis": "terms",
+        "state": "female"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "validation_method": "deterministic_validation"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-f1d3b808d8835bf9"
+    },
+    {
+      "document_sequence": 4,
+      "sequence_chunk": null,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "biomarkers",
+      "term": "No germline BRCA mutation detected",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "Germline panel was negative for pathogenic variants including BRCA1 and BRCA2.",
+      "rationale": "The germline panel was negative for pathogenic BRCA1 and BRCA2 variants.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": "Germline panel was negative for pathogenic variants including BRCA1 and BRCA2.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-9100f1f93297089c6e",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "biomarkers",
+        "node": "germline_brca",
+        "axis": "results",
+        "state": "negative"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {},
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-912440b81ec6c09a"
+    },
+    {
+      "document_sequence": 4,
+      "sequence_chunk": null,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "biomarkers",
+      "term": "No BRCA1 mutation detected",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "Germline panel was negative for pathogenic variants including BRCA1 and BRCA2.",
+      "rationale": "The negative germline panel explicitly included BRCA1.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": "Germline panel was negative for pathogenic variants including BRCA1 and BRCA2.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-9100f1f93297089c6e",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "biomarkers",
+        "node": "brca1",
+        "axis": "results",
+        "state": "negative"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {},
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-d156dd286070e1b6"
+    },
+    {
+      "document_sequence": 4,
+      "sequence_chunk": null,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "biomarkers",
+      "term": "No BRCA2 mutation detected",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "Germline panel was negative for pathogenic variants including BRCA1 and BRCA2.",
+      "rationale": "The negative germline panel explicitly included BRCA2.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": "Germline panel was negative for pathogenic variants including BRCA1 and BRCA2.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-9100f1f93297089c6e",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "biomarkers",
+        "node": "brca2",
+        "axis": "results",
+        "state": "negative"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {},
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-f78f0c73b5d02b30"
+    },
+    {
+      "document_sequence": 4,
+      "sequence_chunk": null,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "biomarkers",
+      "term": "No BRCA mutation detected",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "Tumor testing found no BRCA mutation.",
+      "rationale": "Tumor testing explicitly found no BRCA mutation; this is a tumor result, distinct from the germline result.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": "Tumor testing found no BRCA mutation.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-4eb609c60d7458dc46",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "biomarkers",
+        "node": "brca",
+        "axis": "results",
+        "state": "negative"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {},
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-dea142d66573db5c"
+    },
+    {
+      "document_sequence": 10,
+      "sequence_chunk": null,
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2025-08-12",
+          "start": null,
+          "end": null,
+          "relation": null,
+          "anchor_kind": null,
+          "anchor_evidence": null,
+          "anchor_source_ref": null,
+          "anchor_boundary": null,
+          "offset": null,
+          "approximate": false,
+          "evidence": "Telephone addendum 08/12/25\n\nThe VENTANA FOLR1 report is back. Moderate to strong membranous staining in 85% of viable tumor cells, positive."
+        }
+      ],
+      "polarity": "positive",
+      "group": "biomarkers",
+      "term": "FRα positive",
+      "date": "2025-08-12",
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "The VENTANA FOLR1 report is back. Moderate to strong membranous staining in 85% of viable tumor cells, positive.",
+      "rationale": "The FOLR1 (FRα) report explicitly calls the staining positive. The 08/12/25 addendum supports the result-assessment date, and 85% is the reported proportion of stained tumor cells.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "source_concept": null,
+      "source_value": {
+        "type": "Quantity",
+        "value": 85.0,
+        "comparator": null,
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "%",
+          "display": "%"
+        },
+        "codings": [],
+        "text": "85%",
+        "reference_ranges": []
+      },
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": "The VENTANA FOLR1 report is back. Moderate to strong membranous staining in 85% of viable tumor cells, positive.",
+      "temporal_role": null,
+      "source_frame_ref": null,
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "biomarkers",
+        "node": "fr_alpha",
+        "axis": "results",
+        "state": "positive"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {
+          "date": "2025-08-12",
+          "date_evidence": "Telephone addendum 08/12/25\n\nThe VENTANA FOLR1 report is back. Moderate to strong membranous staining in 85% of viable tumor cells, positive."
+        },
+        "date_proposal": {
+          "date": "2025-08-12",
+          "evidence": "Telephone addendum 08/12/25\n\nThe VENTANA FOLR1 report is back. Moderate to strong membranous staining in 85% of viable tumor cells, positive.",
+          "validation": "unresolved",
+          "reason": "Date must belong to the selected observation, not another action."
+        },
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-6d67b66f3a7e4588"
+    },
+    {
+      "document_sequence": 3,
+      "sequence_chunk": null,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "broad_disease_stage",
+      "term": "advanced stage",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "Pathology assigned the primary to the right tube, with invasive tumor in the fimbria and adjacent serous tubal intraepithelial carcinoma. Largest omental deposit 3.2 cm. FIGO IIIC.",
+      "rationale": "The right-tubal primary is staged FIGO IIIC, with a 3.2 cm omental deposit. FIGO IIIC fallopian-tube cancer falls within advanced-stage disease; this does not imply terminal disease.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+        "evidence": "Pathology assigned the primary to the right tube, with invasive tumor in the fimbria and adjacent serous tubal intraepithelial carcinoma. Largest omental deposit 3.2 cm. FIGO IIIC.",
+        "reason": "The right-tubal primary is staged FIGO IIIC, with a 3.2 cm omental deposit. FIGO IIIC fallopian-tube cancer falls within advanced-stage disease; this does not imply terminal disease.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": "Pathology assigned the primary to the right tube, with invasive tumor in the fimbria and adjacent serous tubal intraepithelial carcinoma. Largest omental deposit 3.2 cm. FIGO IIIC.",
+      "temporal_role": null,
+      "source_frame_ref": null,
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "broad_disease_stage",
+        "node": "broad_disease_stage",
+        "axis": "broad_stage",
+        "state": "advanced"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {},
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-82445a72a6a4a511"
+    },
+    {
+      "document_sequence": 3,
+      "sequence_chunk": null,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "cancers",
+      "term": "Fallopian Tube Cancer",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "Pathology assigned the primary to the right tube, with invasive tumor in the fimbria and adjacent serous tubal intraepithelial carcinoma.",
+      "rationale": "Pathology explicitly assigns the invasive primary to the right fallopian tube.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": "Pathology assigned the primary to the right tube, with invasive tumor in the fimbria and adjacent serous tubal intraepithelial carcinoma.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-53a90e9e728ed05dce",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "cancers",
+        "node": "fallopian_tube_cancer",
+        "axis": "terms",
+        "state": "fallopian_tube_cancer"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {},
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-b0daa4f27530dc81"
+    },
+    {
+      "document_sequence": 1,
+      "sequence_chunk": null,
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2023-02",
+          "start": null,
+          "end": null,
+          "relation": null,
+          "anchor_kind": null,
+          "anchor_evidence": null,
+          "anchor_source_ref": null,
+          "anchor_boundary": null,
+          "offset": null,
+          "approximate": false,
+          "evidence": "02/2023   Presented with increasing abdominal girth. CT showed bilateral adnexal masses, ascites and omental caking. Omental core biopsy showed high-grade serous carcinoma, PAX8 and WT1 positive with aberrant p53 staining."
+        }
+      ],
+      "polarity": "positive",
+      "group": "disease_status",
+      "term": "newly diagnosed disease",
+      "date": "2023-02",
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "02/2023 Presented with increasing abdominal girth. CT showed bilateral adnexal masses, ascites and omental caking. Omental core biopsy showed high-grade serous carcinoma, PAX8 and WT1 positive with aberrant p53 staining.",
+      "rationale": "The 02/2023 presentation and diagnostic carcinoma biopsy are described as the initial presentation, preceding the later first recurrence. This supports newly diagnosed disease in that historical assessment scope.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+        "evidence": "02/2023 Presented with increasing abdominal girth. CT showed bilateral adnexal masses, ascites and omental caking. Omental core biopsy showed high-grade serous carcinoma, PAX8 and WT1 positive with aberrant p53 staining.",
+        "reason": "The 02/2023 presentation and diagnostic carcinoma biopsy are described as the initial presentation, preceding the later first recurrence. This supports newly diagnosed disease in that historical assessment scope.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": "02/2023   Presented with increasing abdominal girth. CT showed bilateral adnexal masses, ascites and omental caking. Omental core biopsy showed high-grade serous carcinoma, PAX8 and WT1 positive with aberrant p53 staining.",
+      "temporal_role": null,
+      "source_frame_ref": null,
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "disease_status",
+        "node": "disease_status",
+        "axis": "results",
+        "state": "newly_diagnosed"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {
+          "date": "2023-02"
+        },
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-ed096fb81d52bee5"
+    },
+    {
+      "document_sequence": 5,
+      "sequence_chunk": null,
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-11",
+          "start": null,
+          "end": null,
+          "relation": null,
+          "anchor_kind": null,
+          "anchor_evidence": null,
+          "anchor_source_ref": null,
+          "anchor_boundary": null,
+          "offset": null,
+          "approximate": false,
+          "evidence": "11/2024   First recurrence with peritoneal implants and a left pelvic sidewall mass."
+        }
+      ],
+      "polarity": "positive",
+      "group": "disease_status",
+      "term": "recurrent disease",
+      "date": "2024-11",
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "11/2024 First recurrence with peritoneal implants and a left pelvic sidewall mass.",
+      "rationale": "The record explicitly documents a first recurrence in 11/2024.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": "11/2024 First recurrence with peritoneal implants and a left pelvic sidewall mass.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-b29cc7b2f474ce7898",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "disease_status",
+        "node": "disease_status",
+        "axis": "results",
+        "state": "recurrent"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {
+          "date": "2024-11"
+        },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-b29cc7b2f474ce7898",
+          "basis": "explicit_event",
+          "temporal_role": "assessment"
+        },
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-e96fdc55bb46c809"
+    },
+    {
+      "document_sequence": 9,
+      "sequence_chunk": null,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "disease_status",
+      "term": "platinum resistant disease",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "Progression less than four months from her last carboplatin. I would now consider this platinum-resistant disease.",
+      "rationale": "The clinician explicitly assesses the disease as platinum-resistant after progression less than four months from carboplatin.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": "Progression less than four months from her last carboplatin. I would now consider this platinum-resistant disease.",
+      "temporal_role": null,
+      "source_frame_ref": null,
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "disease_status",
+        "node": "disease_status",
+        "axis": "results",
+        "state": "platinum_resistant"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {
+          "date": "2025-08-07"
+        },
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-3566f930b62b57fa"
+    },
+    {
+      "document_sequence": 3,
+      "sequence_chunk": null,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "histologic_invasiveness",
+      "term": "invasive",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "Pathology assigned the primary to the right tube, with invasive tumor in the fimbria and adjacent serous tubal intraepithelial carcinoma.",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": "Pathology assigned the primary to the right tube, with invasive tumor in the fimbria and adjacent serous tubal intraepithelial carcinoma.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-53a90e9e728ed05dce",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "histologic_invasiveness",
+        "node": "histologic_invasiveness",
+        "axis": "results",
+        "state": "invasive"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {},
+        "validation_method": "deterministic_validation"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-49f3485be61f6343"
+    },
+    {
+      "document_sequence": 3,
+      "sequence_chunk": null,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "histologic_invasiveness",
+      "term": "in situ",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "Pathology assigned the primary to the right tube, with invasive tumor in the fimbria and adjacent serous tubal intraepithelial carcinoma.",
+      "rationale": "The primary tumor is explicitly invasive. The adjacent serous tubal intraepithelial carcinoma does not make the primary cancer in situ.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "unsupported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": "Pathology assigned the primary to the right tube, with invasive tumor in the fimbria and adjacent serous tubal intraepithelial carcinoma.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-53a90e9e728ed05dce",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "histologic_invasiveness",
+        "node": "histologic_invasiveness",
+        "axis": "results",
+        "state": "in_situ"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {},
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-81f3389a2f842d77"
+    },
+    {
+      "document_sequence": 1,
+      "sequence_chunk": null,
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2023-02",
+          "start": null,
+          "end": null,
+          "relation": null,
+          "anchor_kind": null,
+          "anchor_evidence": null,
+          "anchor_source_ref": null,
+          "anchor_boundary": null,
+          "offset": null,
+          "approximate": false,
+          "evidence": "02/2023   Presented with increasing abdominal girth. CT showed bilateral adnexal masses, ascites and omental caking. Omental core biopsy showed high-grade serous carcinoma, PAX8 and WT1 positive with aberrant p53 staining."
+        }
+      ],
+      "polarity": "positive",
+      "group": "histologies",
+      "term": "serous",
+      "date": "2023-02",
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "02/2023 Presented with increasing abdominal girth. CT showed bilateral adnexal masses, ascites and omental caking. Omental core biopsy showed high-grade serous carcinoma, PAX8 and WT1 positive with aberrant p53 staining.",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": "02/2023   Presented with increasing abdominal girth. CT showed bilateral adnexal masses, ascites and omental caking. Omental core biopsy showed high-grade serous carcinoma, PAX8 and WT1 positive with aberrant p53 staining.",
+      "temporal_role": null,
+      "source_frame_ref": null,
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "histologies",
+        "node": "serous",
+        "axis": "terms",
+        "state": "serous"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {
+          "date": "2023-02"
+        },
+        "validation_method": "deterministic_validation"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-6e2d965bb0aef6f0"
+    },
+    {
+      "document_sequence": 9,
+      "sequence_chunk": null,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "lab_values",
+      "term": "Hb value reported",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "Hgb 10.2 g/dL",
+      "rationale": "Reported source measurement; no reference interpretation inferred.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "source_concept": null,
+      "source_value": {
+        "type": "Quantity",
+        "value": 10.2,
+        "comparator": null,
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "g/dL",
+          "display": "g/dL"
+        },
+        "codings": [],
+        "text": null,
+        "reference_ranges": []
+      },
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": "Hgb 10.2 g/dL",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-ec5c8e246f133dcd8d",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "lab_values",
+        "node": "hb",
+        "axis": "observation",
+        "state": "reported"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {
+          "date": "2025-08-07"
+        },
+        "validation_method": "deterministic_validation"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-5c27f09531b8f20d"
+    },
+    {
+      "document_sequence": 9,
+      "sequence_chunk": null,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "lab_values",
+      "term": "platelet count value reported",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "platelets 158 K/uL",
+      "rationale": "Reported source measurement; no reference interpretation inferred.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "source_concept": null,
+      "source_value": {
+        "type": "Quantity",
+        "value": 158.0,
+        "comparator": null,
+        "unit": null,
+        "codings": [],
+        "text": "158",
+        "reference_ranges": []
+      },
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": "platelets 158 K/uL",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-ec5c8e246f133dcd8d",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "lab_values",
+        "node": "platelet_count",
+        "axis": "observation",
+        "state": "reported"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {
+          "date": "2025-08-07"
+        },
+        "validation_method": "deterministic_validation"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-902c90bafbc259a9"
+    },
+    {
+      "document_sequence": 9,
+      "sequence_chunk": null,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "lab_values",
+      "term": "albumin value reported",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "albumin 3.3 g/dL",
+      "rationale": "Reported source measurement; no reference interpretation inferred.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "source_concept": null,
+      "source_value": {
+        "type": "Quantity",
+        "value": 3.3,
+        "comparator": null,
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "g/dL",
+          "display": "g/dL"
+        },
+        "codings": [],
+        "text": null,
+        "reference_ranges": []
+      },
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": "albumin 3.3 g/dL",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-ec5c8e246f133dcd8d",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "lab_values",
+        "node": "albumin",
+        "axis": "observation",
+        "state": "reported"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {
+          "date": "2025-08-07"
+        },
+        "validation_method": "deterministic_validation"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-9e1f96788847d152"
+    },
+    {
+      "document_sequence": 9,
+      "sequence_chunk": null,
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2025-08-07",
+          "start": null,
+          "end": null,
+          "relation": null,
+          "anchor_kind": null,
+          "anchor_evidence": null,
+          "anchor_source_ref": null,
+          "anchor_boundary": null,
+          "offset": null,
+          "approximate": false,
+          "evidence": "Today she is ambulatory, ECOG 1."
+        }
+      ],
+      "polarity": "positive",
+      "group": "performance",
+      "term": "ECOG 1",
+      "date": "2025-08-07",
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "Today she is ambulatory, ECOG 1.",
+      "rationale": "Explicit score.ecog == 1 satisfies the reviewed interval.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "source_concept": null,
+      "source_value": {
+        "type": "Quantity",
+        "value": 1.0,
+        "comparator": null,
+        "unit": null,
+        "codings": [],
+        "text": "ECOG 1",
+        "reference_ranges": []
+      },
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": "Today she is ambulatory, ECOG 1.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-dd63f36a3e0a436fde",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "performance",
+        "node": "ecog",
+        "axis": "terms",
+        "state": "1"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {
+          "date": "2025-08-07"
+        },
+        "validation_method": "deterministic_validation"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-5b28976d2de8346e"
+    },
+    {
+      "document_sequence": 3,
+      "sequence_chunk": null,
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2023-05-23",
+          "start": null,
+          "end": null,
+          "relation": null,
+          "anchor_kind": null,
+          "anchor_evidence": null,
+          "anchor_source_ref": null,
+          "anchor_boundary": null,
+          "offset": null,
+          "approximate": false,
+          "evidence": "At interval debulking on 05/23/23 she underwent hysterectomy, BSO, omentectomy and stripping of the right diaphragm. There was no visible residual disease at the end of the case."
+        }
+      ],
+      "polarity": "positive",
+      "group": "residual_disease",
+      "term": "no residual disease",
+      "date": "2023-05-23",
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "There was no visible residual disease at the end of the case.",
+      "rationale": "No visible residual disease was found at the end of the 05/23/23 operation. This supports absence of visible surgical residual disease at that assessment, not a later disease-free status or exclusion of microscopic disease.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": "At interval debulking on 05/23/23 she underwent hysterectomy, BSO, omentectomy and stripping of the right diaphragm. There was no visible residual disease at the end of the case.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-fb92a269b619f33103",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "residual_disease",
+        "node": "residual_disease",
+        "axis": "results",
+        "state": "negative"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {
+          "date": "2023-05-23",
+          "date_evidence": "At interval debulking on 05/23/23 she underwent hysterectomy, BSO, omentectomy and stripping of the right diaphragm. There was no visible residual disease at the end of the case."
+        },
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-473abd42ccf3c428"
+    },
+    {
+      "document_sequence": 3,
+      "sequence_chunk": null,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "stages",
+      "term": "Stage IIIC",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "Pathology assigned the primary to the right tube, with invasive tumor in the fimbria and adjacent serous tubal intraepithelial carcinoma. Largest omental deposit 3.2 cm. FIGO IIIC.",
+      "rationale": "The pathology assessment explicitly states FIGO IIIC for the right-tubal primary.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": "Pathology assigned the primary to the right tube, with invasive tumor in the fimbria and adjacent serous tubal intraepithelial carcinoma. Largest omental deposit 3.2 cm. FIGO IIIC.",
+      "temporal_role": null,
+      "source_frame_ref": null,
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "stages",
+        "node": "stage_iiic",
+        "axis": "terms",
+        "state": "stage_iiic"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {},
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-7fac76cf52afd8ca"
+    },
+    {
+      "document_sequence": 6,
+      "sequence_chunk": null,
+      "temporal_evidence": [
+        {
+          "kind": "relative",
+          "role": "assessment",
+          "value": null,
+          "start": null,
+          "end": null,
+          "relation": "after",
+          "anchor_kind": "event",
+          "anchor_evidence": "carboplatin with pegylated liposomal doxorubicin",
+          "anchor_source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+          "anchor_boundary": "occurrence",
+          "offset": null,
+          "approximate": false,
+          "evidence": "Because of persistent numbness in the toes, her oncologist chose carboplatin with pegylated liposomal doxorubicin. CT after three cycles showed a partial response."
+        }
+      ],
+      "polarity": "positive",
+      "group": "therapeutic_response",
+      "term": "partial response",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "CT after three cycles showed a partial response.",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": "CT after three cycles showed a partial response.",
+      "temporal_role": null,
+      "source_frame_ref": null,
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "therapeutic_response",
+        "node": "therapeutic_response",
+        "axis": "results",
+        "state": "partial_response"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {},
+        "validation_method": "deterministic_validation"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": "Because of persistent numbness in the toes, her oncologist chose carboplatin with pegylated liposomal doxorubicin. CT after three cycles showed a partial response.",
+      "fact_id": "fact-67c3bf3740aaa888"
+    },
+    {
+      "document_sequence": 7,
+      "sequence_chunk": null,
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2025-07-23",
+          "start": null,
+          "end": null,
+          "relation": null,
+          "anchor_kind": null,
+          "anchor_evidence": null,
+          "anchor_source_ref": null,
+          "anchor_boundary": null,
+          "offset": null,
+          "approximate": false,
+          "evidence": "7/23/25 CT reviewed here. The pelvic mass has grown from 2.1 to 4.0 cm, with new small bowel serosal implants and moderate ascites."
+        }
+      ],
+      "polarity": "positive",
+      "group": "therapeutic_response",
+      "term": "progressive disease",
+      "date": "2025-07-23",
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "7/23/25 CT reviewed here. The pelvic mass has grown from 2.1 to 4.0 cm, with new small bowel serosal implants and moderate ascites.",
+      "rationale": "Following treatment, the 07/23/25 CT shows growth of the pelvic mass from 2.1 to 4.0 cm and new serosal implants. These comparative findings support progressive disease.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+        "evidence": "7/23/25 CT reviewed here. The pelvic mass has grown from 2.1 to 4.0 cm, with new small bowel serosal implants and moderate ascites.",
+        "reason": "Following treatment, the 07/23/25 CT shows growth of the pelvic mass from 2.1 to 4.0 cm and new serosal implants. These comparative findings support progressive disease.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": "7/23/25 CT reviewed here. The pelvic mass has grown from 2.1 to 4.0 cm, with new small bowel serosal implants and moderate ascites.",
+      "temporal_role": null,
+      "source_frame_ref": null,
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "therapeutic_response",
+        "node": "therapeutic_response",
+        "axis": "results",
+        "state": "progressive_disease"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {
+          "date": "2025-07-23"
+        },
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": "The May appointment on her calendar was a port flush. 7/23/25 CT reviewed here. The pelvic mass has grown from 2.1 to 4.0 cm, with new small bowel serosal implants and moderate ascites.",
+      "fact_id": "fact-8a9034d007aa599a"
+    },
+    {
+      "document_sequence": 2,
+      "sequence_chunk": null,
+      "temporal_evidence": [
+        {
+          "kind": "relative",
+          "role": "therapy_occurrence",
+          "value": null,
+          "start": null,
+          "end": null,
+          "relation": "before",
+          "anchor_kind": "event",
+          "anchor_evidence": "surgery",
+          "anchor_source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+          "anchor_boundary": "occurrence",
+          "offset": null,
+          "approximate": false,
+          "evidence": "She had three cycles of carboplatin and paclitaxel before surgery"
+        }
+      ],
+      "polarity": "positive",
+      "group": "drugs",
+      "term": "carboplatin",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "She had three cycles of carboplatin and paclitaxel before surgery",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": "documented",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": "She had three cycles of carboplatin and paclitaxel before surgery",
+      "temporal_role": "unknown",
+      "source_frame_ref": null,
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "drugs",
+        "node": "carboplatin",
+        "axis": "terms",
+        "state": "carboplatin"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {},
+        "validation_method": "deterministic_validation"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-5f702723a2961c79"
+    },
+    {
+      "document_sequence": 2,
+      "sequence_chunk": null,
+      "temporal_evidence": [
+        {
+          "kind": "relative",
+          "role": "therapy_occurrence",
+          "value": null,
+          "start": null,
+          "end": null,
+          "relation": "before",
+          "anchor_kind": "event",
+          "anchor_evidence": "surgery",
+          "anchor_source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+          "anchor_boundary": "occurrence",
+          "offset": null,
+          "approximate": false,
+          "evidence": "She had three cycles of carboplatin and paclitaxel before surgery"
+        }
+      ],
+      "polarity": "positive",
+      "group": "drugs",
+      "term": "paclitaxel",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "She had three cycles of carboplatin and paclitaxel before surgery",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": "documented",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": "She had three cycles of carboplatin and paclitaxel before surgery",
+      "temporal_role": "unknown",
+      "source_frame_ref": null,
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "drugs",
+        "node": "paclitaxel",
+        "axis": "terms",
+        "state": "paclitaxel"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {},
+        "validation_method": "deterministic_validation"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-df66893cfec2fbe3"
+    },
+    {
+      "document_sequence": 4,
+      "sequence_chunk": null,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "drugs",
+      "term": "carboplatin",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "She had three cycles of carboplatin and paclitaxel before surgery with a marked decrease in ascites. At interval debulking on 05/23/23 she underwent hysterectomy, BSO, omentectomy and stripping of the right diaphragm. There was no visible residual disease at the end of the case. Pathology assigned the primary to the right tube, with invasive tumor in the fimbria and adjacent serous tubal intraepithelial carcinoma. Largest omental deposit 3.2 cm. FIGO IIIC. She received three more cycles of the same doublet, finishing 08/04/23.",
+      "rationale": "The patient received carboplatin before surgery and three more cycles of the same doublet afterward.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": "received",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": "She had three cycles of carboplatin and paclitaxel before surgery with a marked decrease in ascites. At interval debulking on 05/23/23 she underwent hysterectomy, BSO, omentectomy and stripping of the right diaphragm. There was no visible residual disease at the end of the case. Pathology assigned the primary to the right tube, with invasive tumor in the fimbria and adjacent serous tubal intraepithelial carcinoma. Largest omental deposit 3.2 cm. FIGO IIIC.\n\nShe received three more cycles of the same doublet, finishing 08/04/23.",
+      "temporal_role": null,
+      "source_frame_ref": null,
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "drugs",
+        "node": "carboplatin",
+        "axis": "terms",
+        "state": "carboplatin"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {
+          "end_date": "2023-08-04"
+        },
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-d9f1ba97dc79220c"
+    },
+    {
+      "document_sequence": 4,
+      "sequence_chunk": null,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "drugs",
+      "term": "paclitaxel",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "She had three cycles of carboplatin and paclitaxel before surgery with a marked decrease in ascites. At interval debulking on 05/23/23 she underwent hysterectomy, BSO, omentectomy and stripping of the right diaphragm. There was no visible residual disease at the end of the case. Pathology assigned the primary to the right tube, with invasive tumor in the fimbria and adjacent serous tubal intraepithelial carcinoma. Largest omental deposit 3.2 cm. FIGO IIIC. She received three more cycles of the same doublet, finishing 08/04/23.",
+      "rationale": "The patient received paclitaxel before surgery and three more cycles of the same doublet afterward.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": "received",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": "She had three cycles of carboplatin and paclitaxel before surgery with a marked decrease in ascites. At interval debulking on 05/23/23 she underwent hysterectomy, BSO, omentectomy and stripping of the right diaphragm. There was no visible residual disease at the end of the case. Pathology assigned the primary to the right tube, with invasive tumor in the fimbria and adjacent serous tubal intraepithelial carcinoma. Largest omental deposit 3.2 cm. FIGO IIIC.\n\nShe received three more cycles of the same doublet, finishing 08/04/23.",
+      "temporal_role": null,
+      "source_frame_ref": null,
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "drugs",
+        "node": "paclitaxel",
+        "axis": "terms",
+        "state": "paclitaxel"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {
+          "end_date": "2023-08-04"
+        },
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-a7669d56d61bf81c"
+    },
+    {
+      "document_sequence": 6,
+      "sequence_chunk": null,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "drugs",
+      "term": "carboplatin",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "Because of persistent numbness in the toes, her oncologist chose carboplatin with pegylated liposomal doxorubicin. CT after three cycles showed a partial response. The infusion record confirms six cycles, last given 04/11/25.",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": "received",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": "Because of persistent numbness in the toes, her oncologist chose carboplatin with pegylated liposomal doxorubicin.",
+      "temporal_role": null,
+      "source_frame_ref": null,
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "drugs",
+        "node": "carboplatin",
+        "axis": "terms",
+        "state": "carboplatin"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {
+          "end_date": "2025-04-11"
+        },
+        "date_proposal": {
+          "date": "2025-04-11",
+          "evidence": "Because of persistent numbness in the toes, her oncologist chose carboplatin with pegylated liposomal doxorubicin. CT after three cycles showed a partial response. The infusion record confirms six cycles, last given 04/11/25.",
+          "validation": "unresolved",
+          "reason": "Date must belong to the selected observation, not another action."
+        },
+        "validation_method": "deterministic_validation"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-6cac3a2fa16f4184"
+    },
+    {
+      "document_sequence": 6,
+      "sequence_chunk": null,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "drugs",
+      "term": "doxorubicin",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "Because of persistent numbness in the toes, her oncologist chose carboplatin with pegylated liposomal doxorubicin. CT after three cycles showed a partial response. The infusion record confirms six cycles, last given 04/11/25.",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": "received",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": "Because of persistent numbness in the toes, her oncologist chose carboplatin with pegylated liposomal doxorubicin.",
+      "temporal_role": null,
+      "source_frame_ref": null,
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "drugs",
+        "node": "doxorubicin",
+        "axis": "terms",
+        "state": "doxorubicin"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {
+          "end_date": "2025-04-11"
+        },
+        "date_proposal": {
+          "date": "2025-04-11",
+          "evidence": "Because of persistent numbness in the toes, her oncologist chose carboplatin with pegylated liposomal doxorubicin. CT after three cycles showed a partial response. The infusion record confirms six cycles, last given 04/11/25.",
+          "validation": "unresolved",
+          "reason": "Date must belong to the selected observation, not another action."
+        },
+        "validation_method": "deterministic_validation"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-da56a3b618665d42"
+    },
+    {
+      "document_sequence": 1,
+      "sequence_chunk": null,
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "procedure",
+          "value": "2023-02",
+          "start": null,
+          "end": null,
+          "relation": null,
+          "anchor_kind": null,
+          "anchor_evidence": null,
+          "anchor_source_ref": null,
+          "anchor_boundary": null,
+          "offset": null,
+          "approximate": false,
+          "evidence": "02/2023   Presented with increasing abdominal girth. CT showed bilateral adnexal masses, ascites and omental caking. Omental core biopsy showed high-grade serous carcinoma, PAX8 and WT1 positive with aberrant p53 staining."
+        }
+      ],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "biopsy",
+      "date": "2023-02",
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "02/2023 Presented with increasing abdominal girth. CT showed bilateral adnexal masses, ascites and omental caking. Omental core biopsy showed high-grade serous carcinoma, PAX8 and WT1 positive with aberrant p53 staining.",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": "02/2023   Presented with increasing abdominal girth. CT showed bilateral adnexal masses, ascites and omental caking. Omental core biopsy showed high-grade serous carcinoma, PAX8 and WT1 positive with aberrant p53 staining.",
+      "temporal_role": null,
+      "source_frame_ref": null,
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "therapies",
+        "node": "biopsy",
+        "axis": "terms",
+        "state": "biopsy"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {
+          "date": "2023-02"
+        },
+        "validation_method": "deterministic_validation"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-1d2ec79f20c033e1"
+    },
+    {
+      "document_sequence": 3,
+      "sequence_chunk": null,
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "procedure",
+          "value": "2023-05-23",
+          "start": null,
+          "end": null,
+          "relation": null,
+          "anchor_kind": null,
+          "anchor_evidence": null,
+          "anchor_source_ref": null,
+          "anchor_boundary": null,
+          "offset": null,
+          "approximate": false,
+          "evidence": "At interval debulking on 05/23/23 she underwent hysterectomy, BSO, omentectomy and stripping of the right diaphragm."
+        }
+      ],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "tumor resection",
+      "date": "2023-05-23",
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "At interval debulking on 05/23/23 she underwent hysterectomy, BSO, omentectomy and stripping of the right diaphragm.",
+      "rationale": "The documented interval debulking operation, including omentectomy and diaphragm stripping, is surgical tumor resection performed on 05/23/23.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": "At interval debulking on 05/23/23 she underwent hysterectomy, BSO, omentectomy and stripping of the right diaphragm.",
+      "temporal_role": "procedure",
+      "source_frame_ref": "frame-ef128891e3184d519d",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "therapies",
+        "node": "tumor_resection",
+        "axis": "terms",
+        "state": "tumor_resection"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {
+          "date": "2023-05-23"
+        },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-ef128891e3184d519d",
+          "basis": "explicit_event",
+          "temporal_role": "procedure"
+        },
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-37c43d095faca111"
+    },
+    {
+      "document_sequence": 4,
+      "sequence_chunk": null,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "active surveillance",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "Maintenance niraparib was discussed. She chose observation after a prolonged period of thrombocytopenia.",
+      "rationale": "Choosing observation instead of maintenance niraparib after treatment does not establish the distinct active-surveillance strategy.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "unsupported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": "Maintenance niraparib was discussed. She chose observation after a prolonged period of thrombocytopenia.",
+      "temporal_role": "unknown",
+      "source_frame_ref": null,
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "therapies",
+        "node": "active_surveillance",
+        "axis": "terms",
+        "state": "active_surveillance"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {},
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-11aba4817a486f3b"
+    }
+  ],
+  "cancer_contexts": [
+    {
+      "document_sequence": 1,
+      "sequence_chunk": null,
+      "temporal_evidence": [],
+      "context_ref": "cancer:fallopian_tube_cancer",
+      "cancer_term": "Fallopian Tube Cancer",
+      "episode_key": null,
+      "diagnosis_date": null,
+      "evidence": "Pathology assigned the primary to the right tube, with invasive tumor in the fimbria and adjacent serous tubal intraepithelial carcinoma.",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text"
+    }
+  ],
+  "future_treatment_mentions": [
+    {
+      "document_sequence": 9,
+      "sequence_chunk": null,
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "status": "scheduled",
+      "line_of_therapy": "unknown",
+      "line_number": null,
+      "modality_labels": [],
+      "drug_or_regimen_mentions": [
+        "weekly paclitaxel"
+      ],
+      "intent_labels": [],
+      "evidence": "Her local team has reserved a chair for weekly paclitaxel, but she is worried about worsening neuropathy.",
+      "confidence": "certain",
+      "date": null,
+      "resource_type": "PlainTextDocument",
+      "resource_id": "test_16",
+      "fhir_path": "PlainTextDocument.text",
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "validation": "supported",
+      "establishment": "direct",
+      "qualifier_verdicts": {
+        "status:scheduled": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "The local team reserved a chair for weekly paclitaxel, supporting its scheduled status, not receipt.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "drug_or_regimen_mentions:weekly paclitaxel": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        },
+        "concepts:drugs/paclitaxel": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        },
+        "relationship:single": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "This option names weekly paclitaxel alone; no concurrent treatment is specified.",
+          "date_validation": null,
+          "source_value_validation": null
+        }
+      },
+      "proposed_labels": {
+        "extracted_conditions": [],
+        "status": "scheduled",
+        "line_of_therapy": "unknown",
+        "modality_labels": [],
+        "drug_or_regimen_mentions": [
+          "weekly paclitaxel"
+        ],
+        "intent_labels": [],
+        "concepts": [
+          {
+            "group": "drugs",
+            "term": "paclitaxel",
+            "evidence": "Her local team has reserved a chair for weekly paclitaxel, but she is worried about worsening neuropathy.",
+            "concept_ref": {
+              "category": "drugs",
+              "node": "paclitaxel",
+              "axis": "terms",
+              "state": "paclitaxel"
+            },
+            "validation": "unresolved",
+            "establishment": "direct"
+          }
+        ],
+        "alternatives": [],
+        "relationship": "single",
+        "steps": []
+      },
+      "concepts": [
+        {
+          "group": "drugs",
+          "term": "paclitaxel",
+          "evidence": "Her local team has reserved a chair for weekly paclitaxel, but she is worried about worsening neuropathy.",
+          "concept_ref": {
+            "category": "drugs",
+            "node": "paclitaxel",
+            "axis": "terms",
+            "state": "paclitaxel"
+          },
+          "validation": "supported",
+          "establishment": "direct",
+          "rationale": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "derivation": null
+        }
+      ],
+      "alternatives": [],
+      "steps": [],
+      "relationship": "single",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": null,
+      "condition_evidence": null,
+      "context_evidence": []
+    },
+    {
+      "document_sequence": 4,
+      "sequence_chunk": null,
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "status": "rejected",
+      "line_of_therapy": "unknown",
+      "line_number": null,
+      "modality_labels": [],
+      "drug_or_regimen_mentions": [
+        "niraparib"
+      ],
+      "intent_labels": [],
+      "evidence": "Maintenance niraparib was discussed. She chose observation after a prolonged period of thrombocytopenia.",
+      "confidence": "certain",
+      "date": null,
+      "resource_type": "PlainTextDocument",
+      "resource_id": "test_16",
+      "fhir_path": "PlainTextDocument.text",
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "validation": "supported",
+      "establishment": "derived",
+      "qualifier_verdicts": {
+        "status:rejected": {
+          "validation": "supported",
+          "establishment": "derived",
+          "reason": "Maintenance niraparib was discussed, but she chose observation instead, indicating that she declined this option.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "drug_or_regimen_mentions:niraparib": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        },
+        "concepts:drugs/niraparib": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        },
+        "concepts:treatment_setting/maintenance": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        },
+        "relationship:single": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Niraparib is the sole treatment in this discussed maintenance option; observation is the choice made instead.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "condition:after a prolonged period of thrombocytopenia": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        }
+      },
+      "proposed_labels": {
+        "extracted_conditions": [
+          {
+            "group": "",
+            "evidence": "after a prolonged period of thrombocytopenia"
+          }
+        ],
+        "status": "rejected",
+        "line_of_therapy": "unknown",
+        "modality_labels": [],
+        "drug_or_regimen_mentions": [
+          "niraparib"
+        ],
+        "intent_labels": [],
+        "concepts": [
+          {
+            "group": "drugs",
+            "term": "niraparib",
+            "evidence": "Maintenance niraparib was discussed.",
+            "concept_ref": {
+              "category": "drugs",
+              "node": "niraparib",
+              "axis": "terms",
+              "state": "niraparib"
+            },
+            "validation": "unresolved",
+            "establishment": "direct"
+          },
+          {
+            "group": "treatment_setting",
+            "term": "maintenance",
+            "evidence": "Maintenance niraparib was discussed.",
+            "concept_ref": {
+              "category": "treatment_setting",
+              "node": "maintenance",
+              "axis": "terms",
+              "state": "maintenance"
+            },
+            "validation": "unresolved",
+            "establishment": "direct"
+          }
+        ],
+        "alternatives": [],
+        "relationship": "single",
+        "steps": []
+      },
+      "concepts": [
+        {
+          "group": "drugs",
+          "term": "niraparib",
+          "evidence": "Maintenance niraparib was discussed.",
+          "concept_ref": {
+            "category": "drugs",
+            "node": "niraparib",
+            "axis": "terms",
+            "state": "niraparib"
+          },
+          "validation": "supported",
+          "establishment": "direct",
+          "rationale": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "derivation": null
+        },
+        {
+          "group": "treatment_setting",
+          "term": "maintenance",
+          "evidence": "Maintenance niraparib was discussed.",
+          "concept_ref": {
+            "category": "treatment_setting",
+            "node": "maintenance",
+            "axis": "terms",
+            "state": "maintenance"
+          },
+          "validation": "supported",
+          "establishment": "direct",
+          "rationale": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "derivation": null
+        }
+      ],
+      "alternatives": [],
+      "steps": [],
+      "relationship": "single",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": null,
+      "condition_evidence": "after a prolonged period of thrombocytopenia",
+      "context_evidence": []
+    },
+    {
+      "document_sequence": 10,
+      "sequence_chunk": null,
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "status": "not planned",
+      "line_of_therapy": "unknown",
+      "line_number": null,
+      "modality_labels": [],
+      "drug_or_regimen_mentions": [
+        "paclitaxel"
+      ],
+      "intent_labels": [],
+      "evidence": "She has elected to proceed with mirvetuximab and the paclitaxel appointment was cancelled.",
+      "confidence": "certain",
+      "date": null,
+      "resource_type": "PlainTextDocument",
+      "resource_id": "test_16",
+      "fhir_path": "PlainTextDocument.text",
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "validation": "supported",
+      "establishment": "direct",
+      "qualifier_verdicts": {
+        "status:not planned": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "The paclitaxel appointment was cancelled after she chose mirvetuximab, so paclitaxel is no longer planned.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "drug_or_regimen_mentions:paclitaxel": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        },
+        "concepts:drugs/paclitaxel": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        },
+        "relationship:single": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "The cancelled paclitaxel option is separate from the chosen mirvetuximab option, not a combination.",
+          "date_validation": null,
+          "source_value_validation": null
+        }
+      },
+      "proposed_labels": {
+        "extracted_conditions": [],
+        "status": "not planned",
+        "line_of_therapy": "unknown",
+        "modality_labels": [],
+        "drug_or_regimen_mentions": [
+          "paclitaxel"
+        ],
+        "intent_labels": [],
+        "concepts": [
+          {
+            "group": "drugs",
+            "term": "paclitaxel",
+            "evidence": "the paclitaxel appointment was cancelled.",
+            "concept_ref": {
+              "category": "drugs",
+              "node": "paclitaxel",
+              "axis": "terms",
+              "state": "paclitaxel"
+            },
+            "validation": "unresolved",
+            "establishment": "direct"
+          }
+        ],
+        "alternatives": [],
+        "relationship": "single",
+        "steps": []
+      },
+      "concepts": [
+        {
+          "group": "drugs",
+          "term": "paclitaxel",
+          "evidence": "the paclitaxel appointment was cancelled.",
+          "concept_ref": {
+            "category": "drugs",
+            "node": "paclitaxel",
+            "axis": "terms",
+            "state": "paclitaxel"
+          },
+          "validation": "supported",
+          "establishment": "direct",
+          "rationale": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "derivation": null
+        }
+      ],
+      "alternatives": [],
+      "steps": [],
+      "relationship": "single",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": null,
+      "condition_evidence": null,
+      "context_evidence": []
+    },
+    {
+      "document_sequence": 10,
+      "sequence_chunk": null,
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "status": "planned",
+      "line_of_therapy": "unknown",
+      "line_number": null,
+      "modality_labels": [],
+      "drug_or_regimen_mentions": [
+        "mirvetuximab"
+      ],
+      "intent_labels": [],
+      "evidence": "She has elected to proceed with mirvetuximab and the paclitaxel appointment was cancelled. Baseline ophthalmology visit booked for Friday. She has yet to receive her first infusion.",
+      "confidence": "certain",
+      "date": null,
+      "resource_type": "PlainTextDocument",
+      "resource_id": "test_16",
+      "fhir_path": "PlainTextDocument.text",
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "validation": "supported",
+      "establishment": "direct",
+      "qualifier_verdicts": {
+        "status:planned": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "She elected to proceed with mirvetuximab and has not yet received her first infusion.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "drug_or_regimen_mentions:mirvetuximab": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        },
+        "concepts:drugs/mirvetuximab_soravtansine": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "“Mirvetuximab” identifies mirvetuximab soravtansine, the drug she elected to proceed with.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "relationship:single": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "The planned option is mirvetuximab alone; the paclitaxel appointment was cancelled.",
+          "date_validation": null,
+          "source_value_validation": null
+        }
+      },
+      "proposed_labels": {
+        "extracted_conditions": [],
+        "status": "planned",
+        "line_of_therapy": "unknown",
+        "modality_labels": [],
+        "drug_or_regimen_mentions": [
+          "mirvetuximab"
+        ],
+        "intent_labels": [],
+        "concepts": [
+          {
+            "group": "drugs",
+            "term": "mirvetuximab_soravtansine",
+            "evidence": "She has elected to proceed with mirvetuximab and the paclitaxel appointment was cancelled.",
+            "concept_ref": {
+              "category": "drugs",
+              "node": "mirvetuximab_soravtansine",
+              "axis": "terms",
+              "state": "mirvetuximab_soravtansine"
+            },
+            "validation": "unresolved",
+            "establishment": "direct"
+          }
+        ],
+        "alternatives": [],
+        "relationship": "single",
+        "steps": []
+      },
+      "concepts": [
+        {
+          "group": "drugs",
+          "term": "mirvetuximab_soravtansine",
+          "evidence": "She has elected to proceed with mirvetuximab and the paclitaxel appointment was cancelled.",
+          "concept_ref": {
+            "category": "drugs",
+            "node": "mirvetuximab_soravtansine",
+            "axis": "terms",
+            "state": "mirvetuximab_soravtansine"
+          },
+          "validation": "supported",
+          "establishment": "direct",
+          "rationale": "“Mirvetuximab” identifies mirvetuximab soravtansine, the drug she elected to proceed with.",
+          "derivation": null
+        }
+      ],
+      "alternatives": [],
+      "steps": [],
+      "relationship": "single",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": null,
+      "condition_evidence": null,
+      "context_evidence": []
+    },
+    {
+      "document_sequence": 9,
+      "sequence_chunk": null,
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "status": "under consideration",
+      "line_of_therapy": "unknown",
+      "line_number": null,
+      "modality_labels": [
+        "clinical trial"
+      ],
+      "drug_or_regimen_mentions": [],
+      "intent_labels": [],
+      "evidence": "She is also interested in a clinical trial if visits can be coordinated locally.",
+      "confidence": "certain",
+      "date": null,
+      "resource_type": "PlainTextDocument",
+      "resource_id": "test_16",
+      "fhir_path": "PlainTextDocument.text",
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "validation": "supported",
+      "establishment": "direct",
+      "qualifier_verdicts": {
+        "status:under consideration": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "She is interested in a clinical trial if visits can be coordinated locally, supporting conditional consideration.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "modality_labels:clinical trial": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        },
+        "concepts:therapies/clinical trial": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        },
+        "relationship:single": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "The clinical-trial option is mentioned on its own, with no concurrent treatment specified.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "condition:if visits can be coordinated locally": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        }
+      },
+      "proposed_labels": {
+        "extracted_conditions": [
+          {
+            "group": "",
+            "evidence": "if visits can be coordinated locally"
+          }
+        ],
+        "status": "under consideration",
+        "line_of_therapy": "unknown",
+        "modality_labels": [
+          "clinical trial"
+        ],
+        "drug_or_regimen_mentions": [],
+        "intent_labels": [],
+        "concepts": [
+          {
+            "group": "therapies",
+            "term": "clinical trial",
+            "evidence": "She is also interested in a clinical trial if visits can be coordinated locally.",
+            "concept_ref": {
+              "category": "therapies",
+              "node": "clinical_trial",
+              "axis": "terms",
+              "state": "clinical_trial"
+            },
+            "validation": "unresolved",
+            "establishment": "direct"
+          }
+        ],
+        "alternatives": [],
+        "relationship": "single",
+        "steps": []
+      },
+      "concepts": [
+        {
+          "group": "therapies",
+          "term": "clinical trial",
+          "evidence": "She is also interested in a clinical trial if visits can be coordinated locally.",
+          "concept_ref": {
+            "category": "therapies",
+            "node": "clinical_trial",
+            "axis": "terms",
+            "state": "clinical_trial"
+          },
+          "validation": "supported",
+          "establishment": "direct",
+          "rationale": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "derivation": null
+        }
+      ],
+      "alternatives": [],
+      "steps": [],
+      "relationship": "single",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": null,
+      "condition_evidence": "if visits can be coordinated locally",
+      "context_evidence": []
+    },
+    {
+      "document_sequence": 9,
+      "sequence_chunk": null,
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "status": "under consideration",
+      "line_of_therapy": "unknown",
+      "line_number": null,
+      "modality_labels": [],
+      "drug_or_regimen_mentions": [
+        "mirvetuximab soravtansine"
+      ],
+      "intent_labels": [],
+      "evidence": "She would consider mirvetuximab soravtansine if the tumor expresses sufficient target.",
+      "confidence": "certain",
+      "date": null,
+      "resource_type": "PlainTextDocument",
+      "resource_id": "test_16",
+      "fhir_path": "PlainTextDocument.text",
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "validation": "supported",
+      "establishment": "direct",
+      "qualifier_verdicts": {
+        "status:under consideration": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "She would consider mirvetuximab soravtansine if the tumor expresses sufficient target; the condition is not asserted as met in this mention.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "drug_or_regimen_mentions:mirvetuximab soravtansine": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        },
+        "concepts:drugs/mirvetuximab_soravtansine": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "The conditional option explicitly names mirvetuximab soravtansine.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "relationship:single": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "This conditional option names mirvetuximab soravtansine alone, without a concurrent treatment.",
+          "date_validation": null,
+          "source_value_validation": null
+        },
+        "condition:if the tumor expresses sufficient target": {
+          "validation": "supported",
+          "establishment": "direct",
+          "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "action": "deterministic_validation"
+        }
+      },
+      "proposed_labels": {
+        "extracted_conditions": [
+          {
+            "group": "",
+            "evidence": "if the tumor expresses sufficient target"
+          }
+        ],
+        "status": "under consideration",
+        "line_of_therapy": "unknown",
+        "modality_labels": [],
+        "drug_or_regimen_mentions": [
+          "mirvetuximab soravtansine"
+        ],
+        "intent_labels": [],
+        "concepts": [
+          {
+            "group": "drugs",
+            "term": "mirvetuximab_soravtansine",
+            "evidence": "She would consider mirvetuximab soravtansine if the tumor expresses sufficient target.",
+            "concept_ref": {
+              "category": "drugs",
+              "node": "mirvetuximab_soravtansine",
+              "axis": "terms",
+              "state": "mirvetuximab_soravtansine"
+            },
+            "validation": "unresolved",
+            "establishment": "direct"
+          }
+        ],
+        "alternatives": [],
+        "relationship": "single",
+        "steps": []
+      },
+      "concepts": [
+        {
+          "group": "drugs",
+          "term": "mirvetuximab_soravtansine",
+          "evidence": "She would consider mirvetuximab soravtansine if the tumor expresses sufficient target.",
+          "concept_ref": {
+            "category": "drugs",
+            "node": "mirvetuximab_soravtansine",
+            "axis": "terms",
+            "state": "mirvetuximab_soravtansine"
+          },
+          "validation": "supported",
+          "establishment": "direct",
+          "rationale": "The conditional option explicitly names mirvetuximab soravtansine.",
+          "derivation": null
+        }
+      ],
+      "alternatives": [],
+      "steps": [],
+      "relationship": "single",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07",
+      "date_evidence": null,
+      "condition_evidence": "if the tumor expresses sufficient target",
+      "context_evidence": []
+    }
+  ],
+  "therapy_course_mentions": [
+    {
+      "document_sequence": 2,
+      "sequence_chunk": null,
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "course_id": "course-8eb27375dbf3bcd9",
+      "status": "completed",
+      "episode_ref": null,
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "concepts": [
+        {
+          "kind": "tx_ref",
+          "category": "drugs",
+          "term": "carboplatin"
+        },
+        {
+          "kind": "tx_ref",
+          "category": "drugs",
+          "term": "paclitaxel"
+        },
+        {
+          "kind": "tx_ref",
+          "category": "therapies",
+          "term": "tumor resection"
+        },
+        {
+          "kind": "tx_ref",
+          "category": "therapies",
+          "term": "cancer-directed therapy"
+        }
+      ],
+      "delivery_pattern": "sequential",
+      "delivery_ids": [],
+      "outcomes": [],
+      "evidence": "She had three cycles of carboplatin and paclitaxel before surgery with a marked decrease in ascites. At interval debulking on 05/23/23 she underwent hysterectomy, BSO, omentectomy and stripping of the right diaphragm. There was no visible residual disease at the end of the case. Pathology assigned the primary to the right tube, with invasive tumor in the fimbria and adjacent serous tubal intraepithelial carcinoma. Largest omental deposit 3.2 cm. FIGO IIIC. She received three more cycles of the same doublet, finishing 08/04/23.",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "source_frame_ref": null,
+      "temporal_role": null,
+      "proposed_temporal": {
+        "end_date": "2023-08-04",
+        "components": [
+          {
+            "document_sequence": 2,
+            "date": null,
+            "date_evidence": null,
+            "start_date": null,
+            "end_date": null,
+            "source_ref": null,
+            "source_frame_ref": null,
+            "status": "received",
+            "delivery_pattern": "concurrent",
+            "evidence": "She had three cycles of carboplatin and paclitaxel before surgery",
+            "confidence": "certain",
+            "cancer_context_ref": "right_fallopian_tube",
+            "received_drugs": [
+              "carboplatin",
+              "paclitaxel"
+            ],
+            "received_drug_classes": [],
+            "received_regimens": [],
+            "received_therapies": [],
+            "temporal_evidence": [
+              {
+                "kind": "relative",
+                "role": "therapy_occurrence",
+                "relation": "before",
+                "anchor_kind": "event",
+                "anchor_evidence": "surgery",
+                "anchor_source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+                "anchor_boundary": "occurrence",
+                "approximate": false,
+                "evidence": "She had three cycles of carboplatin and paclitaxel before surgery"
+              }
+            ]
+          },
+          {
+            "document_sequence": 3,
+            "date": "2023-05-23",
+            "date_evidence": null,
+            "start_date": null,
+            "end_date": null,
+            "source_ref": null,
+            "source_frame_ref": null,
+            "status": "received",
+            "delivery_pattern": null,
+            "evidence": "At interval debulking on 05/23/23 she underwent hysterectomy, BSO, omentectomy and stripping of the right diaphragm.",
+            "confidence": "certain",
+            "cancer_context_ref": "right_fallopian_tube",
+            "received_drugs": [],
+            "received_drug_classes": [],
+            "received_regimens": [],
+            "received_therapies": [
+              "tumor resection"
+            ],
+            "temporal_evidence": [
+              {
+                "kind": "calendar",
+                "role": "therapy_occurrence",
+                "value": "2023-05-23",
+                "approximate": false,
+                "evidence": "At interval debulking on 05/23/23 she underwent hysterectomy, BSO, omentectomy and stripping of the right diaphragm."
+              }
+            ]
+          },
+          {
+            "document_sequence": 4,
+            "date": null,
+            "date_evidence": null,
+            "start_date": null,
+            "end_date": "2023-08-04",
+            "source_ref": null,
+            "source_frame_ref": null,
+            "status": "completed",
+            "delivery_pattern": "concurrent",
+            "evidence": "She had three cycles of carboplatin and paclitaxel before surgery with a marked decrease in ascites. At interval debulking on 05/23/23 she underwent hysterectomy, BSO, omentectomy and stripping of the right diaphragm. There was no visible residual disease at the end of the case. Pathology assigned the primary to the right tube, with invasive tumor in the fimbria and adjacent serous tubal intraepithelial carcinoma. Largest omental deposit 3.2 cm. FIGO IIIC.\n\nShe received three more cycles of the same doublet, finishing 08/04/23.",
+            "confidence": "certain",
+            "cancer_context_ref": "right_fallopian_tube",
+            "received_drugs": [
+              "carboplatin",
+              "paclitaxel"
+            ],
+            "received_drug_classes": [],
+            "received_regimens": [],
+            "received_therapies": [],
+            "temporal_evidence": []
+          }
+        ]
+      },
+      "source_fact_ids": [],
+      "components": [
+        {
+          "document_sequence": 2,
+          "sequence_chunk": null,
+          "temporal_resolution": {},
+          "temporal_evidence": [
+            {
+              "kind": "relative",
+              "role": "therapy_occurrence",
+              "value": null,
+              "start": null,
+              "end": null,
+              "relation": "before",
+              "anchor_kind": "event",
+              "anchor_evidence": "surgery",
+              "anchor_source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+              "anchor_boundary": "occurrence",
+              "offset": null,
+              "approximate": false,
+              "evidence": "She had three cycles of carboplatin and paclitaxel before surgery"
+            }
+          ],
+          "component_id": "component-447f5cb9c3d8db7f",
+          "concepts": [
+            {
+              "kind": "tx_ref",
+              "category": "drugs",
+              "term": "carboplatin"
+            },
+            {
+              "kind": "tx_ref",
+              "category": "drugs",
+              "term": "paclitaxel"
+            },
+            {
+              "kind": "tx_ref",
+              "category": "therapies",
+              "term": "cancer-directed therapy"
+            }
+          ],
+          "evidence": "She had three cycles of carboplatin and paclitaxel before surgery",
+          "effective": {
+            "start": null,
+            "end": null,
+            "precision": "unknown",
+            "start_date": null,
+            "end_date": null
+          },
+          "delivery_pattern": "concurrent",
+          "source_fact_ids": [],
+          "source_frame_ref": null,
+          "temporal_role": null
+        },
+        {
+          "document_sequence": 3,
+          "sequence_chunk": null,
+          "temporal_resolution": {},
+          "temporal_evidence": [
+            {
+              "kind": "calendar",
+              "role": "therapy_occurrence",
+              "value": "2023-05-23",
+              "start": null,
+              "end": null,
+              "relation": null,
+              "anchor_kind": null,
+              "anchor_evidence": null,
+              "anchor_source_ref": null,
+              "anchor_boundary": null,
+              "offset": null,
+              "approximate": false,
+              "evidence": "At interval debulking on 05/23/23 she underwent hysterectomy, BSO, omentectomy and stripping of the right diaphragm."
+            }
+          ],
+          "component_id": "component-bf834528690019aa",
+          "concepts": [
+            {
+              "kind": "tx_ref",
+              "category": "therapies",
+              "term": "tumor resection"
+            },
+            {
+              "kind": "tx_ref",
+              "category": "therapies",
+              "term": "cancer-directed therapy"
+            }
+          ],
+          "evidence": "At interval debulking on 05/23/23 she underwent hysterectomy, BSO, omentectomy and stripping of the right diaphragm.",
+          "effective": {
+            "start": "2023-05-23",
+            "end": "2023-05-23",
+            "precision": "day",
+            "start_date": null,
+            "end_date": null
+          },
+          "delivery_pattern": null,
+          "source_fact_ids": [],
+          "source_frame_ref": "frame-ef128891e3184d519d",
+          "temporal_role": null
+        },
+        {
+          "document_sequence": 4,
+          "sequence_chunk": null,
+          "temporal_resolution": {},
+          "temporal_evidence": [],
+          "component_id": "component-408c602a83b24181",
+          "concepts": [
+            {
+              "kind": "tx_ref",
+              "category": "drugs",
+              "term": "carboplatin"
+            },
+            {
+              "kind": "tx_ref",
+              "category": "drugs",
+              "term": "paclitaxel"
+            },
+            {
+              "kind": "tx_ref",
+              "category": "therapies",
+              "term": "cancer-directed therapy"
+            }
+          ],
+          "evidence": "She had three cycles of carboplatin and paclitaxel before surgery with a marked decrease in ascites. At interval debulking on 05/23/23 she underwent hysterectomy, BSO, omentectomy and stripping of the right diaphragm. There was no visible residual disease at the end of the case. Pathology assigned the primary to the right tube, with invasive tumor in the fimbria and adjacent serous tubal intraepithelial carcinoma. Largest omental deposit 3.2 cm. FIGO IIIC. She received three more cycles of the same doublet, finishing 08/04/23.",
+          "effective": {
+            "start": null,
+            "end": null,
+            "precision": "unknown",
+            "start_date": null,
+            "end_date": null
+          },
+          "delivery_pattern": "concurrent",
+          "source_fact_ids": [],
+          "source_frame_ref": null,
+          "temporal_role": null
+        }
+      ]
+    },
+    {
+      "document_sequence": 6,
+      "sequence_chunk": null,
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "course_id": "course-da1cbee227bbf79e",
+      "status": "completed",
+      "episode_ref": null,
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "effective": {
+        "start": "2025-04-11",
+        "end": "2025-04-11",
+        "precision": "day",
+        "start_date": null,
+        "end_date": null
+      },
+      "concepts": [
+        {
+          "kind": "tx_ref",
+          "category": "drugs",
+          "term": "carboplatin"
+        },
+        {
+          "kind": "tx_ref",
+          "category": "drugs",
+          "term": "doxorubicin"
+        },
+        {
+          "kind": "tx_ref",
+          "category": "therapies",
+          "term": "cancer-directed therapy"
+        }
+      ],
+      "delivery_pattern": "concurrent",
+      "delivery_ids": [],
+      "outcomes": [],
+      "evidence": "Because of persistent numbness in the toes, her oncologist chose carboplatin with pegylated liposomal doxorubicin. CT after three cycles showed a partial response. The infusion record confirms six cycles, last given 04/11/25.",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "source_frame_ref": null,
+      "temporal_role": null,
+      "proposed_temporal": {
+        "end_date": "2025-04-11"
+      },
+      "source_fact_ids": [],
+      "components": []
+    }
+  ],
+  "treatment_counts": [],
+  "measurements": [
+    {
+      "document_sequence": 3,
+      "sequence_chunk": null,
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "name": "Largest omental deposit",
+      "value": {
+        "type": "Quantity",
+        "value": 3.2,
+        "comparator": null,
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "cm",
+          "display": "cm"
+        },
+        "codings": [],
+        "text": "3.2 cm",
+        "reference_ranges": []
+      },
+      "evidence": "Largest omental deposit 3.2 cm.",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "date": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "episode_ref": null,
+      "site": null,
+      "specimen_ref": null,
+      "assessment_ref": null,
+      "approximate": false,
+      "validation": "supported",
+      "source_fact_ids": [],
+      "measurement_id": "measurement-63c3393161ca90b6"
+    },
+    {
+      "document_sequence": 9,
+      "sequence_chunk": null,
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "name": "CA-125",
+      "value": {
+        "type": "Quantity",
+        "value": 386.0,
+        "comparator": null,
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "U/mL",
+          "display": "U/mL"
+        },
+        "codings": [],
+        "text": "386 U/mL",
+        "reference_ranges": []
+      },
+      "evidence": "CA-125 386 U/mL",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "date": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "episode_ref": null,
+      "site": null,
+      "specimen_ref": null,
+      "assessment_ref": null,
+      "approximate": false,
+      "validation": "supported",
+      "source_fact_ids": [],
+      "measurement_id": "measurement-cf0d9dd64ea8f4e3"
+    }
+  ],
+  "sources": [
+    {
+      "resource_type": "PlainTextDocument",
+      "resource_id": "test_16",
+      "fhir_path": "PlainTextDocument.text",
+      "date": "2025-08-07",
+      "source_order": 0,
+      "encounter_refs": [],
+      "reason_refs": [],
+      "resource_links": {},
+      "quote_positions": {
+        "63-year-old": [
+          60
+        ],
+        "Gynecologic oncology - second opinion Visit date 08/07/2025 63-year-old": [
+          0
+        ],
+        "woman": [
+          72
+        ],
+        "63-year-old woman": [
+          60
+        ],
+        "Germline panel was negative for pathogenic variants including BRCA1 and BRCA2.": [
+          1327
+        ],
+        "Tumor testing found no BRCA mutation.": [
+          1406
+        ],
+        "The VENTANA FOLR1 report is back. Moderate to strong membranous staining in 85% of viable tumor cells, positive.": [
+          2986
+        ],
+        "Telephone addendum 08/12/25 The VENTANA FOLR1 report is back. Moderate to strong membranous staining in 85% of viable tumor cells, positive.": [
+          2958
+        ],
+        "Pathology assigned the primary to the right tube, with invasive tumor in the fimbria and adjacent serous tubal intraepithelial carcinoma. Largest omental deposit 3.2 cm. FIGO IIIC.": [
+          1019
+        ],
+        "Pathology assigned the primary to the right tube, with invasive tumor in the fimbria and adjacent serous tubal intraepithelial carcinoma.": [
+          1019
+        ],
+        "02/2023 Presented with increasing abdominal girth. CT showed bilateral adnexal masses, ascites and omental caking. Omental core biopsy showed high-grade serous carcinoma, PAX8 and WT1 positive with aberrant p53 staining.": [
+          446
+        ],
+        "11/2024 First recurrence with peritoneal implants and a left pelvic sidewall mass.": [
+          1631
+        ],
+        "Progression less than four months from her last carboplatin. I would now consider this platinum-resistant disease.": [
+          2495
+        ],
+        "Hgb 10.2 g/dL": [
+          2339
+        ],
+        "platelets 158 K/uL": [
+          2354
+        ],
+        "albumin 3.3 g/dL": [
+          2374
+        ],
+        "Today she is ambulatory, ECOG 1.": [
+          2265
+        ],
+        "There was no visible residual disease at the end of the case.": [
+          957
+        ],
+        "At interval debulking on 05/23/23 she underwent hysterectomy, BSO, omentectomy and stripping of the right diaphragm. There was no visible residual disease at the end of the case.": [
+          840
+        ],
+        "CT after three cycles showed a partial response.": [
+          1872
+        ],
+        "Because of persistent numbness in the toes, her oncologist chose carboplatin with pegylated liposomal doxorubicin. CT after three cycles showed a partial response.": [
+          1757
+        ],
+        "carboplatin with pegylated liposomal doxorubicin": [
+          1822
+        ],
+        "7/23/25 CT reviewed here. The pelvic mass has grown from 2.1 to 4.0 cm, with new small bowel serosal implants and moderate ascites.": [
+          2037
+        ],
+        "The May appointment on her calendar was a port flush. 7/23/25 CT reviewed here. The pelvic mass has grown from 2.1 to 4.0 cm, with new small bowel serosal implants and moderate ascites.": [
+          1983
+        ],
+        "She had three cycles of carboplatin and paclitaxel before surgery": [
+          739
+        ],
+        "surgery": [
+          797
+        ],
+        "She had three cycles of carboplatin and paclitaxel before surgery with a marked decrease in ascites. At interval debulking on 05/23/23 she underwent hysterectomy, BSO, omentectomy and stripping of the right diaphragm. There was no visible residual disease at the end of the case. Pathology assigned the primary to the right tube, with invasive tumor in the fimbria and adjacent serous tubal intraepithelial carcinoma. Largest omental deposit 3.2 cm. FIGO IIIC. She received three more cycles of the same doublet, finishing 08/04/23.": [
+          739
+        ],
+        "Because of persistent numbness in the toes, her oncologist chose carboplatin with pegylated liposomal doxorubicin. CT after three cycles showed a partial response. The infusion record confirms six cycles, last given 04/11/25.": [
+          1757
+        ],
+        "Because of persistent numbness in the toes, her oncologist chose carboplatin with pegylated liposomal doxorubicin.": [
+          1757
+        ],
+        "At interval debulking on 05/23/23 she underwent hysterectomy, BSO, omentectomy and stripping of the right diaphragm.": [
+          840
+        ],
+        "Maintenance niraparib was discussed. She chose observation after a prolonged period of thrombocytopenia.": [
+          1526
+        ],
+        "Her local team has reserved a chair for weekly paclitaxel, but she is worried about worsening neuropathy.": [
+          2610
+        ],
+        "after a prolonged period of thrombocytopenia": [
+          1585
+        ],
+        "Maintenance niraparib was discussed.": [
+          1526
+        ],
+        "She has elected to proceed with mirvetuximab and the paclitaxel appointment was cancelled.": [
+          3142
+        ],
+        "the paclitaxel appointment was cancelled.": [
+          3191
+        ],
+        "She has elected to proceed with mirvetuximab and the paclitaxel appointment was cancelled. Baseline ophthalmology visit booked for Friday. She has yet to receive her first infusion.": [
+          3142
+        ],
+        "She is also interested in a clinical trial if visits can be coordinated locally.": [
+          2877
+        ],
+        "if visits can be coordinated locally": [
+          2920
+        ],
+        "She would consider mirvetuximab soravtansine if the tumor expresses sufficient target.": [
+          2790
+        ],
+        "if the tumor expresses sufficient target": [
+          2835
+        ],
+        "Largest omental deposit 3.2 cm.": [
+          1157
+        ],
+        "CA-125 386 U/mL": [
+          2392
+        ],
+        "Gynecologic oncology - second opinion Visit date 08/07/2025": [
+          0
+        ],
+        "63-year-old woman referred for recurrent high-grade serous carcinoma of the right fallopian tube.": [
+          60
+        ],
+        "Her chief complaint is early satiety.": [
+          158
+        ],
+        "She gets relief for about a week": [
+          196
+        ],
+        "after paracentesis.": [
+          229
+        ],
+        "Still passing flatus and having a bowel movement most days.": [
+          249
+        ],
+        "She came by train with her partner and would like to continue infusions near home if possible.": [
+          309
+        ],
+        "Outside records reviewed with the patient": [
+          404
+        ],
+        "02/2023 Presented with increasing abdominal girth.": [
+          446
+        ],
+        "CT showed bilateral adnexal masses, ascites and omental caking.": [
+          497
+        ],
+        "Omental core biopsy showed high-grade serous carcinoma, PAX8 and WT1 positive with aberrant p53 staining.": [
+          561
+        ],
+        "CA-125 was 1,460 U/mL.": [
+          667
+        ],
+        "The initial referral called this ovarian cancer.": [
+          690
+        ],
+        "She had three cycles of carboplatin and paclitaxel": [
+          739
+        ],
+        "before surgery with a marked decrease in ascites.": [
+          790
+        ],
+        "FIGO IIIC.": [
+          1189
+        ],
+        "She received three more cycles of the same doublet, finishing 08/04/23.": [
+          1200
+        ],
+        "CT showed no measurable disease and CA-125 fell to 13.": [
+          1272
+        ],
+        "The genomic instability score could not be reported because of low tumor content.": [
+          1444
+        ],
+        "She chose observation": [
+          1563
+        ],
+        "after a prolonged period of thrombocytopenia.": [
+          1585
+        ],
+        "She had been off platinum for over a year.": [
+          1714
+        ],
+        "CT": [
+          497,
+          1272,
+          1872,
+          2045
+        ],
+        "after three cycles showed a partial response.": [
+          1875
+        ],
+        "The infusion record confirms six cycles, last given 04/11/25.": [
+          1921
+        ],
+        "The May appointment on her calendar was a port flush.": [
+          1983
+        ],
+        "7/23/25 CT reviewed here.": [
+          2037
+        ],
+        "The pelvic mass has grown from 2.1 to 4.0 cm, with new small bowel serosal implants and moderate ascites.": [
+          2063
+        ],
+        "No bowel obstruction.": [
+          2169
+        ],
+        "Paracentesis 7/29 removed 2.8 L and cytology was positive for malignancy.": [
+          2191
+        ],
+        "Abdomen moderately distended, nontender.": [
+          2298
+        ],
+        "Hgb 10.2 g/dL, platelets 158 K/uL, albumin 3.3 g/dL, CA-125 386 U/mL.": [
+          2339
+        ],
+        "She uses artificial tears several times a day for dry eyes.": [
+          2409
+        ],
+        "Impression and discussion": [
+          2469
+        ],
+        "Progression less than four months from her last carboplatin.": [
+          2495
+        ],
+        "I would now consider this platinum-resistant disease.": [
+          2556
+        ],
+        "We requested folate receptor alpha staining on the original omental core.": [
+          2716
+        ],
+        "Telephone addendum 08/12/25": [
+          2958
+        ],
+        "The VENTANA FOLR1 report is back.": [
+          2986
+        ],
+        "Moderate to strong membranous staining in 85% of viable tumor cells, positive.": [
+          3020
+        ],
+        "Her oncologist and I spoke this afternoon.": [
+          3099
+        ],
+        "Baseline ophthalmology visit booked for Friday.": [
+          3233
+        ],
+        "She has yet to receive her first infusion.": [
+          3281
+        ],
+        "Synthetic data created by (c) Olaf Lodbrok 2026": [
+          3324
+        ]
+      }
+    }
+  ],
+  "source_frames": [
+    {
+      "frame_id": "frame-d36b05fd45191af4fe",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "assessment",
+      "temporal_role": "assessment",
+      "start_offset": 0,
+      "end_offset": 59,
+      "evidence": "Gynecologic oncology - second opinion Visit date 08/07/2025",
+      "effective": {
+        "start": "2025-08-07",
+        "end": "2025-08-07",
+        "precision": "day",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": "Gynecologic oncology - second opinion Visit date 08/07/2025",
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": null,
+      "parent_frame_ref": null,
+      "validation": "supported",
+      "basis": "explicit_event"
+    },
+    {
+      "frame_id": "frame-04f54af2ea94bdbb9a",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 60,
+      "end_offset": 157,
+      "evidence": "63-year-old woman referred for recurrent high-grade serous carcinoma of the right fallopian tube.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": null,
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-68e2f4e19dabc9f672",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 158,
+      "end_offset": 195,
+      "evidence": "Her chief complaint is early satiety.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": null,
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-b711fe0f9e758b4204",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 196,
+      "end_offset": 228,
+      "evidence": "She gets relief for about a week",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": null,
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-a51fb5800edcd3d168",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 229,
+      "end_offset": 248,
+      "evidence": "after paracentesis.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": null,
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-05546577f82f2a7c85",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 249,
+      "end_offset": 308,
+      "evidence": "Still passing flatus and having a bowel movement most days.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": null,
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-b63e42d8415aecc528",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 309,
+      "end_offset": 403,
+      "evidence": "She came by train with her partner and would like to continue infusions near home if possible.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": null,
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-be9c2419e1e7a13676",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 404,
+      "end_offset": 445,
+      "evidence": "Outside records reviewed with the patient",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": null,
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-b52c88f391c8a173b4",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "assessment",
+      "temporal_role": "assessment",
+      "start_offset": 446,
+      "end_offset": 496,
+      "evidence": "02/2023 Presented with increasing abdominal girth.",
+      "effective": {
+        "start": "2023-02-01",
+        "end": "2023-02-28",
+        "precision": "month",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": "02/2023 Presented with increasing abdominal girth.",
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "parent_frame_ref": null,
+      "validation": "supported",
+      "basis": "explicit_event"
+    },
+    {
+      "frame_id": "frame-abb6cf06afdac34851",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 497,
+      "end_offset": 560,
+      "evidence": "CT showed bilateral adnexal masses, ascites and omental caking.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-6b06fef5a645113c10",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 561,
+      "end_offset": 666,
+      "evidence": "Omental core biopsy showed high-grade serous carcinoma, PAX8 and WT1 positive with aberrant p53 staining.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-d02528d4f8d4cad451",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 667,
+      "end_offset": 689,
+      "evidence": "CA-125 was 1,460 U/mL.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": null,
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-441bc14ccc75e1c4bf",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 690,
+      "end_offset": 738,
+      "evidence": "The initial referral called this ovarian cancer.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": null,
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-3661acb5c4496668e1",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 739,
+      "end_offset": 789,
+      "evidence": "She had three cycles of carboplatin and paclitaxel",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-9b2e67ab268d9321f8",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 790,
+      "end_offset": 839,
+      "evidence": "before surgery with a marked decrease in ascites.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-ef128891e3184d519d",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "procedure",
+      "temporal_role": "procedure",
+      "start_offset": 840,
+      "end_offset": 956,
+      "evidence": "At interval debulking on 05/23/23 she underwent hysterectomy, BSO, omentectomy and stripping of the right diaphragm.",
+      "effective": {
+        "start": "2023-05-23",
+        "end": "2023-05-23",
+        "precision": "day",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": "At interval debulking on 05/23/23 she underwent hysterectomy, BSO, omentectomy and stripping of the right diaphragm.",
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "parent_frame_ref": null,
+      "validation": "supported",
+      "basis": "explicit_event"
+    },
+    {
+      "frame_id": "frame-fb92a269b619f33103",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 957,
+      "end_offset": 1018,
+      "evidence": "There was no visible residual disease at the end of the case.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-53a90e9e728ed05dce",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1019,
+      "end_offset": 1156,
+      "evidence": "Pathology assigned the primary to the right tube, with invasive tumor in the fimbria and adjacent serous tubal intraepithelial carcinoma.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-50b1b7596efcfffd92",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1157,
+      "end_offset": 1188,
+      "evidence": "Largest omental deposit 3.2 cm.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-8543bd29cf31217dac",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1189,
+      "end_offset": 1199,
+      "evidence": "FIGO IIIC.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-2119f169a6dd67dc4d",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "therapy",
+      "temporal_role": "therapy_occurrence",
+      "start_offset": 1200,
+      "end_offset": 1271,
+      "evidence": "She received three more cycles of the same doublet, finishing 08/04/23.",
+      "effective": {
+        "start": "2023-08-04",
+        "end": "2023-08-04",
+        "precision": "day",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": "She received three more cycles of the same doublet, finishing 08/04/23.",
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "parent_frame_ref": null,
+      "validation": "supported",
+      "basis": "explicit_event"
+    },
+    {
+      "frame_id": "frame-726411d5caf6322813",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1272,
+      "end_offset": 1326,
+      "evidence": "CT showed no measurable disease and CA-125 fell to 13.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": null,
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-9100f1f93297089c6e",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1327,
+      "end_offset": 1405,
+      "evidence": "Germline panel was negative for pathogenic variants including BRCA1 and BRCA2.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-4eb609c60d7458dc46",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1406,
+      "end_offset": 1443,
+      "evidence": "Tumor testing found no BRCA mutation.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-541685290cac43f74b",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1444,
+      "end_offset": 1525,
+      "evidence": "The genomic instability score could not be reported because of low tumor content.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": null,
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-27e5f6089b99746a5b",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1526,
+      "end_offset": 1562,
+      "evidence": "Maintenance niraparib was discussed.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-5054fce7dcf5294c7f",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1563,
+      "end_offset": 1584,
+      "evidence": "She chose observation",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-558fb4d73308e72bf6",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1585,
+      "end_offset": 1630,
+      "evidence": "after a prolonged period of thrombocytopenia.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-b29cc7b2f474ce7898",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "assessment",
+      "temporal_role": "assessment",
+      "start_offset": 1631,
+      "end_offset": 1713,
+      "evidence": "11/2024 First recurrence with peritoneal implants and a left pelvic sidewall mass.",
+      "effective": {
+        "start": "2024-11-01",
+        "end": "2024-11-30",
+        "precision": "month",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": "11/2024 First recurrence with peritoneal implants and a left pelvic sidewall mass.",
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "parent_frame_ref": null,
+      "validation": "supported",
+      "basis": "explicit_event"
+    },
+    {
+      "frame_id": "frame-782c586ed88912e23b",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1714,
+      "end_offset": 1756,
+      "evidence": "She had been off platinum for over a year.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": null,
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-9954deaf11c92d6c76",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1757,
+      "end_offset": 1871,
+      "evidence": "Because of persistent numbness in the toes, her oncologist chose carboplatin with pegylated liposomal doxorubicin.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-63d41c5bc442cb60b5",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1872,
+      "end_offset": 1874,
+      "evidence": "CT",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-cbad2d0513baf74012",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1875,
+      "end_offset": 1920,
+      "evidence": "after three cycles showed a partial response.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-660e735e89a481c0b6",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "therapy",
+      "temporal_role": "therapy_occurrence",
+      "start_offset": 1921,
+      "end_offset": 1982,
+      "evidence": "The infusion record confirms six cycles, last given 04/11/25.",
+      "effective": {
+        "start": "2025-04-11",
+        "end": "2025-04-11",
+        "precision": "day",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": "The infusion record confirms six cycles, last given 04/11/25.",
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "parent_frame_ref": null,
+      "validation": "supported",
+      "basis": "explicit_event"
+    },
+    {
+      "frame_id": "frame-655d40fde7b3e6a643",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 1983,
+      "end_offset": 2036,
+      "evidence": "The May appointment on her calendar was a port flush.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": null,
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-d5ba45455e9e5d8ac3",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "assessment",
+      "temporal_role": "assessment",
+      "start_offset": 2037,
+      "end_offset": 2062,
+      "evidence": "7/23/25 CT reviewed here.",
+      "effective": {
+        "start": "2025-07-23",
+        "end": "2025-07-23",
+        "precision": "day",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": "7/23/25 CT reviewed here.",
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "parent_frame_ref": null,
+      "validation": "supported",
+      "basis": "explicit_event"
+    },
+    {
+      "frame_id": "frame-1225b6ca3347202386",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2063,
+      "end_offset": 2168,
+      "evidence": "The pelvic mass has grown from 2.1 to 4.0 cm, with new small bowel serosal implants and moderate ascites.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-596ed3f72919682b36",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2169,
+      "end_offset": 2190,
+      "evidence": "No bowel obstruction.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": null,
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-904397683390cf2479",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2191,
+      "end_offset": 2264,
+      "evidence": "Paracentesis 7/29 removed 2.8 L and cytology was positive for malignancy.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": null,
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-dd63f36a3e0a436fde",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2265,
+      "end_offset": 2297,
+      "evidence": "Today she is ambulatory, ECOG 1.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-1896fd936cb4014228",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2298,
+      "end_offset": 2338,
+      "evidence": "Abdomen moderately distended, nontender.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": null,
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-ec5c8e246f133dcd8d",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2339,
+      "end_offset": 2408,
+      "evidence": "Hgb 10.2 g/dL, platelets 158 K/uL, albumin 3.3 g/dL, CA-125 386 U/mL.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-b9b44b432e39b7e4b8",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2409,
+      "end_offset": 2468,
+      "evidence": "She uses artificial tears several times a day for dry eyes.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": null,
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-a1daf3f76ecf4f5016",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2469,
+      "end_offset": 2494,
+      "evidence": "Impression and discussion",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": null,
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-a174bbee2231b523ab",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2495,
+      "end_offset": 2555,
+      "evidence": "Progression less than four months from her last carboplatin.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-fb803686a993cf6e60",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2556,
+      "end_offset": 2609,
+      "evidence": "I would now consider this platinum-resistant disease.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-5ef4318c1cfc5a2644",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2610,
+      "end_offset": 2715,
+      "evidence": "Her local team has reserved a chair for weekly paclitaxel, but she is worried about worsening neuropathy.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": null,
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-d1672327d0ff3045b8",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2716,
+      "end_offset": 2789,
+      "evidence": "We requested folate receptor alpha staining on the original omental core.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": null,
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-31900c675f75adde98",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2790,
+      "end_offset": 2876,
+      "evidence": "She would consider mirvetuximab soravtansine if the tumor expresses sufficient target.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": null,
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-f90d26b910beea72be",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2877,
+      "end_offset": 2957,
+      "evidence": "She is also interested in a clinical trial if visits can be coordinated locally.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": null,
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-f6cf9c5a819b3b8ecc",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "assessment",
+      "temporal_role": "assessment",
+      "start_offset": 2958,
+      "end_offset": 2985,
+      "evidence": "Telephone addendum 08/12/25",
+      "effective": {
+        "start": "2025-08-12",
+        "end": "2025-08-12",
+        "precision": "day",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": "Telephone addendum 08/12/25",
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": null,
+      "parent_frame_ref": null,
+      "validation": "supported",
+      "basis": "explicit_event"
+    },
+    {
+      "frame_id": "frame-ed16fec41fa062a4e5",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 2986,
+      "end_offset": 3019,
+      "evidence": "The VENTANA FOLR1 report is back.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-03717dab207c9acd4a",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 3020,
+      "end_offset": 3098,
+      "evidence": "Moderate to strong membranous staining in 85% of viable tumor cells, positive.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": "cancer:fallopian_tube_cancer",
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-6b02764314a28577e5",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 3099,
+      "end_offset": 3141,
+      "evidence": "Her oncologist and I spoke this afternoon.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": null,
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-9e43d16674b2af6f2c",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 3142,
+      "end_offset": 3232,
+      "evidence": "She has elected to proceed with mirvetuximab and the paclitaxel appointment was cancelled.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": null,
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-779bcc27f1a07f3299",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 3233,
+      "end_offset": 3280,
+      "evidence": "Baseline ophthalmology visit booked for Friday.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": null,
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-d48e505e03db0e018d",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "context",
+      "temporal_role": "unknown",
+      "start_offset": 3281,
+      "end_offset": 3323,
+      "evidence": "She has yet to receive her first infusion.",
+      "effective": {
+        "start": null,
+        "end": null,
+        "precision": "unknown",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": null,
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": null,
+      "parent_frame_ref": null,
+      "validation": "unresolved",
+      "basis": "unknown"
+    },
+    {
+      "frame_id": "frame-85dd97cbcbe8c52ece",
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "kind": "assessment",
+      "temporal_role": "assessment",
+      "start_offset": 3324,
+      "end_offset": 3371,
+      "evidence": "Synthetic data created by (c) Olaf Lodbrok 2026",
+      "effective": {
+        "start": "2026-01-01",
+        "end": "2026-12-31",
+        "precision": "year",
+        "start_date": null,
+        "end_date": null
+      },
+      "date_evidence": "Synthetic data created by (c) Olaf Lodbrok 2026",
+      "documentation_date": "2025-08-07",
+      "cancer_context_ref": null,
+      "parent_frame_ref": null,
+      "validation": "supported",
+      "basis": "explicit_event"
+    }
+  ],
+  "source_documents": [
+    {
+      "source_ref": "PlainTextDocument/test_16:PlainTextDocument.text",
+      "documentation_date": "2025-08-07"
+    }
+  ],
+  "warnings": [
+    "Semantic evidence review retained 2 unsupported or unresolved proposals for inspection."
+  ],
+  "errors": [],
+  "debug_artifacts": {
+    "run_config": {
+      "llm_provider": "openai",
+      "openrouter": {
+        "model_name": "deepseek/deepseek-v4.1-flash",
+        "models": {},
+        "reasoning_effort": "max",
+        "max_output_tokens": 128000,
+        "timeout_seconds": 1800.0,
+        "require_parameters": true,
+        "allow_fallbacks": true,
+        "quantizations": [
+          "fp8",
+          "fp16",
+          "bf16",
+          "fp32"
+        ]
+      },
+      "document_model_name": "gpt-6-sol",
+      "document_model_reasoning_effort": "xhigh",
+      "screen_cancer_text_model_name": "gpt-6-luna",
+      "screen_cancer_text_model_reasoning_effort": "medium",
+      "screen_cancer_text_batch_max_items": 20,
+      "screen_cancer_text_batch_max_chars": 12000,
+      "structured_model_name": "gpt-6-sol",
+      "structured_model_reasoning_effort": "medium",
+      "allow_interpretation": true,
+      "enable_document_llm": true,
+      "enable_semantic_verification": true,
+      "enable_cancer_text_screening": true,
+      "enable_cancer_text_screening_regex": true,
+      "enable_cancer_text_screening_llm": true,
+      "enable_structured_llm": true,
+      "document_llm_workers": 8,
+      "document_batch_max_items": 4,
+      "document_batch_max_note_chars": 1500,
+      "document_llm_only_batch_max_items": 6,
+      "document_batch_max_chars": 12000,
+      "document_max_chars": 0,
+      "document_chunk_chars": 12000,
+      "document_chunk_overlap_chars": 1000,
+      "llm_timeout_seconds": 240.0,
+      "llm_connect_timeout_seconds": 5.0,
+      "llm_max_retries": 2,
+      "enable_prompt_cache": true,
+      "prompt_cache_key_prefix": "oncoparser"
+    }
+  },
+  "llm_usage": {
+    "total": {
+      "calls": 3,
+      "input_tokens": 81666,
+      "cached_input_tokens": 60547,
+      "uncached_input_tokens": 21119,
+      "output_tokens": 23320,
+      "total_tokens": 104986,
+      "time_elapsed": 156.0,
+      "estimated_cost_usd": 0.2976324,
+      "cost_estimate_available": true,
+      "known_cost_usd": 0.2976324,
+      "unpriced_calls": 0,
+      "clock_time_elapsed": 157.5
+    },
+    "by_model": {
+      "gpt-6-sol": {
+        "calls": 3,
+        "input_tokens": 81666,
+        "cached_input_tokens": 60547,
+        "uncached_input_tokens": 21119,
+        "output_tokens": 23320,
+        "total_tokens": 104986,
+        "time_elapsed": 156.0,
+        "estimated_cost_usd": 0.2976324,
+        "cost_estimate_available": true,
+        "known_cost_usd": 0.2976324,
+        "unpriced_calls": 0
+      }
+    },
+    "provider": "openai",
+    "this_run": {
+      "calls": 3,
+      "input_tokens": 81666,
+      "cached_input_tokens": 60547,
+      "uncached_input_tokens": 21119,
+      "output_tokens": 23320,
+      "total_tokens": 104986,
+      "time_elapsed": 156.0,
+      "estimated_cost_usd": 0.2976324,
+      "cost_estimate_available": true,
+      "known_cost_usd": 0.2976324,
+      "unpriced_calls": 0
+    },
+    "checkpoint_reuse": {
+      "calls": 0,
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "uncached_input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "time_elapsed": 0.0,
+      "estimated_cost_usd": 0.0,
+      "cost_estimate_available": true,
+      "known_cost_usd": 0.0,
+      "unpriced_calls": 0
+    }
+  },
+  "allow_interpretation": true
+}

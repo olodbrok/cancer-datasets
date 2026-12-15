@@ -3,10 +3,12 @@
   "patient_id": "test_02",
   "bundle_path": "textfiles/test_02.txt",
   "input_type": "plain_text",
-  "run_time": "2026-12-11T18:39:39Z",
+  "run_time": "2026-12-14T06:32:46Z",
   "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
   "facts": [
     {
+      "document_sequence": null,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "age",
@@ -71,6 +73,8 @@
       "fact_id": "fact-d02129d936ec6341"
     },
     {
+      "document_sequence": null,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "gender",
@@ -116,6 +120,8 @@
       "fact_id": "fact-210956d40222509a"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -130,7 +136,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "Hans M. is a 72-year-old male with a history of stage IV metastatic prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019 after presenting with urinary hesitancy and back pain. At diagnosis, his PSA was 68 ng/mL, and staging imaging demonstrated multiple osseous metastases involving the spine and pelvis as well as pelvic lymphadenopathy."
+          "evidence": "stage IV metastatic\nprostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019 after\npresenting with urinary hesitancy and back pain. At diagnosis, his PSA was\n68 ng/mL, and staging imaging demonstrated multiple osseous metastases\ninvolving the spine and pelvis"
         }
       ],
       "polarity": "positive",
@@ -141,8 +147,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "staging imaging demonstrated multiple osseous metastases involving the spine and pelvis",
-      "rationale": "For prostate cancer, bone metastases shown on staging imaging imply clinical M1b disease.",
+      "evidence": "stage IV metastatic prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019 after presenting with urinary hesitancy and back pain. At diagnosis, his PSA was 68 ng/mL, and staging imaging demonstrated multiple osseous metastases involving the spine and pelvis",
+      "rationale": "Staging imaging at diagnosis showed bone metastases from prostate cancer, which establishes clinical M1b disease.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:prostate_cancer",
       "source_concept": null,
@@ -150,8 +156,8 @@
       "derivation": {
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
-        "evidence": "staging imaging demonstrated multiple osseous metastases involving the spine and pelvis",
-        "reason": "For prostate cancer, bone metastases shown on staging imaging imply clinical M1b disease.",
+        "evidence": "stage IV metastatic prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019 after presenting with urinary hesitancy and back pain. At diagnosis, his PSA was 68 ng/mL, and staging imaging demonstrated multiple osseous metastases involving the spine and pelvis",
+        "reason": "Staging imaging at diagnosis showed bone metastases from prostate cancer, which establishes clinical M1b disease.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -160,11 +166,11 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "Hans M. is a 72-year-old male with a history of stage IV metastatic prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019 after presenting with urinary hesitancy and back pain. At diagnosis, his PSA was 68 ng/mL, and staging imaging demonstrated multiple osseous metastases involving the spine and pelvis as well as pelvic lymphadenopathy.",
-      "temporal_role": "assessment",
-      "source_frame_ref": "frame-a624f435a03a0875ed",
+      "date_evidence": "stage IV metastatic\nprostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019 after\npresenting with urinary hesitancy and back pain. At diagnosis, his PSA was\n68 ng/mL, and staging imaging demonstrated multiple osseous metastases\ninvolving the spine and pelvis",
+      "temporal_role": null,
+      "source_frame_ref": null,
       "treatment_period": null,
-      "assessment_ref": "frame-d3214eeb8a506a6db8",
+      "assessment_ref": null,
       "specimen_ref": null,
       "course_ref": null,
       "occurrence_ref": null,
@@ -177,22 +183,18 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-a624f435a03a0875ed"
-        },
-        "frame_binding": {
-          "validation": "supported",
-          "frame_ref": "frame-a624f435a03a0875ed",
-          "basis": "diagnosis_assessment",
-          "temporal_role": "assessment"
+          "date": "2019"
         },
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-74c0bd9d82099fc5"
+      "fact_id": "fact-0aa494d3b5116fda"
     },
     {
+      "document_sequence": 12,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "biomarkers",
@@ -203,7 +205,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Molecular profiling of the tumor revealed a BRCA2 mutation",
-      "rationale": "Tumor molecular profiling revealed a BRCA2 mutation.",
+      "rationale": "Tumor molecular profiling explicitly revealed a BRCA2 mutation.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:prostate_cancer",
       "source_concept": null,
@@ -239,6 +241,8 @@
       "fact_id": "fact-5a13f06665d61021"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -253,7 +257,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "Hans M. is a 72-year-old male with a history of stage IV metastatic prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019"
+          "evidence": "stage IV metastatic\nprostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019"
         }
       ],
       "polarity": "positive",
@@ -265,7 +269,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "stage IV metastatic prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019",
-      "rationale": "The documented stage IV metastatic prostate cancer supports an advanced-stage classification at diagnosis.",
+      "rationale": "Stage IV metastatic prostate cancer at diagnosis supports an advanced-stage classification for this cancer; it does not establish late-stage disease.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:prostate_cancer",
       "source_concept": null,
@@ -274,7 +278,7 @@
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
         "evidence": "stage IV metastatic prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019",
-        "reason": "The documented stage IV metastatic prostate cancer supports an advanced-stage classification at diagnosis.",
+        "reason": "Stage IV metastatic prostate cancer at diagnosis supports an advanced-stage classification for this cancer; it does not establish late-stage disease.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -300,7 +304,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-d3214eeb8a506a6db8"
+          "date": "2019"
         },
         "frame_binding": {
           "validation": "supported",
@@ -316,6 +320,8 @@
       "fact_id": "fact-1c376aadd0947872"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -330,7 +336,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "Hans M. is a 72-year-old male with a history of stage IV metastatic prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019"
+          "evidence": "stage IV metastatic\nprostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019"
         }
       ],
       "polarity": "positive",
@@ -341,8 +347,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019",
-      "rationale": "Prostate adenocarcinoma is explicitly diagnosed.",
+      "evidence": "stage IV metastatic prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019",
+      "rationale": "The source explicitly identifies prostate adenocarcinoma initially diagnosed in 2019.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:prostate_cancer",
       "source_concept": null,
@@ -370,7 +376,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-d3214eeb8a506a6db8"
+          "date": "2019"
         },
         "frame_binding": {
           "validation": "supported",
@@ -383,9 +389,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-04699481117157b5"
+      "fact_id": "fact-17a2302e12c17a70"
     },
     {
+      "document_sequence": 4,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -400,7 +408,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "In 2021, he developed biochemical and radiographic progression with rising PSA (18 ng/mL) despite castrate testosterone levels and new bone lesions, consistent with transition to metastatic castration-resistant prostate cancer (mCRPC)."
+          "evidence": "In 2021, he developed\nbiochemical and radiographic progression with rising PSA (18 ng/mL) despite\ncastrate testosterone levels and new bone lesions, consistent with\ntransition to metastatic castration-resistant prostate cancer (mCRPC)."
         }
       ],
       "polarity": "positive",
@@ -411,7 +419,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "transition to metastatic castration-resistant prostate cancer (mCRPC)",
+      "evidence": "In 2021, he developed biochemical and radiographic progression with rising PSA (18 ng/mL) despite castrate testosterone levels and new bone lesions, consistent with transition to metastatic castration-resistant prostate cancer (mCRPC).",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:prostate_cancer",
@@ -440,7 +448,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-67ef2c533e2ef685c9"
+          "date": "2021"
         },
         "frame_binding": {
           "validation": "supported",
@@ -453,9 +461,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-b92e51a6323fbdd6"
+      "fact_id": "fact-9fe954111119e2fe"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -470,7 +480,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "Hans M. is a 72-year-old male with a history of stage IV metastatic prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019"
+          "evidence": "prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019"
         }
       ],
       "polarity": "positive",
@@ -482,20 +492,13 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019",
-      "rationale": "The cancer was “initially diagnosed in 2019,” making it newly diagnosed at that diagnostic assessment, not at present.",
+      "rationale": "“Initially diagnosed in 2019” establishes newly diagnosed disease at that initial assessment, not a current newly diagnosed status.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:prostate_cancer",
       "source_concept": null,
       "source_value": null,
-      "derivation": {
-        "action": "semantic_verification",
-        "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
-        "evidence": "prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019",
-        "reason": "The cancer was “initially diagnosed in 2019,” making it newly diagnosed at that diagnostic assessment, not at present.",
-        "source_fact_ids": [],
-        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
-      },
-      "establishment": "derived",
+      "derivation": null,
+      "establishment": "direct",
       "validation": "supported",
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
@@ -517,7 +520,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-d3214eeb8a506a6db8"
+          "date": "2019"
         },
         "frame_binding": {
           "validation": "supported",
@@ -533,6 +536,8 @@
       "fact_id": "fact-b878bd79653ef768"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -547,7 +552,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "Hans M. is a 72-year-old male with a history of stage IV metastatic prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019"
+          "evidence": "prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019"
         }
       ],
       "polarity": "positive",
@@ -602,7 +607,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-d3214eeb8a506a6db8"
+          "date": "2019"
         },
         "frame_binding": {
           "validation": "supported",
@@ -618,6 +623,8 @@
       "fact_id": "fact-05622b434dc440d7"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -632,7 +639,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "Hans M. is a 72-year-old male with a history of stage IV metastatic prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019"
+          "evidence": "stage IV metastatic\nprostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019"
         }
       ],
       "polarity": "positive",
@@ -644,7 +651,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "stage IV metastatic prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019",
-      "rationale": "The documented metastatic prostate adenocarcinoma necessarily represents invasive rather than in-situ disease.",
+      "rationale": "The documented metastatic prostate adenocarcinoma necessarily represents invasive rather than in-situ disease at the 2019 diagnosis.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:prostate_cancer",
       "source_concept": null,
@@ -653,7 +660,7 @@
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
         "evidence": "stage IV metastatic prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019",
-        "reason": "The documented metastatic prostate adenocarcinoma necessarily represents invasive rather than in-situ disease.",
+        "reason": "The documented metastatic prostate adenocarcinoma necessarily represents invasive rather than in-situ disease at the 2019 diagnosis.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -679,7 +686,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-d3214eeb8a506a6db8"
+          "date": "2019"
         },
         "frame_binding": {
           "validation": "supported",
@@ -695,6 +702,8 @@
       "fact_id": "fact-fc516aa2d6470183"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -709,7 +718,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "Hans M. is a 72-year-old male with a history of stage IV metastatic prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019"
+          "evidence": "prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019"
         }
       ],
       "polarity": "positive",
@@ -749,7 +758,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-d3214eeb8a506a6db8"
+          "date": "2019"
         },
         "frame_binding": {
           "validation": "supported",
@@ -765,6 +774,8 @@
       "fact_id": "fact-4f3a30e2dbf48b23"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -779,7 +790,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "Hans M. is a 72-year-old male with a history of stage IV metastatic prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019 after presenting with urinary hesitancy and back pain. At diagnosis, his PSA was 68 ng/mL, and staging imaging demonstrated multiple osseous metastases involving the spine and pelvis as well as pelvic lymphadenopathy."
+          "evidence": "initially diagnosed in 2019 after\npresenting with urinary hesitancy and back pain. At diagnosis, his PSA was\n68 ng/mL"
         }
       ],
       "polarity": "positive",
@@ -831,7 +842,8 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-a624f435a03a0875ed"
+          "date": "2019",
+          "date_evidence": "initially diagnosed in 2019 after\npresenting with urinary hesitancy and back pain. At diagnosis, his PSA was\n68 ng/mL"
         },
         "frame_binding": {
           "validation": "supported",
@@ -847,6 +859,8 @@
       "fact_id": "fact-60202d9710fba87f"
     },
     {
+      "document_sequence": 3,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "lab_values",
@@ -856,8 +870,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "PSA decline to 2.1 ng/mL",
-      "rationale": "A PSA value of 2.1 ng/mL is reported.",
+      "evidence": "achieving a good initial response with PSA decline to 2.1 ng/mL",
+      "rationale": "A PSA value of 2.1 ng/mL is explicitly reported following initial treatment.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:prostate_cancer",
       "source_concept": null,
@@ -880,7 +894,7 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "PSA decline to 2.1 ng/mL",
+      "date_evidence": "achieving a good initial response with\nPSA decline to 2.1 ng/mL",
       "temporal_role": "assessment",
       "source_frame_ref": "frame-2efd82397e94481e06",
       "treatment_period": null,
@@ -896,17 +910,17 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-2efd82397e94481e06"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-2d598f6096890182"
+      "fact_id": "fact-ac818c953249b1ad"
     },
     {
+      "document_sequence": 4,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -921,7 +935,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "In 2021, he developed biochemical and radiographic progression with rising PSA (18 ng/mL) despite castrate testosterone levels and new bone lesions, consistent with transition to metastatic castration-resistant prostate cancer (mCRPC)."
+          "evidence": "In 2021, he developed\nbiochemical and radiographic progression with rising PSA (18 ng/mL)"
         }
       ],
       "polarity": "positive",
@@ -933,7 +947,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "In 2021, he developed biochemical and radiographic progression with rising PSA (18 ng/mL)",
-      "rationale": "The 2021 assessment reports PSA of 18 ng/mL.",
+      "rationale": "The 2021 progression assessment explicitly reports PSA of 18 ng/mL.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:prostate_cancer",
       "source_concept": null,
@@ -973,7 +987,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-67ef2c533e2ef685c9"
+          "date": "2021"
         },
         "frame_binding": {
           "validation": "supported",
@@ -989,11 +1003,89 @@
       "fact_id": "fact-a30c49f4deb8108e"
     },
     {
+      "document_sequence": 13,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "lab_values",
       "term": "PSA value reported",
       "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "Most recent PSA is 9.4 ng/mL, decreased from 15 ng/mL prior to initiation of olaparib",
+      "rationale": "Reported source measurement; no reference interpretation inferred.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:prostate_cancer",
+      "source_concept": null,
+      "source_value": {
+        "type": "Quantity",
+        "value": 15.0,
+        "comparator": null,
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "ng/mL",
+          "display": "ng/mL"
+        },
+        "codings": [],
+        "text": null,
+        "reference_ranges": []
+      },
+      "derivation": null,
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "Most recent PSA is\n9.4 ng/mL, decreased from 15 ng/mL prior to initiation of olaparib",
+      "temporal_role": null,
+      "source_frame_ref": null,
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "lab_values",
+        "node": "psa",
+        "axis": "observation",
+        "state": "reported"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {},
+        "validation_method": "deterministic_validation"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-2b1afc353f581e6e"
+    },
+    {
+      "document_sequence": 15,
+      "sequence_chunk": null,
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2026",
+          "start": null,
+          "end": null,
+          "relation": null,
+          "anchor_kind": null,
+          "anchor_evidence": null,
+          "anchor_source_ref": null,
+          "anchor_boundary": null,
+          "offset": null,
+          "approximate": false,
+          "evidence": "At\npresent (2026), he remains on continuous ADT with leuprolide and olaparib.\nHis ECOG performance status is 1. He reports mild, intermittent bone pain\ncontrolled with NSAIDs and denies new systemic symptoms. Most recent PSA is\n9.4 ng/mL"
+        }
+      ],
+      "polarity": "positive",
+      "group": "lab_values",
+      "term": "PSA value reported",
+      "date": "2026",
       "source": "document",
       "source_key": null,
       "resource_type": null,
@@ -1022,7 +1114,7 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "Most recent PSA is\n9.4 ng/mL, decreased from 15 ng/mL prior to initiation of olaparib",
+      "date_evidence": "At\npresent (2026), he remains on continuous ADT with leuprolide and olaparib.\nHis ECOG performance status is 1. He reports mild, intermittent bone pain\ncontrolled with NSAIDs and denies new systemic symptoms. Most recent PSA is\n9.4 ng/mL",
       "temporal_role": "assessment",
       "source_frame_ref": "frame-2566d5f449b2941154",
       "treatment_period": null,
@@ -1039,17 +1131,10 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-2566d5f449b2941154"
+          "date": "2026",
+          "date_evidence": "At\npresent (2026), he remains on continuous ADT with leuprolide and olaparib.\nHis ECOG performance status is 1. He reports mild, intermittent bone pain\ncontrolled with NSAIDs and denies new systemic symptoms. Most recent PSA is\n9.4 ng/mL"
         },
-        "validation_method": "deterministic_validation",
-        "source_mentions": [
-          {
-            "evidence": "Most recent PSA is 9.4 ng/mL, decreased from 15 ng/mL prior to initiation of olaparib",
-            "date": null,
-            "original_fact_id": "fact-c8937ae37dc8e038",
-            "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text"
-          }
-        ]
+        "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
@@ -1057,6 +1142,8 @@
       "fact_id": "fact-c091e7544988dc0c"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -1071,7 +1158,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "Hans M. is a 72-year-old male with a history of stage IV metastatic prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019 after presenting with urinary hesitancy and back pain. At diagnosis, his PSA was 68 ng/mL, and staging imaging demonstrated multiple osseous metastases involving the spine and pelvis as well as pelvic lymphadenopathy."
+          "evidence": "initially diagnosed in 2019 after\npresenting with urinary hesitancy and back pain. At diagnosis, his PSA was\n68 ng/mL, and staging imaging demonstrated multiple osseous metastases\ninvolving the spine and pelvis"
         }
       ],
       "polarity": "positive",
@@ -1082,8 +1169,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "staging imaging demonstrated multiple osseous metastases involving the spine and pelvis",
-      "rationale": "Staging imaging explicitly demonstrated osseous metastases at diagnosis.",
+      "evidence": "At diagnosis, his PSA was 68 ng/mL, and staging imaging demonstrated multiple osseous metastases involving the spine and pelvis",
+      "rationale": "Osseous metastases on staging imaging are bone metastases, documented at the 2019 diagnosis.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:prostate_cancer",
       "source_concept": null,
@@ -1111,7 +1198,8 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-a624f435a03a0875ed"
+          "date": "2019",
+          "date_evidence": "initially diagnosed in 2019 after\npresenting with urinary hesitancy and back pain. At diagnosis, his PSA was\n68 ng/mL, and staging imaging demonstrated multiple osseous metastases\ninvolving the spine and pelvis"
         },
         "frame_binding": {
           "validation": "supported",
@@ -1124,9 +1212,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-2bf08d9c8315dc8b"
+      "fact_id": "fact-cabed70827ea82b7"
     },
     {
+      "document_sequence": 4,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -1141,7 +1231,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "In 2021, he developed biochemical and radiographic progression with rising PSA (18 ng/mL) despite castrate testosterone levels and new bone lesions, consistent with transition to metastatic castration-resistant prostate cancer (mCRPC)."
+          "evidence": "In 2021, he developed\nbiochemical and radiographic progression with rising PSA (18 ng/mL) despite\ncastrate testosterone levels and new bone lesions, consistent with\ntransition to metastatic castration-resistant prostate cancer (mCRPC)."
         }
       ],
       "polarity": "positive",
@@ -1152,8 +1242,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "In 2021, he developed biochemical and radiographic progression with rising PSA (18 ng/mL) despite castrate testosterone levels and new bone lesions, consistent with transition to metastatic castration-resistant prostate cancer (mCRPC)",
-      "rationale": "New bone lesions during radiographic progression of prostate cancer with previously documented osseous metastases support bone metastases in this assessment.",
+      "evidence": "In 2021, he developed biochemical and radiographic progression with rising PSA (18 ng/mL) despite castrate testosterone levels and new bone lesions, consistent with transition to metastatic castration-resistant prostate cancer (mCRPC).",
+      "rationale": "New bone lesions during radiographic progression of previously documented bone-metastatic prostate cancer support bone metastases in the 2021 assessment.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:prostate_cancer",
       "source_concept": null,
@@ -1161,8 +1251,8 @@
       "derivation": {
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
-        "evidence": "In 2021, he developed biochemical and radiographic progression with rising PSA (18 ng/mL) despite castrate testosterone levels and new bone lesions, consistent with transition to metastatic castration-resistant prostate cancer (mCRPC)",
-        "reason": "New bone lesions during radiographic progression of prostate cancer with previously documented osseous metastases support bone metastases in this assessment.",
+        "evidence": "In 2021, he developed biochemical and radiographic progression with rising PSA (18 ng/mL) despite castrate testosterone levels and new bone lesions, consistent with transition to metastatic castration-resistant prostate cancer (mCRPC).",
+        "reason": "New bone lesions during radiographic progression of previously documented bone-metastatic prostate cancer support bone metastases in the 2021 assessment.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -1188,7 +1278,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-67ef2c533e2ef685c9"
+          "date": "2021"
         },
         "frame_binding": {
           "validation": "supported",
@@ -1201,9 +1291,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-dfff3dcae646ba3b"
+      "fact_id": "fact-162ccd0850962bd4"
     },
     {
+      "document_sequence": 15,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "metastatic_sites",
@@ -1213,8 +1305,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "imaging shows stable osseous disease without evidence of visceral metastases",
-      "rationale": "Current imaging describes stable osseous disease in the context of documented osseous metastases, supporting persistent bone metastases.",
+      "evidence": "imaging shows stable osseous disease without evidence of visceral metastases.",
+      "rationale": "Stable osseous disease on imaging, in the context of documented prostate cancer bone metastases, supports persisting bone metastases.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:prostate_cancer",
       "source_concept": null,
@@ -1222,8 +1314,8 @@
       "derivation": {
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
-        "evidence": "imaging shows stable osseous disease without evidence of visceral metastases",
-        "reason": "Current imaging describes stable osseous disease in the context of documented osseous metastases, supporting persistent bone metastases.",
+        "evidence": "imaging shows stable osseous disease without evidence of visceral metastases.",
+        "reason": "Stable osseous disease on imaging, in the context of documented prostate cancer bone metastases, supports persisting bone metastases.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -1232,7 +1324,7 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "imaging shows stable osseous disease without evidence of visceral\nmetastases",
+      "date_evidence": "imaging shows stable osseous disease without evidence of visceral\nmetastases.",
       "temporal_role": "assessment",
       "source_frame_ref": "frame-b2911761281a937b85",
       "treatment_period": null,
@@ -1248,15 +1340,20 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {},
+        "proposed_temporal": {
+          "date": "2026",
+          "date_evidence": "At\npresent (2026), he remains on continuous ADT with leuprolide and olaparib.\nHis ECOG performance status is 1. He reports mild, intermittent bone pain\ncontrolled with NSAIDs and denies new systemic symptoms. Most recent PSA is\n9.4 ng/mL, decreased from 15 ng/mL prior to initiation of olaparib, and\nimaging shows stable osseous disease without evidence of visceral\nmetastases."
+        },
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-dbabfaae7da4136d"
+      "fact_id": "fact-e57f9957e8ce3123"
     },
     {
+      "document_sequence": 15,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "metastatic_sites",
@@ -1266,7 +1363,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "imaging shows stable osseous disease without evidence of visceral metastases",
+      "evidence": "imaging shows stable osseous disease without evidence of visceral metastases.",
       "rationale": "Imaging explicitly shows no evidence of visceral metastases.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:prostate_cancer",
@@ -1278,7 +1375,7 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "imaging shows stable osseous disease without evidence of visceral\nmetastases",
+      "date_evidence": "imaging shows stable osseous disease without evidence of visceral\nmetastases.",
       "temporal_role": "assessment",
       "source_frame_ref": "frame-b2911761281a937b85",
       "treatment_period": null,
@@ -1294,20 +1391,41 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {},
+        "proposed_temporal": {
+          "date": "2026",
+          "date_evidence": "At\npresent (2026), he remains on continuous ADT with leuprolide and olaparib.\nHis ECOG performance status is 1. He reports mild, intermittent bone pain\ncontrolled with NSAIDs and denies new systemic symptoms. Most recent PSA is\n9.4 ng/mL, decreased from 15 ng/mL prior to initiation of olaparib, and\nimaging shows stable osseous disease without evidence of visceral\nmetastases."
+        },
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-217ddb11d968b5a7"
+      "fact_id": "fact-46b12fcf80829467"
     },
     {
-      "temporal_evidence": [],
+      "document_sequence": 15,
+      "sequence_chunk": null,
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2026",
+          "start": null,
+          "end": null,
+          "relation": null,
+          "anchor_kind": null,
+          "anchor_evidence": null,
+          "anchor_source_ref": null,
+          "anchor_boundary": null,
+          "offset": null,
+          "approximate": false,
+          "evidence": "At\npresent (2026), he remains on continuous ADT with leuprolide and olaparib.\nHis ECOG performance status is 1."
+        }
+      ],
       "polarity": "positive",
       "group": "performance",
       "term": "ECOG 1",
-      "date": null,
+      "date": "2026",
       "source": "document",
       "source_key": null,
       "resource_type": null,
@@ -1339,7 +1457,7 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "His ECOG performance status is 1.",
+      "date_evidence": "At\npresent (2026), he remains on continuous ADT with leuprolide and olaparib.\nHis ECOG performance status is 1.",
       "temporal_role": "assessment",
       "source_frame_ref": "frame-48c07a8d336c3f5854",
       "treatment_period": null,
@@ -1356,7 +1474,8 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-48c07a8d336c3f5854"
+          "date": "2026",
+          "date_evidence": "At\npresent (2026), he remains on continuous ADT with leuprolide and olaparib.\nHis ECOG performance status is 1."
         },
         "validation_method": "deterministic_validation"
       },
@@ -1366,6 +1485,8 @@
       "fact_id": "fact-db21b1236309891b"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -1380,7 +1501,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "Hans M. is a 72-year-old male with a history of stage IV metastatic prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019"
+          "evidence": "stage IV metastatic\nprostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019"
         }
       ],
       "polarity": "positive",
@@ -1420,7 +1541,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-d3214eeb8a506a6db8"
+          "date": "2019"
         },
         "frame_binding": {
           "validation": "supported",
@@ -1436,6 +1557,8 @@
       "fact_id": "fact-4ce37099928d528f"
     },
     {
+      "document_sequence": 4,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -1450,7 +1573,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "In 2021, he developed biochemical and radiographic progression with rising PSA (18 ng/mL) despite castrate testosterone levels and new bone lesions, consistent with transition to metastatic castration-resistant prostate cancer (mCRPC)."
+          "evidence": "In 2021, he developed\nbiochemical and radiographic progression with rising PSA (18 ng/mL) despite\ncastrate testosterone levels and new bone lesions, consistent with\ntransition to metastatic castration-resistant prostate cancer (mCRPC)."
         }
       ],
       "polarity": "positive",
@@ -1461,7 +1584,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "transition to metastatic castration-resistant prostate cancer (mCRPC)",
+      "evidence": "In 2021, he developed biochemical and radiographic progression with rising PSA (18 ng/mL) despite castrate testosterone levels and new bone lesions, consistent with transition to metastatic castration-resistant prostate cancer (mCRPC).",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:prostate_cancer",
@@ -1490,7 +1613,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-67ef2c533e2ef685c9"
+          "date": "2021"
         },
         "frame_binding": {
           "validation": "supported",
@@ -1503,9 +1626,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-72533b51b7e8ee58"
+      "fact_id": "fact-ab3dbd2551000ab7"
     },
     {
+      "document_sequence": 15,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "solid_tumor_extent",
@@ -1515,8 +1640,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "imaging shows stable osseous disease without evidence of visceral metastases",
-      "rationale": "Current stable osseous disease, in the context of documented bone metastases, implies persistent distant metastatic disease; absence of visceral metastases does not negate it.",
+      "evidence": "imaging shows stable osseous disease without evidence of visceral metastases.",
+      "rationale": "The stable osseous disease is documented in the context of prostate cancer bone metastases; bone metastases constitute distant metastatic disease despite the absence of visceral metastases.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:prostate_cancer",
       "source_concept": null,
@@ -1524,8 +1649,8 @@
       "derivation": {
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
-        "evidence": "imaging shows stable osseous disease without evidence of visceral metastases",
-        "reason": "Current stable osseous disease, in the context of documented bone metastases, implies persistent distant metastatic disease; absence of visceral metastases does not negate it.",
+        "evidence": "imaging shows stable osseous disease without evidence of visceral metastases.",
+        "reason": "The stable osseous disease is documented in the context of prostate cancer bone metastases; bone metastases constitute distant metastatic disease despite the absence of visceral metastases.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -1534,7 +1659,7 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "imaging shows stable osseous disease without evidence of visceral\nmetastases",
+      "date_evidence": "imaging shows stable osseous disease without evidence of visceral\nmetastases.",
       "temporal_role": "assessment",
       "source_frame_ref": "frame-b2911761281a937b85",
       "treatment_period": null,
@@ -1550,15 +1675,20 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {},
+        "proposed_temporal": {
+          "date": "2026",
+          "date_evidence": "At\npresent (2026), he remains on continuous ADT with leuprolide and olaparib.\nHis ECOG performance status is 1. He reports mild, intermittent bone pain\ncontrolled with NSAIDs and denies new systemic symptoms. Most recent PSA is\n9.4 ng/mL, decreased from 15 ng/mL prior to initiation of olaparib, and\nimaging shows stable osseous disease without evidence of visceral\nmetastases."
+        },
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-9184208c04d47fa6"
+      "fact_id": "fact-ca936cd72a5f2478"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -1573,7 +1703,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "Hans M. is a 72-year-old male with a history of stage IV metastatic prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019"
+          "evidence": "stage IV metastatic\nprostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019"
         }
       ],
       "polarity": "positive",
@@ -1613,7 +1743,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-d3214eeb8a506a6db8"
+          "date": "2019"
         },
         "frame_binding": {
           "validation": "supported",
@@ -1629,6 +1759,8 @@
       "fact_id": "fact-3a80aef670a7f350"
     },
     {
+      "document_sequence": 3,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapeutic_response",
@@ -1638,7 +1770,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "started on androgen deprivation therapy (leuprolide) in combination with docetaxel chemotherapy (6 cycles), achieving a good initial response with PSA decline to 2.1 ng/mL",
+      "evidence": "He was started on androgen deprivation therapy (leuprolide) in combination with docetaxel chemotherapy (6 cycles), achieving a good initial response with PSA decline to 2.1 ng/mL",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:prostate_cancer",
@@ -1650,7 +1782,7 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "started on androgen deprivation therapy (leuprolide) in combination with\ndocetaxel chemotherapy (6 cycles), achieving a good initial response with\nPSA decline to 2.1 ng/mL",
+      "date_evidence": "He was\nstarted on androgen deprivation therapy (leuprolide) in combination with\ndocetaxel chemotherapy (6 cycles), achieving a good initial response with\nPSA decline to 2.1 ng/mL",
       "temporal_role": "assessment",
       "source_frame_ref": "frame-2efd82397e94481e06",
       "treatment_period": null,
@@ -1666,17 +1798,17 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-2efd82397e94481e06"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
-      "therapy_evidence": "started on androgen deprivation therapy (leuprolide) in combination with\ndocetaxel chemotherapy (6 cycles), achieving a good initial response with\nPSA decline to 2.1 ng/mL",
-      "fact_id": "fact-1f32adc2959c566e"
+      "therapy_evidence": "He was started on androgen deprivation therapy (leuprolide) in combination with docetaxel chemotherapy (6 cycles), achieving a good initial response with PSA decline to 2.1 ng/mL and symptomatic improvement.",
+      "fact_id": "fact-1a09f0e3b64c2fd7"
     },
     {
+      "document_sequence": 4,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -1691,7 +1823,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "In 2021, he developed biochemical and radiographic progression with rising PSA (18 ng/mL) despite castrate testosterone levels and new bone lesions, consistent with transition to metastatic castration-resistant prostate cancer (mCRPC)."
+          "evidence": "In 2021, he developed\nbiochemical and radiographic progression with rising PSA (18 ng/mL)"
         }
       ],
       "polarity": "positive",
@@ -1731,7 +1863,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-67ef2c533e2ef685c9"
+          "date": "2021"
         },
         "frame_binding": {
           "validation": "supported",
@@ -1747,6 +1879,8 @@
       "fact_id": "fact-afe06224c5752176"
     },
     {
+      "document_sequence": 4,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -1761,7 +1895,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "In 2021, he developed biochemical and radiographic progression with rising PSA (18 ng/mL) despite castrate testosterone levels and new bone lesions, consistent with transition to metastatic castration-resistant prostate cancer (mCRPC)."
+          "evidence": "In 2021, he developed\nbiochemical and radiographic progression with rising PSA (18 ng/mL) despite\ncastrate testosterone levels and new bone lesions"
         }
       ],
       "polarity": "positive",
@@ -1773,7 +1907,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "In 2021, he developed biochemical and radiographic progression with rising PSA (18 ng/mL) despite castrate testosterone levels and new bone lesions",
-      "rationale": "The 2021 post-treatment assessment explicitly documents radiographic progression and new bone lesions, beyond a PSA rise alone.",
+      "rationale": "Biochemical and radiographic progression with new bone lesions is explicitly documented in 2021.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:prostate_cancer",
       "source_concept": null,
@@ -1801,7 +1935,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-67ef2c533e2ef685c9"
+          "date": "2021"
         },
         "frame_binding": {
           "validation": "supported",
@@ -1817,6 +1951,63 @@
       "fact_id": "fact-7d012af4fef95856"
     },
     {
+      "document_sequence": 6,
+      "sequence_chunk": null,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "therapeutic_response",
+      "term": "PSA decline",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "He was subsequently treated with abiraterone plus prednisone, achieving a transient PSA response",
+      "rationale": "A PSA response during abiraterone treatment implies a reduction in PSA; it does not establish a general tumor partial response.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:prostate_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
+        "evidence": "He was subsequently treated with abiraterone plus prednisone, achieving a transient PSA response",
+        "reason": "A PSA response during abiraterone treatment implies a reduction in PSA; it does not establish a general tumor partial response.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "He was subsequently treated with abiraterone plus prednisone, achieving a\ntransient PSA response",
+      "temporal_role": null,
+      "source_frame_ref": null,
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "therapeutic_response",
+        "node": "psa_decline",
+        "axis": "results",
+        "state": "decline"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {},
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": "He was subsequently treated with abiraterone plus prednisone, achieving a transient PSA response followed by progression.",
+      "fact_id": "fact-874abff5714f1dfe"
+    },
+    {
+      "document_sequence": 7,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapeutic_response",
@@ -1826,8 +2017,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "subsequently treated with abiraterone plus prednisone, achieving a transient PSA response followed by progression",
-      "rationale": "Progression is explicitly documented after treatment with abiraterone plus prednisone.",
+      "evidence": "He was subsequently treated with abiraterone plus prednisone, achieving a transient PSA response followed by progression.",
+      "rationale": "Progression is explicitly documented after the transient response to abiraterone plus prednisone.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:prostate_cancer",
       "source_concept": null,
@@ -1838,7 +2029,7 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "subsequently treated with abiraterone plus prednisone, achieving a\ntransient PSA response followed by progression",
+      "date_evidence": "He was subsequently treated with abiraterone plus prednisone, achieving a\ntransient PSA response followed by progression.",
       "temporal_role": null,
       "source_frame_ref": null,
       "treatment_period": null,
@@ -1859,10 +2050,12 @@
       },
       "relative_timing": [],
       "duration": null,
-      "therapy_evidence": "subsequently treated with abiraterone plus prednisone, achieving a\ntransient PSA response followed by progression",
-      "fact_id": "fact-e07292ae2a820fe3"
+      "therapy_evidence": "He was subsequently treated with abiraterone plus prednisone, achieving a transient PSA response followed by progression.",
+      "fact_id": "fact-1a71674414402f1a"
     },
     {
+      "document_sequence": 9,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapeutic_response",
@@ -1872,8 +2065,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "then switched to enzalutamide, with limited clinical benefit and continued PSA rise",
-      "rationale": "The source explicitly describes a continued PSA rise.",
+      "evidence": "He was then switched to enzalutamide, with limited clinical benefit and continued PSA rise.",
+      "rationale": "The source explicitly describes a continued PSA rise during enzalutamide treatment.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:prostate_cancer",
       "source_concept": null,
@@ -1884,9 +2077,9 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "then switched to\nenzalutamide, with limited clinical benefit and continued PSA rise",
-      "temporal_role": "assessment",
-      "source_frame_ref": "frame-b4b615195d85544ac2",
+      "date_evidence": "He was then switched to\nenzalutamide, with limited clinical benefit and continued PSA rise.",
+      "temporal_role": null,
+      "source_frame_ref": null,
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -1900,17 +2093,17 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-b4b615195d85544ac2"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
-      "therapy_evidence": "then switched to\nenzalutamide, with limited clinical benefit and continued PSA rise",
-      "fact_id": "fact-09c05d67fca834de"
+      "therapy_evidence": "He was then switched to enzalutamide, with limited clinical benefit and continued PSA rise.",
+      "fact_id": "fact-7179e7c4ef183998"
     },
     {
+      "document_sequence": 11,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -1925,7 +2118,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "In\n2023, he received cabazitaxel chemotherapy, achieving stable disease for\napproximately six months"
+          "evidence": "In\n2023, he received cabazitaxel chemotherapy, achieving stable disease for\napproximately six months."
         }
       ],
       "polarity": "positive",
@@ -1936,7 +2129,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "In 2023, he received cabazitaxel chemotherapy, achieving stable disease for approximately six months",
+      "evidence": "In 2023, he received cabazitaxel chemotherapy, achieving stable disease for approximately six months.",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:prostate_cancer",
@@ -1948,7 +2141,7 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "In\n2023, he received cabazitaxel chemotherapy, achieving stable disease for\napproximately six months",
+      "date_evidence": "In\n2023, he received cabazitaxel chemotherapy, achieving stable disease for\napproximately six months.",
       "temporal_role": "assessment",
       "source_frame_ref": "frame-1effdf968c0cf529ea",
       "treatment_period": null,
@@ -1965,7 +2158,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-1effdf968c0cf529ea"
+          "date": "2023"
         },
         "validation_method": "deterministic_validation"
       },
@@ -1978,77 +2171,11 @@
         "evidence": "for approximately six months"
       },
       "therapy_evidence": "In 2023, he received cabazitaxel chemotherapy, achieving stable disease for approximately six months.",
-      "fact_id": "fact-da6ba87bfd6c2bc5"
+      "fact_id": "fact-d4a409c9540b0c3b"
     },
     {
-      "temporal_evidence": [
-        {
-          "kind": "relative",
-          "role": "assessment",
-          "value": null,
-          "start": null,
-          "end": null,
-          "relation": "since",
-          "anchor_kind": "event",
-          "anchor_evidence": "initiated on olaparib",
-          "anchor_source_ref": null,
-          "anchor_boundary": "start",
-          "offset": null,
-          "approximate": false,
-          "evidence": "in 2024 he was initiated on olaparib. He has since\ndemonstrated a partial biochemical response with declining PSA levels"
-        }
-      ],
-      "polarity": "positive",
-      "group": "therapeutic_response",
-      "term": "PSA decline",
-      "date": null,
-      "source": "document",
-      "source_key": null,
-      "resource_type": null,
-      "resource_id": null,
-      "evidence": "in 2024 he was initiated on olaparib. He has since demonstrated a partial biochemical response with declining PSA levels",
-      "rationale": "Declining PSA levels are explicitly documented after olaparib initiation; this establishes a PSA decline, not a general partial tumor response.",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:prostate_cancer",
-      "source_concept": null,
-      "source_value": null,
-      "derivation": null,
-      "establishment": "direct",
-      "validation": "supported",
-      "treatment_status": null,
-      "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
-      "documentation_date": null,
-      "date_evidence": "He has since demonstrated a partial biochemical response with declining PSA levels",
-      "temporal_role": null,
-      "source_frame_ref": null,
-      "treatment_period": null,
-      "assessment_ref": null,
-      "specimen_ref": null,
-      "course_ref": null,
-      "occurrence_ref": null,
-      "concept_ref": {
-        "category": "therapeutic_response",
-        "node": "psa_decline",
-        "axis": "results",
-        "state": "decline"
-      },
-      "line_number": null,
-      "qualifiers": {
-        "proposed_temporal": {},
-        "date_proposal": {
-          "date": "2024",
-          "evidence": "in 2024 he was initiated on olaparib. He has since\ndemonstrated a partial biochemical response with declining PSA levels",
-          "validation": "unresolved",
-          "reason": "Date must belong to the selected observation, not another action."
-        },
-        "validation_method": "semantic_verification"
-      },
-      "relative_timing": [],
-      "duration": null,
-      "therapy_evidence": "in 2024 he was initiated on olaparib. He has since\ndemonstrated a partial biochemical response with declining PSA levels",
-      "fact_id": "fact-30d48f9fb4a63412"
-    },
-    {
+      "document_sequence": 15,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapeutic_response",
@@ -2059,7 +2186,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Most recent PSA is 9.4 ng/mL, decreased from 15 ng/mL prior to initiation of olaparib",
-      "rationale": "PSA is explicitly reported as decreased from 15 to 9.4 ng/mL.",
+      "rationale": "PSA explicitly decreased from 15 to 9.4 ng/mL.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:prostate_cancer",
       "source_concept": null,
@@ -2086,15 +2213,20 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {},
+        "proposed_temporal": {
+          "date": "2026",
+          "date_evidence": "At\npresent (2026), he remains on continuous ADT with leuprolide and olaparib.\nHis ECOG performance status is 1. He reports mild, intermittent bone pain\ncontrolled with NSAIDs and denies new systemic symptoms. Most recent PSA is\n9.4 ng/mL, decreased from 15 ng/mL prior to initiation of olaparib"
+        },
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
-      "therapy_evidence": "Most recent PSA is\n9.4 ng/mL, decreased from 15 ng/mL prior to initiation of olaparib",
+      "therapy_evidence": "Most recent PSA is 9.4 ng/mL, decreased from 15 ng/mL prior to initiation of olaparib, and imaging shows stable osseous disease without evidence of visceral metastases.",
       "fact_id": "fact-0303bb6866f8a473"
     },
     {
+      "document_sequence": 15,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapeutic_response",
@@ -2104,8 +2236,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "imaging shows stable osseous disease without evidence of visceral metastases",
-      "rationale": "Current imaging explicitly describes stable osseous disease in a post-treatment assessment.",
+      "evidence": "imaging shows stable osseous disease without evidence of visceral metastases.",
+      "rationale": "Imaging explicitly describes stable osseous disease in the post-treatment assessment.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:prostate_cancer",
       "source_concept": null,
@@ -2116,7 +2248,7 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "imaging shows stable osseous disease without evidence of visceral\nmetastases",
+      "date_evidence": "imaging shows stable osseous disease without evidence of visceral\nmetastases.",
       "temporal_role": "assessment",
       "source_frame_ref": "frame-b2911761281a937b85",
       "treatment_period": null,
@@ -2132,15 +2264,20 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {},
+        "proposed_temporal": {
+          "date": "2026",
+          "date_evidence": "At\npresent (2026), he remains on continuous ADT with leuprolide and olaparib.\nHis ECOG performance status is 1. He reports mild, intermittent bone pain\ncontrolled with NSAIDs and denies new systemic symptoms. Most recent PSA is\n9.4 ng/mL, decreased from 15 ng/mL prior to initiation of olaparib, and\nimaging shows stable osseous disease without evidence of visceral\nmetastases."
+        },
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": "Most recent PSA is 9.4 ng/mL, decreased from 15 ng/mL prior to initiation of olaparib, and imaging shows stable osseous disease without evidence of visceral metastases.",
-      "fact_id": "fact-8b65522fa3e898bf"
+      "fact_id": "fact-a6a08975cc753b06"
     },
     {
+      "document_sequence": 2,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "drugs",
@@ -2150,7 +2287,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "started on androgen deprivation therapy (leuprolide) in combination with docetaxel chemotherapy (6 cycles)",
+      "evidence": "He was started on androgen deprivation therapy (leuprolide) in combination with docetaxel chemotherapy (6 cycles)",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:prostate_cancer",
@@ -2162,7 +2299,7 @@
       "treatment_status": "started",
       "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "started on androgen deprivation therapy (leuprolide) in combination with\ndocetaxel chemotherapy (6 cycles)",
+      "date_evidence": "He was\nstarted on androgen deprivation therapy (leuprolide) in combination with\ndocetaxel chemotherapy (6 cycles)",
       "temporal_role": "unknown",
       "source_frame_ref": "frame-2efd82397e94481e06",
       "treatment_period": null,
@@ -2178,17 +2315,17 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-2efd82397e94481e06"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-b4e51324f1573014"
+      "fact_id": "fact-d9606c95807a73e7"
     },
     {
+      "document_sequence": 2,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "drugs",
@@ -2198,7 +2335,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "started on androgen deprivation therapy (leuprolide) in combination with docetaxel chemotherapy (6 cycles)",
+      "evidence": "He was started on androgen deprivation therapy (leuprolide) in combination with docetaxel chemotherapy (6 cycles)",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:prostate_cancer",
@@ -2210,7 +2347,7 @@
       "treatment_status": "started",
       "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "started on androgen deprivation therapy (leuprolide) in combination with\ndocetaxel chemotherapy (6 cycles)",
+      "date_evidence": "He was\nstarted on androgen deprivation therapy (leuprolide) in combination with\ndocetaxel chemotherapy (6 cycles)",
       "temporal_role": "unknown",
       "source_frame_ref": "frame-2efd82397e94481e06",
       "treatment_period": null,
@@ -2226,17 +2363,17 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-2efd82397e94481e06"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-a0baa0e2c1aabe77"
+      "fact_id": "fact-c58823b0de6e40cd"
     },
     {
+      "document_sequence": 5,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "drugs",
@@ -2246,7 +2383,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "subsequently treated with abiraterone plus prednisone",
+      "evidence": "He was subsequently treated with abiraterone plus prednisone",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:prostate_cancer",
@@ -2258,9 +2395,9 @@
       "treatment_status": "received",
       "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "subsequently treated with abiraterone plus prednisone",
+      "date_evidence": "He was subsequently treated with abiraterone plus prednisone",
       "temporal_role": "unknown",
-      "source_frame_ref": "frame-2c8ca02df4dc74a01e",
+      "source_frame_ref": null,
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -2274,17 +2411,17 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-2c8ca02df4dc74a01e"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-f6f26aa82b65aee2"
+      "fact_id": "fact-44aa9da5d477155b"
     },
     {
+      "document_sequence": 5,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "drugs",
@@ -2294,7 +2431,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "subsequently treated with abiraterone plus prednisone",
+      "evidence": "He was subsequently treated with abiraterone plus prednisone",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:prostate_cancer",
@@ -2306,9 +2443,9 @@
       "treatment_status": "received",
       "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "subsequently treated with abiraterone plus prednisone",
+      "date_evidence": "He was subsequently treated with abiraterone plus prednisone",
       "temporal_role": "unknown",
-      "source_frame_ref": "frame-2c8ca02df4dc74a01e",
+      "source_frame_ref": null,
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -2322,17 +2459,17 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-2c8ca02df4dc74a01e"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-4c2b31a662750bd1"
+      "fact_id": "fact-0dbc32e7317e0cb8"
     },
     {
+      "document_sequence": 8,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "drugs",
@@ -2342,7 +2479,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "then switched to enzalutamide",
+      "evidence": "He was then switched to enzalutamide",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:prostate_cancer",
@@ -2354,9 +2491,9 @@
       "treatment_status": "received",
       "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "then switched to\nenzalutamide",
+      "date_evidence": "He was then switched to\nenzalutamide",
       "temporal_role": "unknown",
-      "source_frame_ref": "frame-b4b615195d85544ac2",
+      "source_frame_ref": null,
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -2370,17 +2507,17 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-b4b615195d85544ac2"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-24abbdb3af0ebaba"
+      "fact_id": "fact-142691807d75da73"
     },
     {
+      "document_sequence": 10,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -2395,7 +2532,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "In 2023, he received cabazitaxel chemotherapy, achieving stable disease for approximately six months."
+          "evidence": "In\n2023, he received cabazitaxel chemotherapy"
         }
       ],
       "polarity": "positive",
@@ -2435,7 +2572,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-1effdf968c0cf529ea"
+          "date": "2023"
         },
         "frame_binding": {
           "validation": "supported",
@@ -2451,12 +2588,14 @@
       "fact_id": "fact-b619fd2f8d204ec5"
     },
     {
+      "document_sequence": 14,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
-          "kind": "calendar",
+          "kind": "period",
           "role": "therapy_occurrence",
-          "value": "2024",
-          "start": null,
+          "value": null,
+          "start": "2024",
           "end": null,
           "relation": null,
           "anchor_kind": null,
@@ -2465,7 +2604,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "Molecular profiling of the tumor revealed a BRCA2 mutation, and in 2024 he was initiated on olaparib."
+          "evidence": "in 2024 he was initiated on olaparib"
         }
       ],
       "polarity": "positive",
@@ -2489,9 +2628,15 @@
       "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
       "documentation_date": null,
       "date_evidence": "Molecular profiling of the tumor revealed a BRCA2 mutation, and in 2024 he was initiated on olaparib.",
-      "temporal_role": "therapy_occurrence",
+      "temporal_role": "treatment_period",
       "source_frame_ref": "frame-40691bd92f188b2e8d",
-      "treatment_period": null,
+      "treatment_period": {
+        "start": "2024-01-01",
+        "end": null,
+        "precision": "unknown",
+        "start_date": "2024",
+        "end_date": null
+      },
       "assessment_ref": null,
       "specimen_ref": null,
       "course_ref": null,
@@ -2505,13 +2650,14 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-40691bd92f188b2e8d"
+          "date": "2024",
+          "start_date": "2024"
         },
         "frame_binding": {
           "validation": "supported",
           "frame_ref": "frame-40691bd92f188b2e8d",
           "basis": "explicit_event",
-          "temporal_role": "therapy_occurrence"
+          "temporal_role": "treatment_period"
         },
         "validation_method": "deterministic_validation"
       },
@@ -2521,6 +2667,8 @@
       "fact_id": "fact-614a43f2213be8ba"
     },
     {
+      "document_sequence": 15,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -2535,7 +2683,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "At present (2026), he remains on continuous ADT with leuprolide and olaparib."
+          "evidence": "At\npresent (2026), he remains on continuous ADT with leuprolide and olaparib."
         }
       ],
       "polarity": "positive",
@@ -2546,7 +2694,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "present (2026), he remains on continuous ADT with leuprolide and olaparib",
+      "evidence": "At present (2026), he remains on continuous ADT with leuprolide and olaparib.",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:prostate_cancer",
@@ -2575,7 +2723,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-7f87e58ea5cb595480"
+          "date": "2026"
         },
         "frame_binding": {
           "validation": "supported",
@@ -2588,9 +2736,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-56c033420f3fb1ca"
+      "fact_id": "fact-050d7b02fcce2cae"
     },
     {
+      "document_sequence": 15,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -2605,7 +2755,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "At present (2026), he remains on continuous ADT with leuprolide and olaparib."
+          "evidence": "At\npresent (2026), he remains on continuous ADT with leuprolide and olaparib."
         }
       ],
       "polarity": "positive",
@@ -2616,7 +2766,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "present (2026), he remains on continuous ADT with leuprolide and olaparib",
+      "evidence": "At present (2026), he remains on continuous ADT with leuprolide and olaparib.",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:prostate_cancer",
@@ -2645,7 +2795,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-7f87e58ea5cb595480"
+          "date": "2026"
         },
         "frame_binding": {
           "validation": "supported",
@@ -2658,9 +2808,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-fe3167b1c2a10836"
+      "fact_id": "fact-e1e6254226a60291"
     },
     {
+      "document_sequence": 2,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapies",
@@ -2670,8 +2822,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "started on androgen deprivation therapy (leuprolide) in combination with docetaxel chemotherapy (6 cycles)",
-      "rationale": "The documented receipt of androgen deprivation therapy with leuprolide is receipt of endocrine therapy.",
+      "evidence": "He was started on androgen deprivation therapy (leuprolide)",
+      "rationale": "Started androgen deprivation therapy with leuprolide establishes receipt of endocrine therapy.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:prostate_cancer",
       "source_concept": null,
@@ -2679,8 +2831,8 @@
       "derivation": {
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
-        "evidence": "started on androgen deprivation therapy (leuprolide) in combination with docetaxel chemotherapy (6 cycles)",
-        "reason": "The documented receipt of androgen deprivation therapy with leuprolide is receipt of endocrine therapy.",
+        "evidence": "He was started on androgen deprivation therapy (leuprolide)",
+        "reason": "Started androgen deprivation therapy with leuprolide establishes receipt of endocrine therapy.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -2689,7 +2841,7 @@
       "treatment_status": "started",
       "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "started on androgen deprivation therapy (leuprolide) in combination with\ndocetaxel chemotherapy (6 cycles)",
+      "date_evidence": "He was\nstarted on androgen deprivation therapy (leuprolide)",
       "temporal_role": "unknown",
       "source_frame_ref": "frame-2efd82397e94481e06",
       "treatment_period": null,
@@ -2705,17 +2857,17 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-2efd82397e94481e06"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-f9e7a2c3f0397883"
+      "fact_id": "fact-1f1f814d7983cf1d"
     },
     {
+      "document_sequence": 2,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapies",
@@ -2725,7 +2877,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "started on androgen deprivation therapy (leuprolide) in combination with docetaxel chemotherapy (6 cycles)",
+      "evidence": "He was started on androgen deprivation therapy (leuprolide) in combination with docetaxel chemotherapy (6 cycles)",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:prostate_cancer",
@@ -2737,7 +2889,7 @@
       "treatment_status": "started",
       "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "started on androgen deprivation therapy (leuprolide) in combination with\ndocetaxel chemotherapy (6 cycles)",
+      "date_evidence": "He was\nstarted on androgen deprivation therapy (leuprolide) in combination with\ndocetaxel chemotherapy (6 cycles)",
       "temporal_role": "unknown",
       "source_frame_ref": "frame-2efd82397e94481e06",
       "treatment_period": null,
@@ -2753,17 +2905,17 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-2efd82397e94481e06"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-e197e6ff1f2a7c87"
+      "fact_id": "fact-f0dcfb9ccfc80bc8"
     },
     {
+      "document_sequence": 10,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -2778,7 +2930,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "In 2023, he received cabazitaxel chemotherapy, achieving stable disease for approximately six months."
+          "evidence": "In\n2023, he received cabazitaxel chemotherapy"
         }
       ],
       "polarity": "positive",
@@ -2818,7 +2970,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-1effdf968c0cf529ea"
+          "date": "2023"
         },
         "frame_binding": {
           "validation": "supported",
@@ -2834,6 +2986,8 @@
       "fact_id": "fact-a3f260021a8bf372"
     },
     {
+      "document_sequence": 15,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -2848,7 +3002,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "At present (2026), he remains on continuous ADT with leuprolide and olaparib."
+          "evidence": "At\npresent (2026), he remains on continuous ADT with leuprolide and olaparib."
         }
       ],
       "polarity": "positive",
@@ -2859,8 +3013,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "At present (2026), he remains on continuous ADT with leuprolide and olaparib",
-      "rationale": "Remaining on continuous ADT with leuprolide establishes ongoing endocrine therapy in 2026; it does not establish a 2026 start date.",
+      "evidence": "At present (2026), he remains on continuous ADT with leuprolide and olaparib.",
+      "rationale": "Remaining on leuprolide ADT establishes ongoing endocrine therapy in 2026; that year is not asserted as the course start.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:prostate_cancer",
       "source_concept": null,
@@ -2868,8 +3022,8 @@
       "derivation": {
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
-        "evidence": "At present (2026), he remains on continuous ADT with leuprolide and olaparib",
-        "reason": "Remaining on continuous ADT with leuprolide establishes ongoing endocrine therapy in 2026; it does not establish a 2026 start date.",
+        "evidence": "At present (2026), he remains on continuous ADT with leuprolide and olaparib.",
+        "reason": "Remaining on leuprolide ADT establishes ongoing endocrine therapy in 2026; that year is not asserted as the course start.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -2895,7 +3049,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-7f87e58ea5cb595480"
+          "date": "2026"
         },
         "frame_binding": {
           "validation": "supported",
@@ -2908,143 +3062,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-e72ffab036eea7f3"
+      "fact_id": "fact-e3f51388260931ca"
     },
     {
-      "temporal_evidence": [
-        {
-          "kind": "calendar",
-          "role": "therapy_occurrence",
-          "value": "2026",
-          "start": null,
-          "end": null,
-          "relation": null,
-          "anchor_kind": null,
-          "anchor_evidence": null,
-          "anchor_source_ref": null,
-          "anchor_boundary": null,
-          "offset": null,
-          "approximate": false,
-          "evidence": "At present (2026), he remains on continuous ADT with leuprolide and olaparib."
-        }
-      ],
-      "polarity": "positive",
-      "group": "drugs",
-      "term": "leuprolide",
-      "date": "2026",
-      "source": "document",
-      "source_key": null,
-      "resource_type": null,
-      "resource_id": null,
-      "evidence": "At present (2026), he remains on continuous ADT with leuprolide and olaparib.",
-      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:prostate_cancer",
-      "source_concept": null,
-      "source_value": null,
-      "derivation": null,
-      "establishment": "direct",
-      "validation": "supported",
-      "treatment_status": "received",
-      "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
-      "documentation_date": null,
-      "date_evidence": "At present (2026), he remains on continuous ADT with leuprolide and olaparib.",
-      "temporal_role": "therapy_occurrence",
-      "source_frame_ref": "frame-7f87e58ea5cb595480",
-      "treatment_period": null,
-      "assessment_ref": null,
-      "specimen_ref": null,
-      "course_ref": null,
-      "occurrence_ref": null,
-      "concept_ref": {
-        "category": "drugs",
-        "node": "leuprolide",
-        "axis": "terms",
-        "state": "leuprolide"
-      },
-      "line_number": null,
-      "qualifiers": {
-        "frame_binding": {
-          "validation": "supported",
-          "frame_ref": "frame-7f87e58ea5cb595480",
-          "basis": "explicit_event",
-          "temporal_role": "therapy_occurrence"
-        },
-        "validation_method": "deterministic_validation"
-      },
-      "relative_timing": [],
-      "duration": null,
-      "therapy_evidence": null,
-      "fact_id": "fact-050d7b02fcce2cae"
-    },
-    {
-      "temporal_evidence": [
-        {
-          "kind": "calendar",
-          "role": "therapy_occurrence",
-          "value": "2026",
-          "start": null,
-          "end": null,
-          "relation": null,
-          "anchor_kind": null,
-          "anchor_evidence": null,
-          "anchor_source_ref": null,
-          "anchor_boundary": null,
-          "offset": null,
-          "approximate": false,
-          "evidence": "At present (2026), he remains on continuous ADT with leuprolide and olaparib."
-        }
-      ],
-      "polarity": "positive",
-      "group": "drugs",
-      "term": "olaparib",
-      "date": "2026",
-      "source": "document",
-      "source_key": null,
-      "resource_type": null,
-      "resource_id": null,
-      "evidence": "At present (2026), he remains on continuous ADT with leuprolide and olaparib.",
-      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:prostate_cancer",
-      "source_concept": null,
-      "source_value": null,
-      "derivation": null,
-      "establishment": "direct",
-      "validation": "supported",
-      "treatment_status": "received",
-      "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
-      "documentation_date": null,
-      "date_evidence": "At present (2026), he remains on continuous ADT with leuprolide and olaparib.",
-      "temporal_role": "therapy_occurrence",
-      "source_frame_ref": "frame-7f87e58ea5cb595480",
-      "treatment_period": null,
-      "assessment_ref": null,
-      "specimen_ref": null,
-      "course_ref": null,
-      "occurrence_ref": null,
-      "concept_ref": {
-        "category": "drugs",
-        "node": "olaparib",
-        "axis": "terms",
-        "state": "olaparib"
-      },
-      "line_number": null,
-      "qualifiers": {
-        "frame_binding": {
-          "validation": "supported",
-          "frame_ref": "frame-7f87e58ea5cb595480",
-          "basis": "explicit_event",
-          "temporal_role": "therapy_occurrence"
-        },
-        "validation_method": "deterministic_validation"
-      },
-      "relative_timing": [],
-      "duration": null,
-      "therapy_evidence": null,
-      "fact_id": "fact-e1e6254226a60291"
-    },
-    {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -3059,7 +3081,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "Hans M. is a 72-year-old male with a history of stage IV metastatic prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019 after presenting with urinary hesitancy and back pain. At diagnosis, his PSA was 68 ng/mL, and staging imaging demonstrated multiple osseous metastases involving the spine and pelvis as well as pelvic lymphadenopathy."
+          "evidence": "stage IV metastatic\nprostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019 after\npresenting with urinary hesitancy and back pain. At diagnosis, his PSA was\n68 ng/mL, and staging imaging demonstrated multiple osseous metastases\ninvolving the spine and pelvis"
         }
       ],
       "polarity": "positive",
@@ -3070,7 +3092,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "staging imaging demonstrated multiple osseous metastases involving the spine and pelvis",
+      "evidence": "stage IV metastatic prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019 after presenting with urinary hesitancy and back pain. At diagnosis, his PSA was 68 ng/mL, and staging imaging demonstrated multiple osseous metastases involving the spine and pelvis",
       "rationale": "Unprefixed classification established by the reviewed AJCC TNM hierarchy.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:prostate_cancer",
@@ -3083,7 +3105,7 @@
           "3aabc01595734160"
         ],
         "source_fact_ids": [
-          "fact-74c0bd9d82099fc5"
+          "fact-0aa494d3b5116fda"
         ]
       },
       "establishment": "derived",
@@ -3091,11 +3113,11 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "Hans M. is a 72-year-old male with a history of stage IV metastatic prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019 after presenting with urinary hesitancy and back pain. At diagnosis, his PSA was 68 ng/mL, and staging imaging demonstrated multiple osseous metastases involving the spine and pelvis as well as pelvic lymphadenopathy.",
-      "temporal_role": "assessment",
-      "source_frame_ref": "frame-a624f435a03a0875ed",
+      "date_evidence": "stage IV metastatic\nprostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019 after\npresenting with urinary hesitancy and back pain. At diagnosis, his PSA was\n68 ng/mL, and staging imaging demonstrated multiple osseous metastases\ninvolving the spine and pelvis",
+      "temporal_role": null,
+      "source_frame_ref": null,
       "treatment_period": null,
-      "assessment_ref": "frame-d3214eeb8a506a6db8",
+      "assessment_ref": null,
       "specimen_ref": null,
       "course_ref": null,
       "occurrence_ref": null,
@@ -3108,24 +3130,20 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-a624f435a03a0875ed"
-        },
-        "frame_binding": {
-          "validation": "supported",
-          "frame_ref": "frame-a624f435a03a0875ed",
-          "basis": "diagnosis_assessment",
-          "temporal_role": "assessment"
+          "date": "2019"
         },
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-7ac3417970baea96"
+      "fact_id": "fact-92be061c87e0ee0c"
     }
   ],
   "cancer_contexts": [
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -3140,23 +3158,25 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019"
+          "evidence": "stage IV metastatic prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019"
         }
       ],
       "context_ref": "cancer:prostate_cancer",
       "cancer_term": "Prostate Cancer",
       "episode_key": null,
       "diagnosis_date": "2019",
-      "evidence": "prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019",
+      "evidence": "stage IV metastatic prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019",
       "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text"
     }
   ],
   "future_treatment_mentions": [],
   "therapy_course_mentions": [
     {
+      "document_sequence": 5,
+      "sequence_chunk": null,
       "temporal_resolution": {},
       "temporal_evidence": [],
-      "course_id": "course-0421fcd7e8499f9f",
+      "course_id": "course-334e38ccaad92a06",
       "status": "received",
       "episode_ref": null,
       "cancer_context_ref": "cancer:prostate_cancer",
@@ -3187,20 +3207,20 @@
       "delivery_pattern": "concurrent",
       "delivery_ids": [],
       "outcomes": [],
-      "evidence": "subsequently treated with abiraterone plus prednisone",
+      "evidence": "He was subsequently treated with abiraterone plus prednisone",
       "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
       "source_frame_ref": null,
       "temporal_role": null,
-      "proposed_temporal": {
-        "source_frame_ref": "frame-2c8ca02df4dc74a01e"
-      },
+      "proposed_temporal": {},
       "source_fact_ids": [],
       "components": []
     },
     {
+      "document_sequence": 2,
+      "sequence_chunk": null,
       "temporal_resolution": {},
       "temporal_evidence": [],
-      "course_id": "course-e6436b676b19c453",
+      "course_id": "course-68b31af57b781af0",
       "status": "started",
       "episode_ref": null,
       "cancer_context_ref": "cancer:prostate_cancer",
@@ -3241,67 +3261,23 @@
       "delivery_pattern": "concurrent",
       "delivery_ids": [],
       "outcomes": [],
-      "evidence": "started on androgen deprivation therapy (leuprolide) in combination with docetaxel chemotherapy (6 cycles)",
+      "evidence": "He was started on androgen deprivation therapy (leuprolide) in combination with docetaxel chemotherapy (6 cycles)",
       "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
       "source_frame_ref": null,
       "temporal_role": null,
-      "proposed_temporal": {
-        "source_frame_ref": "frame-2efd82397e94481e06"
-      },
+      "proposed_temporal": {},
       "source_fact_ids": [],
       "components": []
     },
     {
-      "temporal_resolution": {},
-      "temporal_evidence": [],
-      "course_id": "course-5601813e19d61571",
-      "status": "received",
-      "episode_ref": null,
-      "cancer_context_ref": "cancer:prostate_cancer",
-      "effective": {
-        "start": "2023-01-01",
-        "end": "2023-12-31",
-        "precision": "year",
-        "start_date": null,
-        "end_date": null
-      },
-      "concepts": [
-        {
-          "kind": "tx_ref",
-          "category": "drugs",
-          "term": "cabazitaxel"
-        },
-        {
-          "kind": "tx_ref",
-          "category": "therapies",
-          "term": "chemotherapy"
-        },
-        {
-          "kind": "tx_ref",
-          "category": "therapies",
-          "term": "cancer-directed therapy"
-        }
-      ],
-      "delivery_pattern": null,
-      "delivery_ids": [],
-      "outcomes": [],
-      "evidence": "In 2023, he received cabazitaxel chemotherapy",
-      "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
-      "source_frame_ref": "frame-1effdf968c0cf529ea",
-      "temporal_role": "therapy_occurrence",
-      "proposed_temporal": {
-        "source_frame_ref": "frame-1effdf968c0cf529ea"
-      },
-      "source_fact_ids": [],
-      "components": []
-    },
-    {
+      "document_sequence": 15,
+      "sequence_chunk": null,
       "temporal_resolution": {},
       "temporal_evidence": [
         {
           "kind": "calendar",
-          "role": "treatment_start",
-          "value": "2024",
+          "role": "therapy_occurrence",
+          "value": "2026",
           "start": null,
           "end": null,
           "relation": null,
@@ -3311,49 +3287,10 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "in 2024 he was initiated on olaparib"
+          "evidence": "At\npresent (2026), he remains on continuous ADT with leuprolide and olaparib."
         }
       ],
-      "course_id": "course-8cfbdb19c340548c",
-      "status": "started",
-      "episode_ref": null,
-      "cancer_context_ref": "cancer:prostate_cancer",
-      "effective": {
-        "start": "2024-01-01",
-        "end": null,
-        "precision": "unknown",
-        "start_date": "2024",
-        "end_date": null
-      },
-      "concepts": [
-        {
-          "kind": "tx_ref",
-          "category": "drugs",
-          "term": "olaparib"
-        },
-        {
-          "kind": "tx_ref",
-          "category": "therapies",
-          "term": "cancer-directed therapy"
-        }
-      ],
-      "delivery_pattern": null,
-      "delivery_ids": [],
-      "outcomes": [],
-      "evidence": "in 2024 he was initiated on olaparib",
-      "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
-      "source_frame_ref": "frame-40691bd92f188b2e8d",
-      "temporal_role": "treatment_period",
-      "proposed_temporal": {
-        "source_frame_ref": "frame-40691bd92f188b2e8d"
-      },
-      "source_fact_ids": [],
-      "components": []
-    },
-    {
-      "temporal_resolution": {},
-      "temporal_evidence": [],
-      "course_id": "course-fae3bf817770c508",
+      "course_id": "course-cfcb483721bb2ea6",
       "status": "received",
       "episode_ref": null,
       "cancer_context_ref": "cancer:prostate_cancer",
@@ -3389,12 +3326,12 @@
       "delivery_pattern": "concurrent",
       "delivery_ids": [],
       "outcomes": [],
-      "evidence": "At present (2026), he remains on continuous ADT with leuprolide and olaparib",
+      "evidence": "At present (2026), he remains on continuous ADT with leuprolide and olaparib.",
       "source_ref": "PlainTextDocument/test_02:PlainTextDocument.text",
       "source_frame_ref": "frame-7f87e58ea5cb595480",
       "temporal_role": "therapy_occurrence",
       "proposed_temporal": {
-        "source_frame_ref": "frame-7f87e58ea5cb595480"
+        "date": "2026"
       },
       "source_fact_ids": [],
       "components": []
@@ -3411,6 +3348,7 @@
       "source_order": 0,
       "encounter_refs": [],
       "reason_refs": [],
+      "resource_links": {},
       "quote_positions": {
         "72-year-old": [
           17
@@ -3424,11 +3362,8 @@
         "is a 72-year-old male": [
           12
         ],
-        "staging imaging demonstrated multiple osseous metastases involving the spine and pelvis": [
-          235
-        ],
-        "Hans M. is a 72-year-old male with a history of stage IV metastatic prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019 after presenting with urinary hesitancy and back pain. At diagnosis, his PSA was 68 ng/mL, and staging imaging demonstrated multiple osseous metastases involving the spine and pelvis as well as pelvic lymphadenopathy.": [
-          4
+        "stage IV metastatic prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019 after presenting with urinary hesitancy and back pain. At diagnosis, his PSA was 68 ng/mL, and staging imaging demonstrated multiple osseous metastases involving the spine and pelvis": [
+          52
         ],
         "Molecular profiling of the tumor revealed a BRCA2 mutation": [
           1118
@@ -3439,53 +3374,68 @@
         "Hans M. is a 72-year-old male with a history of stage IV metastatic prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019": [
           4
         ],
-        "prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019": [
-          72
-        ],
-        "transition to metastatic castration-resistant prostate cancer (mCRPC)": [
-          731
-        ],
         "In 2021, he developed biochemical and radiographic progression with rising PSA (18 ng/mL) despite castrate testosterone levels and new bone lesions, consistent with transition to metastatic castration-resistant prostate cancer (mCRPC).": [
           566
+        ],
+        "prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019": [
+          72
         ],
         "At diagnosis, his PSA was 68 ng/mL": [
           195
         ],
-        "PSA decline to 2.1 ng/mL": [
-          512
+        "Hans M. is a 72-year-old male with a history of stage IV metastatic prostate adenocarcinoma (Gleason 4+5=9) initially diagnosed in 2019 after presenting with urinary hesitancy and back pain. At diagnosis, his PSA was 68 ng/mL, and staging imaging demonstrated multiple osseous metastases involving the spine and pelvis as well as pelvic lymphadenopathy.": [
+          4
+        ],
+        "initially diagnosed in 2019 after presenting with urinary hesitancy and back pain. At diagnosis, his PSA was 68 ng/mL": [
+          112
+        ],
+        "achieving a good initial response with PSA decline to 2.1 ng/mL": [
+          473
         ],
         "In 2021, he developed biochemical and radiographic progression with rising PSA (18 ng/mL)": [
           566
         ],
-        "Most recent PSA is 9.4 ng/mL": [
-          1513
-        ],
         "Most recent PSA is 9.4 ng/mL, decreased from 15 ng/mL prior to initiation of olaparib": [
           1513
         ],
-        "In 2021, he developed biochemical and radiographic progression with rising PSA (18 ng/mL) despite castrate testosterone levels and new bone lesions, consistent with transition to metastatic castration-resistant prostate cancer (mCRPC)": [
-          566
+        "Most recent PSA is 9.4 ng/mL": [
+          1513
         ],
-        "imaging shows stable osseous disease without evidence of visceral metastases": [
+        "At present (2026), he remains on continuous ADT with leuprolide and olaparib. His ECOG performance status is 1. He reports mild, intermittent bone pain controlled with NSAIDs and denies new systemic symptoms. Most recent PSA is 9.4 ng/mL": [
+          1304
+        ],
+        "At diagnosis, his PSA was 68 ng/mL, and staging imaging demonstrated multiple osseous metastases involving the spine and pelvis": [
+          195
+        ],
+        "initially diagnosed in 2019 after presenting with urinary hesitancy and back pain. At diagnosis, his PSA was 68 ng/mL, and staging imaging demonstrated multiple osseous metastases involving the spine and pelvis": [
+          112
+        ],
+        "imaging shows stable osseous disease without evidence of visceral metastases.": [
           1604
         ],
         "His ECOG performance status is 1.": [
           1382
         ],
-        "started on androgen deprivation therapy (leuprolide) in combination with docetaxel chemotherapy (6 cycles), achieving a good initial response with PSA decline to 2.1 ng/mL": [
-          365
+        "At present (2026), he remains on continuous ADT with leuprolide and olaparib. His ECOG performance status is 1.": [
+          1304
+        ],
+        "He was started on androgen deprivation therapy (leuprolide) in combination with docetaxel chemotherapy (6 cycles), achieving a good initial response with PSA decline to 2.1 ng/mL": [
+          358
+        ],
+        "He was started on androgen deprivation therapy (leuprolide) in combination with docetaxel chemotherapy (6 cycles), achieving a good initial response with PSA decline to 2.1 ng/mL and symptomatic improvement.": [
+          358
         ],
         "In 2021, he developed biochemical and radiographic progression with rising PSA (18 ng/mL) despite castrate testosterone levels and new bone lesions": [
           566
         ],
-        "subsequently treated with abiraterone plus prednisone, achieving a transient PSA response followed by progression": [
-          809
+        "He was subsequently treated with abiraterone plus prednisone, achieving a transient PSA response": [
+          802
         ],
-        "then switched to enzalutamide, with limited clinical benefit and continued PSA rise": [
-          931
+        "He was subsequently treated with abiraterone plus prednisone, achieving a transient PSA response followed by progression.": [
+          802
         ],
-        "In 2023, he received cabazitaxel chemotherapy, achieving stable disease for approximately six months": [
-          1016
+        "He was then switched to enzalutamide, with limited clinical benefit and continued PSA rise.": [
+          924
         ],
         "In 2023, he received cabazitaxel chemotherapy, achieving stable disease for approximately six months.": [
           1016
@@ -3493,26 +3443,17 @@
         "for approximately six months": [
           1088
         ],
-        "in 2024 he was initiated on olaparib. He has since demonstrated a partial biochemical response with declining PSA levels": [
-          1182
-        ],
-        "He has since demonstrated a partial biochemical response with declining PSA levels": [
-          1220
-        ],
-        "initiated on olaparib": [
-          1197
-        ],
         "Most recent PSA is 9.4 ng/mL, decreased from 15 ng/mL prior to initiation of olaparib, and imaging shows stable osseous disease without evidence of visceral metastases.": [
           1513
         ],
-        "started on androgen deprivation therapy (leuprolide) in combination with docetaxel chemotherapy (6 cycles)": [
-          365
+        "He was started on androgen deprivation therapy (leuprolide) in combination with docetaxel chemotherapy (6 cycles)": [
+          358
         ],
-        "subsequently treated with abiraterone plus prednisone": [
-          809
+        "He was subsequently treated with abiraterone plus prednisone": [
+          802
         ],
-        "then switched to enzalutamide": [
-          931
+        "He was then switched to enzalutamide": [
+          924
         ],
         "In 2023, he received cabazitaxel chemotherapy": [
           1016
@@ -3523,14 +3464,11 @@
         "Molecular profiling of the tumor revealed a BRCA2 mutation, and in 2024 he was initiated on olaparib.": [
           1118
         ],
-        "present (2026), he remains on continuous ADT with leuprolide and olaparib": [
-          1307
-        ],
         "At present (2026), he remains on continuous ADT with leuprolide and olaparib.": [
           1304
         ],
-        "At present (2026), he remains on continuous ADT with leuprolide and olaparib": [
-          1304
+        "He was started on androgen deprivation therapy (leuprolide)": [
+          358
         ],
         "Mr.": [
           0
@@ -3540,9 +3478,6 @@
         ],
         "At diagnosis, his PSA was 68 ng/mL, and staging imaging demonstrated multiple osseous metastases involving the spine and pelvis as well as pelvic lymphadenopathy.": [
           195
-        ],
-        "He was started on androgen deprivation therapy (leuprolide) in combination with docetaxel chemotherapy (6 cycles), achieving a good initial response with PSA decline to 2.1 ng/mL and symptomatic improvement.": [
-          358
         ],
         "He was": [
           358,
@@ -3635,7 +3570,7 @@
       },
       "date_evidence": null,
       "documentation_date": null,
-      "cancer_context_ref": null,
+      "cancer_context_ref": "cancer:prostate_cancer",
       "parent_frame_ref": null,
       "validation": "unresolved",
       "basis": "unknown"
@@ -3723,7 +3658,7 @@
       },
       "date_evidence": null,
       "documentation_date": null,
-      "cancer_context_ref": null,
+      "cancer_context_ref": "cancer:prostate_cancer",
       "parent_frame_ref": null,
       "validation": "unresolved",
       "basis": "unknown"
@@ -3767,7 +3702,7 @@
       },
       "date_evidence": null,
       "documentation_date": null,
-      "cancer_context_ref": null,
+      "cancer_context_ref": "cancer:prostate_cancer",
       "parent_frame_ref": null,
       "validation": "unresolved",
       "basis": "unknown"
@@ -3789,7 +3724,7 @@
       },
       "date_evidence": null,
       "documentation_date": null,
-      "cancer_context_ref": null,
+      "cancer_context_ref": "cancer:prostate_cancer",
       "parent_frame_ref": null,
       "validation": "unresolved",
       "basis": "unknown"
@@ -4022,11 +3957,11 @@
       "document_model_name": "gpt-6-sol",
       "document_model_reasoning_effort": "xhigh",
       "screen_cancer_text_model_name": "gpt-6-luna",
-      "screen_cancer_text_model_reasoning_effort": "xhigh",
+      "screen_cancer_text_model_reasoning_effort": "medium",
       "screen_cancer_text_batch_max_items": 20,
       "screen_cancer_text_batch_max_chars": 12000,
       "structured_model_name": "gpt-6-sol",
-      "structured_model_reasoning_effort": "xhigh",
+      "structured_model_reasoning_effort": "medium",
       "allow_interpretation": true,
       "enable_document_llm": true,
       "enable_semantic_verification": true,
@@ -4034,8 +3969,10 @@
       "enable_cancer_text_screening_regex": true,
       "enable_cancer_text_screening_llm": true,
       "enable_structured_llm": true,
-      "document_llm_workers": 4,
-      "document_batch_max_items": 1,
+      "document_llm_workers": 8,
+      "document_batch_max_items": 4,
+      "document_batch_max_note_chars": 1500,
+      "document_llm_only_batch_max_items": 6,
       "document_batch_max_chars": 12000,
       "document_max_chars": 0,
       "document_chunk_chars": 12000,
@@ -4050,45 +3987,45 @@
   "llm_usage": {
     "total": {
       "calls": 2,
-      "input_tokens": 90134,
-      "cached_input_tokens": 61845,
-      "uncached_input_tokens": 28289,
-      "output_tokens": 22451,
-      "total_tokens": 112585,
-      "time_elapsed": 155.9,
-      "estimated_cost_usd": 0.306347,
+      "input_tokens": 84700,
+      "cached_input_tokens": 59469,
+      "uncached_input_tokens": 25231,
+      "output_tokens": 24711,
+      "total_tokens": 109411,
+      "time_elapsed": 146.8,
+      "estimated_cost_usd": 0.3217903,
       "cost_estimate_available": true,
-      "known_cost_usd": 0.306347,
+      "known_cost_usd": 0.3217903,
       "unpriced_calls": 0,
-      "clock_time_elapsed": 156.7
+      "clock_time_elapsed": 147.6
     },
     "by_model": {
       "gpt-6-sol": {
         "calls": 2,
-        "input_tokens": 90134,
-        "cached_input_tokens": 61845,
-        "uncached_input_tokens": 28289,
-        "output_tokens": 22451,
-        "total_tokens": 112585,
-        "time_elapsed": 155.9,
-        "estimated_cost_usd": 0.306347,
+        "input_tokens": 84700,
+        "cached_input_tokens": 59469,
+        "uncached_input_tokens": 25231,
+        "output_tokens": 24711,
+        "total_tokens": 109411,
+        "time_elapsed": 146.8,
+        "estimated_cost_usd": 0.3217903,
         "cost_estimate_available": true,
-        "known_cost_usd": 0.306347,
+        "known_cost_usd": 0.3217903,
         "unpriced_calls": 0
       }
     },
     "provider": "openai",
     "this_run": {
       "calls": 2,
-      "input_tokens": 90134,
-      "cached_input_tokens": 61845,
-      "uncached_input_tokens": 28289,
-      "output_tokens": 22451,
-      "total_tokens": 112585,
-      "time_elapsed": 155.9,
-      "estimated_cost_usd": 0.306347,
+      "input_tokens": 84700,
+      "cached_input_tokens": 59469,
+      "uncached_input_tokens": 25231,
+      "output_tokens": 24711,
+      "total_tokens": 109411,
+      "time_elapsed": 146.8,
+      "estimated_cost_usd": 0.3217903,
       "cost_estimate_available": true,
-      "known_cost_usd": 0.306347,
+      "known_cost_usd": 0.3217903,
       "unpriced_calls": 0
     },
     "checkpoint_reuse": {

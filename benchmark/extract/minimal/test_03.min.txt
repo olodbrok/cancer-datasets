@@ -2,53 +2,61 @@ patient_id:	test_03
 bundle_path:	textfiles/test_03.txt
 input_type:	plain_text
 run_time:	2026-11-02T20:48:26Z
+# episode_position orders facts and treatment decisions within each source cancer context. Ties leave order open. Blanks are unplaced.
+# sequence orders observations on one clinical axis within the cancer context (# established, ~ approximate, #? unresolved).
 matched_terms:
-date	documentation_date	cancer	status	category	term	value	source_key
-unknown	unknown	unknown	fact	age	50 <= age < 60		
-unknown	unknown	unknown	fact	gender	male		
-unknown	unknown	Colon Cancer	fact	ajcc_m	cM0		
-unknown	unknown	Colon Cancer	fact	ajcc_m	M0		
-unknown	unknown	Colon Cancer	fact	ajcc_m	M1		
-unknown	unknown	Colon Cancer	fact	ajcc_n	pN2a		
-unknown	unknown	Colon Cancer	fact	ajcc_t	pT3		
-unknown	unknown	Colon Cancer	fact	biomarkers	pMMR		
-unknown	unknown	Colon Cancer	fact	biomarkers	MSS		
-unknown	unknown	Colon Cancer	fact	biomarkers	KRAS mutation detected	G12D	
-unknown	unknown	Colon Cancer	fact	biomarkers	No NRAS mutation detected		
-unknown	unknown	Colon Cancer	fact	biomarkers	No BRAF V600E mutation detected		
-unknown	unknown	Colon Cancer	fact	biomarkers	HER2 status negative		
-unknown	unknown	Colon Cancer	fact	broad_disease_stage	advanced stage		
-unknown	unknown	Colon Cancer	fact	cancers	Colon Cancer		
-unknown	unknown	Colon Cancer	fact	disease_status	recurrent disease		
-unknown	unknown	Colon Cancer	fact	disease_status	relapsed disease		
-unknown	unknown	Colon Cancer	fact	disease_status	refractory disease		
-unknown	unknown	Colon Cancer	fact	histologic_invasiveness	invasive		
-unknown	unknown	Colon Cancer	fact	histologies	adenocarcinoma		
-unknown	unknown	Colon Cancer	fact	histologies	adenocarcinoma		
-unknown	unknown	Colon Cancer	fact	lab_values	CEA value reported	8.6 ng/mL	
-unknown	unknown	Colon Cancer	fact	lab_values	CEA value reported	17.4 ng/mL	
-unknown	unknown	Colon Cancer	fact	lines_of_therapy	first line		
-unknown	unknown	Colon Cancer	fact	metastatic_sites	liver metastases		
-unknown	unknown	Colon Cancer	fact	solid_tumor_extent	no distant metastases		
-unknown	unknown	Colon Cancer	fact	solid_tumor_extent	regional lymph node(s) positive		
-unknown	unknown	Colon Cancer	fact	solid_tumor_extent	distant metastases		
-unknown	unknown	Colon Cancer	fact	stages	Stage IIIB		
-unknown	unknown	Colon Cancer	fact	stages	Stage IV		
-unknown	unknown	Colon Cancer	fact	therapeutic_response	progressive disease		
-unknown	unknown	Colon Cancer	fact	treatment_intent	curative intent		
-unknown	unknown	Colon Cancer	fact	treatment_setting	adjuvant setting		
-unknown	unknown	Colon Cancer	fact	drugs	capecitabine		
-unknown	unknown	Colon Cancer	fact	drugs	oxaliplatin		
-unknown	unknown	Colon Cancer	fact	regimens	CAPOX		
-unknown	unknown	Colon Cancer	fact	therapies	biopsy		
-unknown	unknown	Colon Cancer	fact	therapies	cancer surgery		
-unknown	unknown	Colon Cancer	fact	therapies	lymphadenectomy		
-unknown	unknown	Colon Cancer	fact	therapies	R0 resection		
-unknown	unknown	Colon Cancer	fact	therapies	chemotherapy		
-unknown	unknown	Colon Cancer	fact	therapies	biopsy		
-unknown	unknown	Colon Cancer	fact	disease_status	newly diagnosed disease		
-unknown	unknown	Colon Cancer	option	lines_of_therapy	second line		
-unknown	unknown	Colon Cancer	option	therapies	systemic therapy		
-unknown	unknown	Colon Cancer	option	drugs	irinotecan		
-unknown	unknown	Colon Cancer	option	regimens	FOLFIRI		
-unknown	unknown	Colon Cancer	option	drug_classes	anti-VEGF		
+date	end_date	documented	cancer	episode_position	type	category	term	value	sequence	status
+unknown	unknown	unknown	Colon Cancer	1	fact	cancers	Colon Cancer			
+unknown	unknown	unknown	Colon Cancer	1	fact	histologies	adenocarcinoma		~1	
+unknown	unknown	unknown	Colon Cancer	1	fact	lab_values	CEA value reported	8.6 ng/mL	~1	
+unknown	unknown	unknown	Colon Cancer	1	fact	therapies	biopsy		~1	
+unknown	unknown	unknown	Colon Cancer	1	fact	disease_status	newly diagnosed disease		~1	
+unknown	unknown	unknown	Colon Cancer	2	fact	ajcc_m	cM0			
+unknown	unknown	unknown	Colon Cancer	2	fact	solid_tumor_extent	no distant metastases		~1	
+unknown	unknown	unknown	Colon Cancer	2	fact	ajcc_m	M0			
+unknown	unknown	unknown	Colon Cancer	3	fact	treatment_intent	curative intent			
+unknown	unknown	unknown	Colon Cancer	3	fact	therapies	cancer surgery			
+unknown	unknown	unknown	Colon Cancer	3	fact	therapies	lymphadenectomy			
+unknown	unknown	unknown	Colon Cancer	3	fact	therapies	tumor resection			
+unknown	unknown	unknown	Colon Cancer	4	fact	ajcc_m	M0			
+unknown	unknown	unknown	Colon Cancer	4	fact	ajcc_n	pN2a			
+unknown	unknown	unknown	Colon Cancer	4	fact	ajcc_t	pT3			
+unknown	unknown	unknown	Colon Cancer	4	fact	histologic_invasiveness	invasive			
+unknown	unknown	unknown	Colon Cancer	4	fact	solid_tumor_extent	regional lymph node(s) positive			
+unknown	unknown	unknown	Colon Cancer	4	fact	stages	Stage IIIB			
+unknown	unknown	unknown	Colon Cancer	4	fact	therapies	R0 resection			
+unknown	unknown	unknown	Colon Cancer	4	fact	residual_disease	no residual disease			
+unknown	unknown	unknown	Colon Cancer	4	fact	solid_tumor_extent	regionally advanced			
+unknown	unknown	unknown	Colon Cancer	4	fact	ajcc_n	N2a			
+unknown	unknown	unknown	Colon Cancer	4	fact	ajcc_t	T3			
+unknown	unknown	unknown	Colon Cancer	5	fact	biomarkers	pMMR			
+unknown	unknown	unknown	Colon Cancer	5	fact	biomarkers	MSS			
+unknown	unknown	unknown	Colon Cancer	5	fact	biomarkers	KRAS mutation detected	G12D		
+unknown	unknown	unknown	Colon Cancer	5	fact	biomarkers	No NRAS mutation detected			
+unknown	unknown	unknown	Colon Cancer	5	fact	biomarkers	No BRAF V600E mutation detected			
+unknown	unknown	unknown	Colon Cancer	5	fact	biomarkers	HER2 status negative			
+unknown	unknown	unknown	Colon Cancer	6	fact	lines_of_therapy	first line			
+unknown	unknown	unknown	Colon Cancer	6	fact	treatment_setting	adjuvant setting			
+unknown	unknown	unknown	Colon Cancer	6	fact	drugs	capecitabine			received
+unknown	unknown	unknown	Colon Cancer	6	fact	drugs	oxaliplatin			received
+unknown	unknown	unknown	Colon Cancer	6	fact	regimens	CAPOX			received
+unknown	unknown	unknown	Colon Cancer	6	fact	therapies	chemotherapy			completed
+unknown	unknown	unknown	Colon Cancer	7	fact	lab_values	CEA value reported	17.4 ng/mL	~2	
+unknown	unknown	unknown	Colon Cancer	8	fact	ajcc_m	M1			
+unknown	unknown	unknown	Colon Cancer	8	fact	histologies	adenocarcinoma		~2	
+unknown	unknown	unknown	Colon Cancer	8	fact	metastatic_sites	liver metastases			
+unknown	unknown	unknown	Colon Cancer	8	fact	solid_tumor_extent	distant metastases		~2	
+unknown	unknown	unknown	Colon Cancer	8	fact	stages	Stage IV			
+unknown	unknown	unknown	Colon Cancer	8	fact	therapies	biopsy		~2	
+unknown	unknown	unknown	Colon Cancer	9	fact	broad_disease_stage	advanced stage			
+unknown	unknown	unknown	Colon Cancer	9	fact	disease_status	recurrent disease		~2	
+unknown	unknown	unknown	Colon Cancer	9	fact	disease_status	relapsed disease		~2	
+unknown	unknown	unknown	Colon Cancer	9	fact	disease_status	refractory disease		~2	
+unknown	unknown	unknown	Colon Cancer	9	fact	therapeutic_response	progressive disease			
+unknown	unknown	unknown	Colon Cancer	10	option	lines_of_therapy	second line			candidate
+unknown	unknown	unknown	Colon Cancer	10	option	therapies	systemic therapy			candidate
+unknown	unknown	unknown	Colon Cancer	10	option	drugs	irinotecan			candidate
+unknown	unknown	unknown	Colon Cancer	10	option	regimens	FOLFIRI			candidate
+unknown	unknown	unknown	Colon Cancer	10	option	drug_classes	anti-VEGF			candidate
+unknown	unknown	unknown	unknown		fact	age	50 <= age < 60			
+unknown	unknown	unknown	unknown		fact	gender	male			

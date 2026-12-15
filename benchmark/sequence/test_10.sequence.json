@@ -1,0 +1,153 @@
+{
+  "patient_id": "test_10",
+  "extract_sha256": "1a026fce8feace8978c6f3e11d60af53ad23d682ec9dd2a71895f3e7aac67c96",
+  "events": [
+    {
+      "document_sequence": 1,
+      "event": "Initial follicular lymphoma biopsy in March 2018",
+      "members": [
+        "cancer:follicular_lymphoma",
+        "fact-a0f778458e65694d",
+        "fact-b775b830e1a2da8a",
+        "fact-1d3d26be5b20c811",
+        "fact-b3327626fbfaeacb",
+        "fact-107e00751408e6f7"
+      ]
+    },
+    {
+      "document_sequence": 2,
+      "event": "Marrow and PET staging with FLIPI assessment",
+      "members": [
+        "fact-bc8aa370175d35fb",
+        "fact-a8f7beceecb05bf2",
+        "fact-cc2243402bbd0e31",
+        "fact-abddb5d4f180a64e",
+        "fact-1a4c037808c63b38",
+        "measurement-c08c1b203714a273"
+      ]
+    },
+    {
+      "document_sequence": 3,
+      "event": "First-line BR course and toxicity",
+      "members": [
+        "fact-457832e6a603855d",
+        "fact-5292bf776036a3fe",
+        "fact-738eb7a71d053cc3",
+        "fact-03464201fe526139",
+        "fact-ffc8a2da63eddbb7",
+        "course-4de05ad734be2ded",
+        "measurement-3d0c9b2b66be08b0"
+      ]
+    },
+    {
+      "document_sequence": 4,
+      "event": "November 2018 complete metabolic response",
+      "members": [
+        "fact-b8565f7501bb4ed2",
+        "fact-e5f8b048a94639d3",
+        "measurement-33577ee681d9490c"
+      ]
+    },
+    {
+      "document_sequence": 5,
+      "event": "Maintenance ending December 2020",
+      "members": [
+        "fact-79e2bcda3fde8427",
+        "fact-487060b7059372c5",
+        "course-8c74612e35e102fa"
+      ]
+    },
+    {
+      "document_sequence": 6,
+      "event": "First relapse and biopsy in June 2021",
+      "members": [
+        "fact-16baffff7c800043",
+        "fact-dffdbdba5e098520",
+        "fact-a67ce65a50debd61"
+      ]
+    },
+    {
+      "document_sequence": 7,
+      "event": "Second-line R-CHOP course and complications",
+      "members": [
+        "fact-1e7d309155c98e78",
+        "fact-a43c8dc3e6fe76b6",
+        "fact-cb5523e69d80dc32",
+        "fact-4570ec728a83793c",
+        "course-637afac495f46a61",
+        "measurement-ad3d7d3889ca1d18"
+      ]
+    },
+    {
+      "document_sequence": 8,
+      "event": "February 2022 partial response with residual disease",
+      "members": [
+        "fact-78bdc8d3c959fc27",
+        "fact-e3cc5e5d67c3dd83"
+      ]
+    },
+    {
+      "document_sequence": 9,
+      "event": "Second relapse with bulky disease in October 2023",
+      "members": [
+        "fact-1568db9bd3d3fb35",
+        "fact-20468d7f66940f4c",
+        "fact-b8021c2a246886ce"
+      ]
+    },
+    {
+      "document_sequence": 10,
+      "event": "Repeat biopsy at second relapse",
+      "members": [
+        "fact-5005cdac7a7d839e"
+      ]
+    },
+    {
+      "document_sequence": 11,
+      "event": "Third-line regimen started in January 2024",
+      "members": [
+        "fact-c452a35316ab03cc",
+        "fact-5863d4aa7321a3c8",
+        "fact-af40ea00a3eab9fe",
+        "course-74ce49dbbbbf00d8"
+      ]
+    },
+    {
+      "document_sequence": 12,
+      "event": "Persistent disease after four cycles",
+      "members": [
+        "fact-7f9275e7ad884ad7"
+      ]
+    },
+    {
+      "document_sequence": 13,
+      "event": "Current assessment and recent laboratory panel on third-line treatment",
+      "members": [
+        "fact-6d928e462d1312e7",
+        "fact-89ab3b1692dfba5f",
+        "fact-8db7b2627f6e85b5",
+        "fact-6d367bf3efd6f1d6",
+        "fact-9fded2702cf271ef",
+        "fact-2b2926537e007fee",
+        "fact-7adf5e8d199c0f76",
+        "fact-a76f175fddc749a4",
+        "fact-6869000ff309b9fa"
+      ]
+    },
+    {
+      "document_sequence": 14,
+      "event": "Current cellular therapy evaluation and alternatives",
+      "members": [
+        "future_treatment_mentions/0",
+        "future_treatment_mentions/1"
+      ]
+    },
+    {
+      "document_sequence": null,
+      "event": "Hypertension is historical without a dated onset",
+      "members": [
+        "fact-c56942305bbc1328"
+      ]
+    }
+  ]
+}

@@ -1,8 +1,6 @@
 age	60 <= age < 70
 ajcc_m	cM0
-ajcc_m	cM1
 ajcc_m	M0
-ajcc_m	M1
 ajcc_n	N1b
 ajcc_n	pN1b
 ajcc_t	pT3
@@ -27,8 +25,8 @@ residual_disease	no residual disease
 solid_tumor_extent	distant metastases
 solid_tumor_extent	no distant metastases
 solid_tumor_extent	regional lymph node(s) positive
+solid_tumor_extent	regionally advanced
 stages	Stage IIIB
-stages	Stage IV
 therapies	chemotherapy
 therapies	R0 resection
 treatment_intent	curative intent

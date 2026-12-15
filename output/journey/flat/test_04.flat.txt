@@ -36,7 +36,6 @@ residual_disease	no residual disease
 stages	Stage III
 stages	Stage IIIS
 therapeutic_response	complete response
-therapeutic_response	progressive disease
 therapies	biopsy
 therapies	cancer-directed therapy
 therapies	chemotherapy
@@ -44,8 +43,8 @@ therapies	immunotherapy
 therapies	systemic therapy
 therapies	targeted therapy
 proposed_therapies:
-proposed_therapies/treatment_setting	salvage
 proposed_therapies/therapies	systemic therapy
+proposed_therapies/treatment_setting	salvage
 proposed_therapies/therapies	cancer-directed therapy
 proposed_therapies/regimens	R-ICE
 proposed_therapies/drugs	rituximab

@@ -2,93 +2,97 @@ patient_id:	test_16
 bundle_path:	textfiles/test_16.txt
 input_type:	plain_text
 run_time:	2026-12-12T06:33:36Z
+# episode_position orders facts and treatment decisions within each episode. Ties leave order open. Blanks are unplaced.
+# sequence orders observations on one clinical axis within the cancer context (# established, ~ approximate, #? unresolved).
+# Planned dates describe intended treatment. The decision position uses note order or documentation time.
+# course_id groups treatment events. course_relationship shows components, ordered steps or alternatives. ? marks unresolved grouping.
 matched_terms:
-date	documentation_date	cancer	status	category	term	sequence	value	source_key
-2023-02	2025-08-07	Fallopian Tube Cancer	fact	disease_status	newly diagnosed disease	#1		
-2023-05-23	2025-08-07	Fallopian Tube Cancer	fact	therapies	cancer surgery			
-2023-05-23	2025-08-07	Fallopian Tube Cancer	fact	therapies	cancer-directed therapy			
-2023-05-23	2025-08-07	Fallopian Tube Cancer	fact	therapies	tumor resection			
-2024-11	2025-08-07	Fallopian Tube Cancer	fact	disease_status	recurrent disease	#2		
-2024-11	2025-08-07	Fallopian Tube Cancer	fact	disease_status	relapsed or refractory disease			
-2025-08-07	2025-08-07	Fallopian Tube Cancer	fact	age	60 <= age < 70			
-2025-08-07	2025-08-07	Fallopian Tube Cancer	fact	disease_status	platinum resistant disease	#3		
-2025-08-07	2025-08-07	Fallopian Tube Cancer	fact	gender	female			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	biomarkers	No BRCA mutation detected			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	biomarkers	No germline BRCA mutation detected			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	broad_disease_stage	advanced stage			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	cancers	Fallopian Tube Cancer			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	cancers	Solid Tumor			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	drug_classes	anthracyclines			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	drug_classes	antitumor antibiotics			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	drug_classes	microtubule inhibitors			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	drug_classes	microtubule inhibitors			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	drug_classes	platinum agents			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	drug_classes	platinum agents			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	drug_classes	platinum agents			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	drug_classes	platinum agents			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	drug_classes	taxanes			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	drug_classes	taxanes			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	drugs	carboplatin			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	drugs	carboplatin			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	drugs	carboplatin			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	drugs	doxorubicin			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	drugs	paclitaxel			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	drugs	paclitaxel			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	histologic_invasiveness	invasive			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	histologies	serous			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	lab_values	Hb value reported		10.2 g/dL	
-unknown	2025-08-07	Fallopian Tube Cancer	fact	lab_values	albumin value reported		3.3 g/dL	
-unknown	2025-08-07	Fallopian Tube Cancer	fact	lab_values	platelet count low			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	lab_values	platelet count value reported		158 K/uL	
-unknown	2025-08-07	Fallopian Tube Cancer	fact	performance	ECOG 1		1.0	
-unknown	2025-08-07	Fallopian Tube Cancer	fact	residual_disease	no residual disease			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	residual_disease	no residual disease			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	stages	Stage III			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	stages	Stage IIIC			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	therapeutic_response	partial response	#?		
-unknown	2025-08-07	Fallopian Tube Cancer	fact	therapeutic_response	progressive disease	#?		
-unknown	2025-08-07	Fallopian Tube Cancer	fact	therapies	active surveillance			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	therapies	biopsy			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	therapies	cancer-directed therapy			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	therapies	cancer-directed therapy			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	therapies	cancer-directed therapy			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	therapies	cancer-directed therapy			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	therapies	chemotherapy			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	therapies	chemotherapy			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	therapies	chemotherapy			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	therapies	chemotherapy			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	therapies	systemic therapy			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	therapies	systemic therapy			
-unknown	2025-08-07	Fallopian Tube Cancer	fact	therapies	systemic therapy			
-unknown	2025-08-07	Fallopian Tube Cancer	planned	drugs	paclitaxel			
-unknown	2025-08-07	Fallopian Tube Cancer	planned	therapies	chemotherapy			
-unknown	2025-08-07	Fallopian Tube Cancer	planned	drug_classes	microtubule inhibitors			
-unknown	2025-08-07	Fallopian Tube Cancer	planned	drug_classes	taxanes			
-unknown	2025-08-07	Fallopian Tube Cancer	planned	therapies	cancer-directed therapy			
-unknown	2025-08-07	Fallopian Tube Cancer	planned	therapies	systemic therapy			
-unknown	2025-08-07	Fallopian Tube Cancer	not planned	drugs	niraparib			
-unknown	2025-08-07	Fallopian Tube Cancer	not planned	treatment_setting	maintenance			
-unknown	2025-08-07	Fallopian Tube Cancer	not planned	therapies	targeted therapy			
-unknown	2025-08-07	Fallopian Tube Cancer	not planned	drug_classes	PARP inhibitors			
-unknown	2025-08-07	Fallopian Tube Cancer	not planned	therapies	cancer-directed therapy			
-unknown	2025-08-07	Fallopian Tube Cancer	not planned	therapies	systemic therapy			
-unknown	2025-08-07	Fallopian Tube Cancer	option	therapies	clinical trial			
-unknown	2025-08-07	Fallopian Tube Cancer	option	drugs	mirvetuximab_soravtansine			
-unknown	2025-08-07	Fallopian Tube Cancer	option	therapies	targeted therapy			
-unknown	2025-08-07	Fallopian Tube Cancer	option	drug_classes	ADC			
-unknown	2025-08-07	Fallopian Tube Cancer	option	therapies	cancer-directed therapy			
-unknown	2025-08-07	Fallopian Tube Cancer	option	therapies	systemic therapy			
-unknown	2025-08-07	Fallopian Tube Cancer	option	drug_classes	monoclonal antibodies			
-2025-08-12	2025-08-12	Fallopian Tube Cancer	fact	biomarkers	FRα positive		85.0 %	
-unknown	2025-08-12	Fallopian Tube Cancer	not planned	drugs	paclitaxel			
-unknown	2025-08-12	Fallopian Tube Cancer	not planned	therapies	chemotherapy			
-unknown	2025-08-12	Fallopian Tube Cancer	not planned	drug_classes	microtubule inhibitors			
-unknown	2025-08-12	Fallopian Tube Cancer	not planned	drug_classes	taxanes			
-unknown	2025-08-12	Fallopian Tube Cancer	not planned	therapies	cancer-directed therapy			
-unknown	2025-08-12	Fallopian Tube Cancer	not planned	therapies	systemic therapy			
-unknown	2025-08-12	Fallopian Tube Cancer	planned	drugs	mirvetuximab_soravtansine			
-unknown	2025-08-12	Fallopian Tube Cancer	planned	therapies	targeted therapy			
-unknown	2025-08-12	Fallopian Tube Cancer	planned	drug_classes	ADC			
-unknown	2025-08-12	Fallopian Tube Cancer	planned	therapies	cancer-directed therapy			
-unknown	2025-08-12	Fallopian Tube Cancer	planned	therapies	systemic therapy			
-unknown	2025-08-12	Fallopian Tube Cancer	planned	drug_classes	monoclonal antibodies			
+date	end_date	documented	cancer	episode_position	type	category	term	value	sequence	status	course_id	course_relationship
+2023-02	unknown	2025-08-07	Fallopian Tube Cancer	1	fact	disease_status	newly diagnosed disease		#1			
+2023-02	unknown	2025-08-07	Fallopian Tube Cancer	1	fact	histologies	serous					
+2023-02	unknown	2025-08-07	Fallopian Tube Cancer	1	fact	therapies	biopsy			performed		
+unknown	unknown	2025-08-07	Fallopian Tube Cancer	2	fact	drug_classes	microtubule inhibitors		~1	received	C1	step 1 / concurrent
+unknown	unknown	2025-08-07	Fallopian Tube Cancer	2	fact	drug_classes	platinum agents		~1	received	C1	step 1 / concurrent
+unknown	unknown	2025-08-07	Fallopian Tube Cancer	2	fact	drug_classes	taxanes		~1	received	C1	step 1 / concurrent
+unknown	unknown	2025-08-07	Fallopian Tube Cancer	2	fact	drugs	carboplatin		~1	received	C1	step 1 / concurrent
+unknown	unknown	2025-08-07	Fallopian Tube Cancer	2	fact	drugs	paclitaxel		~1	received	C1	step 1 / concurrent
+unknown	unknown	2025-08-07	Fallopian Tube Cancer	2	fact	therapies	cancer-directed therapy		~1	received	C1	step 1 / concurrent
+unknown	unknown	2025-08-07	Fallopian Tube Cancer	2	fact	therapies	chemotherapy		~1	received	C1	step 1 / concurrent
+unknown	unknown	2025-08-07	Fallopian Tube Cancer	2	fact	therapies	systemic therapy		~1	received	C1	step 1 / concurrent
+2023-05-23	unknown	2025-08-07	Fallopian Tube Cancer	3	fact	residual_disease	no residual disease		~1			
+2023-05-23	unknown	2025-08-07	Fallopian Tube Cancer	3	fact	therapies	cancer surgery			performed	C1	step 2 / sequential
+2023-05-23	unknown	2025-08-07	Fallopian Tube Cancer	3	fact	therapies	cancer-directed therapy		~2	performed	C1	step 2 / sequential
+2023-05-23	unknown	2025-08-07	Fallopian Tube Cancer	3	fact	therapies	tumor resection			performed	C1	step 2 / sequential
+2023-05-23	unknown	2025-08-07	Fallopian Tube Cancer	4	fact	broad_disease_stage	advanced stage					
+2023-05-23	unknown	2025-08-07	Fallopian Tube Cancer	4	fact	cancers	Fallopian Tube Cancer					
+2023-05-23	unknown	2025-08-07	Fallopian Tube Cancer	4	fact	cancers	Solid Tumor					
+2023-05-23	unknown	2025-08-07	Fallopian Tube Cancer	4	fact	histologic_invasiveness	invasive					
+2023-05-23	unknown	2025-08-07	Fallopian Tube Cancer	4	fact	stages	Stage III					
+2023-05-23	unknown	2025-08-07	Fallopian Tube Cancer	4	fact	stages	Stage IIIC					
+unknown	2023-08-04	2025-08-07	Fallopian Tube Cancer	5	fact	drug_classes	microtubule inhibitors		~2	completed	C1	step 3 / concurrent
+unknown	2023-08-04	2025-08-07	Fallopian Tube Cancer	5	fact	drug_classes	platinum agents		~2	completed	C1	step 3 / concurrent
+unknown	2023-08-04	2025-08-07	Fallopian Tube Cancer	5	fact	drug_classes	taxanes		~2	completed	C1	step 3 / concurrent
+unknown	2023-08-04	2025-08-07	Fallopian Tube Cancer	5	fact	drugs	carboplatin		~2	completed	C1	step 3 / concurrent
+unknown	2023-08-04	2025-08-07	Fallopian Tube Cancer	5	fact	drugs	paclitaxel		~2	completed	C1	step 3 / concurrent
+unknown	2023-08-04	2025-08-07	Fallopian Tube Cancer	5	fact	therapies	cancer-directed therapy		~3	completed	C1	step 3 / concurrent
+unknown	2023-08-04	2025-08-07	Fallopian Tube Cancer	5	fact	therapies	chemotherapy		~2	completed	C1	step 3 / concurrent
+unknown	2023-08-04	2025-08-07	Fallopian Tube Cancer	5	fact	therapies	systemic therapy		~2	completed	C1	step 3 / concurrent
+unknown	unknown	2025-08-07	Fallopian Tube Cancer	6	fact	residual_disease	no residual disease		~2			
+unknown	unknown	2025-08-07	Fallopian Tube Cancer	7	fact	therapies	active surveillance					
+unknown	unknown	2025-08-07	Fallopian Tube Cancer	7	not planned	drugs	niraparib			rejected		single
+unknown	unknown	2025-08-07	Fallopian Tube Cancer	7	not planned	treatment_setting	maintenance			rejected		single
+unknown	unknown	2025-08-07	Fallopian Tube Cancer	7	not planned	therapies	targeted therapy			rejected		single
+unknown	unknown	2025-08-07	Fallopian Tube Cancer	7	not planned	drug_classes	PARP inhibitors			rejected		single
+unknown	unknown	2025-08-07	Fallopian Tube Cancer	7	not planned	therapies	cancer-directed therapy			rejected		single
+unknown	unknown	2025-08-07	Fallopian Tube Cancer	7	not planned	therapies	systemic therapy			rejected		single
+2024-11	unknown	2025-08-07	Fallopian Tube Cancer	8	fact	disease_status	recurrent disease		#2			
+2024-11	unknown	2025-08-07	Fallopian Tube Cancer	8	fact	disease_status	relapsed or refractory disease		#2			
+unknown	2025-04-11	2025-08-07	Fallopian Tube Cancer	9	fact	drug_classes	anthracyclines			received	C2	concurrent
+unknown	2025-04-11	2025-08-07	Fallopian Tube Cancer	9	fact	drug_classes	antitumor antibiotics			received	C2	concurrent
+unknown	2025-04-11	2025-08-07	Fallopian Tube Cancer	9	fact	drug_classes	platinum agents		~3	received	C2	concurrent
+unknown	2025-04-11	2025-08-07	Fallopian Tube Cancer	9	fact	drugs	carboplatin		~3	received	C2	concurrent
+unknown	2025-04-11	2025-08-07	Fallopian Tube Cancer	9	fact	drugs	doxorubicin			received	C2	concurrent
+unknown	2025-04-11	2025-08-07	Fallopian Tube Cancer	9	fact	therapies	cancer-directed therapy		~4	received	C2	concurrent
+unknown	2025-04-11	2025-08-07	Fallopian Tube Cancer	9	fact	therapies	chemotherapy		~3	received	C2	concurrent
+unknown	2025-04-11	2025-08-07	Fallopian Tube Cancer	9	fact	therapies	systemic therapy		~3	received	C2	concurrent
+unknown	unknown	2025-08-07	Fallopian Tube Cancer	10	fact	therapeutic_response	partial response		~1			
+2025-07-23	unknown	2025-08-07	Fallopian Tube Cancer	11	fact	therapeutic_response	progressive disease		~2			
+2025-08-07	unknown	2025-08-07	Fallopian Tube Cancer	12	fact	disease_status	platinum resistant disease		#3			
+2025-08-07	unknown	2025-08-07	Fallopian Tube Cancer	12	fact	performance	ECOG 1	1.0				
+unknown	unknown	2025-08-07	Fallopian Tube Cancer	12	fact	lab_values	Hb value reported	10.2 g/dL				
+unknown	unknown	2025-08-07	Fallopian Tube Cancer	12	fact	lab_values	albumin value reported	3.3 g/dL				
+unknown	unknown	2025-08-07	Fallopian Tube Cancer	12	fact	lab_values	platelet count value reported	158 K/uL				
+unknown	unknown	2025-08-07	Fallopian Tube Cancer	12	planned	drugs	paclitaxel			scheduled		single
+unknown	unknown	2025-08-07	Fallopian Tube Cancer	12	planned	therapies	chemotherapy			scheduled		single
+unknown	unknown	2025-08-07	Fallopian Tube Cancer	12	planned	drug_classes	microtubule inhibitors			scheduled		single
+unknown	unknown	2025-08-07	Fallopian Tube Cancer	12	planned	drug_classes	taxanes			scheduled		single
+unknown	unknown	2025-08-07	Fallopian Tube Cancer	12	planned	therapies	cancer-directed therapy			scheduled		single
+unknown	unknown	2025-08-07	Fallopian Tube Cancer	12	planned	therapies	systemic therapy			scheduled		single
+unknown	unknown	2025-08-07	Fallopian Tube Cancer	12	option	therapies	clinical trial			under consideration		single
+unknown	unknown	2025-08-07	Fallopian Tube Cancer	12	option	drugs	mirvetuximab_soravtansine			possible option		single
+unknown	unknown	2025-08-07	Fallopian Tube Cancer	12	option	therapies	targeted therapy			possible option		single
+unknown	unknown	2025-08-07	Fallopian Tube Cancer	12	option	drug_classes	ADC			possible option		single
+unknown	unknown	2025-08-07	Fallopian Tube Cancer	12	option	therapies	cancer-directed therapy			possible option		single
+unknown	unknown	2025-08-07	Fallopian Tube Cancer	12	option	therapies	systemic therapy			possible option		single
+unknown	unknown	2025-08-07	Fallopian Tube Cancer	12	option	drug_classes	monoclonal antibodies			possible option		single
+2025-08-12	unknown	2025-08-12	Fallopian Tube Cancer	13	fact	biomarkers	FRα positive	85.0 %				
+unknown	unknown	2025-08-12	Fallopian Tube Cancer	14	not planned	drugs	paclitaxel			not planned		single
+unknown	unknown	2025-08-12	Fallopian Tube Cancer	14	not planned	therapies	chemotherapy			not planned		single
+unknown	unknown	2025-08-12	Fallopian Tube Cancer	14	not planned	drug_classes	microtubule inhibitors			not planned		single
+unknown	unknown	2025-08-12	Fallopian Tube Cancer	14	not planned	drug_classes	taxanes			not planned		single
+unknown	unknown	2025-08-12	Fallopian Tube Cancer	14	not planned	therapies	cancer-directed therapy			not planned		single
+unknown	unknown	2025-08-12	Fallopian Tube Cancer	14	not planned	therapies	systemic therapy			not planned		single
+unknown	unknown	2025-08-12	Fallopian Tube Cancer	14	planned	drugs	mirvetuximab_soravtansine			planned		single
+unknown	unknown	2025-08-12	Fallopian Tube Cancer	14	planned	therapies	targeted therapy			planned		single
+unknown	unknown	2025-08-12	Fallopian Tube Cancer	14	planned	drug_classes	ADC			planned		single
+unknown	unknown	2025-08-12	Fallopian Tube Cancer	14	planned	therapies	cancer-directed therapy			planned		single
+unknown	unknown	2025-08-12	Fallopian Tube Cancer	14	planned	therapies	systemic therapy			planned		single
+unknown	unknown	2025-08-12	Fallopian Tube Cancer	14	planned	drug_classes	monoclonal antibodies			planned		single
+2025-08-07	unknown	2025-08-07	Fallopian Tube Cancer		fact	age	60 <= age < 70					
+2025-08-07	unknown	2025-08-07	Fallopian Tube Cancer		fact	gender	female					
+unknown	unknown	2025-08-07	Fallopian Tube Cancer		fact	biomarkers	No BRCA mutation detected					
+unknown	unknown	2025-08-07	Fallopian Tube Cancer		fact	biomarkers	No germline BRCA mutation detected					
+unknown	unknown	2025-08-07	Fallopian Tube Cancer		fact	drug_classes	platinum agents		#?	documented		
+unknown	unknown	2025-08-07	Fallopian Tube Cancer		fact	lab_values	platelet count low					
+unknown	unknown	2025-08-07	Fallopian Tube Cancer		fact	therapies	cancer-directed therapy		#?	documented		
+unknown	unknown	2025-08-07	Fallopian Tube Cancer		fact	therapies	chemotherapy		#?	documented		

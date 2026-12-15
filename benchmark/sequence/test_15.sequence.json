@@ -1,0 +1,134 @@
+{
+  "patient_id": "test_15",
+  "extract_sha256": "610d5a7ca4b94d6c6a15154cbdf78c98383087143977a81ff076a3eeab22863d",
+  "events": [
+    {
+      "document_sequence": 1,
+      "event": "April 2024 presentation, diagnostic biopsy and repair testing",
+      "members": [
+        "cancer:rectal_cancer",
+        "fact-86e6da6279ac0b79",
+        "fact-58c432e8b8f97762",
+        "fact-134ece608ffedac5",
+        "fact-010e1b50228f9591",
+        "fact-afdfcd700cff7408",
+        "measurement-557a0f4f94ab17fe"
+      ]
+    },
+    {
+      "document_sequence": 2,
+      "event": "Pretreatment staging and CEA",
+      "members": [
+        "fact-e687e3d00bf39d6f",
+        "fact-8f31b74811e3b35f",
+        "fact-15b1f7d69e8f92e4",
+        "fact-5a8b6097242a981e",
+        "fact-e4e6b62ae837d657",
+        "fact-094f32bba80921fd",
+        "fact-aa0fc603c820ab93",
+        "fact-21f768164aeaef7d",
+        "fact-4ec352cbd2bbf30d",
+        "fact-040c7e00e29ab6a2",
+        "fact-a34d15fa1a228a5e",
+        "fact-0597253aebab4c59",
+        "fact-43e0bfd971a0139c",
+        "fact-c4f894d4665efbf3",
+        "measurement-c5382156a0ac1922"
+      ]
+    },
+    {
+      "document_sequence": 3,
+      "event": "Neoadjuvant pelvic chemoradiation completed in June",
+      "members": [
+        "fact-f995a85e413fbb2a",
+        "fact-e5c23303174dd413",
+        "fact-da2aa8dd6375063b",
+        "component-0531267befd62f9a"
+      ]
+    },
+    {
+      "document_sequence": 4,
+      "event": "July to November modified FOLFOX including oxaliplatin exposure",
+      "members": [
+        "fact-b55479773782a38c",
+        "fact-6e73d9ac6b05b78d",
+        "component-a1e0c9ad35734d12"
+      ]
+    },
+    {
+      "document_sequence": 5,
+      "event": "Final two cycles omitted oxaliplatin and eight cycles completed",
+      "members": [
+        "measurement-38dd76d96bd2fa22",
+        "measurement-d4c490e7ecd22f45"
+      ]
+    },
+    {
+      "document_sequence": 6,
+      "event": "January 2025 complete clinical response",
+      "members": [
+        "fact-532daeede85199cb",
+        "fact-0ad7607b549e591c",
+        "fact-b679c9d7c0025c8e"
+      ]
+    },
+    {
+      "document_sequence": 7,
+      "event": "Provisional operation cancelled and surveillance chosen",
+      "members": [
+        "fact-57de9f0f68b3d25c",
+        "future_treatment_mentions/2"
+      ]
+    },
+    {
+      "document_sequence": 8,
+      "event": "February 3 2026 superficial biopsies",
+      "members": [
+        "fact-24c9dd7641789dfb"
+      ]
+    },
+    {
+      "document_sequence": 9,
+      "event": "February 11 pelvic MRI",
+      "members": [
+        "fact-cc2109573762d083",
+        "measurement-e46c81033fe1150d"
+      ]
+    },
+    {
+      "document_sequence": 10,
+      "event": "February 20 deeper biopsies confirming regrowth",
+      "members": [
+        "fact-51b1e90ca085b708",
+        "fact-122972a024250bbf",
+        "fact-26f41458d75aa4aa",
+        "fact-6c7b799e3a4f39f4"
+      ]
+    },
+    {
+      "document_sequence": 11,
+      "event": "February 26 restaging and CEA",
+      "members": [
+        "fact-76a93f43aca8c3e9",
+        "fact-de53a6cfc3b5d5eb",
+        "measurement-cf154eb19dd77cc6"
+      ]
+    },
+    {
+      "document_sequence": 12,
+      "event": "March 6 consultation about surgery and future treatment",
+      "members": [
+        "future_treatment_mentions/0",
+        "future_treatment_mentions/1",
+        "future_treatment_mentions/3"
+      ]
+    },
+    {
+      "document_sequence": null,
+      "event": "Total neoadjuvant treatment covers two sequential components",
+      "members": [
+        "course-feaf7bb3b416e3fa"
+      ]
+    }
+  ]
+}

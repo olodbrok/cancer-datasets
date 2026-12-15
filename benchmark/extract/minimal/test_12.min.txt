@@ -2,73 +2,75 @@ patient_id:	test_12
 bundle_path:	textfiles/test_12.txt
 input_type:	plain_text
 run_time:	2026-12-12T06:21:48Z
+# episode_position orders facts and treatment decisions within each source cancer context. Ties leave order open. Blanks are unplaced.
+# sequence orders observations on one clinical axis within the cancer context (# established, ~ approximate, #? unresolved).
 matched_terms:
-date	documentation_date	cancer	status	category	term	value	source_key
-2015	2025-09-18	Breast Cancer	fact	ajcc_n	pN0		
-2015	2025-09-18	Breast Cancer	fact	ajcc_t	pT2		
-2015	2025-09-18	Breast Cancer	fact	biomarkers	ER positive	95.0 %	
-2015	2025-09-18	Breast Cancer	fact	biomarkers	PR positive	70.0 %	
-2015	2025-09-18	Breast Cancer	fact	biomarkers	HR positive		
-2015	2025-09-18	Breast Cancer	fact	biomarkers	HER2 expression zero	0	
-2015	2025-09-18	Breast Cancer	fact	biomarkers	HER2 status negative	0	
-2015	2025-09-18	Breast Cancer	fact	broad_disease_stage	early stage		
-2015	2025-09-18	Breast Cancer	fact	cancers	Breast Cancer		
-2015	2025-09-18	Breast Cancer	fact	disease_status	newly diagnosed disease		
-2015	2025-09-18	Breast Cancer	fact	histologic_invasiveness	invasive		
-2015	2025-09-18	Breast Cancer	fact	histologies	carcinoma		
-2015	2025-09-18	Breast Cancer	fact	solid_tumor_extent	regional lymph node(s) negative		
-2015	2025-09-18	Breast Cancer	fact	therapies	cancer surgery		
-2015	2025-09-18	Breast Cancer	fact	therapies	tumor resection		
-2015	2025-09-18	Breast Cancer	fact	therapies	biopsy		
-2015	2025-09-18	Breast Cancer	fact	therapies	R0 resection		
-2015	2025-09-18	Breast Cancer	fact	therapies	tumor resection		
-2015	2025-09-18	Breast Cancer	fact	ajcc_n	N0		
-2015	2025-09-18	Breast Cancer	fact	ajcc_t	T2		
-2015-08	2025-09-18	Breast Cancer	fact	drugs	anastrozole		
-2022-11-09	2025-09-18	Non-Small Cell Lung Cancer	fact	ajcc_n	pN0		
-2022-11-09	2025-09-18	Non-Small Cell Lung Cancer	fact	ajcc_t	pT1b		
-2022-11-09	2025-09-18	Non-Small Cell Lung Cancer	fact	broad_disease_stage	early stage		
-2022-11-09	2025-09-18	Non-Small Cell Lung Cancer	fact	cancers	Non-Small Cell Lung Cancer		
-2022-11-09	2025-09-18	Non-Small Cell Lung Cancer	fact	disease_status	newly diagnosed disease		
-2022-11-09	2025-09-18	Non-Small Cell Lung Cancer	fact	histologic_invasiveness	invasive		
-2022-11-09	2025-09-18	Non-Small Cell Lung Cancer	fact	histologies	adenocarcinoma		
-2022-11-09	2025-09-18	Non-Small Cell Lung Cancer	fact	solid_tumor_extent	regional lymph node(s) negative		
-2022-11-09	2025-09-18	Non-Small Cell Lung Cancer	fact	stages	Stage IA2		
-2022-11-09	2025-09-18	Non-Small Cell Lung Cancer	fact	therapies	cancer surgery		
-2022-11-09	2025-09-18	Non-Small Cell Lung Cancer	fact	therapies	tumor resection		
-2022-11-09	2025-09-18	Non-Small Cell Lung Cancer	fact	therapies	lymphadenectomy		
-2022-11-09	2025-09-18	Non-Small Cell Lung Cancer	fact	solid_tumor_extent	localized		
-2022-11-09	2025-09-18	Non-Small Cell Lung Cancer	fact	ajcc_n	N0		
-2022-11-09	2025-09-18	Non-Small Cell Lung Cancer	fact	ajcc_t	T1b		
-2025-09-05	2025-09-18	Breast Cancer	fact	ajcc_m	pM1		
-2025-09-05	2025-09-18	Breast Cancer	fact	broad_disease_stage	advanced stage		
-2025-09-05	2025-09-18	Breast Cancer	fact	histologies	carcinoma		
-2025-09-05	2025-09-18	Breast Cancer	fact	solid_tumor_extent	distant metastases		
-2025-09-05	2025-09-18	Breast Cancer	fact	stages	Stage IV		
-2025-09-05	2025-09-18	Breast Cancer	fact	therapies	biopsy		
-2025-09-05	2025-09-18	Breast Cancer	fact	ajcc_m	M1		
-2025-09-12	2025-09-18	Breast Cancer	fact	drugs	letrozole		
-2025-09-18	2025-09-18	unknown	fact	age	60 <= age < 70		
-2025-09-18	2025-09-18	unknown	fact	gender	female		
-unknown	2025-09-18	Non-Small Cell Lung Cancer	fact	biomarkers	EGFR L858R mutation detected		
-unknown	2025-09-18	Breast Cancer	fact	biomarkers	ER positive	80.0 %	
-unknown	2025-09-18	Breast Cancer	fact	biomarkers	HR positive		
-unknown	2025-09-18	Breast Cancer	fact	biomarkers	PR negative	<1.0 %	
-unknown	2025-09-18	Breast Cancer	fact	biomarkers	HER2 expression low	2+	
-unknown	2025-09-18	Breast Cancer	fact	biomarkers	HER2 status negative	2+	
-unknown	2025-09-18	Breast Cancer	fact	biomarkers	No HER2 amplification detected		
-unknown	2025-09-18	Breast Cancer	fact	lab_values	ANC value reported	3.2 x 10^9/L	
-unknown	2025-09-18	Breast Cancer	fact	lab_values	bilirubin value reported	0.6 mg/dL	
-unknown	2025-09-18	Breast Cancer	fact	lab_values	AST value reported	24.0 U/L	
-unknown	2025-09-18	Breast Cancer	fact	metastatic_sites	no bone metastases		
-2025-09-18	2025-09-18	Breast Cancer	fact	performance	ECOG 1	1.0	
-unknown	2025-09-18	Breast Cancer	fact	therapies	radiation therapy		
-unknown	2025-09-18	Breast Cancer	fact	disease_status	recurrent disease		
-unknown	2025-09-18	Non-Small Cell Lung Cancer	fact	disease_status	NOT recurrent disease		
-unknown	2025-09-18	Non-Small Cell Lung Cancer	fact	therapies	active surveillance		
-unknown	2025-09-18	Breast Cancer	fact	treatment_setting	adjuvant setting		
-unknown	2025-09-18	Breast Cancer	fact	therapies	NOT chemotherapy		
-unknown	2025-09-18	Breast Cancer	planned	drugs	ribociclib		
-unknown	2025-09-18	Breast Cancer	planned	therapies	systemic therapy		
-unknown	2025-09-18	Breast Cancer	planned	therapies	targeted therapy		
-unknown	2025-09-18	Breast Cancer	option	unclassified	If the fluid reaccumulates quickly she would consider a tunneled pleural catheter.		
+date	end_date	documented	cancer	episode_position	type	category	term	value	sequence	status
+2015	unknown	2025-09-18	Breast Cancer	1	fact	ajcc_n	pN0			
+2015	unknown	2025-09-18	Breast Cancer	1	fact	ajcc_t	pT2			
+2015	unknown	2025-09-18	Breast Cancer	1	fact	broad_disease_stage	early stage		#1	
+2015	unknown	2025-09-18	Breast Cancer	1	fact	cancers	Breast Cancer			
+2015	unknown	2025-09-18	Breast Cancer	1	fact	disease_status	newly diagnosed disease		~1	
+2015	unknown	2025-09-18	Breast Cancer	1	fact	histologic_invasiveness	invasive			
+2015	unknown	2025-09-18	Breast Cancer	1	fact	histologies	carcinoma		#1	
+2015	unknown	2025-09-18	Breast Cancer	1	fact	solid_tumor_extent	regional lymph node(s) negative			
+2015	unknown	2025-09-18	Breast Cancer	1	fact	therapies	cancer surgery			
+2015	unknown	2025-09-18	Breast Cancer	1	fact	therapies	tumor resection		~1	
+2015	unknown	2025-09-18	Breast Cancer	1	fact	therapies	biopsy		#1	
+2015	unknown	2025-09-18	Breast Cancer	1	fact	ajcc_n	N0			
+2015	unknown	2025-09-18	Breast Cancer	1	fact	ajcc_t	T2			
+2015	unknown	2025-09-18	Breast Cancer	2	fact	biomarkers	ER positive	95.0 %	~1	
+2015	unknown	2025-09-18	Breast Cancer	2	fact	biomarkers	PR positive	70.0 %	~1	
+2015	unknown	2025-09-18	Breast Cancer	2	fact	biomarkers	HR positive		~1	
+2015	unknown	2025-09-18	Breast Cancer	2	fact	biomarkers	HER2 expression zero	0	~1	
+2015	unknown	2025-09-18	Breast Cancer	2	fact	biomarkers	HER2 status negative	0	~1	
+2015	unknown	2025-09-18	Breast Cancer	3	fact	therapies	R0 resection			
+2015	unknown	2025-09-18	Breast Cancer	3	fact	therapies	tumor resection		~2	
+2015-08	2020-10	2025-09-18	Breast Cancer	4	fact	drugs	anastrozole			received
+unknown	unknown	2025-09-18	Breast Cancer	4	fact	therapies	radiation therapy			completed
+unknown	unknown	2025-09-18	Breast Cancer	4	fact	treatment_setting	adjuvant setting			
+2025-09-05	unknown	2025-09-18	Breast Cancer	5	fact	ajcc_m	pM1			
+2025-09-05	unknown	2025-09-18	Breast Cancer	5	fact	broad_disease_stage	advanced stage		#2	
+2025-09-05	unknown	2025-09-18	Breast Cancer	5	fact	histologies	carcinoma		#2	
+2025-09-05	unknown	2025-09-18	Breast Cancer	5	fact	solid_tumor_extent	distant metastases			
+2025-09-05	unknown	2025-09-18	Breast Cancer	5	fact	stages	Stage IV			
+2025-09-05	unknown	2025-09-18	Breast Cancer	5	fact	therapies	biopsy		#2	
+2025-09-05	unknown	2025-09-18	Breast Cancer	5	fact	ajcc_m	M1			
+unknown	unknown	2025-09-18	Breast Cancer	6	fact	biomarkers	ER positive	80.0 %	~2	
+unknown	unknown	2025-09-18	Breast Cancer	6	fact	biomarkers	HR positive		~2	
+unknown	unknown	2025-09-18	Breast Cancer	6	fact	biomarkers	PR negative	<1.0 %	~2	
+2025-09-12	unknown	2025-09-18	Breast Cancer	7	fact	drugs	letrozole			started
+unknown	unknown	2025-09-18	Breast Cancer	8	fact	biomarkers	HER2 expression low	2+	~2	
+unknown	unknown	2025-09-18	Breast Cancer	8	fact	biomarkers	HER2 status negative	2+	~2	
+unknown	unknown	2025-09-18	Breast Cancer	8	fact	biomarkers	No HER2 amplification detected			
+unknown	unknown	2025-09-18	Breast Cancer	9	fact	lab_values	ANC value reported	3.2 x 10^9/L		
+unknown	unknown	2025-09-18	Breast Cancer	9	fact	lab_values	bilirubin value reported	0.6 mg/dL		
+unknown	unknown	2025-09-18	Breast Cancer	9	fact	lab_values	AST value reported	24.0 U/L		
+2025-09-18	unknown	2025-09-18	Breast Cancer	9	fact	performance	ECOG 1	1.0		
+unknown	unknown	2025-09-18	Breast Cancer	9	fact	disease_status	recurrent disease		~2	
+unknown	unknown	2025-09-18	Breast Cancer	10	planned	drugs	ribociclib			planned
+unknown	unknown	2025-09-18	Breast Cancer	10	planned	therapies	systemic therapy			planned
+unknown	unknown	2025-09-18	Breast Cancer	10	planned	therapies	targeted therapy			planned
+unknown	unknown	2025-09-18	Breast Cancer	10	option	unclassified	If the fluid reaccumulates quickly she would consider a tunneled pleural catheter.			possible option
+unknown	unknown	2025-09-18	Breast Cancer		fact	metastatic_sites	no bone metastases			
+unknown	unknown	2025-09-18	Breast Cancer		fact	therapies	NOT chemotherapy			
+2022-11-09	unknown	2025-09-18	Non-Small Cell Lung Cancer	1	fact	ajcc_n	pN0			
+2022-11-09	unknown	2025-09-18	Non-Small Cell Lung Cancer	1	fact	ajcc_t	pT1b			
+2022-11-09	unknown	2025-09-18	Non-Small Cell Lung Cancer	1	fact	broad_disease_stage	early stage			
+2022-11-09	unknown	2025-09-18	Non-Small Cell Lung Cancer	1	fact	cancers	Non-Small Cell Lung Cancer			
+2022-11-09	unknown	2025-09-18	Non-Small Cell Lung Cancer	1	fact	disease_status	newly diagnosed disease		~1	
+2022-11-09	unknown	2025-09-18	Non-Small Cell Lung Cancer	1	fact	histologic_invasiveness	invasive			
+2022-11-09	unknown	2025-09-18	Non-Small Cell Lung Cancer	1	fact	histologies	adenocarcinoma			
+2022-11-09	unknown	2025-09-18	Non-Small Cell Lung Cancer	1	fact	solid_tumor_extent	regional lymph node(s) negative			
+2022-11-09	unknown	2025-09-18	Non-Small Cell Lung Cancer	1	fact	stages	Stage IA2			
+2022-11-09	unknown	2025-09-18	Non-Small Cell Lung Cancer	1	fact	therapies	cancer surgery			
+2022-11-09	unknown	2025-09-18	Non-Small Cell Lung Cancer	1	fact	therapies	tumor resection			
+2022-11-09	unknown	2025-09-18	Non-Small Cell Lung Cancer	1	fact	therapies	lymphadenectomy			
+2022-11-09	unknown	2025-09-18	Non-Small Cell Lung Cancer	1	fact	solid_tumor_extent	localized			
+2022-11-09	unknown	2025-09-18	Non-Small Cell Lung Cancer	1	fact	ajcc_n	N0			
+2022-11-09	unknown	2025-09-18	Non-Small Cell Lung Cancer	1	fact	ajcc_t	T1b			
+unknown	unknown	2025-09-18	Non-Small Cell Lung Cancer	2	fact	biomarkers	EGFR L858R mutation detected			
+unknown	unknown	2025-09-18	Non-Small Cell Lung Cancer	3	fact	therapies	active surveillance			
+unknown	unknown	2025-09-18	Non-Small Cell Lung Cancer	4	fact	disease_status	NOT recurrent disease		~2	
+2025-09-18	unknown	2025-09-18	unknown		fact	age	60 <= age < 70			
+2025-09-18	unknown	2025-09-18	unknown		fact	gender	female			

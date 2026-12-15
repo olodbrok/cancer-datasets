@@ -2,116 +2,123 @@ patient_id:	test_13
 bundle_path:	textfiles/test_13.txt
 input_type:	plain_text
 run_time:	2026-12-12T06:25:10Z
+# episode_position orders facts and treatment decisions within each episode. Ties leave order open. Blanks are unplaced.
+# sequence orders observations on one clinical axis within the cancer context (# established, ~ approximate, #? unresolved).
+# Planned dates describe intended treatment. The decision position uses note order or documentation time.
+# course_id groups treatment events. course_relationship shows components, ordered steps or alternatives. ? marks unresolved grouping.
 matched_terms:
-date	documentation_date	cancer	status	category	term	sequence	value	source_key
-2022-06	2025-03-08	Bladder Cancer	fact	clinical_conditions	non-muscle-invasive disease	#?		
-2022-06	2025-03-08	Bladder Cancer	fact	disease_status	newly diagnosed disease	#?		
-2024-04-17	2025-03-08	Bladder Cancer	fact	therapies	cancer surgery			
-2024-04-17	2025-03-08	Bladder Cancer	fact	therapies	cancer-directed therapy			
-2024-04-17	2025-03-08	Bladder Cancer	fact	therapies	tumor resection			
-2024-11-11	2025-03-08	Bladder Cancer	fact	drug_classes	PD-1 inhibitors			
-2024-11-11	2025-03-08	Bladder Cancer	fact	drug_classes	immune checkpoint inhibitors			
-2024-11-11	2025-03-08	Bladder Cancer	fact	drug_classes	monoclonal antibodies			
-2024-11-11	2025-03-08	Bladder Cancer	fact	drugs	nivolumab			
-2024-11-11	2025-03-08	Bladder Cancer	fact	therapies	cancer-directed therapy			
-2024-11-11	2025-03-08	Bladder Cancer	fact	therapies	immunotherapy			
-2024-11-11	2025-03-08	Bladder Cancer	fact	therapies	systemic therapy			
-2024-11-11	2025-03-08	Bladder Cancer	fact	therapies	targeted therapy			
-2024-11-11	2025-03-08	Bladder Cancer	fact	treatment_setting	adjuvant setting			
-2025-02-03	2025-03-08	Bladder Cancer	fact	drug_classes	PD-1 inhibitors			
-2025-02-03	2025-03-08	Bladder Cancer	fact	drug_classes	immune checkpoint inhibitors			
-2025-02-03	2025-03-08	Bladder Cancer	fact	drug_classes	monoclonal antibodies			
-2025-02-03	2025-03-08	Bladder Cancer	fact	drugs	nivolumab			
-2025-02-03	2025-03-08	Bladder Cancer	fact	therapies	cancer-directed therapy			
-2025-02-03	2025-03-08	Bladder Cancer	fact	therapies	immunotherapy			
-2025-02-03	2025-03-08	Bladder Cancer	fact	therapies	systemic therapy			
-2025-02-03	2025-03-08	Bladder Cancer	fact	therapies	targeted therapy			
-2025-03-08	2025-03-08	Bladder Cancer	fact	age	70 <= age < 80			
-2025-03-08	2025-03-08	Bladder Cancer	fact	gender	male			
-unknown	2025-03-08	Bladder Cancer	fact	ajcc_m	M0			
-unknown	2025-03-08	Bladder Cancer	fact	ajcc_m	cM0			
-unknown	2025-03-08	Bladder Cancer	fact	ajcc_n	N0			
-unknown	2025-03-08	Bladder Cancer	fact	ajcc_n	N0			
-unknown	2025-03-08	Bladder Cancer	fact	ajcc_n	cN0			
-unknown	2025-03-08	Bladder Cancer	fact	ajcc_n	ypN0			
-unknown	2025-03-08	Bladder Cancer	fact	ajcc_t	T1			
-unknown	2025-03-08	Bladder Cancer	fact	ajcc_t	T2			
-unknown	2025-03-08	Bladder Cancer	fact	ajcc_t	T3			
-unknown	2025-03-08	Bladder Cancer	fact	ajcc_t	T3a			
-unknown	2025-03-08	Bladder Cancer	fact	ajcc_t	Tis			
-unknown	2025-03-08	Bladder Cancer	fact	ajcc_t	cT2			
-unknown	2025-03-08	Bladder Cancer	fact	ajcc_t	pT1			
-unknown	2025-03-08	Bladder Cancer	fact	ajcc_t	pTis			
-unknown	2025-03-08	Bladder Cancer	fact	ajcc_t	ypT3			
-unknown	2025-03-08	Bladder Cancer	fact	ajcc_t	ypT3a			
-unknown	2025-03-08	Bladder Cancer	fact	broad_disease_stage	advanced stage			
-unknown	2025-03-08	Bladder Cancer	fact	broad_disease_stage	early stage			
-unknown	2025-03-08	Bladder Cancer	fact	cancers	Bladder Cancer			
-unknown	2025-03-08	Bladder Cancer	fact	cancers	Solid Tumor			
-unknown	2025-03-08	Bladder Cancer	fact	clinical_conditions	muscle-invasive disease	#?		
-unknown	2025-03-08	Bladder Cancer	fact	disease_status	recurrent disease	#?		
-unknown	2025-03-08	Bladder Cancer	fact	disease_status	relapsed or refractory disease			
-unknown	2025-03-08	Bladder Cancer	fact	drug_classes	antimetabolites			
-unknown	2025-03-08	Bladder Cancer	fact	drug_classes	cancer vaccines			
-unknown	2025-03-08	Bladder Cancer	fact	drug_classes	platinum agents			
-unknown	2025-03-08	Bladder Cancer	fact	drugs	bacillus calmette-guerin			
-unknown	2025-03-08	Bladder Cancer	fact	drugs	cisplatin			
-unknown	2025-03-08	Bladder Cancer	fact	drugs	gemcitabine			
-unknown	2025-03-08	Bladder Cancer	fact	histologic_invasiveness	in situ			
-unknown	2025-03-08	Bladder Cancer	fact	histologic_invasiveness	invasive			
-unknown	2025-03-08	Bladder Cancer	fact	histologic_invasiveness	invasive			
-unknown	2025-03-08	Bladder Cancer	fact	histologies	carcinoma			
-unknown	2025-03-08	Bladder Cancer	fact	histologies	carcinoma			
-unknown	2025-03-08	Bladder Cancer	fact	histologies	epithelial			
-unknown	2025-03-08	Bladder Cancer	fact	histologies	epithelial			
-unknown	2025-03-08	Bladder Cancer	fact	histologies	papillary			
-unknown	2025-03-08	Bladder Cancer	fact	histologies	transitional cell			
-unknown	2025-03-08	Bladder Cancer	fact	histologies	transitional cell			
-unknown	2025-03-08	Bladder Cancer	fact	lab_values	WBC value reported		15.1 K/uL	
-unknown	2025-03-08	Bladder Cancer	fact	lab_values	creatinine value reported		1.23	
-unknown	2025-03-08	Bladder Cancer	fact	lab_values	creatinine value reported		1.34	
-unknown	2025-03-08	Bladder Cancer	fact	lab_values	creatinine value reported		0.96 mg/dL	
-unknown	2025-03-08	Bladder Cancer	fact	lab_values	creatinine value reported		2.58 mg/dL	
-unknown	2025-03-08	Bladder Cancer	fact	lab_values	platelet count low			
-unknown	2025-03-08	Bladder Cancer	fact	residual_disease	residual disease			
-unknown	2025-03-08	Bladder Cancer	fact	solid_tumor_extent	localized			
-unknown	2025-03-08	Bladder Cancer	fact	solid_tumor_extent	locally advanced			
-unknown	2025-03-08	Bladder Cancer	fact	solid_tumor_extent	no distant metastases			
-unknown	2025-03-08	Bladder Cancer	fact	solid_tumor_extent	regional lymph node(s) negative	#?		
-unknown	2025-03-08	Bladder Cancer	fact	solid_tumor_extent	regional lymph node(s) negative	#?		
-unknown	2025-03-08	Bladder Cancer	fact	stages	Stage II			
-unknown	2025-03-08	Bladder Cancer	fact	therapies	R0 resection			
-unknown	2025-03-08	Bladder Cancer	fact	therapies	cancer surgery			
-unknown	2025-03-08	Bladder Cancer	fact	therapies	cancer surgery			
-unknown	2025-03-08	Bladder Cancer	fact	therapies	cancer surgery			
-unknown	2025-03-08	Bladder Cancer	fact	therapies	cancer vaccine therapy			
-unknown	2025-03-08	Bladder Cancer	fact	therapies	cancer-directed therapy			
-unknown	2025-03-08	Bladder Cancer	fact	therapies	cancer-directed therapy			
-unknown	2025-03-08	Bladder Cancer	fact	therapies	cancer-directed therapy			
-unknown	2025-03-08	Bladder Cancer	fact	therapies	cancer-directed therapy			
-unknown	2025-03-08	Bladder Cancer	fact	therapies	cancer-directed therapy			
-unknown	2025-03-08	Bladder Cancer	fact	therapies	chemotherapy			
-unknown	2025-03-08	Bladder Cancer	fact	therapies	complete resection			
-unknown	2025-03-08	Bladder Cancer	fact	therapies	cystectomy			
-unknown	2025-03-08	Bladder Cancer	fact	therapies	immunotherapy			
-unknown	2025-03-08	Bladder Cancer	fact	therapies	lymphadenectomy			
-unknown	2025-03-08	Bladder Cancer	fact	therapies	systemic therapy			
-unknown	2025-03-08	Bladder Cancer	fact	therapies	tumor resection			
-unknown	2025-03-08	Bladder Cancer	fact	therapies	tumor resection			
-unknown	2025-03-08	Bladder Cancer	fact	treatment_setting	maintenance			
-unknown	2025-03-08	Bladder Cancer	fact	treatment_setting	neoadjuvant setting			
-unknown	2025-03-08	Bladder Cancer	not planned	drugs	bacillus calmette-guerin			
-unknown	2025-03-08	Bladder Cancer	not planned	treatment_setting	maintenance			
-unknown	2025-03-08	Bladder Cancer	not planned	drug_classes	cancer vaccines			
-unknown	2025-03-08	Bladder Cancer	not planned	therapies	cancer vaccine therapy			
-unknown	2025-03-08	Bladder Cancer	not planned	therapies	cancer-directed therapy			
-unknown	2025-03-08	Bladder Cancer	not planned	therapies	immunotherapy			
-unknown	2025-03-08	Bladder Cancer	not planned	drugs	nivolumab			
-unknown	2025-03-08	Bladder Cancer	not planned	drug_classes	PD-1 inhibitors			
-unknown	2025-03-08	Bladder Cancer	not planned	drug_classes	immune checkpoint inhibitors			
-unknown	2025-03-08	Bladder Cancer	not planned	drug_classes	monoclonal antibodies			
-unknown	2025-03-08	Bladder Cancer	not planned	therapies	immunotherapy			
-unknown	2025-03-08	Bladder Cancer	not planned	therapies	cancer-directed therapy			
-unknown	2025-03-08	Bladder Cancer	not planned	therapies	systemic therapy			
-unknown	2025-03-08	Bladder Cancer	not planned	therapies	targeted therapy			
-unknown	2025-03-08	Bladder Cancer	planned	therapies	biopsy			
+date	end_date	documented	cancer	episode_position	type	category	term	value	sequence	status	course_id	course_relationship
+2022-06	unknown	2025-03-08	Bladder Cancer	1	fact	ajcc_t	T1					
+2022-06	unknown	2025-03-08	Bladder Cancer	1	fact	ajcc_t	pT1					
+2022-06	unknown	2025-03-08	Bladder Cancer	1	fact	broad_disease_stage	early stage		#1			
+2022-06	unknown	2025-03-08	Bladder Cancer	1	fact	cancers	Bladder Cancer					
+2022-06	unknown	2025-03-08	Bladder Cancer	1	fact	cancers	Solid Tumor					
+2022-06	unknown	2025-03-08	Bladder Cancer	1	fact	clinical_conditions	non-muscle-invasive disease		#1			
+2022-06	unknown	2025-03-08	Bladder Cancer	1	fact	disease_status	newly diagnosed disease		#1			
+2022-06	unknown	2025-03-08	Bladder Cancer	1	fact	histologic_invasiveness	invasive		~1			
+2022-06	unknown	2025-03-08	Bladder Cancer	1	fact	histologies	carcinoma		#1			
+2022-06	unknown	2025-03-08	Bladder Cancer	1	fact	histologies	epithelial		#1			
+2022-06	unknown	2025-03-08	Bladder Cancer	1	fact	histologies	papillary					
+2022-06	unknown	2025-03-08	Bladder Cancer	1	fact	histologies	transitional cell		#1			
+2022-06	unknown	2025-03-08	Bladder Cancer	1	fact	therapies	cancer surgery		#1	performed		
+2022-06	unknown	2025-03-08	Bladder Cancer	1	fact	therapies	cancer-directed therapy		#1	performed		
+2022-06	unknown	2025-03-08	Bladder Cancer	1	fact	therapies	tumor resection		#1	performed		
+unknown	unknown	2025-03-08	Bladder Cancer	2	fact	ajcc_t	Tis					
+unknown	unknown	2025-03-08	Bladder Cancer	2	fact	ajcc_t	pTis					
+unknown	unknown	2025-03-08	Bladder Cancer	2	fact	histologic_invasiveness	in situ		~2			
+unknown	unknown	2025-03-08	Bladder Cancer	2	fact	therapies	cancer surgery		#2	performed		
+unknown	unknown	2025-03-08	Bladder Cancer	2	fact	therapies	cancer-directed therapy		#2	performed		
+unknown	unknown	2025-03-08	Bladder Cancer	2	fact	therapies	tumor resection		#2	performed		
+unknown	unknown	2025-03-08	Bladder Cancer	3	fact	drug_classes	cancer vaccines			received	C4	step 1, step 2 / sequential
+unknown	unknown	2025-03-08	Bladder Cancer	3	fact	drugs	bacillus calmette-guerin			received	C4	step 1, step 2 / sequential
+unknown	unknown	2025-03-08	Bladder Cancer	3	fact	therapies	cancer vaccine therapy			received	C4	step 1, step 2 / sequential
+unknown	unknown	2025-03-08	Bladder Cancer	3	fact	therapies	cancer-directed therapy		~3	received	C4	step 1, step 2 / sequential
+unknown	unknown	2025-03-08	Bladder Cancer	3	fact	therapies	immunotherapy		~1	received	C4	step 1, step 2 / sequential
+unknown	unknown	2025-03-08	Bladder Cancer	4	fact	treatment_setting	maintenance					
+unknown	unknown	2025-03-08	Bladder Cancer	5	not planned	drugs	bacillus calmette-guerin			not planned		single
+unknown	unknown	2025-03-08	Bladder Cancer	5	not planned	treatment_setting	maintenance			not planned		single
+unknown	unknown	2025-03-08	Bladder Cancer	5	not planned	drug_classes	cancer vaccines			not planned		single
+unknown	unknown	2025-03-08	Bladder Cancer	5	not planned	therapies	cancer vaccine therapy			not planned		single
+unknown	unknown	2025-03-08	Bladder Cancer	5	not planned	therapies	cancer-directed therapy			not planned		single
+unknown	unknown	2025-03-08	Bladder Cancer	5	not planned	therapies	immunotherapy			not planned		single
+2024-04-17	unknown	2025-03-08	Bladder Cancer	6	fact	clinical_conditions	muscle-invasive disease		#2			
+2024-04-17	unknown	2025-03-08	Bladder Cancer	6	fact	disease_status	recurrent disease		#2			
+2024-04-17	unknown	2025-03-08	Bladder Cancer	6	fact	disease_status	relapsed or refractory disease		#2			
+2024-04-17	unknown	2025-03-08	Bladder Cancer	6	fact	histologic_invasiveness	invasive		~3			
+2024-04-17	unknown	2025-03-08	Bladder Cancer	6	fact	histologies	carcinoma		#2			
+2024-04-17	unknown	2025-03-08	Bladder Cancer	6	fact	histologies	epithelial		#2			
+2024-04-17	unknown	2025-03-08	Bladder Cancer	6	fact	histologies	transitional cell		#2			
+2024-04-17	unknown	2025-03-08	Bladder Cancer	6	fact	therapies	cancer surgery		#3	performed		
+2024-04-17	unknown	2025-03-08	Bladder Cancer	6	fact	therapies	cancer-directed therapy		#3	performed		
+2024-04-17	unknown	2025-03-08	Bladder Cancer	6	fact	therapies	tumor resection		#3	performed		
+2024-04-17	unknown	2025-03-08	Bladder Cancer	7	fact	ajcc_m	M0					
+2024-04-17	unknown	2025-03-08	Bladder Cancer	7	fact	ajcc_m	cM0					
+2024-04-17	unknown	2025-03-08	Bladder Cancer	7	fact	ajcc_n	N0		#1			
+2024-04-17	unknown	2025-03-08	Bladder Cancer	7	fact	ajcc_n	cN0					
+2024-04-17	unknown	2025-03-08	Bladder Cancer	7	fact	ajcc_t	T2					
+2024-04-17	unknown	2025-03-08	Bladder Cancer	7	fact	ajcc_t	cT2					
+2024-04-17	unknown	2025-03-08	Bladder Cancer	7	fact	solid_tumor_extent	localized					
+2024-04-17	unknown	2025-03-08	Bladder Cancer	7	fact	solid_tumor_extent	no distant metastases					
+2024-04-17	unknown	2025-03-08	Bladder Cancer	7	fact	solid_tumor_extent	regional lymph node(s) negative		#1			
+2024-04-17	unknown	2025-03-08	Bladder Cancer	7	fact	stages	Stage II					
+unknown	unknown	2025-03-08	Bladder Cancer	7	fact	lab_values	creatinine value reported	0.96 mg/dL	~1			
+2024-05	2024-07	2025-03-08	Bladder Cancer	8	fact	drug_classes	antimetabolites			received	C1	concurrent
+2024-05	2024-07	2025-03-08	Bladder Cancer	8	fact	drug_classes	platinum agents			received	C1	concurrent
+2024-05	2024-07	2025-03-08	Bladder Cancer	8	fact	drugs	cisplatin			received	C1	concurrent
+2024-05	2024-07	2025-03-08	Bladder Cancer	8	fact	drugs	gemcitabine			received	C1	concurrent
+2024-05	2024-07	2025-03-08	Bladder Cancer	8	fact	therapies	cancer-directed therapy		~5	received	C1	concurrent
+2024-05	2024-07	2025-03-08	Bladder Cancer	8	fact	therapies	chemotherapy			received	C1	concurrent
+2024-05	2024-07	2025-03-08	Bladder Cancer	8	fact	therapies	systemic therapy		#1	received	C1	concurrent
+2024-05	2024-07	2025-03-08	Bladder Cancer	8	fact	treatment_setting	neoadjuvant setting					
+unknown	unknown	2025-03-08	Bladder Cancer	8	fact	lab_values	platelet count low					
+2024-09-06	unknown	2025-03-08	Bladder Cancer	9	fact	therapies	R0 resection					
+2024-09-06	unknown	2025-03-08	Bladder Cancer	9	fact	therapies	cancer surgery		~4	performed	C2	concurrent
+2024-09-06	unknown	2025-03-08	Bladder Cancer	9	fact	therapies	cancer surgery		~5			
+2024-09-06	unknown	2025-03-08	Bladder Cancer	9	fact	therapies	cancer-directed therapy		~6	performed	C2	concurrent
+2024-09-06	unknown	2025-03-08	Bladder Cancer	9	fact	therapies	cancer-directed therapy		~7			
+2024-09-06	unknown	2025-03-08	Bladder Cancer	9	fact	therapies	complete resection					
+2024-09-06	unknown	2025-03-08	Bladder Cancer	9	fact	therapies	cystectomy			performed	C2	concurrent
+2024-09-06	unknown	2025-03-08	Bladder Cancer	9	fact	therapies	lymphadenectomy			performed	C2	concurrent
+2024-09-06	unknown	2025-03-08	Bladder Cancer	9	fact	therapies	tumor resection		#4			
+2024-09-06	unknown	2025-03-08	Bladder Cancer	10	fact	ajcc_n	N0		#2			
+2024-09-06	unknown	2025-03-08	Bladder Cancer	10	fact	ajcc_n	ypN0					
+2024-09-06	unknown	2025-03-08	Bladder Cancer	10	fact	ajcc_t	T3					
+2024-09-06	unknown	2025-03-08	Bladder Cancer	10	fact	ajcc_t	T3a					
+2024-09-06	unknown	2025-03-08	Bladder Cancer	10	fact	ajcc_t	ypT3					
+2024-09-06	unknown	2025-03-08	Bladder Cancer	10	fact	ajcc_t	ypT3a					
+2024-09-06	unknown	2025-03-08	Bladder Cancer	10	fact	broad_disease_stage	advanced stage		#2			
+2024-09-06	unknown	2025-03-08	Bladder Cancer	10	fact	residual_disease	residual disease					
+2024-09-06	unknown	2025-03-08	Bladder Cancer	10	fact	solid_tumor_extent	locally advanced					
+2024-09-06	unknown	2025-03-08	Bladder Cancer	10	fact	solid_tumor_extent	regional lymph node(s) negative		#2			
+2024-11-11	unknown	2025-03-08	Bladder Cancer	11	fact	drug_classes	PD-1 inhibitors		#1	started	C3	
+2024-11-11	unknown	2025-03-08	Bladder Cancer	11	fact	drug_classes	immune checkpoint inhibitors		#1	started	C3	
+2024-11-11	unknown	2025-03-08	Bladder Cancer	11	fact	drug_classes	monoclonal antibodies		#1	started	C3	
+2024-11-11	unknown	2025-03-08	Bladder Cancer	11	fact	drugs	nivolumab		#1	started	C3	
+2024-11-11	unknown	2025-03-08	Bladder Cancer	11	fact	therapies	cancer-directed therapy		~8	started	C3	
+2024-11-11	unknown	2025-03-08	Bladder Cancer	11	fact	therapies	immunotherapy		~2	started	C3	
+2024-11-11	unknown	2025-03-08	Bladder Cancer	11	fact	therapies	systemic therapy		#2	started	C3	
+2024-11-11	unknown	2025-03-08	Bladder Cancer	11	fact	therapies	targeted therapy		#1	started	C3	
+2024-11-11	unknown	2025-03-08	Bladder Cancer	11	fact	treatment_setting	adjuvant setting					
+2025-02-03	unknown	2025-03-08	Bladder Cancer	12	fact	drug_classes	PD-1 inhibitors		#2	received	C3	
+2025-02-03	unknown	2025-03-08	Bladder Cancer	12	fact	drug_classes	immune checkpoint inhibitors		#2	received	C3	
+2025-02-03	unknown	2025-03-08	Bladder Cancer	12	fact	drug_classes	monoclonal antibodies		#2	received	C3	
+2025-02-03	unknown	2025-03-08	Bladder Cancer	12	fact	drugs	nivolumab		#2	received	C3	
+2025-02-03	unknown	2025-03-08	Bladder Cancer	12	fact	therapies	cancer-directed therapy		~9	received	C3	
+2025-02-03	unknown	2025-03-08	Bladder Cancer	12	fact	therapies	immunotherapy		~3	received	C3	
+2025-02-03	unknown	2025-03-08	Bladder Cancer	12	fact	therapies	systemic therapy		#3	received	C3	
+2025-02-03	unknown	2025-03-08	Bladder Cancer	12	fact	therapies	targeted therapy		#2	received	C3	
+unknown	unknown	2025-03-08	Bladder Cancer	12	fact	lab_values	creatinine value reported	1.23	~2			
+2025-03-03	unknown	2025-03-08	Bladder Cancer	13	fact	lab_values	WBC value reported	15.1 K/uL				
+2025-03-03	unknown	2025-03-08	Bladder Cancer	13	fact	lab_values	creatinine value reported	2.58 mg/dL	~3			
+unknown	unknown	2025-03-08	Bladder Cancer	14	fact	lab_values	creatinine value reported	1.34	~4			
+unknown	unknown	2025-03-08	Bladder Cancer	14	not planned	drugs	nivolumab			not planned		single
+unknown	unknown	2025-03-08	Bladder Cancer	14	not planned	drug_classes	PD-1 inhibitors			not planned		single
+unknown	unknown	2025-03-08	Bladder Cancer	14	not planned	drug_classes	immune checkpoint inhibitors			not planned		single
+unknown	unknown	2025-03-08	Bladder Cancer	14	not planned	drug_classes	monoclonal antibodies			not planned		single
+unknown	unknown	2025-03-08	Bladder Cancer	14	not planned	therapies	immunotherapy			not planned		single
+unknown	unknown	2025-03-08	Bladder Cancer	14	not planned	therapies	cancer-directed therapy			not planned		single
+unknown	unknown	2025-03-08	Bladder Cancer	14	not planned	therapies	systemic therapy			not planned		single
+unknown	unknown	2025-03-08	Bladder Cancer	14	not planned	therapies	targeted therapy			not planned		single
+unknown	unknown	2025-03-08	Bladder Cancer	14	planned	therapies	biopsy			planned		single
+2025-03-08	unknown	2025-03-08	Bladder Cancer		fact	age	70 <= age < 80					
+2025-03-08	unknown	2025-03-08	Bladder Cancer		fact	gender	male					

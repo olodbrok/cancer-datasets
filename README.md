@@ -15,63 +15,45 @@ of medical history. The [synthetic clinical notes](textfiles/) are plain text.
 [mCODE Test Data](https://confluence.hl7.org/spaces/COD/pages/80119851/mCODE+Test+Data) ·
 [Original mCODE download](https://mitre.box.com/shared/static/7k7lk7wmza4m17916xnvc2uszidyv6vm.zip)
 
-### OncoParser benchmark
+### OncoParser benchmark and output
 
-The published benchmark covers 11 synthetic mCODE bundles and 16 synthetic
-clinical notes. It comes from OncoParser's curated `benchmark/` and includes
-both source evidence and the patient journeys derived from it.
+The benchmark and output each cover 11 synthetic mCODE bundles and 16 synthetic
+clinical notes. This sync uses the December 15 OncoParser 3.4.0 companion update
+at [commit `98ce300`](https://github.com/olodbrok/oncoparser/commit/98ce300),
+with OncoJourney and the shared `oncotx` package at 3.4.0.
 
 | Directory | Contents |
 | --- | --- |
 | [`benchmark/extract/`](benchmark/extract/) | Reviewed source evidence in `*.evidence.json` using `onco-source-evidence/1`. |
 | [`benchmark/journey/`](benchmark/journey/) | Episodes, linked treatment history, and clinical assessments in `*.out.json` using `oncojourney/2`. |
+| [`benchmark/sequence/`](benchmark/sequence/) | Reviewed within-note event order for the 16 text benchmarks. |
+| [`output/extract/`](output/extract/) | Saved source extraction from the latest run for each case. |
+| [`output/journey/`](output/journey/) | Saved journeys for the corresponding output extracts. |
 
-Each directory includes `minimal/*.min.txt` for tab-separated review and
+Each extract and journey directory includes `minimal/*.min.txt` for tab-separated review and
 `flat/*.flat.txt` for concept comparison. mCODE exports use the `mcode_`
 prefix. Text exports use `test_XX`. Evidence files link to the corresponding
 input using a repository-relative path. The mCODE bundles and text files match
 the reviewed inputs byte for byte.
 
-The benchmark was seeded from OncoParser commit
-`944f1a60170567693386444671a0dce3feac88b4`. The catalog hash is
-`44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c`.
-The original extracts replayed with OncoJourney 3.1.0 at commit
-`99d277d9a3eec4d72933e607cfc4a48b976e66f1`, oncotx 3.1.0, and the matching
-`tx_support/tx_metadata.json`. Replay runs locally without a model call.
-The saved journeys preserve the benchmark for comparison. Replaying with the
-current builder can change dates or evidence links while retaining the same
-set of final concepts.
+The publication retains clinical assertions, treatment proposals, chronology,
+curation metadata, and available run settings and LLM usage. It omits extraction
+diagnostics and unmatched source-concept inventories. Sequence reference
+checksums correspond to the published extraction files. The catalog hash is
+`119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9`.
 
-The December 11 benchmark refresh adds the historical initial diagnosis events
-for `test_03`, `test_04`, and `test_05`. The breast diagnosis in `test_05` is dated
-2023. The other dates are unknown. This copy also includes the December 10
-OncoParser benchmark additions for qualitative low hemoglobin in the journeys.
-
-The December 13 publication adds five synthetic notes, `test_12` through
-`test_16`, and their reviewed extraction and journey benchmarks from
-[OncoParser v3.4.0](https://github.com/olodbrok/oncoparser/tree/v3.4.0/benchmark).
-Their saved catalog hash identifies the catalog used. The existing benchmarks
-for the first 11 notes and the mCODE cohort retain their original provenance.
+Use the matching `tx_support/tx_metadata.json` from the linked OncoParser
+commit to replay a benchmark locally without model calls.
 
 ```bash
 oncojourney build benchmark/extract/test_01.evidence.json \
   --catalog /path/to/oncoparser/tx_support/tx_metadata.json \
+  --sequence-reference benchmark/sequence/test_01.sequence.json \
   --output /tmp/test_01.out.json
 ```
 
-The publication copy preserves clinical assertions, proposals, source
-references, and curation metadata. It omits extraction diagnostics and
-inventories of unmatched source concepts. See [NOTICE](NOTICE) for upstream
-terminology terms. The [3.0.0 snapshot](https://github.com/olodbrok/cancer-datasets/tree/c8df00ce6e58c5b8e012f5715e289fa34c712a53/output/extract)
-is available in Git history.
-
-### Latest OncoParser run
-
-[`output/extract/`](output/extract/) and [`output/journey/`](output/journey/)
-contain the December 11, 2026 run for the original 22 synthetic cases, with flat and
-minimal exports for both stages. Use the curated files under `benchmark/` as
-the comparison reference. This publication retains the run settings and LLM
-usage and uses repository-relative paths to the source files.
+See [NOTICE](NOTICE) for upstream data and terminology terms. Earlier
+snapshots remain available in Git history.
 
 ## Dataset Catalog
 

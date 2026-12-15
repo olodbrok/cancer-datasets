@@ -4,33 +4,26 @@
   "bundle_path": "textfiles/test_04.txt",
   "input_type": "plain_text",
   "run_time": "2026-11-02T20:50:03Z",
-  "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+  "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
   "facts": [
     {
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "age",
       "term": "50 <= age < 60",
-      "date": null,
       "source": "document",
-      "source_key": null,
-      "resource_type": null,
-      "resource_id": null,
       "evidence": "50-year-old",
       "rationale": "Explicit patient demographic mapped deterministically to reviewed terminology.",
       "confidence": 1.0,
-      "cancer_context_ref": null,
-      "source_concept": null,
       "source_value": {
         "type": "Quantity",
         "value": 50.0,
-        "comparator": null,
         "unit": {
           "system": "http://unitsofmeasure.org",
           "code": "a",
           "display": "years"
         },
         "codings": [],
-        "text": null,
         "reference_ranges": []
       },
       "derivation": {
@@ -43,123 +36,84 @@
       },
       "establishment": "derived",
       "validation": "supported",
-      "treatment_status": null,
       "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
-      "documentation_date": null,
       "date_evidence": "A 50-year-old",
-      "treatment_period": null,
-      "assessment_ref": null,
-      "specimen_ref": null,
-      "course_ref": null,
-      "occurrence_ref": null,
       "concept_ref": {
         "category": "age",
         "node": "age",
         "axis": "value_bucket",
         "state": "50_age_60"
       },
-      "line_number": null,
       "qualifiers": {
         "validation_method": "deterministic_validation"
       },
+      "relative_timing": [],
       "fact_id": "fact-0e14513b15111e19"
     },
     {
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "gender",
       "term": "female",
-      "date": null,
       "source": "document",
-      "source_key": null,
-      "resource_type": null,
-      "resource_id": null,
       "evidence": "female",
       "rationale": "Explicit patient demographic mapped deterministically to reviewed terminology.",
       "confidence": 1.0,
-      "cancer_context_ref": null,
-      "source_concept": null,
-      "source_value": null,
-      "derivation": null,
       "establishment": "direct",
       "validation": "supported",
-      "treatment_status": null,
       "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
-      "documentation_date": null,
       "date_evidence": "A 50-year-old female",
-      "treatment_period": null,
-      "assessment_ref": null,
-      "specimen_ref": null,
-      "course_ref": null,
-      "occurrence_ref": null,
       "concept_ref": {
         "category": "gender",
         "node": "female",
         "axis": "terms",
         "state": "female"
       },
-      "line_number": null,
       "qualifiers": {
         "validation_method": "deterministic_validation"
       },
+      "relative_timing": [],
       "fact_id": "fact-e743054e8e98037a"
     },
     {
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "biomarkers",
       "term": "CD20 positive",
-      "date": null,
       "source": "document",
-      "source_key": null,
-      "resource_type": null,
-      "resource_id": null,
       "evidence": "Histopathology demonstrated sheets of large atypical lymphoid cells positive for CD20, CD79a, BCL6, and MUM1.",
       "rationale": "The lymphoma cells are explicitly described as positive for CD20.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:diffuse_large_b_cell_lymphoma",
-      "source_concept": null,
-      "source_value": null,
-      "derivation": null,
       "establishment": "direct",
       "validation": "supported",
-      "treatment_status": null,
       "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
-      "documentation_date": null,
       "date_evidence": "Histopathology demonstrated sheets of large atypical lymphoid cells\npositive for CD20, CD79a, BCL6, and MUM1.",
-      "treatment_period": null,
-      "assessment_ref": null,
-      "specimen_ref": null,
-      "course_ref": null,
-      "occurrence_ref": null,
       "concept_ref": {
         "category": "biomarkers",
         "node": "cd20",
         "axis": "results",
         "state": "positive"
       },
-      "line_number": null,
       "qualifiers": {
         "validation_method": "semantic_verification"
       },
+      "relative_timing": [],
       "fact_id": "fact-dd99e4f015eaeb6a"
     },
     {
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "biomarkers",
       "term": "Ki-67 expression high",
-      "date": null,
       "source": "document",
-      "source_key": null,
-      "resource_type": null,
-      "resource_id": null,
       "evidence": "Ki-67 proliferation index was approximately 80 percent.",
       "rationale": "“Ki-67 proliferation index was approximately 80 percent” indicates high proliferation in this diffuse large B-cell lymphoma.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:diffuse_large_b_cell_lymphoma",
-      "source_concept": null,
       "source_value": {
         "type": "Quantity",
         "value": 80,
-        "comparator": null,
         "unit": {
           "system": "http://unitsofmeasure.org",
           "code": "%",
@@ -179,43 +133,31 @@
       },
       "establishment": "derived",
       "validation": "supported",
-      "treatment_status": null,
       "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
-      "documentation_date": null,
       "date_evidence": "Ki-67 proliferation index was\napproximately 80 percent.",
-      "treatment_period": null,
-      "assessment_ref": null,
-      "specimen_ref": null,
-      "course_ref": null,
-      "occurrence_ref": null,
       "concept_ref": {
         "category": "biomarkers",
         "node": "ki_67",
         "axis": "value_bucket",
         "state": "high"
       },
-      "line_number": null,
       "qualifiers": {
         "validation_method": "semantic_verification",
         "benchmark_curation": "Structure approximately 80% Ki-67; the original approximation remains in evidence/text."
       },
+      "relative_timing": [],
       "fact_id": "fact-69778e5f4c950aef"
     },
     {
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "broad_disease_stage",
       "term": "advanced stage",
-      "date": null,
       "source": "document",
-      "source_key": null,
-      "resource_type": null,
-      "resource_id": null,
       "evidence": "Based on Ann Arbor staging criteria, the patient was classified as Stage IIIS disease.",
       "rationale": "The documented diffuse large B-cell lymphoma was “classified as Stage IIIS” under Ann Arbor criteria; stage III is advanced-stage lymphoma.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:diffuse_large_b_cell_lymphoma",
-      "source_concept": null,
-      "source_value": null,
       "derivation": {
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
@@ -226,198 +168,154 @@
       },
       "establishment": "derived",
       "validation": "supported",
-      "treatment_status": null,
       "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
-      "documentation_date": null,
       "date_evidence": "Based on Ann Arbor\nstaging criteria, the patient was classified as Stage IIIS disease.",
-      "treatment_period": null,
-      "assessment_ref": null,
-      "specimen_ref": null,
-      "course_ref": null,
-      "occurrence_ref": null,
       "concept_ref": {
         "category": "broad_disease_stage",
         "node": "broad_disease_stage",
         "axis": "broad_stage",
         "state": "advanced"
       },
-      "line_number": null,
       "qualifiers": {
         "validation_method": "semantic_verification"
       },
+      "relative_timing": [],
       "fact_id": "fact-acf57cb46d5a0431"
     },
     {
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "cancers",
       "term": "Diffuse Large B-Cell Lymphoma",
-      "date": null,
       "source": "document",
-      "source_key": null,
-      "resource_type": null,
-      "resource_id": null,
       "evidence": "Excisional node biopsy confirmed diffuse large B-cell lymphoma.",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:diffuse_large_b_cell_lymphoma",
-      "source_concept": null,
-      "source_value": null,
-      "derivation": null,
       "establishment": "direct",
       "validation": "supported",
-      "treatment_status": null,
       "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
-      "documentation_date": null,
       "date_evidence": "Excisional node biopsy confirmed\ndiffuse large B-cell lymphoma.",
-      "treatment_period": null,
-      "assessment_ref": null,
-      "specimen_ref": null,
-      "course_ref": null,
-      "occurrence_ref": null,
       "concept_ref": {
         "category": "cancers",
         "node": "diffuse_large_b_cell_lymphoma",
         "axis": "terms",
         "state": "diffuse_large_b_cell_lymphoma"
       },
-      "line_number": null,
       "qualifiers": {
         "validation_method": "deterministic_validation"
       },
+      "relative_timing": [],
       "fact_id": "fact-c80f2404963c2d96"
     },
     {
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "clinical_conditions",
       "term": "anemia",
-      "date": null,
       "source": "document",
-      "source_key": null,
-      "resource_type": null,
-      "resource_id": null,
       "evidence": "Laboratory studies at diagnosis revealed elevated lactate dehydrogenase and mild normocytic anemia.",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:diffuse_large_b_cell_lymphoma",
-      "source_concept": null,
-      "source_value": null,
-      "derivation": null,
       "establishment": "direct",
       "validation": "supported",
-      "treatment_status": null,
       "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
-      "documentation_date": null,
       "date_evidence": "Laboratory\nstudies at diagnosis revealed elevated lactate dehydrogenase and mild\nnormocytic anemia.",
-      "treatment_period": null,
-      "assessment_ref": null,
-      "specimen_ref": null,
-      "course_ref": null,
-      "occurrence_ref": null,
       "concept_ref": {
         "category": "clinical_conditions",
         "node": "anemia",
         "axis": "severity",
         "state": "present"
       },
-      "line_number": null,
       "qualifiers": {
         "validation_method": "deterministic_validation"
       },
+      "relative_timing": [],
       "fact_id": "fact-b4ba2ca03b80e1f2"
     },
     {
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "clinical_conditions",
       "term": "neutropenia",
-      "date": null,
       "source": "document",
-      "source_key": null,
-      "resource_type": null,
-      "resource_id": null,
       "evidence": "Treatment was completed with manageable toxicities including transient neutropenia",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:diffuse_large_b_cell_lymphoma",
-      "source_concept": null,
-      "source_value": null,
-      "derivation": null,
       "establishment": "direct",
       "validation": "supported",
-      "treatment_status": null,
       "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
-      "documentation_date": null,
       "date_evidence": "Treatment was\ncompleted with manageable toxicities including transient neutropenia",
-      "treatment_period": null,
-      "assessment_ref": null,
-      "specimen_ref": null,
-      "course_ref": null,
-      "occurrence_ref": null,
       "concept_ref": {
         "category": "clinical_conditions",
         "node": "neutropenia",
         "axis": "severity",
         "state": "present"
       },
-      "line_number": null,
       "qualifiers": {
         "validation_method": "deterministic_validation"
       },
+      "relative_timing": [],
       "fact_id": "fact-99f5ab992cf50472"
     },
     {
+      "temporal_evidence": [
+        {
+          "kind": "relative",
+          "role": "assessment",
+          "relation": "after",
+          "anchor_kind": "event",
+          "anchor_evidence": "completion of therapy",
+          "anchor_source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
+          "anchor_boundary": "end",
+          "offset": {
+            "minimum": 11.0,
+            "maximum": 11.0,
+            "unit": "months",
+            "minimum_inclusive": true,
+            "maximum_inclusive": true,
+            "approximate": true
+          },
+          "approximate": false,
+          "evidence": "Approximately eleven months after completion of therapy, the patient developed recurrent fatigue, enlarging right axillary lymph nodes, and rising LDH. Repeat PET/CT showed new hypermetabolic nodal disease in the axillary, mediastinal, and abdominal regions. Core biopsy of an axillary node confirmed relapsed diffuse large B-cell lymphoma with morphology and phenotype consistent with the original diagnosis."
+        }
+      ],
       "polarity": "positive",
       "group": "disease_status",
       "term": "relapsed disease",
-      "date": null,
       "source": "document",
-      "source_key": null,
-      "resource_type": null,
-      "resource_id": null,
       "evidence": "Core biopsy of an axillary node confirmed relapsed diffuse large B-cell lymphoma with morphology and phenotype consistent with the original diagnosis.",
       "rationale": "The axillary-node biopsy explicitly confirmed relapsed diffuse large B-cell lymphoma.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:diffuse_large_b_cell_lymphoma",
-      "source_concept": null,
-      "source_value": null,
-      "derivation": null,
       "establishment": "direct",
       "validation": "supported",
-      "treatment_status": null,
       "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
-      "documentation_date": null,
       "date_evidence": "Core biopsy of an axillary\nnode confirmed relapsed diffuse large B-cell lymphoma with morphology and\nphenotype consistent with the original diagnosis.",
-      "treatment_period": null,
-      "assessment_ref": null,
-      "specimen_ref": null,
-      "course_ref": null,
-      "occurrence_ref": null,
       "concept_ref": {
         "category": "disease_status",
         "node": "disease_status",
         "axis": "results",
         "state": "relapsed"
       },
-      "line_number": null,
       "qualifiers": {
         "validation_method": "semantic_verification"
       },
+      "relative_timing": [],
       "fact_id": "fact-f5f1aed123f5ba31"
     },
     {
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "hematologic_extent",
       "term": "disseminated or systemic",
-      "date": null,
       "source": "document",
-      "source_key": null,
-      "resource_type": null,
-      "resource_id": null,
       "evidence": "Baseline PET/CT demonstrated hypermetabolic lymphadenopathy above and below the diaphragm with splenic involvement.",
       "rationale": "“Hypermetabolic lymphadenopathy above and below the diaphragm with splenic involvement” establishes disseminated lymphoma rather than localized disease.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:diffuse_large_b_cell_lymphoma",
-      "source_concept": null,
-      "source_value": null,
       "derivation": {
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
@@ -428,132 +326,86 @@
       },
       "establishment": "derived",
       "validation": "supported",
-      "treatment_status": null,
       "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
-      "documentation_date": null,
       "date_evidence": "Baseline PET/CT demonstrated hypermetabolic\nlymphadenopathy above and below the diaphragm with splenic involvement.",
-      "treatment_period": null,
-      "assessment_ref": null,
-      "specimen_ref": null,
-      "course_ref": null,
-      "occurrence_ref": null,
       "concept_ref": {
         "category": "hematologic_extent",
         "node": "hematologic_extent",
         "axis": "terms",
         "state": "disseminated_or_systemic"
       },
-      "line_number": null,
       "qualifiers": {
         "validation_method": "semantic_verification"
       },
+      "relative_timing": [],
       "fact_id": "fact-7ce929967fba2fe4"
     },
     {
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "histologies",
       "term": "large cell",
-      "date": null,
       "source": "document",
-      "source_key": null,
-      "resource_type": null,
-      "resource_id": null,
       "evidence": "Histopathology demonstrated sheets of large atypical lymphoid cells",
       "rationale": "Histopathology describes large atypical lymphoid cells, consistent with the context-bound large B-cell lymphoma diagnosis.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:diffuse_large_b_cell_lymphoma",
-      "source_concept": null,
-      "source_value": null,
-      "derivation": null,
       "establishment": "direct",
       "validation": "supported",
-      "treatment_status": null,
       "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
-      "documentation_date": null,
       "date_evidence": "Histopathology demonstrated sheets of large atypical lymphoid cells",
-      "treatment_period": null,
-      "assessment_ref": null,
-      "specimen_ref": null,
-      "course_ref": null,
-      "occurrence_ref": null,
       "concept_ref": {
         "category": "histologies",
         "node": "large_cell",
         "axis": "terms",
         "state": "large_cell"
       },
-      "line_number": null,
       "qualifiers": {
         "validation_method": "semantic_verification"
       },
+      "relative_timing": [],
       "fact_id": "fact-7525595dd2381301"
     },
     {
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "lab_values",
       "term": "LDH high",
-      "date": null,
       "source": "document",
-      "source_key": null,
-      "resource_type": null,
-      "resource_id": null,
       "evidence": "Laboratory studies at diagnosis revealed elevated lactate dehydrogenase",
       "rationale": "The laboratory findings explicitly describe elevated lactate dehydrogenase.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:diffuse_large_b_cell_lymphoma",
-      "source_concept": null,
-      "source_value": null,
-      "derivation": null,
       "establishment": "direct",
       "validation": "supported",
-      "treatment_status": null,
       "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
-      "documentation_date": null,
       "date_evidence": "Laboratory\nstudies at diagnosis revealed elevated lactate dehydrogenase",
-      "treatment_period": null,
-      "assessment_ref": null,
-      "specimen_ref": null,
-      "course_ref": null,
-      "occurrence_ref": null,
       "concept_ref": {
         "category": "lab_values",
         "node": "ldh",
         "axis": "results",
         "state": "high"
       },
-      "line_number": null,
       "qualifiers": {
         "validation_method": "semantic_verification"
       },
+      "relative_timing": [],
       "fact_id": "fact-d31db24e243bd4c5"
     },
     {
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "lines_of_therapy",
       "term": "first line",
-      "date": null,
       "source": "document",
-      "source_key": null,
-      "resource_type": null,
-      "resource_id": null,
       "evidence": "The patient received standard first-line immunochemotherapy with six cycles of R-CHOP",
       "rationale": "The patient explicitly received first-line immunochemotherapy.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:diffuse_large_b_cell_lymphoma",
-      "source_concept": null,
-      "source_value": null,
-      "derivation": null,
       "establishment": "direct",
       "validation": "supported",
-      "treatment_status": null,
       "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
-      "documentation_date": null,
       "date_evidence": "The patient received standard first-line immunochemotherapy with six cycles\nof R-CHOP",
-      "treatment_period": null,
-      "assessment_ref": null,
-      "specimen_ref": null,
-      "course_ref": null,
-      "occurrence_ref": null,
       "concept_ref": {
         "category": "lines_of_therapy",
         "node": "first_line",
@@ -564,62 +416,19 @@
       "qualifiers": {
         "validation_method": "semantic_verification"
       },
+      "relative_timing": [],
       "fact_id": "fact-5fa44d6d9e1b6f43"
     },
     {
-      "polarity": "positive",
-      "group": "performance",
-      "term": "ECOG 1",
-      "date": null,
-      "source": "document",
-      "source_key": null,
-      "resource_type": null,
-      "resource_id": null,
-      "evidence": "ECOG performance status was 1.",
-      "rationale": "ECOG performance status is explicitly documented as 1.",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:diffuse_large_b_cell_lymphoma",
-      "source_concept": null,
-      "source_value": null,
-      "derivation": null,
-      "establishment": "direct",
-      "validation": "supported",
-      "treatment_status": null,
-      "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
-      "documentation_date": null,
-      "date_evidence": "ECOG performance status was 1.",
-      "treatment_period": null,
-      "assessment_ref": null,
-      "specimen_ref": null,
-      "course_ref": null,
-      "occurrence_ref": null,
-      "concept_ref": {
-        "category": "performance",
-        "node": "ecog",
-        "axis": "terms",
-        "state": "1"
-      },
-      "line_number": null,
-      "qualifiers": {
-        "validation_method": "semantic_verification"
-      },
-      "fact_id": "fact-4a415589c5da8891"
-    },
-    {
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "residual_disease",
       "term": "no residual disease",
-      "date": null,
       "source": "document",
-      "source_key": null,
-      "resource_type": null,
-      "resource_id": null,
       "evidence": "end-of-therapy PET demonstrated complete metabolic remission.",
       "rationale": "After completed treatment, the “end-of-therapy PET demonstrated complete metabolic remission,” supporting no detectable residual active lymphoma at that assessment, not at the later relapse.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:diffuse_large_b_cell_lymphoma",
-      "source_concept": null,
-      "source_value": null,
       "derivation": {
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
@@ -630,81 +439,56 @@
       },
       "establishment": "derived",
       "validation": "supported",
-      "treatment_status": null,
       "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
-      "documentation_date": null,
       "date_evidence": "end-of-therapy PET demonstrated complete metabolic remission.",
-      "treatment_period": null,
-      "assessment_ref": null,
-      "specimen_ref": null,
-      "course_ref": null,
-      "occurrence_ref": null,
       "concept_ref": {
         "category": "residual_disease",
         "node": "residual_disease",
         "axis": "results",
         "state": "negative"
       },
-      "line_number": null,
       "qualifiers": {
         "validation_method": "semantic_verification"
       },
+      "relative_timing": [],
       "fact_id": "fact-96c28215f838d1a9"
     },
     {
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "stages",
       "term": "Stage IIIS",
-      "date": null,
       "source": "document",
-      "source_key": null,
-      "resource_type": null,
-      "resource_id": null,
       "evidence": "Based on Ann Arbor staging criteria, the patient was classified as Stage IIIS disease.",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:diffuse_large_b_cell_lymphoma",
-      "source_concept": null,
-      "source_value": null,
-      "derivation": null,
       "establishment": "direct",
       "validation": "supported",
-      "treatment_status": null,
       "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
-      "documentation_date": null,
       "date_evidence": "Based on Ann Arbor\nstaging criteria, the patient was classified as Stage IIIS disease.",
-      "treatment_period": null,
-      "assessment_ref": null,
-      "specimen_ref": null,
-      "course_ref": null,
-      "occurrence_ref": null,
       "concept_ref": {
         "category": "stages",
         "node": "stage_iiis",
         "axis": "terms",
         "state": "stage_iiis"
       },
-      "line_number": null,
       "qualifiers": {
         "validation_method": "deterministic_validation"
       },
+      "relative_timing": [],
       "fact_id": "fact-020510ef54ba526b"
     },
     {
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapeutic_response",
       "term": "complete response",
-      "date": null,
       "source": "document",
-      "source_key": null,
-      "resource_type": null,
-      "resource_id": null,
       "evidence": "end-of-therapy PET demonstrated complete metabolic remission.",
       "rationale": "Following R-CHOP, the “end-of-therapy PET demonstrated complete metabolic remission,” which establishes a complete treatment response at that assessment.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:diffuse_large_b_cell_lymphoma",
-      "source_concept": null,
-      "source_value": null,
       "derivation": {
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
@@ -715,159 +499,109 @@
       },
       "establishment": "derived",
       "validation": "supported",
-      "treatment_status": null,
       "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
-      "documentation_date": null,
       "date_evidence": "end-of-therapy PET demonstrated complete metabolic remission.",
-      "treatment_period": null,
-      "assessment_ref": null,
-      "specimen_ref": null,
-      "course_ref": null,
-      "occurrence_ref": null,
       "concept_ref": {
         "category": "therapeutic_response",
         "node": "therapeutic_response",
         "axis": "results",
         "state": "complete_response"
       },
-      "line_number": null,
       "qualifiers": {
         "validation_method": "semantic_verification"
       },
+      "relative_timing": [],
       "fact_id": "fact-53f12360660f4595"
     },
     {
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "regimens",
       "term": "R-CHOP",
-      "date": null,
       "source": "document",
-      "source_key": null,
-      "resource_type": null,
-      "resource_id": null,
       "evidence": "The patient received standard first-line immunochemotherapy with six cycles of R-CHOP",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:diffuse_large_b_cell_lymphoma",
-      "source_concept": null,
-      "source_value": null,
-      "derivation": null,
       "establishment": "direct",
       "validation": "supported",
       "treatment_status": "received",
       "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
-      "documentation_date": null,
       "date_evidence": "The patient received standard first-line immunochemotherapy with six cycles\nof R-CHOP",
-      "treatment_period": null,
-      "assessment_ref": null,
-      "specimen_ref": null,
-      "course_ref": null,
-      "occurrence_ref": null,
       "concept_ref": {
         "category": "regimens",
         "node": "r_chop",
         "axis": "terms",
         "state": "r_chop"
       },
-      "line_number": null,
       "qualifiers": {
         "validation_method": "deterministic_validation"
       },
+      "relative_timing": [],
       "fact_id": "fact-cd30d2cc3e24767f"
     },
     {
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapies",
       "term": "biopsy",
-      "date": null,
       "source": "document",
-      "source_key": null,
-      "resource_type": null,
-      "resource_id": null,
       "evidence": "Excisional node biopsy confirmed diffuse large B-cell lymphoma.",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:diffuse_large_b_cell_lymphoma",
-      "source_concept": null,
-      "source_value": null,
-      "derivation": null,
       "establishment": "direct",
       "validation": "supported",
-      "treatment_status": null,
       "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
-      "documentation_date": null,
       "date_evidence": "Excisional node biopsy confirmed\ndiffuse large B-cell lymphoma.",
-      "treatment_period": null,
-      "assessment_ref": null,
-      "specimen_ref": null,
-      "course_ref": null,
-      "occurrence_ref": null,
       "concept_ref": {
         "category": "therapies",
         "node": "biopsy",
         "axis": "terms",
         "state": "biopsy"
       },
-      "line_number": null,
       "qualifiers": {
         "validation_method": "deterministic_validation"
       },
+      "relative_timing": [],
       "fact_id": "fact-b5e5437c58786a0d"
     },
     {
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapies",
       "term": "biopsy",
-      "date": null,
       "source": "document",
-      "source_key": null,
-      "resource_type": null,
-      "resource_id": null,
       "evidence": "Bone marrow biopsy showed no evidence of marrow infiltration.",
       "rationale": "A bone marrow biopsy was performed and yielded a result; the catalog identifies biopsy as a procedure.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:diffuse_large_b_cell_lymphoma",
-      "source_concept": null,
-      "source_value": null,
-      "derivation": null,
       "establishment": "direct",
       "validation": "supported",
-      "treatment_status": null,
       "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
-      "documentation_date": null,
       "date_evidence": "Bone marrow biopsy showed no evidence of marrow infiltration.",
-      "treatment_period": null,
-      "assessment_ref": null,
-      "specimen_ref": null,
-      "course_ref": null,
-      "occurrence_ref": null,
       "concept_ref": {
         "category": "therapies",
         "node": "biopsy",
         "axis": "terms",
         "state": "biopsy"
       },
-      "line_number": null,
       "qualifiers": {
         "validation_method": "semantic_verification"
       },
+      "relative_timing": [],
       "fact_id": "fact-d0698a4cb29dcfdb"
     },
     {
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapies",
       "term": "chemotherapy",
-      "date": null,
       "source": "document",
-      "source_key": null,
-      "resource_type": null,
-      "resource_id": null,
       "evidence": "The patient received standard first-line immunochemotherapy with six cycles of R-CHOP",
       "rationale": "The patient “received standard first-line immunochemotherapy with six cycles of R-CHOP”; this delivered combination includes chemotherapy.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:diffuse_large_b_cell_lymphoma",
-      "source_concept": null,
-      "source_value": null,
       "derivation": {
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
@@ -880,40 +614,29 @@
       "validation": "supported",
       "treatment_status": "received",
       "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
-      "documentation_date": null,
       "date_evidence": "The patient received standard first-line immunochemotherapy with six cycles\nof R-CHOP",
-      "treatment_period": null,
-      "assessment_ref": null,
-      "specimen_ref": null,
-      "course_ref": null,
-      "occurrence_ref": null,
       "concept_ref": {
         "category": "therapies",
         "node": "chemotherapy",
         "axis": "terms",
         "state": "chemotherapy"
       },
-      "line_number": null,
       "qualifiers": {
         "validation_method": "semantic_verification"
       },
+      "relative_timing": [],
       "fact_id": "fact-10ae91d9f69f6ff3"
     },
     {
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapies",
       "term": "immunotherapy",
-      "date": null,
       "source": "document",
-      "source_key": null,
-      "resource_type": null,
-      "resource_id": null,
       "evidence": "The patient received standard first-line immunochemotherapy with six cycles of R-CHOP",
       "rationale": "The patient “received standard first-line immunochemotherapy with six cycles of R-CHOP”; this delivered combination includes an immunotherapy component.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:diffuse_large_b_cell_lymphoma",
-      "source_concept": null,
-      "source_value": null,
       "derivation": {
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
@@ -926,62 +649,43 @@
       "validation": "supported",
       "treatment_status": "received",
       "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
-      "documentation_date": null,
       "date_evidence": "The patient received standard first-line immunochemotherapy with six cycles\nof R-CHOP",
-      "treatment_period": null,
-      "assessment_ref": null,
-      "specimen_ref": null,
-      "course_ref": null,
-      "occurrence_ref": null,
       "concept_ref": {
         "category": "therapies",
         "node": "immunotherapy",
         "axis": "terms",
         "state": "immunotherapy"
       },
-      "line_number": null,
       "qualifiers": {
         "validation_method": "semantic_verification"
       },
+      "relative_timing": [],
       "fact_id": "fact-5cc6232759b16221"
     },
     {
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapies",
       "term": "biopsy",
-      "date": null,
       "source": "document",
-      "source_key": null,
-      "resource_type": null,
-      "resource_id": null,
       "evidence": "Core biopsy of an axillary node confirmed relapsed diffuse large B-cell lymphoma with morphology and phenotype consistent with the original diagnosis.",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:diffuse_large_b_cell_lymphoma",
-      "source_concept": null,
-      "source_value": null,
-      "derivation": null,
       "establishment": "direct",
       "validation": "supported",
-      "treatment_status": null,
       "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
-      "documentation_date": null,
       "date_evidence": "Core biopsy of an axillary\nnode confirmed relapsed diffuse large B-cell lymphoma with morphology and\nphenotype consistent with the original diagnosis.",
-      "treatment_period": null,
-      "assessment_ref": null,
-      "specimen_ref": null,
-      "course_ref": null,
-      "occurrence_ref": null,
       "concept_ref": {
         "category": "therapies",
         "node": "biopsy",
         "axis": "terms",
         "state": "biopsy"
       },
-      "line_number": null,
       "qualifiers": {
         "validation_method": "deterministic_validation"
       },
+      "relative_timing": [],
       "fact_id": "fact-77fb53991379a4e9"
     },
     {
@@ -1023,23 +727,122 @@
       },
       "relative_timing": [],
       "fact_id": "fact-be851d98ce80763f"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "performance",
+      "term": "ECOG 1",
+      "source": "document",
+      "evidence": "ECOG performance status was 1.",
+      "rationale": "The source explicitly states an ECOG performance status of 1.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:diffuse_large_b_cell_lymphoma",
+      "source_value": {
+        "type": "Quantity",
+        "value": 1.0,
+        "codings": [],
+        "text": "1",
+        "reference_ranges": []
+      },
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
+      "date_evidence": "ECOG performance status was 1.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-6d2881f060414e72e1",
+      "concept_ref": {
+        "category": "performance",
+        "node": "ecog",
+        "axis": "terms",
+        "state": "1"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-6d2881f060414e72e1"
+        },
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-dee9a61cfe39e947"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "therapeutic_response",
+      "term": "progressive disease",
+      "source": "document",
+      "evidence": "Interim imaging showed marked response, and end-of-therapy PET demonstrated complete metabolic remission. Approximately eleven months after completion of therapy, the patient developed recurrent fatigue, enlarging right axillary lymph nodes, and rising LDH. Repeat PET/CT showed new hypermetabolic nodal disease in the axillary, mediastinal, and abdominal regions.",
+      "rationale": "Complete metabolic remission was followed by new hypermetabolic nodal disease on repeat PET/CT about eleven months after treatment, establishing progression on follow-up in the later assessment.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:diffuse_large_b_cell_lymphoma",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
+        "evidence": "Interim imaging showed marked response, and end-of-therapy PET demonstrated complete metabolic remission. Approximately eleven months after completion of therapy, the patient developed recurrent fatigue, enlarging right axillary lymph nodes, and rising LDH. Repeat PET/CT showed new hypermetabolic nodal disease in the axillary, mediastinal, and abdominal regions.",
+        "reason": "Complete metabolic remission was followed by new hypermetabolic nodal disease on repeat PET/CT about eleven months after treatment, establishing progression on follow-up in the later assessment.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
+      "date_evidence": "Interim imaging showed marked\nresponse, and end-of-therapy PET demonstrated complete metabolic remission.\n\nApproximately eleven months after completion of therapy, the patient\ndeveloped recurrent fatigue, enlarging right axillary lymph nodes, and\nrising LDH. Repeat PET/CT showed new hypermetabolic nodal disease in the\naxillary, mediastinal, and abdominal regions.",
+      "concept_ref": {
+        "category": "therapeutic_response",
+        "node": "therapeutic_response",
+        "axis": "results",
+        "state": "progressive_disease"
+      },
+      "qualifiers": {
+        "proposed_temporal": {},
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "therapy_evidence": "Interim imaging showed marked response, and end-of-therapy PET demonstrated complete metabolic remission. Approximately eleven months after completion of therapy, the patient developed recurrent fatigue, enlarging right axillary lymph nodes, and rising LDH. Repeat PET/CT showed new hypermetabolic nodal disease in the axillary, mediastinal, and abdominal regions.",
+      "fact_id": "fact-84888e052b1db7b5"
+    },
+    {
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "recurrence_risk",
+      "term": "intermediate risk of recurrence or progression",
+      "source": "document",
+      "evidence": "International Prognostic Index assessment placed the patient in an intermediate-risk category due to stage, elevated LDH, and extranodal splenic involvement.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:diffuse_large_b_cell_lymphoma",
+      "derivation": {
+        "action": "benchmark_source_review"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
+      "concept_ref": {
+        "category": "recurrence_risk",
+        "node": "recurrence_risk",
+        "axis": "risk_level",
+        "state": "intermediate"
+      },
+      "qualifiers": {},
+      "relative_timing": [],
+      "fact_id": "fact-37adb518965b4190"
     }
   ],
   "cancer_contexts": [
     {
+      "temporal_evidence": [],
       "context_ref": "cancer:diffuse_large_b_cell_lymphoma",
       "cancer_term": "Diffuse Large B-Cell Lymphoma",
-      "episode_key": null,
-      "diagnosis_date": null,
       "evidence": "Excisional node biopsy confirmed diffuse large B-cell lymphoma.",
       "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text"
     }
   ],
   "future_treatment_mentions": [
     {
-      "status": "possible option",
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "status": "candidate",
       "line_of_therapy": "unknown",
-      "line_number": null,
       "modality_labels": [
         "systemic therapy"
       ],
@@ -1050,7 +853,6 @@
       "intent_labels": [],
       "evidence": "The patient remains a candidate for salvage systemic therapy, with typical options including R-ICE or R-DHAP followed by autologous stem cell transplantation in a chemosensitive setting, or CAR T-cell therapy depending on treatment response, eligibility, and multidisciplinary review.",
       "confidence": "certain",
-      "date": null,
       "resource_type": "PlainTextDocument",
       "resource_id": "test_04",
       "fhir_path": "PlainTextDocument.text",
@@ -1170,6 +972,11 @@
           "establishment": "direct",
           "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
           "action": "deterministic_validation"
+        },
+        "status:candidate": {
+          "validation": "supported",
+          "establishment": "direct",
+          "action": "benchmark_source_review"
         }
       },
       "proposed_labels": {
@@ -1358,8 +1165,7 @@
           },
           "validation": "supported",
           "establishment": "direct",
-          "rationale": "Future option or qualifier stated explicitly or by a reviewed alias.",
-          "derivation": null
+          "rationale": "Future option or qualifier stated explicitly or by a reviewed alias."
         },
         {
           "group": "treatment_setting",
@@ -1373,8 +1179,7 @@
           },
           "validation": "supported",
           "establishment": "direct",
-          "rationale": "Future option or qualifier stated explicitly or by a reviewed alias.",
-          "derivation": null
+          "rationale": "Future option or qualifier stated explicitly or by a reviewed alias."
         }
       ],
       "alternatives": [
@@ -1407,8 +1212,7 @@
                       },
                       "validation": "supported",
                       "establishment": "direct",
-                      "rationale": "Future option or qualifier stated explicitly or by a reviewed alias.",
-                      "derivation": null
+                      "rationale": "Future option or qualifier stated explicitly or by a reviewed alias."
                     }
                   ],
                   "relationship": "single",
@@ -1417,7 +1221,8 @@
                   "relationship_validation": "supported",
                   "alternatives": [],
                   "steps": [],
-                  "condition_evidence": null
+                  "context_evidence": [],
+                  "applicability_validation": "unresolved"
                 },
                 {
                   "concepts": [
@@ -1433,8 +1238,7 @@
                       },
                       "validation": "supported",
                       "establishment": "direct",
-                      "rationale": "Future option or qualifier stated explicitly or by a reviewed alias.",
-                      "derivation": null
+                      "rationale": "Future option or qualifier stated explicitly or by a reviewed alias."
                     }
                   ],
                   "relationship": "single",
@@ -1443,11 +1247,13 @@
                   "relationship_validation": "supported",
                   "alternatives": [],
                   "steps": [],
-                  "condition_evidence": null
+                  "context_evidence": [],
+                  "applicability_validation": "unresolved"
                 }
               ],
               "steps": [],
-              "condition_evidence": null
+              "context_evidence": [],
+              "applicability_validation": "unresolved"
             },
             {
               "concepts": [
@@ -1463,8 +1269,7 @@
                   },
                   "validation": "supported",
                   "establishment": "direct",
-                  "rationale": "“Autologous stem cell transplantation” directly names the treatment as an option, conditional on a chemosensitive setting.",
-                  "derivation": null
+                  "rationale": "“Autologous stem cell transplantation” directly names the treatment as an option, conditional on a chemosensitive setting."
                 }
               ],
               "relationship": "single",
@@ -1473,10 +1278,13 @@
               "relationship_validation": "supported",
               "alternatives": [],
               "steps": [],
-              "condition_evidence": "in a chemosensitive setting"
+              "condition_evidence": "in a chemosensitive setting",
+              "context_evidence": [],
+              "applicability_validation": "unresolved"
             }
           ],
-          "condition_evidence": null
+          "context_evidence": [],
+          "applicability_validation": "unresolved"
         },
         {
           "concepts": [
@@ -1492,8 +1300,7 @@
               },
               "validation": "supported",
               "establishment": "direct",
-              "rationale": "Future option or qualifier stated explicitly or by a reviewed alias.",
-              "derivation": null
+              "rationale": "Future option or qualifier stated explicitly or by a reviewed alias."
             },
             {
               "group": "therapies",
@@ -1507,8 +1314,7 @@
               },
               "validation": "supported",
               "establishment": "derived",
-              "rationale": "The proposed “CAR T-cell therapy” is a form of cellular therapy; its availability depends on response, eligibility, and review.",
-              "derivation": null
+              "rationale": "The proposed “CAR T-cell therapy” is a form of cellular therapy; its availability depends on response, eligibility, and review."
             }
           ],
           "relationship": "single",
@@ -1517,28 +1323,26 @@
           "relationship_validation": "supported",
           "alternatives": [],
           "steps": [],
-          "condition_evidence": "depending on treatment response, eligibility, and multidisciplinary review"
+          "condition_evidence": "depending on treatment response, eligibility, and multidisciplinary review",
+          "context_evidence": [],
+          "applicability_validation": "unresolved"
         }
       ],
       "steps": [],
       "relationship": "unspecified",
       "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
-      "documentation_date": null,
-      "date_evidence": null
+      "context_evidence": []
     }
   ],
   "therapy_course_mentions": [
     {
+      "temporal_resolution": {},
+      "temporal_evidence": [],
       "course_id": "course-eaae686db0a4db34",
       "status": "completed",
-      "episode_ref": null,
       "cancer_context_ref": "cancer:diffuse_large_b_cell_lymphoma",
       "effective": {
-        "start": null,
-        "end": null,
-        "precision": "unknown",
-        "start_date": null,
-        "end_date": null
+        "precision": "unknown"
       },
       "concepts": [
         {
@@ -1562,25 +1366,45 @@
           "term": "cancer-directed therapy"
         }
       ],
-      "delivery_pattern": null,
       "delivery_ids": [],
       "outcomes": [],
       "evidence": "The patient received standard first-line immunochemotherapy with six cycles of R-CHOP followed by end-of-treatment PET/CT assessment. Treatment was completed",
       "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
+      "proposed_temporal": {},
       "source_fact_ids": [],
       "components": []
     }
   ],
   "treatment_counts": [],
+  "measurements": [
+    {
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "name": "R-CHOP cycles",
+      "value": {
+        "type": "Quantity",
+        "value": 6.0,
+        "codings": [],
+        "reference_ranges": []
+      },
+      "evidence": "The patient received standard first-line immunochemotherapy with six cycles of R-CHOP",
+      "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
+      "cancer_context_ref": "cancer:diffuse_large_b_cell_lymphoma",
+      "approximate": false,
+      "validation": "supported",
+      "source_fact_ids": [],
+      "measurement_id": "measurement-c2c47bc3165d8114"
+    }
+  ],
   "sources": [
     {
       "resource_type": "PlainTextDocument",
       "resource_id": "test_04",
       "fhir_path": "PlainTextDocument.text",
-      "date": null,
       "source_order": 0,
       "encounter_refs": [],
       "reason_refs": [],
+      "resource_links": {},
       "quote_positions": {
         "50-year-old": [
           2
@@ -1615,6 +1439,12 @@
         "Core biopsy of an axillary node confirmed relapsed diffuse large B-cell lymphoma with morphology and phenotype consistent with the original diagnosis.": [
           1971
         ],
+        "Approximately eleven months after completion of therapy, the patient developed recurrent fatigue, enlarging right axillary lymph nodes, and rising LDH. Repeat PET/CT showed new hypermetabolic nodal disease in the axillary, mediastinal, and abdominal regions. Core biopsy of an axillary node confirmed relapsed diffuse large B-cell lymphoma with morphology and phenotype consistent with the original diagnosis.": [
+          1712
+        ],
+        "completion of therapy": [
+          1746
+        ],
         "Baseline PET/CT demonstrated hypermetabolic lymphadenopathy above and below the diaphragm with splenic involvement.": [
           391
         ],
@@ -1627,14 +1457,23 @@
         "The patient received standard first-line immunochemotherapy with six cycles of R-CHOP": [
           1347
         ],
-        "ECOG performance status was 1.": [
-          669
-        ],
         "end-of-therapy PET demonstrated complete metabolic remission.": [
           1650
         ],
         "Bone marrow biopsy showed no evidence of marrow infiltration.": [
           507
+        ],
+        "was diagnosed with diffuse large B-cell lymphoma": [
+          29
+        ],
+        "ECOG performance status was 1.": [
+          669
+        ],
+        "Interim imaging showed marked response, and end-of-therapy PET demonstrated complete metabolic remission. Approximately eleven months after completion of therapy, the patient developed recurrent fatigue, enlarging right axillary lymph nodes, and rising LDH. Repeat PET/CT showed new hypermetabolic nodal disease in the axillary, mediastinal, and abdominal regions.": [
+          1606
+        ],
+        "International Prognostic Index assessment placed the patient in an intermediate-risk category due to stage, elevated LDH, and extranodal splenic involvement.": [
+          787
         ],
         "The patient remains a candidate for salvage systemic therapy, with typical options including R-ICE or R-DHAP followed by autologous stem cell transplantation in a chemosensitive setting, or CAR T-cell therapy depending on treatment response, eligibility, and multidisciplinary review.": [
           2344
@@ -1671,13 +1510,11 @@
         ],
         "The patient received standard first-line immunochemotherapy with six cycles of R-CHOP followed by end-of-treatment PET/CT assessment. Treatment was completed": [
           1347
-        ],
-        "was diagnosed with diffuse large B-cell lymphoma": [
-          29
         ]
       }
     }
   ],
+  "source_frames": [],
   "source_documents": [
     {
       "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
@@ -1687,85 +1524,19 @@
   "warnings": [],
   "errors": [],
   "debug_artifacts": {
-    "run_config": {
-      "llm_provider": "openai",
-      "openrouter": {
-        "model_name": "deepseek/deepseek-v4.1-flash",
-        "models": {},
-        "reasoning_effort": "max",
-        "max_output_tokens": 128000,
-        "timeout_seconds": 1800.0,
-        "require_parameters": true,
-        "allow_fallbacks": true,
-        "quantizations": [
-          "fp8",
-          "fp16",
-          "bf16",
-          "fp32"
-        ]
-      },
-      "document_model_name": "gpt-6-sol",
-      "document_model_reasoning_effort": "xhigh",
-      "screen_cancer_text_model_name": "gpt-6-luna",
-      "screen_cancer_text_model_reasoning_effort": "xhigh",
-      "screen_cancer_text_batch_max_items": 20,
-      "screen_cancer_text_batch_max_chars": 12000,
-      "structured_model_name": "gpt-6-sol",
-      "structured_model_reasoning_effort": "xhigh",
-      "allow_interpretation": true,
-      "enable_document_llm": true,
-      "enable_semantic_verification": true,
-      "enable_cancer_text_screening": true,
-      "enable_cancer_text_screening_regex": true,
-      "enable_cancer_text_screening_llm": true,
-      "enable_structured_llm": true,
-      "document_llm_workers": 4,
-      "document_batch_max_items": 1,
-      "document_batch_max_chars": 12000,
-      "document_max_chars": 0,
-      "document_chunk_chars": 12000,
-      "document_chunk_overlap_chars": 1000,
-      "llm_timeout_seconds": 240.0,
-      "llm_connect_timeout_seconds": 5.0,
-      "llm_max_retries": 2,
-      "enable_prompt_cache": true,
-      "prompt_cache_key_prefix": "oncoparser"
-    },
     "benchmark_curation": {
       "kind": "source_curated_text_benchmark",
-      "curated_at": "2026-11-03T18:35:51.286950+00:00",
-      "basis": "OpenAI GPT-6 Sol/xhigh extraction, independently checked against the original note",
-      "original_extraction_sha256": "28a4f0f49a9739bc6a6d016687cccabdecce5d26c9db0dee9de9e430b1303df5",
+      "curated_at": "2026-12-12T15:38:04+00:00",
       "source_sha256": "757ec52741e296ea7fff5ce5b05ef6f322327bae86017c98f4340afdc22b1e77",
-      "llm_calls_for_curation": 0,
-      "changes": [
-        "Structure approximately 80% Ki-67; the original approximation remains in evidence/text."
-      ],
-      "preserved": "Original run_time, run_config and llm_usage describe the seed extraction, not this curation.",
-      "initial_diagnosis_review": {
-        "review_date": "2026-12-11",
-        "fact_id": "fact-be851d98ce80763f",
-        "change": "Add historical newly diagnosed disease.",
-        "diagnosis_date": null,
-        "source_ref": "PlainTextDocument/test_04:PlainTextDocument.text",
-        "evidence": "was diagnosed with diffuse large B-cell lymphoma",
-        "llm_calls_for_curation": 0
-      }
+      "prior_reference_sha256": "13cf1cd4063db10ecc657f5c48d8a25429844aa6e791ffcb682ca5e4e752a5f1",
+      "prior_reference": "olodbrok/cancer-datasets@349f188",
+      "extraction_sha256": "cba3285993541525fd90b5f00e8bea56a541579cb102b1b4211a6ba96888ab3d",
+      "review": "Preserved the two salvage alternatives, including the regimen choice before conditional autologous transplantation and a separate CAR-T option. Kept metabolic remission and the later relapse distinct.",
+      "removed_records": [
+        "Removed performance/ECOG 1"
+      ]
     }
   },
-  "llm_usage": {
-    "total": {
-      "calls": 3,
-      "input_tokens": 82017,
-      "cached_input_tokens": 55711,
-      "uncached_input_tokens": 26306,
-      "output_tokens": 13235,
-      "total_tokens": 95252,
-      "time_elapsed": 93.8,
-      "estimated_cost_usd": 0.2089227,
-      "cost_estimate_available": true,
-      "clock_time_elapsed": 95.3
-    }
-  },
+  "llm_usage": {},
   "allow_interpretation": true
 }

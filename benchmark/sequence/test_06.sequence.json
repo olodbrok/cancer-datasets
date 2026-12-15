@@ -1,0 +1,68 @@
+{
+  "patient_id": "test_06",
+  "extract_sha256": "26266f70577995ecff51d6e619f040b42836716f1bf8a3da1f537e5a182defc5",
+  "events": [
+    {
+      "document_sequence": 1,
+      "event": "Breast imaging and evaluation of the primary mass",
+      "members": [
+        "fact-7858d0b9c852fa75",
+        "measurement-2ae2e4274794ee9f"
+      ]
+    },
+    {
+      "document_sequence": 2,
+      "event": "Diagnostic biopsies and staging workup",
+      "members": [
+        "cancer:breast_cancer",
+        "fact-9f2f9291c6fafa52",
+        "fact-08e81f717916b238",
+        "fact-426c74f25c7ba7fa",
+        "fact-4a73756ae7d7b034",
+        "fact-dd48f9135fb254cb",
+        "fact-98d8364726b50735",
+        "fact-8fb2053779715def",
+        "fact-749b18add3396f5d",
+        "fact-cb6445271f72e7e4",
+        "fact-b4fd5c43aec363fe",
+        "fact-c158a2facd287726",
+        "measurement-c021d6a6f442367d",
+        "measurement-47b4e0eff174c1ee"
+      ]
+    },
+    {
+      "document_sequence": 3,
+      "event": "Receptor profile and proliferation index",
+      "members": [
+        "fact-ada209e24ed9ed0b",
+        "fact-161de7db67d1d0fa",
+        "fact-9b3a2609bf1a3587",
+        "fact-b715439a11315d84",
+        "fact-5b3318808e57e79d",
+        "fact-bdb5d68cd5c4b495",
+        "fact-8973b4bb8e4e3713"
+      ]
+    },
+    {
+      "document_sequence": 4,
+      "event": "Pretreatment assessment, stage and baseline results",
+      "members": [
+        "fact-59d6f0d801e8f817",
+        "fact-7e15398702388b0b",
+        "fact-cc742812c57635b8",
+        "fact-a60f48e10e048734",
+        "fact-f10bc0f7ca9c7b84",
+        "fact-51ca18c8ff91ec8f",
+        "fact-3b86576c582dc0c4"
+      ]
+    },
+    {
+      "document_sequence": 5,
+      "event": "Referral and trial discussion",
+      "members": [
+        "future_treatment_mentions/0",
+        "future_treatment_mentions/1"
+      ]
+    }
+  ]
+}

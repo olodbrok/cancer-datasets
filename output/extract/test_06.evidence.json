@@ -3,10 +3,12 @@
   "patient_id": "test_06",
   "bundle_path": "textfiles/test_06.txt",
   "input_type": "plain_text",
-  "run_time": "2026-12-11T18:52:11Z",
+  "run_time": "2026-12-14T06:42:17Z",
   "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
   "facts": [
     {
+      "document_sequence": null,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "age",
@@ -71,6 +73,8 @@
       "fact_id": "fact-38a14d53a8bf6f74"
     },
     {
+      "document_sequence": null,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "gender",
@@ -116,6 +120,8 @@
       "fact_id": "fact-99b0429470af07a9"
     },
     {
+      "document_sequence": 3,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "ajcc_m",
@@ -126,7 +132,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Staging with CT of the chest, abdomen, and pelvis as well as bone scan showed no evidence of distant metastases.",
-      "rationale": "Staging CT and bone scan showed no evidence of distant metastases, supporting clinical M0 for the documented breast cancer.",
+      "rationale": "Staging CT and bone scan showed “no evidence of distant metastases,” supporting clinical M0 for the documented breast cancer.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -135,7 +141,7 @@
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
         "evidence": "Staging with CT of the chest, abdomen, and pelvis as well as bone scan showed no evidence of distant metastases.",
-        "reason": "Staging CT and bone scan showed no evidence of distant metastases, supporting clinical M0 for the documented breast cancer.",
+        "reason": "Staging CT and bone scan showed “no evidence of distant metastases,” supporting clinical M0 for the documented breast cancer.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -160,9 +166,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-746917adaa9132b0fe"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -171,6 +175,8 @@
       "fact_id": "fact-71b559d9575eee6f"
     },
     {
+      "document_sequence": 6,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "biomarkers",
@@ -180,7 +186,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "estrogen receptor positivity (90%)",
+      "evidence": "strong estrogen receptor positivity (90%)",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
@@ -204,7 +210,7 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "estrogen receptor positivity (90%)",
+      "date_evidence": "strong estrogen receptor positivity (90%)",
       "temporal_role": "assessment",
       "source_frame_ref": "frame-1802b85d5245938496",
       "treatment_period": null,
@@ -220,17 +226,17 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-1802b85d5245938496"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-6aa4a78040e2e6e9"
+      "fact_id": "fact-2d4aefd75f5001f0"
     },
     {
+      "document_sequence": 6,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "biomarkers",
@@ -280,9 +286,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-1802b85d5245938496"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -291,6 +295,8 @@
       "fact_id": "fact-f47ab13fd34fa556"
     },
     {
+      "document_sequence": 6,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "biomarkers",
@@ -305,7 +311,15 @@
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
-      "source_value": null,
+      "source_value": {
+        "type": "String",
+        "value": "1+",
+        "comparator": null,
+        "unit": null,
+        "codings": [],
+        "text": "1+",
+        "reference_ranges": []
+      },
       "derivation": null,
       "establishment": "direct",
       "validation": "supported",
@@ -328,17 +342,17 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-1802b85d5245938496"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-bdf558a8100a066f"
+      "fact_id": "fact-0e457644f8e6c67c"
     },
     {
+      "document_sequence": 6,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "biomarkers",
@@ -349,7 +363,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "HER2 negativity (IHC 1+, FISH negative)",
-      "rationale": "HER2 IHC 1+ with negative FISH meets the HER2-low expression classification in breast cancer.",
+      "rationale": "“HER2 negativity (IHC 1+, FISH negative)” includes an IHC 1+ result, which falls in the HER2-low expression category.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -366,7 +380,7 @@
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
         "evidence": "HER2 negativity (IHC 1+, FISH negative)",
-        "reason": "HER2 IHC 1+ with negative FISH meets the HER2-low expression classification in breast cancer.",
+        "reason": "“HER2 negativity (IHC 1+, FISH negative)” includes an IHC 1+ result, which falls in the HER2-low expression category.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -391,9 +405,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-1802b85d5245938496"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -402,6 +414,8 @@
       "fact_id": "fact-8973b4bb8e4e3713"
     },
     {
+      "document_sequence": 6,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "biomarkers",
@@ -412,13 +426,20 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "HER2 negativity (IHC 1+, FISH negative)",
-      "rationale": "HER2 FISH negative denotes no HER2 amplification detected.",
+      "rationale": "“HER2 negativity (IHC 1+, FISH negative)” reports a negative HER2 FISH result, supporting no detected HER2 amplification.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
       "source_value": null,
-      "derivation": null,
-      "establishment": "direct",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
+        "evidence": "HER2 negativity (IHC 1+, FISH negative)",
+        "reason": "“HER2 negativity (IHC 1+, FISH negative)” reports a negative HER2 FISH result, supporting no detected HER2 amplification.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
       "validation": "supported",
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
@@ -439,9 +460,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-1802b85d5245938496"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -450,6 +469,8 @@
       "fact_id": "fact-744b58370a7ad6ea"
     },
     {
+      "document_sequence": 6,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "biomarkers",
@@ -460,7 +481,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "The proliferation index (Ki-67) is approximately 35%.",
-      "rationale": "The documented Ki-67 index of approximately 35% is high for breast cancer.",
+      "rationale": "“The proliferation index (Ki-67) is approximately 35%”; that level supports high Ki-67 expression in breast cancer.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -481,7 +502,7 @@
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
         "evidence": "The proliferation index (Ki-67) is approximately 35%.",
-        "reason": "The documented Ki-67 index of approximately 35% is high for breast cancer.",
+        "reason": "“The proliferation index (Ki-67) is approximately 35%”; that level supports high Ki-67 expression in breast cancer.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -506,9 +527,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-d62ee8f99affb3d80a"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -517,6 +536,8 @@
       "fact_id": "fact-4de5e2dde32b9c21"
     },
     {
+      "document_sequence": 8,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "biomarkers",
@@ -526,7 +547,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "hormone receptor–positive, HER2-negative stage IIIB breast cancer",
+      "evidence": "hormone receptor–positive",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
@@ -538,7 +559,7 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "hormone receptor–positive, HER2-negative stage IIIB\nbreast cancer",
+      "date_evidence": "hormone receptor–positive",
       "temporal_role": "assessment",
       "source_frame_ref": "frame-bc9af582a4dc141f35",
       "treatment_period": null,
@@ -554,17 +575,17 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-bc9af582a4dc141f35"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-a3267b391ba471d3"
+      "fact_id": "fact-890d2125a9a3ba82"
     },
     {
+      "document_sequence": 8,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "broad_disease_stage",
@@ -575,7 +596,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "locally advanced, hormone receptor–positive, HER2-negative stage IIIB breast cancer",
-      "rationale": "The documented breast cancer is described as locally advanced and stage IIIB, supporting an advanced broad-stage classification.",
+      "rationale": "The assessment describes “locally advanced ... stage IIIB breast cancer,” supporting an advanced broad-stage classification for this breast cancer.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -584,7 +605,7 @@
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
         "evidence": "locally advanced, hormone receptor–positive, HER2-negative stage IIIB breast cancer",
-        "reason": "The documented breast cancer is described as locally advanced and stage IIIB, supporting an advanced broad-stage classification.",
+        "reason": "The assessment describes “locally advanced ... stage IIIB breast cancer,” supporting an advanced broad-stage classification for this breast cancer.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -609,9 +630,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-bc9af582a4dc141f35"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -620,23 +639,9 @@
       "fact_id": "fact-6d7e07c3d5bfed4c"
     },
     {
-      "temporal_evidence": [
-        {
-          "kind": "unknown",
-          "role": "diagnosis",
-          "value": null,
-          "start": null,
-          "end": null,
-          "relation": null,
-          "anchor_kind": null,
-          "anchor_evidence": null,
-          "anchor_source_ref": null,
-          "anchor_boundary": null,
-          "offset": null,
-          "approximate": false,
-          "evidence": "newly diagnosed invasive ductal\ncarcinoma of the left breast"
-        }
-      ],
+      "document_sequence": 4,
+      "sequence_chunk": null,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "cancers",
       "term": "Breast Cancer",
@@ -646,7 +651,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "newly diagnosed invasive ductal carcinoma of the left breast",
-      "rationale": "Invasive ductal carcinoma of the breast is breast cancer.",
+      "rationale": "“Invasive ductal carcinoma of the left breast” establishes breast cancer.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -673,9 +678,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-00fe19e39255284647"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -684,23 +687,9 @@
       "fact_id": "fact-539ba0e8bf0658c6"
     },
     {
-      "temporal_evidence": [
-        {
-          "kind": "unknown",
-          "role": "diagnosis",
-          "value": null,
-          "start": null,
-          "end": null,
-          "relation": null,
-          "anchor_kind": null,
-          "anchor_evidence": null,
-          "anchor_source_ref": null,
-          "anchor_boundary": null,
-          "offset": null,
-          "approximate": false,
-          "evidence": "newly diagnosed invasive ductal\ncarcinoma of the left breast"
-        }
-      ],
+      "document_sequence": 4,
+      "sequence_chunk": null,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "disease_status",
       "term": "newly diagnosed disease",
@@ -710,7 +699,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "newly diagnosed invasive ductal carcinoma of the left breast",
-      "rationale": "The breast carcinoma is explicitly described as newly diagnosed.",
+      "rationale": "The breast carcinoma is explicitly described as “newly diagnosed.”",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -737,9 +726,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-00fe19e39255284647"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -748,6 +735,8 @@
       "fact_id": "fact-0cd36cbc1edee791"
     },
     {
+      "document_sequence": 4,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "histologic_invasiveness",
@@ -757,7 +746,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "core needle biopsy revealed invasive ductal carcinoma",
+      "evidence": "invasive ductal carcinoma of the left breast",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
@@ -769,9 +758,9 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "core\nneedle biopsy revealed invasive ductal carcinoma",
+      "date_evidence": "invasive ductal\ncarcinoma of the left breast",
       "temporal_role": "assessment",
-      "source_frame_ref": "frame-85c308df95071aee11",
+      "source_frame_ref": "frame-00fe19e39255284647",
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -785,17 +774,17 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-85c308df95071aee11"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-068e88180bcd7bd1"
+      "fact_id": "fact-54c060275856fb32"
     },
     {
+      "document_sequence": 4,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "histologies",
@@ -805,7 +794,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "core needle biopsy revealed invasive ductal carcinoma",
+      "evidence": "invasive ductal carcinoma of the left breast",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
@@ -817,9 +806,9 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "core\nneedle biopsy revealed invasive ductal carcinoma",
+      "date_evidence": "invasive ductal\ncarcinoma of the left breast",
       "temporal_role": "assessment",
-      "source_frame_ref": "frame-85c308df95071aee11",
+      "source_frame_ref": "frame-00fe19e39255284647",
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -833,17 +822,17 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-85c308df95071aee11"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-9d990fcf1b55fe61"
+      "fact_id": "fact-98a2b8df653506eb"
     },
     {
+      "document_sequence": 7,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "lab_values",
@@ -853,7 +842,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "CA 15-3 is mildly elevated at 38 U/mL.",
+      "evidence": "CA 15-3 is mildly elevated at 38 U/mL",
       "rationale": "Reported source measurement; no reference interpretation inferred.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
@@ -877,7 +866,7 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "CA 15-3 is mildly elevated at 38 U/mL.",
+      "date_evidence": "CA 15-3 is mildly elevated at 38 U/mL",
       "temporal_role": "assessment",
       "source_frame_ref": "frame-e551b3965a1aa8a442",
       "treatment_period": null,
@@ -893,17 +882,17 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-e551b3965a1aa8a442"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-d7a647d04c8d3ad5"
+      "fact_id": "fact-4a9de575ad6336da"
     },
     {
+      "document_sequence": 8,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "lines_of_therapy",
@@ -914,7 +903,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "The patient has not yet received any oncologic treatment.",
-      "rationale": "The patient has not yet received any oncologic treatment.",
+      "rationale": "“The patient has not yet received any oncologic treatment” establishes untreated status.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -941,9 +930,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-1ffb9ea504aad66a76"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -952,116 +939,8 @@
       "fact_id": "fact-ee247f6a237307f8"
     },
     {
-      "temporal_evidence": [],
-      "polarity": "positive",
-      "group": "metastatic_sites",
-      "term": "no bone metastases",
-      "date": null,
-      "source": "document",
-      "source_key": null,
-      "resource_type": null,
-      "resource_id": null,
-      "evidence": "Staging with CT of the chest, abdomen, and pelvis as well as bone scan showed no evidence of distant metastases.",
-      "rationale": "Staging included a bone scan and found no evidence of distant metastases, supporting no bone metastases on that assessment.",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:breast_cancer",
-      "source_concept": null,
-      "source_value": null,
-      "derivation": {
-        "action": "semantic_verification",
-        "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-        "evidence": "Staging with CT of the chest, abdomen, and pelvis as well as bone scan showed no evidence of distant metastases.",
-        "reason": "Staging included a bone scan and found no evidence of distant metastases, supporting no bone metastases on that assessment.",
-        "source_fact_ids": [],
-        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
-      },
-      "establishment": "derived",
-      "validation": "supported",
-      "treatment_status": null,
-      "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-      "documentation_date": null,
-      "date_evidence": "Staging\nwith CT of the chest, abdomen, and pelvis as well as bone scan showed no\nevidence of distant metastases.",
-      "temporal_role": "assessment",
-      "source_frame_ref": "frame-746917adaa9132b0fe",
-      "treatment_period": null,
-      "assessment_ref": null,
-      "specimen_ref": null,
-      "course_ref": null,
-      "occurrence_ref": null,
-      "concept_ref": {
-        "category": "metastatic_sites",
-        "node": "bone_metastases",
-        "axis": "results",
-        "state": "negative"
-      },
-      "line_number": null,
-      "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-746917adaa9132b0fe"
-        },
-        "validation_method": "semantic_verification"
-      },
-      "relative_timing": [],
-      "duration": null,
-      "therapy_evidence": null,
-      "fact_id": "fact-f8ce37313eeb4bcd"
-    },
-    {
-      "temporal_evidence": [],
-      "polarity": "positive",
-      "group": "organ_function",
-      "term": "adequate bone marrow function",
-      "date": null,
-      "source": "document",
-      "source_key": null,
-      "resource_type": null,
-      "resource_id": null,
-      "evidence": "normal blood counts and organ function",
-      "rationale": "Intrinsic meaning of reviewed composition source:normal blood counts.",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:breast_cancer",
-      "source_concept": null,
-      "source_value": null,
-      "derivation": {
-        "action": "deterministic_validation",
-        "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-        "evidence": "normal blood counts and organ function",
-        "reason": "Intrinsic meaning of reviewed composition source:normal blood counts.",
-        "source_fact_ids": [],
-        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
-      },
-      "establishment": "derived",
-      "validation": "supported",
-      "treatment_status": null,
-      "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-      "documentation_date": null,
-      "date_evidence": "normal blood\ncounts and organ function",
-      "temporal_role": "assessment",
-      "source_frame_ref": "frame-b9d194526ca07c957b",
-      "treatment_period": null,
-      "assessment_ref": null,
-      "specimen_ref": null,
-      "course_ref": null,
-      "occurrence_ref": null,
-      "concept_ref": {
-        "category": "organ_function",
-        "node": "bone_marrow_function",
-        "axis": "results",
-        "state": "adequate"
-      },
-      "line_number": null,
-      "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-b9d194526ca07c957b"
-        },
-        "validation_method": "deterministic_validation"
-      },
-      "relative_timing": [],
-      "duration": null,
-      "therapy_evidence": null,
-      "fact_id": "fact-b94fa86040a8cd12"
-    },
-    {
+      "document_sequence": 7,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "organ_function",
@@ -1071,7 +950,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "normal blood counts and organ function",
+      "evidence": "normal blood counts",
       "rationale": "Intrinsic meaning of reviewed composition source:normal blood counts.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
@@ -1080,7 +959,7 @@
       "derivation": {
         "action": "deterministic_validation",
         "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-        "evidence": "normal blood counts and organ function",
+        "evidence": "normal blood counts",
         "reason": "Intrinsic meaning of reviewed composition source:normal blood counts.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
@@ -1090,7 +969,7 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "normal blood\ncounts and organ function",
+      "date_evidence": "normal blood\ncounts",
       "temporal_role": "assessment",
       "source_frame_ref": "frame-b9d194526ca07c957b",
       "treatment_period": null,
@@ -1106,17 +985,72 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-b9d194526ca07c957b"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-bebc0c21194b8898"
+      "fact_id": "fact-d32da4ee6df43af8"
     },
     {
+      "document_sequence": 7,
+      "sequence_chunk": null,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "organ_function",
+      "term": "adequate bone marrow function",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "normal blood counts",
+      "rationale": "Intrinsic meaning of reviewed composition source:normal blood counts.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": {
+        "action": "deterministic_validation",
+        "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
+        "evidence": "normal blood counts",
+        "reason": "Intrinsic meaning of reviewed composition source:normal blood counts.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "normal blood\ncounts",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-b9d194526ca07c957b",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "organ_function",
+        "node": "bone_marrow_function",
+        "axis": "results",
+        "state": "adequate"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {},
+        "validation_method": "deterministic_validation"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-48f70733c85f93b0"
+    },
+    {
+      "document_sequence": 7,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "organ_function",
@@ -1127,7 +1061,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "normal blood counts and organ function",
-      "rationale": "Normal organ function supports adequate organ function.",
+      "rationale": "“Normal ... organ function” supports adequate organ function.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -1154,9 +1088,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-b9d194526ca07c957b"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -1165,6 +1097,8 @@
       "fact_id": "fact-6b1072469b43b215"
     },
     {
+      "document_sequence": 8,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "performance",
@@ -1210,9 +1144,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-b2ce75bf9305c71edb"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -1221,6 +1153,8 @@
       "fact_id": "fact-38bb7fd96a7e6de9"
     },
     {
+      "document_sequence": 2,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "solid_tumor_extent",
@@ -1230,8 +1164,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Breast MRI confirmed locally advanced disease with skin infiltration",
-      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "evidence": "Breast MRI confirmed locally advanced disease with skin infiltration but no clear chest wall invasion.",
+      "rationale": "Breast MRI explicitly “confirmed locally advanced disease.”",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -1242,7 +1176,7 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "Breast MRI confirmed locally advanced\ndisease with skin infiltration",
+      "date_evidence": "Breast MRI confirmed locally advanced\ndisease with skin infiltration but no clear chest wall invasion.",
       "temporal_role": "assessment",
       "source_frame_ref": "frame-4632e96116e5b12399",
       "treatment_period": null,
@@ -1258,17 +1192,17 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-4632e96116e5b12399"
-        },
-        "validation_method": "deterministic_validation"
+        "proposed_temporal": {},
+        "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-aa76ec6bf916c11e"
+      "fact_id": "fact-6450740c579a2372"
     },
     {
+      "document_sequence": 3,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "solid_tumor_extent",
@@ -1279,7 +1213,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Staging with CT of the chest, abdomen, and pelvis as well as bone scan showed no evidence of distant metastases.",
-      "rationale": "Staging imaging explicitly showed no evidence of distant metastases.",
+      "rationale": "Staging imaging showed “no evidence of distant metastases.”",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -1306,9 +1240,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-746917adaa9132b0fe"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -1317,6 +1249,8 @@
       "fact_id": "fact-f9dd68752c298e86"
     },
     {
+      "document_sequence": 5,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "solid_tumor_extent",
@@ -1327,7 +1261,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Biopsy of an axillary lymph node confirmed metastatic involvement.",
-      "rationale": "For the documented breast cancer, biopsy-confirmed metastatic involvement of an axillary lymph node supports positive regional nodes.",
+      "rationale": "“Biopsy of an axillary lymph node confirmed metastatic involvement”; an axillary node is regional to the documented breast cancer.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -1336,7 +1270,7 @@
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
         "evidence": "Biopsy of an axillary lymph node confirmed metastatic involvement.",
-        "reason": "For the documented breast cancer, biopsy-confirmed metastatic involvement of an axillary lymph node supports positive regional nodes.",
+        "reason": "“Biopsy of an axillary lymph node confirmed metastatic involvement”; an axillary node is regional to the documented breast cancer.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -1361,9 +1295,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-b51b12657a40fd222c"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -1372,6 +1304,8 @@
       "fact_id": "fact-13c1784c241f7ff2"
     },
     {
+      "document_sequence": 8,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "stages",
@@ -1409,9 +1343,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-bc9af582a4dc141f35"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -1420,6 +1352,8 @@
       "fact_id": "fact-9c02523fb4e850da"
     },
     {
+      "document_sequence": 4,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapies",
@@ -1457,9 +1391,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-85c308df95071aee11"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -1468,6 +1400,8 @@
       "fact_id": "fact-feff9b5b29a94022"
     },
     {
+      "document_sequence": 5,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapies",
@@ -1505,9 +1439,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-b51b12657a40fd222c"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -1516,6 +1448,8 @@
       "fact_id": "fact-bc2801bc02065ba4"
     },
     {
+      "document_sequence": 3,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "ajcc_m",
@@ -1562,9 +1496,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-746917adaa9132b0fe"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -1575,23 +1507,9 @@
   ],
   "cancer_contexts": [
     {
-      "temporal_evidence": [
-        {
-          "kind": "unknown",
-          "role": "diagnosis",
-          "value": null,
-          "start": null,
-          "end": null,
-          "relation": null,
-          "anchor_kind": null,
-          "anchor_evidence": null,
-          "anchor_source_ref": null,
-          "anchor_boundary": null,
-          "offset": null,
-          "approximate": false,
-          "evidence": "newly diagnosed invasive ductal\ncarcinoma of the left breast"
-        }
-      ],
+      "document_sequence": 4,
+      "sequence_chunk": null,
+      "temporal_evidence": [],
       "context_ref": "cancer:breast_cancer",
       "cancer_term": "Breast Cancer",
       "episode_key": null,
@@ -1602,24 +1520,10 @@
   ],
   "future_treatment_mentions": [
     {
+      "document_sequence": 9,
+      "sequence_chunk": null,
       "temporal_resolution": {},
-      "temporal_evidence": [
-        {
-          "kind": "unknown",
-          "role": "intended",
-          "value": null,
-          "start": null,
-          "end": null,
-          "relation": null,
-          "anchor_kind": null,
-          "anchor_evidence": null,
-          "anchor_source_ref": null,
-          "anchor_boundary": null,
-          "offset": null,
-          "approximate": false,
-          "evidence": "consideration of genetic testing\nand clinical trial participation"
-        }
-      ],
+      "temporal_evidence": [],
       "status": "under consideration",
       "line_of_therapy": "unknown",
       "line_number": null,
@@ -1636,12 +1540,12 @@
       "fhir_path": "PlainTextDocument.text",
       "cancer_context_ref": "cancer:breast_cancer",
       "validation": "supported",
-      "establishment": "direct",
+      "establishment": "derived",
       "qualifier_verdicts": {
         "status:under consideration": {
           "validation": "supported",
           "establishment": "direct",
-          "reason": "The patient-specific statement explicitly considers clinical trial participation; it does not claim participation has begun.",
+          "reason": "Clinical trial participation is explicitly under consideration for this patient.",
           "date_validation": null,
           "source_value_validation": null
         },
@@ -1659,8 +1563,8 @@
         },
         "relationship:single": {
           "validation": "supported",
-          "establishment": "direct",
-          "reason": "Clinical trial participation is the sole treatment option in this proposal; genetic testing is a separate consideration, not another therapy.",
+          "establishment": "derived",
+          "reason": "Clinical trial participation is the only treatment-related option in this mention; genetic testing is not a concurrent therapy.",
           "date_validation": null,
           "source_value_validation": null
         }
@@ -1673,9 +1577,7 @@
           "clinical trial"
         ],
         "drug_or_regimen_mentions": [],
-        "intent_labels": [
-          "unknown"
-        ],
+        "intent_labels": [],
         "concepts": [
           {
             "group": "therapies",
@@ -1722,24 +1624,10 @@
       "context_evidence": []
     },
     {
+      "document_sequence": 9,
+      "sequence_chunk": null,
       "temporal_resolution": {},
-      "temporal_evidence": [
-        {
-          "kind": "unknown",
-          "role": "intended",
-          "value": null,
-          "start": null,
-          "end": null,
-          "relation": null,
-          "anchor_kind": null,
-          "anchor_evidence": null,
-          "anchor_source_ref": null,
-          "anchor_boundary": null,
-          "offset": null,
-          "approximate": false,
-          "evidence": "we are referring her for initiation of neoadjuvant systemic\ntherapy"
-        }
-      ],
+      "temporal_evidence": [],
       "status": "planned",
       "line_of_therapy": "unknown",
       "line_number": null,
@@ -1756,12 +1644,12 @@
       "fhir_path": "PlainTextDocument.text",
       "cancer_context_ref": "cancer:breast_cancer",
       "validation": "supported",
-      "establishment": "direct",
+      "establishment": "derived",
       "qualifier_verdicts": {
         "status:planned": {
           "validation": "supported",
           "establishment": "direct",
-          "reason": "The referral for initiation supports planned systemic therapy, explicitly in the neoadjuvant setting. The context states that no oncologic treatment has yet been received.",
+          "reason": "The referral for initiation of neoadjuvant systemic therapy states a future treatment plan, not treatment already received.",
           "date_validation": null,
           "source_value_validation": null
         },
@@ -1785,8 +1673,8 @@
         },
         "relationship:single": {
           "validation": "supported",
-          "establishment": "direct",
-          "reason": "This proposal names one therapy, systemic therapy. Neoadjuvant describes its treatment setting, not an additional therapy.",
+          "establishment": "derived",
+          "reason": "The mention identifies one systemic therapy option; neoadjuvant describes its setting, not a second therapy.",
           "date_validation": null,
           "source_value_validation": null
         }
@@ -1799,14 +1687,12 @@
           "systemic therapy"
         ],
         "drug_or_regimen_mentions": [],
-        "intent_labels": [
-          "unknown"
-        ],
+        "intent_labels": [],
         "concepts": [
           {
             "group": "therapies",
             "term": "systemic therapy",
-            "evidence": "initiation of neoadjuvant systemic\ntherapy",
+            "evidence": "referring her for initiation of neoadjuvant systemic\ntherapy",
             "concept_ref": {
               "category": "therapies",
               "node": "systemic_therapy",
@@ -1819,7 +1705,7 @@
           {
             "group": "treatment_setting",
             "term": "neoadjuvant setting",
-            "evidence": "initiation of neoadjuvant systemic\ntherapy",
+            "evidence": "referring her for initiation of neoadjuvant systemic\ntherapy",
             "concept_ref": {
               "category": "treatment_setting",
               "node": "neoadjuvant_setting",
@@ -1838,7 +1724,7 @@
         {
           "group": "therapies",
           "term": "systemic therapy",
-          "evidence": "initiation of neoadjuvant systemic\ntherapy",
+          "evidence": "referring her for initiation of neoadjuvant systemic\ntherapy",
           "concept_ref": {
             "category": "therapies",
             "node": "systemic_therapy",
@@ -1853,7 +1739,7 @@
         {
           "group": "treatment_setting",
           "term": "neoadjuvant setting",
-          "evidence": "initiation of neoadjuvant systemic\ntherapy",
+          "evidence": "referring her for initiation of neoadjuvant systemic\ntherapy",
           "concept_ref": {
             "category": "treatment_setting",
             "node": "neoadjuvant_setting",
@@ -1880,6 +1766,8 @@
   "treatment_counts": [],
   "measurements": [
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_resolution": {},
       "temporal_evidence": [],
       "name": "irregular mass",
@@ -1911,6 +1799,8 @@
       "measurement_id": "measurement-880cdba339cd931a"
     },
     {
+      "document_sequence": 4,
+      "sequence_chunk": null,
       "temporal_resolution": {},
       "temporal_evidence": [],
       "name": "grade",
@@ -1938,6 +1828,8 @@
       "measurement_id": "measurement-b46f255f449cb320"
     },
     {
+      "document_sequence": 4,
+      "sequence_chunk": null,
       "temporal_resolution": {},
       "temporal_evidence": [],
       "name": "Nottingham score",
@@ -1974,6 +1866,7 @@
       "source_order": 0,
       "encounter_refs": [],
       "reason_refs": [],
+      "resource_links": {},
       "quote_positions": {
         "52-year-old": [
           10
@@ -1990,8 +1883,8 @@
         "Staging with CT of the chest, abdomen, and pelvis as well as bone scan showed no evidence of distant metastases.": [
           588
         ],
-        "estrogen receptor positivity (90%)": [
-          930
+        "strong estrogen receptor positivity (90%)": [
+          923
         ],
         "progesterone receptor positivity (60%)": [
           969
@@ -2002,7 +1895,7 @@
         "The proliferation index (Ki-67) is approximately 35%.": [
           1055
         ],
-        "hormone receptor–positive, HER2-negative stage IIIB breast cancer": [
+        "hormone receptor–positive": [
           1413
         ],
         "locally advanced, hormone receptor–positive, HER2-negative stage IIIB breast cancer": [
@@ -2011,14 +1904,17 @@
         "newly diagnosed invasive ductal carcinoma of the left breast": [
           44
         ],
-        "core needle biopsy revealed invasive ductal carcinoma": [
-          735
+        "invasive ductal carcinoma of the left breast": [
+          60
         ],
-        "CA 15-3 is mildly elevated at 38 U/mL.": [
+        "CA 15-3 is mildly elevated at 38 U/mL": [
           1206
         ],
         "The patient has not yet received any oncologic treatment.": [
           1314
+        ],
+        "normal blood counts": [
+          1166
         ],
         "normal blood counts and organ function": [
           1166
@@ -2026,7 +1922,7 @@
         "Her performance status is ECOG 1.": [
           318
         ],
-        "Breast MRI confirmed locally advanced disease with skin infiltration": [
+        "Breast MRI confirmed locally advanced disease with skin infiltration but no clear chest wall invasion.": [
           485
         ],
         "Biopsy of an axillary lymph node confirmed metastatic involvement.": [
@@ -2044,8 +1940,8 @@
         "we are referring her for initiation of neoadjuvant systemic therapy": [
           1480
         ],
-        "initiation of neoadjuvant systemic therapy": [
-          1505
+        "referring her for initiation of neoadjuvant systemic therapy": [
+          1487
         ],
         "a 5.8 cm irregular mass in the left breast": [
           405
@@ -2065,9 +1961,6 @@
         "Imaging with mammography and ultrasound demonstrated a 5.8 cm irregular mass in the left breast and suspicious axillary lymph nodes.": [
           352
         ],
-        "Breast MRI confirmed locally advanced disease with skin infiltration but no clear chest wall invasion.": [
-          485
-        ],
         "Histopathological evaluation from core needle biopsy revealed invasive ductal carcinoma, grade 3 (Nottingham score 8/9).": [
           701
         ],
@@ -2076,6 +1969,9 @@
         ],
         "Laboratory investigations are largely unremarkable, with normal blood counts and organ function": [
           1109
+        ],
+        "CA 15-3 is mildly elevated at 38 U/mL.": [
+          1206
         ],
         "No germline or somatic molecular testing has been performed to date.": [
           1245
@@ -2447,11 +2343,11 @@
       "document_model_name": "gpt-6-sol",
       "document_model_reasoning_effort": "xhigh",
       "screen_cancer_text_model_name": "gpt-6-luna",
-      "screen_cancer_text_model_reasoning_effort": "xhigh",
+      "screen_cancer_text_model_reasoning_effort": "medium",
       "screen_cancer_text_batch_max_items": 20,
       "screen_cancer_text_batch_max_chars": 12000,
       "structured_model_name": "gpt-6-sol",
-      "structured_model_reasoning_effort": "xhigh",
+      "structured_model_reasoning_effort": "medium",
       "allow_interpretation": true,
       "enable_document_llm": true,
       "enable_semantic_verification": true,
@@ -2459,8 +2355,10 @@
       "enable_cancer_text_screening_regex": true,
       "enable_cancer_text_screening_llm": true,
       "enable_structured_llm": true,
-      "document_llm_workers": 4,
-      "document_batch_max_items": 1,
+      "document_llm_workers": 8,
+      "document_batch_max_items": 4,
+      "document_batch_max_note_chars": 1500,
+      "document_llm_only_batch_max_items": 6,
       "document_batch_max_chars": 12000,
       "document_max_chars": 0,
       "document_chunk_chars": 12000,
@@ -2475,45 +2373,45 @@
   "llm_usage": {
     "total": {
       "calls": 3,
-      "input_tokens": 81167,
-      "cached_input_tokens": 61845,
-      "uncached_input_tokens": 19322,
-      "output_tokens": 17849,
-      "total_tokens": 99016,
-      "time_elapsed": 134.2,
-      "estimated_cost_usd": 0.2382195,
+      "input_tokens": 74095,
+      "cached_input_tokens": 60547,
+      "uncached_input_tokens": 13548,
+      "output_tokens": 16547,
+      "total_tokens": 90642,
+      "time_elapsed": 102.3,
+      "estimated_cost_usd": 0.2112164,
       "cost_estimate_available": true,
-      "known_cost_usd": 0.2382195,
+      "known_cost_usd": 0.2112164,
       "unpriced_calls": 0,
-      "clock_time_elapsed": 135.4
+      "clock_time_elapsed": 103.2
     },
     "by_model": {
       "gpt-6-sol": {
         "calls": 3,
-        "input_tokens": 81167,
-        "cached_input_tokens": 61845,
-        "uncached_input_tokens": 19322,
-        "output_tokens": 17849,
-        "total_tokens": 99016,
-        "time_elapsed": 134.2,
-        "estimated_cost_usd": 0.2382195,
+        "input_tokens": 74095,
+        "cached_input_tokens": 60547,
+        "uncached_input_tokens": 13548,
+        "output_tokens": 16547,
+        "total_tokens": 90642,
+        "time_elapsed": 102.3,
+        "estimated_cost_usd": 0.2112164,
         "cost_estimate_available": true,
-        "known_cost_usd": 0.2382195,
+        "known_cost_usd": 0.2112164,
         "unpriced_calls": 0
       }
     },
     "provider": "openai",
     "this_run": {
       "calls": 3,
-      "input_tokens": 81167,
-      "cached_input_tokens": 61845,
-      "uncached_input_tokens": 19322,
-      "output_tokens": 17849,
-      "total_tokens": 99016,
-      "time_elapsed": 134.2,
-      "estimated_cost_usd": 0.2382195,
+      "input_tokens": 74095,
+      "cached_input_tokens": 60547,
+      "uncached_input_tokens": 13548,
+      "output_tokens": 16547,
+      "total_tokens": 90642,
+      "time_elapsed": 102.3,
+      "estimated_cost_usd": 0.2112164,
       "cost_estimate_available": true,
-      "known_cost_usd": 0.2382195,
+      "known_cost_usd": 0.2112164,
       "unpriced_calls": 0
     },
     "checkpoint_reuse": {

@@ -1,5 +1,6 @@
 age	70 <= age < 80
 ajcc_m	cM0
+ajcc_m	M0
 broad_disease_stage	early stage
 cancers	Non-Small Cell Lung Cancer
 disease_status	newly diagnosed disease
@@ -18,8 +19,10 @@ organ_function	adequate renal function
 residual_disease	no residual disease
 solid_tumor_extent	no distant metastases
 stages	Stage IIB
+therapies	cancer surgery
 therapies	complete resection
 therapies	R0 resection
+therapies	tumor resection
 treatment_intent	curative intent
 treatment_setting	adjuvant setting
 proposed_therapies:

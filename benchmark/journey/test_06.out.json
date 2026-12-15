@@ -3,13 +3,20 @@
   "bundle_path": "textfiles/test_06.txt",
   "input_type": "plain_text",
   "run_time": "2026-11-02T20:54:19Z",
-  "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+  "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
   "journey_schema_version": "oncojourney/2",
   "journey_rules": {
+    "temporal_object_literal": "Use the extracted calendar date or endpoints with their stated roles.",
+    "temporal_object": "Resolve one source-connected anchor and preserve unknown calendar time.",
+    "direct_calendar_offset": "Derive conservative bounds from one literal anchor and a stated non-approximate offset.",
+    "explicit_relative_time": "Preserve supported order without manufacturing a calendar date.",
+    "transitive_order": "Compose whole-event before/after order with all supporting source facts. Keep offsets and boundaries separate.",
+    "calendar_units": "Month/year windows use anchored calendar arithmetic, with target month-end clamping.",
     "structured_time": "Retain structured clinical time, independently of documentation time.",
-    "literal_time": "Use a single dated source observation; keep explicit start/end roles.",
-    "adjacent_header": "A pure date heading may date the observation immediately after it.",
-    "unknown_time": "Otherwise leave clinical time unknown; retain the source fact.",
+    "extracted_time": "Keep the extracted clinical date or period at its source precision.",
+    "excluded_time": "Preserve the source verdict, intended dates and uncertainty outside established clinical time.",
+    "conflicting_literal_objects": "Leave contradictory calendar evidence unresolved.",
+    "unknown_time": "Otherwise leave clinical time unknown and retain the source fact.",
     "source_group": "Group treatment only inside the same quoted course/component.",
     "source_member_time": "A group can reuse the identical explicit time of all its members.",
     "source_observation": "Separate dated observations never merge through a repeated drug name.",
@@ -22,229 +29,222 @@
     {
       "rule": "unknown_time",
       "source_fact_ids": [
+        "fact-c158a2facd287726"
+      ],
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
+    },
+    {
+      "rule": "unknown_time",
+      "source_fact_ids": [
         "fact-9f2f9291c6fafa52"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
-    },
-    {
-      "rule": "unknown_time",
-      "source_fact_ids": [
-        "fact-ecb28c41c1bf537b"
-      ],
-      "reason": "No established source time.",
-      "result": "unknown"
-    },
-    {
-      "rule": "unknown_time",
-      "source_fact_ids": [
-        "fact-de170c5d94e19840"
-      ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-ada209e24ed9ed0b"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
-        "fact-a531fcaa0dc3f928"
+        "fact-8973b4bb8e4e3713"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-9b3a2609bf1a3587"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-5b3318808e57e79d"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-bdb5d68cd5c4b495"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-b715439a11315d84"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-161de7db67d1d0fa"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-59d6f0d801e8f817"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-08e81f717916b238"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-426c74f25c7ba7fa"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-4a73756ae7d7b034"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-dd48f9135fb254cb"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-7e15398702388b0b"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-cc742812c57635b8"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-98d8364726b50735"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
-    },
-    {
-      "rule": "unknown_time",
-      "source_fact_ids": [
-        "fact-be2b9907d73b9115"
-      ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-a60f48e10e048734"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-f10bc0f7ca9c7b84"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-51ca18c8ff91ec8f"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-7858d0b9c852fa75"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-749b18add3396f5d"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-8fb2053779715def"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-3b86576c582dc0c4"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-b4fd5c43aec363fe"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-cb6445271f72e7e4"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
+    },
+    {
+      "rule": "unknown_time",
+      "source_fact_ids": [
+        "fact-da1a4d94eddad13c"
+      ],
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     }
   ],
   "journey_relations": [],
+  "temporal_relations": [],
   "source_documents": [
     {
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
@@ -254,6 +254,7 @@
   "source_frames": [],
   "facts": [
     {
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "age",
       "term": "50 <= age < 60",
@@ -299,17 +300,19 @@
       "fact_id": "fact-12ce6fd2b70bfe83"
     },
     {
+      "document_sequence": 2,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "ajcc_m",
       "term": "M0",
       "source": "document",
       "evidence": "Staging with CT of the chest, abdomen, and pelvis as well as bone scan showed no evidence of distant metastases.",
-      "rationale": "established by scoped catalog relationships",
+      "rationale": "Unprefixed classification established by the reviewed AJCC TNM hierarchy.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "derivation": {
         "action": "catalog_implication",
-        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
         "rule_ids": [
           "a8d979bc7d816485"
         ],
@@ -320,7 +323,7 @@
       "establishment": "derived",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "Staging\nwith CT of the chest, abdomen, and pelvis as well as bone scan showed no\nevidence of distant metastases.",
       "concept_ref": {
         "category": "ajcc_m",
         "node": "m0",
@@ -337,6 +340,8 @@
       "fact_id": "fact-c158a2facd287726"
     },
     {
+      "document_sequence": 2,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "ajcc_m",
       "term": "cM0",
@@ -356,7 +361,7 @@
       "establishment": "derived",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "Staging\nwith CT of the chest, abdomen, and pelvis as well as bone scan showed no\nevidence of distant metastases.",
       "concept_ref": {
         "category": "ajcc_m",
         "node": "cm0",
@@ -373,110 +378,8 @@
       "fact_id": "fact-9f2f9291c6fafa52"
     },
     {
-      "polarity": "positive",
-      "group": "ajcc_t",
-      "term": "T4",
-      "source": "document",
-      "evidence": "She initially presented with a progressively enlarging breast mass over approximately four months, associated with skin changes including erythema and peau d’orange",
-      "rationale": "established by scoped catalog relationships",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:breast_cancer",
-      "derivation": {
-        "action": "catalog_implication",
-        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
-        "rule_ids": [
-          "76bbf25a6f56da69"
-        ],
-        "source_fact_ids": [
-          "fact-ecb28c41c1bf537b"
-        ]
-      },
-      "establishment": "derived",
-      "validation": "supported",
-      "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-      "temporal_role": "unknown",
-      "concept_ref": {
-        "category": "ajcc_t",
-        "node": "t4",
-        "axis": "terms",
-        "state": "t4"
-      },
-      "qualifiers": {
-        "validation_method": "deterministic_validation",
-        "inference_context": " She initially presented with a progressively enlarging breast mass over approximately four months, associated with skin changes including erythema and peau d’orange, as well as palpable axillary lymphadenopathy",
-        "journey_time": {
-          "rule": "unknown_time"
-        }
-      },
-      "relative_timing": [],
-      "fact_id": "fact-70df734e7768580e"
-    },
-    {
-      "polarity": "positive",
-      "group": "ajcc_t",
-      "term": "cT4",
-      "source": "document",
-      "evidence": "She initially presented with a progressively enlarging breast mass over approximately four months, associated with skin changes including erythema and peau d’orange",
-      "rationale": "Quoted evidence independently supports the broader category; the subtype remains unestablished.",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:breast_cancer",
-      "derivation": {
-        "action": "deterministic_validation",
-        "reason": "Quoted evidence independently supports the broader category; the subtype remains unestablished.",
-        "source_fact_ids": [],
-        "refined_proposal_fact_id": "fact-de170c5d94e19840",
-        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c"
-      },
-      "establishment": "derived",
-      "validation": "supported",
-      "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-      "temporal_role": "unknown",
-      "concept_ref": {
-        "category": "ajcc_t",
-        "node": "ct4",
-        "axis": "terms",
-        "state": "ct4"
-      },
-      "qualifiers": {
-        "validation_method": "deterministic_validation",
-        "inference_context": " She initially presented with a progressively enlarging breast mass over approximately four months, associated with skin changes including erythema and peau d’orange, as well as palpable axillary lymphadenopathy",
-        "journey_time": {
-          "rule": "unknown_time"
-        }
-      },
-      "relative_timing": [],
-      "fact_id": "fact-ecb28c41c1bf537b"
-    },
-    {
-      "polarity": "positive",
-      "group": "ajcc_t",
-      "term": "cT4b",
-      "source": "document",
-      "evidence": "She initially presented with a progressively enlarging breast mass over approximately four months, associated with skin changes including erythema and peau d’orange",
-      "rationale": "Peau d’orange and skin infiltration may support cT4, but inferred cT4b requires documented non-inflammatory classification. None is provided.",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:breast_cancer",
-      "establishment": "derived",
-      "validation": "unsupported",
-      "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-      "temporal_role": "unknown",
-      "concept_ref": {
-        "category": "ajcc_t",
-        "node": "ct4b",
-        "axis": "terms",
-        "state": "ct4b"
-      },
-      "qualifiers": {
-        "validation_method": "semantic_verification",
-        "inference_context": " She initially presented with a progressively enlarging breast mass over approximately four months, associated with skin changes including erythema and peau d’orange, as well as palpable axillary lymphadenopathy",
-        "journey_time": {
-          "rule": "unknown_time"
-        }
-      },
-      "relative_timing": [],
-      "fact_id": "fact-de170c5d94e19840"
-    },
-    {
+      "document_sequence": 3,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "biomarkers",
       "term": "ER positive",
@@ -500,7 +403,7 @@
       "establishment": "direct",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "Immunohistochemistry demonstrated strong estrogen receptor positivity (90%)",
       "concept_ref": {
         "category": "biomarkers",
         "node": "er",
@@ -518,26 +421,37 @@
       "fact_id": "fact-ada209e24ed9ed0b"
     },
     {
+      "document_sequence": 3,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "biomarkers",
       "term": "HER2 expression low",
       "source": "document",
       "evidence": "HER2 negativity (IHC 1+, FISH negative)",
-      "rationale": "HER2 IHC 1+ with negative FISH supports the HER2-low expression category in breast cancer.",
+      "rationale": "“IHC 1+, FISH negative” meets the breast-cancer HER2-low expression classification; HER2-negative status does not mean zero expression.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
+      "source_value": {
+        "type": "String",
+        "value": "1+",
+        "codings": [],
+        "text": "1+",
+        "reference_ranges": []
+      },
       "derivation": {
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
         "evidence": "HER2 negativity (IHC 1+, FISH negative)",
-        "reason": "HER2 IHC 1+ with negative FISH supports the HER2-low expression category in breast cancer.",
+        "reason": "“IHC 1+, FISH negative” meets the breast-cancer HER2-low expression classification; HER2-negative status does not mean zero expression.",
         "source_fact_ids": [],
-        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c"
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
       "establishment": "derived",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "HER2 negativity (IHC 1+,\nFISH negative)",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-1802b85d5245938496",
       "concept_ref": {
         "category": "biomarkers",
         "node": "her2_expression",
@@ -545,15 +459,20 @@
         "state": "low"
       },
       "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-1802b85d5245938496"
+        },
         "validation_method": "semantic_verification",
         "journey_time": {
           "rule": "unknown_time"
         }
       },
       "relative_timing": [],
-      "fact_id": "fact-a531fcaa0dc3f928"
+      "fact_id": "fact-8973b4bb8e4e3713"
     },
     {
+      "document_sequence": 3,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "biomarkers",
       "term": "HER2 status negative",
@@ -565,7 +484,7 @@
       "establishment": "direct",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "HER2 negativity (IHC 1+,\nFISH negative)",
       "concept_ref": {
         "category": "biomarkers",
         "node": "her2_status",
@@ -582,6 +501,8 @@
       "fact_id": "fact-9b3a2609bf1a3587"
     },
     {
+      "document_sequence": 3,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "biomarkers",
       "term": "HR positive",
@@ -593,7 +514,7 @@
       "establishment": "direct",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "hormone receptor–positive, HER2-negative stage IIIB\nbreast cancer",
       "concept_ref": {
         "category": "biomarkers",
         "node": "hr",
@@ -610,6 +531,8 @@
       "fact_id": "fact-5b3318808e57e79d"
     },
     {
+      "document_sequence": 3,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "biomarkers",
       "term": "Ki-67 expression high",
@@ -641,7 +564,7 @@
       "establishment": "derived",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "The proliferation index (Ki-67) is approximately 35%.",
       "concept_ref": {
         "category": "biomarkers",
         "node": "ki_67",
@@ -659,6 +582,8 @@
       "fact_id": "fact-bdb5d68cd5c4b495"
     },
     {
+      "document_sequence": 3,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "biomarkers",
       "term": "No HER2 amplification detected",
@@ -678,7 +603,7 @@
       "establishment": "derived",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "HER2 negativity (IHC 1+,\nFISH negative)",
       "concept_ref": {
         "category": "biomarkers",
         "node": "erbb2_amplification",
@@ -695,6 +620,8 @@
       "fact_id": "fact-b715439a11315d84"
     },
     {
+      "document_sequence": 3,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "biomarkers",
       "term": "PR positive",
@@ -718,7 +645,7 @@
       "establishment": "direct",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "progesterone receptor positivity (60%)",
       "concept_ref": {
         "category": "biomarkers",
         "node": "pr",
@@ -736,6 +663,8 @@
       "fact_id": "fact-161de7db67d1d0fa"
     },
     {
+      "document_sequence": 4,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "broad_disease_stage",
       "term": "advanced stage",
@@ -755,7 +684,7 @@
       "establishment": "derived",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "Given the diagnosis\nof locally advanced, hormone receptor–positive, HER2-negative stage IIIB\nbreast cancer",
       "concept_ref": {
         "category": "broad_disease_stage",
         "node": "broad_disease_stage",
@@ -772,6 +701,8 @@
       "fact_id": "fact-59d6f0d801e8f817"
     },
     {
+      "document_sequence": 2,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "cancers",
       "term": "Breast Cancer",
@@ -783,7 +714,7 @@
       "establishment": "direct",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "newly diagnosed invasive ductal\ncarcinoma of the left breast",
       "concept_ref": {
         "category": "cancers",
         "node": "breast_cancer",
@@ -800,6 +731,8 @@
       "fact_id": "fact-08e81f717916b238"
     },
     {
+      "document_sequence": 2,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "cancers",
       "term": "Solid Tumor",
@@ -810,7 +743,7 @@
       "cancer_context_ref": "cancer:breast_cancer",
       "derivation": {
         "action": "catalog_implication",
-        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
         "rule_ids": [
           "9518dd44ea8cfedc"
         ],
@@ -821,7 +754,7 @@
       "establishment": "derived",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "newly diagnosed invasive ductal\ncarcinoma of the left breast",
       "concept_ref": {
         "category": "cancers",
         "node": "solid_tumor",
@@ -838,6 +771,8 @@
       "fact_id": "fact-c15dc38ec3c80f94"
     },
     {
+      "document_sequence": 2,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "disease_status",
       "term": "newly diagnosed disease",
@@ -849,7 +784,7 @@
       "establishment": "direct",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "newly diagnosed invasive ductal\ncarcinoma of the left breast",
       "concept_ref": {
         "category": "disease_status",
         "node": "disease_status",
@@ -866,6 +801,7 @@
       "fact_id": "fact-426c74f25c7ba7fa"
     },
     {
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "gender",
       "term": "female",
@@ -892,6 +828,8 @@
       "fact_id": "fact-99b0429470af07a9"
     },
     {
+      "document_sequence": 2,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "histologic_invasiveness",
       "term": "invasive",
@@ -903,7 +841,7 @@
       "establishment": "direct",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "Histopathological evaluation from core\nneedle biopsy revealed invasive ductal carcinoma, grade 3 (Nottingham score\n8/9).",
       "specimen_ref": "PlainTextDocument/test_06:PlainTextDocument.text#62b7ce0b246c0d5e",
       "concept_ref": {
         "category": "histologic_invasiveness",
@@ -921,6 +859,8 @@
       "fact_id": "fact-4a73756ae7d7b034"
     },
     {
+      "document_sequence": 2,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "histologies",
       "term": "carcinoma",
@@ -932,7 +872,7 @@
       "establishment": "direct",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "Histopathological evaluation from core\nneedle biopsy revealed invasive ductal carcinoma, grade 3 (Nottingham score\n8/9).",
       "specimen_ref": "PlainTextDocument/test_06:PlainTextDocument.text#62b7ce0b246c0d5e",
       "concept_ref": {
         "category": "histologies",
@@ -950,6 +890,8 @@
       "fact_id": "fact-dd48f9135fb254cb"
     },
     {
+      "document_sequence": 2,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "histologies",
       "term": "epithelial",
@@ -960,7 +902,7 @@
       "cancer_context_ref": "cancer:breast_cancer",
       "derivation": {
         "action": "catalog_implication",
-        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
         "rule_ids": [
           "rule-eea37d36c45acf3b"
         ],
@@ -971,7 +913,7 @@
       "establishment": "derived",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "Histopathological evaluation from core\nneedle biopsy revealed invasive ductal carcinoma, grade 3 (Nottingham score\n8/9).",
       "specimen_ref": "PlainTextDocument/test_06:PlainTextDocument.text#62b7ce0b246c0d5e",
       "concept_ref": {
         "category": "histologies",
@@ -989,6 +931,8 @@
       "fact_id": "fact-58fe2be084c8f83d"
     },
     {
+      "document_sequence": 4,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "lab_values",
       "term": "CA 15-3 value reported",
@@ -1007,7 +951,7 @@
       "establishment": "direct",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "CA 15-3 is mildly elevated at 38 U/mL.",
       "concept_ref": {
         "category": "lab_values",
         "node": "ca_15_3",
@@ -1024,6 +968,8 @@
       "fact_id": "fact-7e15398702388b0b"
     },
     {
+      "document_sequence": 4,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "lines_of_therapy",
       "term": "untreated",
@@ -1035,7 +981,7 @@
       "establishment": "direct",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "The\npatient has not yet received any oncologic treatment.",
       "concept_ref": {
         "category": "lines_of_therapy",
         "node": "untreated",
@@ -1052,6 +998,8 @@
       "fact_id": "fact-cc742812c57635b8"
     },
     {
+      "document_sequence": 2,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "metastatic_sites",
       "term": "no bone metastases",
@@ -1071,7 +1019,7 @@
       "establishment": "derived",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "Staging\nwith CT of the chest, abdomen, and pelvis as well as bone scan showed no\nevidence of distant metastases.",
       "concept_ref": {
         "category": "metastatic_sites",
         "node": "bone_metastases",
@@ -1088,6 +1036,8 @@
       "fact_id": "fact-98d8364726b50735"
     },
     {
+      "document_sequence": 4,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "organ_function",
       "term": "adequate bone marrow function",
@@ -1097,17 +1047,19 @@
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "derivation": {
-        "action": "deterministic_validation",
-        "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-        "evidence": "normal blood counts and organ function",
-        "reason": "Intrinsic meaning of reviewed composition source:normal blood counts.",
-        "source_fact_ids": [],
-        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c"
+        "action": "source_composition",
+        "rule_ids": [
+          "source:normal blood counts"
+        ],
+        "source_fact_ids": [
+          "fact-a60f48e10e048734"
+        ],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
       "establishment": "derived",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "normal blood\ncounts and organ function",
       "concept_ref": {
         "category": "organ_function",
         "node": "bone_marrow_function",
@@ -1121,9 +1073,11 @@
         }
       },
       "relative_timing": [],
-      "fact_id": "fact-be2b9907d73b9115"
+      "fact_id": "fact-da1a4d94eddad13c"
     },
     {
+      "document_sequence": 4,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "organ_function",
       "term": "adequate hematologic function",
@@ -1143,7 +1097,7 @@
       "establishment": "derived",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "normal blood\ncounts and organ function",
       "concept_ref": {
         "category": "organ_function",
         "node": "hematologic_function",
@@ -1160,6 +1114,8 @@
       "fact_id": "fact-a60f48e10e048734"
     },
     {
+      "document_sequence": 4,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "organ_function",
       "term": "adequate organ function",
@@ -1171,7 +1127,7 @@
       "establishment": "direct",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "normal blood\ncounts and organ function",
       "concept_ref": {
         "category": "organ_function",
         "node": "organ_function",
@@ -1188,6 +1144,8 @@
       "fact_id": "fact-f10bc0f7ca9c7b84"
     },
     {
+      "document_sequence": 4,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "performance",
       "term": "ECOG 1",
@@ -1205,7 +1163,7 @@
       "establishment": "direct",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "Her performance status is ECOG 1.",
       "concept_ref": {
         "category": "performance",
         "node": "ecog",
@@ -1222,6 +1180,8 @@
       "fact_id": "fact-51ca18c8ff91ec8f"
     },
     {
+      "document_sequence": 1,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "solid_tumor_extent",
       "term": "locally advanced",
@@ -1233,7 +1193,7 @@
       "establishment": "direct",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "Breast MRI confirmed locally advanced\ndisease with skin infiltration but no clear chest wall invasion.",
       "concept_ref": {
         "category": "solid_tumor_extent",
         "node": "locally_advanced",
@@ -1250,6 +1210,8 @@
       "fact_id": "fact-7858d0b9c852fa75"
     },
     {
+      "document_sequence": 2,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "solid_tumor_extent",
       "term": "lymph node(s) positive",
@@ -1260,7 +1222,7 @@
       "cancer_context_ref": "cancer:breast_cancer",
       "derivation": {
         "action": "catalog_implication",
-        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
         "rule_ids": [
           "positive-nodes:regional_lymph_nodes"
         ],
@@ -1271,7 +1233,7 @@
       "establishment": "derived",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "Biopsy of an axillary lymph node confirmed metastatic involvement.",
       "specimen_ref": "PlainTextDocument/test_06:PlainTextDocument.text#4e374f993223a3b4",
       "concept_ref": {
         "category": "solid_tumor_extent",
@@ -1289,6 +1251,8 @@
       "fact_id": "fact-17bc875af966a290"
     },
     {
+      "document_sequence": 2,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "solid_tumor_extent",
       "term": "no distant metastases",
@@ -1300,7 +1264,7 @@
       "establishment": "direct",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "Staging\nwith CT of the chest, abdomen, and pelvis as well as bone scan showed no\nevidence of distant metastases.",
       "concept_ref": {
         "category": "solid_tumor_extent",
         "node": "distant_metastases",
@@ -1317,6 +1281,8 @@
       "fact_id": "fact-749b18add3396f5d"
     },
     {
+      "document_sequence": 2,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "solid_tumor_extent",
       "term": "regional lymph node(s) positive",
@@ -1336,7 +1302,7 @@
       "establishment": "derived",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "Biopsy of an axillary lymph node confirmed metastatic involvement.",
       "specimen_ref": "PlainTextDocument/test_06:PlainTextDocument.text#4e374f993223a3b4",
       "concept_ref": {
         "category": "solid_tumor_extent",
@@ -1354,6 +1320,8 @@
       "fact_id": "fact-8fb2053779715def"
     },
     {
+      "document_sequence": 4,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "stages",
       "term": "Stage III",
@@ -1364,7 +1332,7 @@
       "cancer_context_ref": "cancer:breast_cancer",
       "derivation": {
         "action": "catalog_implication",
-        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
         "rule_ids": [
           "rule-121cdf83689f9a0e"
         ],
@@ -1375,7 +1343,7 @@
       "establishment": "derived",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "locally advanced, hormone receptor–positive, HER2-negative stage IIIB\nbreast cancer",
       "concept_ref": {
         "category": "stages",
         "node": "stage_iii",
@@ -1392,6 +1360,8 @@
       "fact_id": "fact-5451400d14d85bc1"
     },
     {
+      "document_sequence": 4,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "stages",
       "term": "Stage IIIB",
@@ -1403,7 +1373,7 @@
       "establishment": "direct",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "locally advanced, hormone receptor–positive, HER2-negative stage IIIB\nbreast cancer",
       "concept_ref": {
         "category": "stages",
         "node": "stage_iiib",
@@ -1420,6 +1390,8 @@
       "fact_id": "fact-3b86576c582dc0c4"
     },
     {
+      "document_sequence": 2,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapies",
       "term": "biopsy",
@@ -1431,7 +1403,7 @@
       "establishment": "direct",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "Biopsy of an axillary lymph node confirmed metastatic involvement.",
       "specimen_ref": "PlainTextDocument/test_06:PlainTextDocument.text#4e374f993223a3b4",
       "concept_ref": {
         "category": "therapies",
@@ -1449,6 +1421,8 @@
       "fact_id": "fact-b4fd5c43aec363fe"
     },
     {
+      "document_sequence": 2,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapies",
       "term": "biopsy",
@@ -1460,7 +1434,7 @@
       "establishment": "direct",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "Histopathological evaluation from core\nneedle biopsy revealed invasive ductal carcinoma, grade 3 (Nottingham score\n8/9).",
       "specimen_ref": "PlainTextDocument/test_06:PlainTextDocument.text#62b7ce0b246c0d5e",
       "concept_ref": {
         "category": "therapies",
@@ -1487,10 +1461,7 @@
       "cM0"
     ],
     "ajcc_n": [],
-    "ajcc_t": [
-      "T4",
-      "cT4"
-    ],
+    "ajcc_t": [],
     "biomarkers": [
       "ER positive",
       "HER2 expression low",
@@ -1647,8 +1618,9 @@
       }
     },
     "ajcc_n": {},
-    "ajcc_t": {
-      "T4": {
+    "ajcc_t": {},
+    "biomarkers": {
+      "ER positive": {
         "first_date": null,
         "last_date": null,
         "occurrence_count": 1,
@@ -1663,58 +1635,6 @@
         "evidence": [
           {
             "matched_term_index": 3,
-            "date": null,
-            "source": "document",
-            "source_key": null,
-            "evidence": "She initially presented with a progressively enlarging breast mass over approximately four months, associated with skin changes including erythema and peau d’orange",
-            "resource_type": null,
-            "resource_id": null,
-            "confidence": 1.0
-          }
-        ]
-      },
-      "cT4": {
-        "first_date": null,
-        "last_date": null,
-        "occurrence_count": 1,
-        "source_counts": {
-          "document": 1
-        },
-        "confidence_min": 1.0,
-        "confidence_max": 1.0,
-        "matched_term_indexes": [
-          4
-        ],
-        "evidence": [
-          {
-            "matched_term_index": 4,
-            "date": null,
-            "source": "document",
-            "source_key": null,
-            "evidence": "She initially presented with a progressively enlarging breast mass over approximately four months, associated with skin changes including erythema and peau d’orange",
-            "resource_type": null,
-            "resource_id": null,
-            "confidence": 1.0
-          }
-        ]
-      }
-    },
-    "biomarkers": {
-      "ER positive": {
-        "first_date": null,
-        "last_date": null,
-        "occurrence_count": 1,
-        "source_counts": {
-          "document": 1
-        },
-        "confidence_min": 1.0,
-        "confidence_max": 1.0,
-        "matched_term_indexes": [
-          6
-        ],
-        "evidence": [
-          {
-            "matched_term_index": 6,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -1735,11 +1655,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          7
+          4
         ],
         "evidence": [
           {
-            "matched_term_index": 7,
+            "matched_term_index": 4,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -1751,6 +1671,81 @@
         ]
       },
       "HER2 status negative": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 1,
+        "source_counts": {
+          "document": 1
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          5
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 5,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "HER2 negativity (IHC 1+, FISH negative)",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      },
+      "HR positive": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 1,
+        "source_counts": {
+          "document": 1
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          6
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 6,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "hormone receptor–positive, HER2-negative stage IIIB breast cancer",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      },
+      "Ki-67 expression high": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 1,
+        "source_counts": {
+          "document": 1
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          7
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 7,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "The proliferation index (Ki-67) is approximately 35%.",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      },
+      "No HER2 amplification detected": {
         "first_date": null,
         "last_date": null,
         "occurrence_count": 1,
@@ -1775,7 +1770,7 @@
           }
         ]
       },
-      "HR positive": {
+      "PR positive": {
         "first_date": null,
         "last_date": null,
         "occurrence_count": 1,
@@ -1790,81 +1785,6 @@
         "evidence": [
           {
             "matched_term_index": 9,
-            "date": null,
-            "source": "document",
-            "source_key": null,
-            "evidence": "hormone receptor–positive, HER2-negative stage IIIB breast cancer",
-            "resource_type": null,
-            "resource_id": null,
-            "confidence": 1.0
-          }
-        ]
-      },
-      "Ki-67 expression high": {
-        "first_date": null,
-        "last_date": null,
-        "occurrence_count": 1,
-        "source_counts": {
-          "document": 1
-        },
-        "confidence_min": 1.0,
-        "confidence_max": 1.0,
-        "matched_term_indexes": [
-          10
-        ],
-        "evidence": [
-          {
-            "matched_term_index": 10,
-            "date": null,
-            "source": "document",
-            "source_key": null,
-            "evidence": "The proliferation index (Ki-67) is approximately 35%.",
-            "resource_type": null,
-            "resource_id": null,
-            "confidence": 1.0
-          }
-        ]
-      },
-      "No HER2 amplification detected": {
-        "first_date": null,
-        "last_date": null,
-        "occurrence_count": 1,
-        "source_counts": {
-          "document": 1
-        },
-        "confidence_min": 1.0,
-        "confidence_max": 1.0,
-        "matched_term_indexes": [
-          11
-        ],
-        "evidence": [
-          {
-            "matched_term_index": 11,
-            "date": null,
-            "source": "document",
-            "source_key": null,
-            "evidence": "HER2 negativity (IHC 1+, FISH negative)",
-            "resource_type": null,
-            "resource_id": null,
-            "confidence": 1.0
-          }
-        ]
-      },
-      "PR positive": {
-        "first_date": null,
-        "last_date": null,
-        "occurrence_count": 1,
-        "source_counts": {
-          "document": 1
-        },
-        "confidence_min": 1.0,
-        "confidence_max": 1.0,
-        "matched_term_indexes": [
-          12
-        ],
-        "evidence": [
-          {
-            "matched_term_index": 12,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -1887,11 +1807,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          13
+          10
         ],
         "evidence": [
           {
-            "matched_term_index": 13,
+            "matched_term_index": 10,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -1914,11 +1834,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          14
+          11
         ],
         "evidence": [
           {
-            "matched_term_index": 14,
+            "matched_term_index": 11,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -1939,11 +1859,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          15
+          12
         ],
         "evidence": [
           {
-            "matched_term_index": 15,
+            "matched_term_index": 12,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -1967,11 +1887,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          16
+          13
         ],
         "evidence": [
           {
-            "matched_term_index": 16,
+            "matched_term_index": 13,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -1996,11 +1916,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          17
+          14
         ],
         "evidence": [
           {
-            "matched_term_index": 17,
+            "matched_term_index": 14,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -2025,11 +1945,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          18
+          15
         ],
         "evidence": [
           {
-            "matched_term_index": 18,
+            "matched_term_index": 15,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -2052,11 +1972,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          19
+          16
         ],
         "evidence": [
           {
-            "matched_term_index": 19,
+            "matched_term_index": 16,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -2077,11 +1997,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          20
+          17
         ],
         "evidence": [
           {
-            "matched_term_index": 20,
+            "matched_term_index": 17,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -2104,11 +2024,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          21
+          18
         ],
         "evidence": [
           {
-            "matched_term_index": 21,
+            "matched_term_index": 18,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -2131,11 +2051,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          22
+          19
         ],
         "evidence": [
           {
-            "matched_term_index": 22,
+            "matched_term_index": 19,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -2158,11 +2078,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          23
+          20
         ],
         "evidence": [
           {
-            "matched_term_index": 23,
+            "matched_term_index": 20,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -2186,11 +2106,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          24
+          21
         ],
         "evidence": [
           {
-            "matched_term_index": 24,
+            "matched_term_index": 21,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -2211,11 +2131,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          25
+          22
         ],
         "evidence": [
           {
-            "matched_term_index": 25,
+            "matched_term_index": 22,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -2236,11 +2156,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          26
+          23
         ],
         "evidence": [
           {
-            "matched_term_index": 26,
+            "matched_term_index": 23,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -2263,11 +2183,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          27
+          24
         ],
         "evidence": [
           {
-            "matched_term_index": 27,
+            "matched_term_index": 24,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -2293,11 +2213,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          28
+          25
         ],
         "evidence": [
           {
-            "matched_term_index": 28,
+            "matched_term_index": 25,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -2318,11 +2238,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          29
+          26
         ],
         "evidence": [
           {
-            "matched_term_index": 29,
+            "matched_term_index": 26,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -2343,11 +2263,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          30
+          27
         ],
         "evidence": [
           {
-            "matched_term_index": 30,
+            "matched_term_index": 27,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -2368,11 +2288,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          31
+          28
         ],
         "evidence": [
           {
-            "matched_term_index": 31,
+            "matched_term_index": 28,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -2395,11 +2315,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          32
+          29
         ],
         "evidence": [
           {
-            "matched_term_index": 32,
+            "matched_term_index": 29,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -2420,11 +2340,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          33
+          30
         ],
         "evidence": [
           {
-            "matched_term_index": 33,
+            "matched_term_index": 30,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -2449,12 +2369,12 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          34,
-          35
+          31,
+          32
         ],
         "evidence": [
           {
-            "matched_term_index": 34,
+            "matched_term_index": 31,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -2464,7 +2384,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 35,
+            "matched_term_index": 32,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -2483,6 +2403,8 @@
   },
   "cancer_contexts": [
     {
+      "document_sequence": 2,
+      "temporal_evidence": [],
       "context_ref": "cancer:breast_cancer",
       "cancer_term": "Breast Cancer",
       "evidence": "newly diagnosed invasive ductal carcinoma of the left breast",
@@ -2491,6 +2413,9 @@
   ],
   "future_treatment_mentions": [
     {
+      "document_sequence": 5,
+      "temporal_resolution": {},
+      "temporal_evidence": [],
       "status": "under consideration",
       "line_of_therapy": "unknown",
       "modality_labels": [
@@ -2580,6 +2505,9 @@
       "context_evidence": []
     },
     {
+      "document_sequence": 5,
+      "temporal_resolution": {},
+      "temporal_evidence": [],
       "status": "planned",
       "line_of_therapy": "unknown",
       "modality_labels": [
@@ -2720,7 +2648,7 @@
             "rule_ids": [
               "d7307723cc35560f"
             ],
-            "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+            "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
             "group_path": ""
           }
         }
@@ -2761,8 +2689,11 @@
       "confidence": "certain",
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
       "source_mentions": [],
+      "document_sequence": 5,
       "cancer_context_ref": "cancer:breast_cancer",
       "context_evidence": [],
+      "temporal_resolution": {},
+      "temporal_evidence": [],
       "qualifier_verdicts": {
         "status:under consideration": {
           "validation": "supported",
@@ -2877,7 +2808,7 @@
             "rule_ids": [
               "d7307723cc35560f"
             ],
-            "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+            "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
             "group_path": ""
           }
         }
@@ -2890,8 +2821,11 @@
       "confidence": "certain",
       "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
       "source_mentions": [],
+      "document_sequence": 5,
       "cancer_context_ref": "cancer:breast_cancer",
       "context_evidence": [],
+      "temporal_resolution": {},
+      "temporal_evidence": [],
       "qualifier_verdicts": {
         "status:planned": {
           "validation": "supported",
@@ -2969,7 +2903,73 @@
   ],
   "therapy_courses": [],
   "treatment_counts": [],
-  "measurements": [],
+  "measurements": [
+    {
+      "document_sequence": 1,
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "name": "breast mass diameter",
+      "value": {
+        "type": "Quantity",
+        "value": 5.8,
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "cm",
+          "display": "cm"
+        },
+        "codings": [],
+        "reference_ranges": []
+      },
+      "evidence": "5.8 cm irregular mass",
+      "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
+      "cancer_context_ref": "cancer:breast_cancer",
+      "episode_ref": "episode-aa77868e9e0b94",
+      "approximate": false,
+      "validation": "supported",
+      "source_fact_ids": [],
+      "measurement_id": "measurement-2ae2e4274794ee9f"
+    },
+    {
+      "document_sequence": 2,
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "name": "Nottingham score",
+      "value": {
+        "type": "Quantity",
+        "value": 8.0,
+        "codings": [],
+        "reference_ranges": []
+      },
+      "evidence": "Nottingham score 8/9",
+      "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
+      "cancer_context_ref": "cancer:breast_cancer",
+      "episode_ref": "episode-aa77868e9e0b94",
+      "approximate": false,
+      "validation": "supported",
+      "source_fact_ids": [],
+      "measurement_id": "measurement-c021d6a6f442367d"
+    },
+    {
+      "document_sequence": 2,
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "name": "histologic grade",
+      "value": {
+        "type": "Quantity",
+        "value": 3.0,
+        "codings": [],
+        "reference_ranges": []
+      },
+      "evidence": "grade 3 (Nottingham score 8/9)",
+      "source_ref": "PlainTextDocument/test_06:PlainTextDocument.text",
+      "cancer_context_ref": "cancer:breast_cancer",
+      "episode_ref": "episode-aa77868e9e0b94",
+      "approximate": false,
+      "validation": "supported",
+      "source_fact_ids": [],
+      "measurement_id": "measurement-47b4e0eff174c1ee"
+    }
+  ],
   "therapy_deliveries": [],
   "therapy_history": [],
   "procedure_events": [
@@ -3031,9 +3031,7 @@
     }
   ],
   "disease_states": [],
-  "warnings": [
-    "Semantic evidence review retained 1 unsupported or unresolved proposals for inspection."
-  ],
+  "warnings": [],
   "errors": [],
   "drug_expansions": [
     {
@@ -3058,77 +3056,23 @@
     }
   ],
   "debug_artifacts": {
-    "run_config": {
-      "llm_provider": "openai",
-      "openrouter": {
-        "model_name": "deepseek/deepseek-v4.1-flash",
-        "models": {},
-        "reasoning_effort": "max",
-        "max_output_tokens": 128000,
-        "timeout_seconds": 1800.0,
-        "require_parameters": true,
-        "allow_fallbacks": true,
-        "quantizations": [
-          "fp8",
-          "fp16",
-          "bf16",
-          "fp32"
-        ]
-      },
-      "document_model_name": "gpt-6-sol",
-      "document_model_reasoning_effort": "xhigh",
-      "screen_cancer_text_model_name": "gpt-6-luna",
-      "screen_cancer_text_model_reasoning_effort": "xhigh",
-      "screen_cancer_text_batch_max_items": 20,
-      "screen_cancer_text_batch_max_chars": 12000,
-      "structured_model_name": "gpt-6-sol",
-      "structured_model_reasoning_effort": "xhigh",
-      "allow_interpretation": true,
-      "enable_document_llm": true,
-      "enable_semantic_verification": true,
-      "enable_cancer_text_screening": true,
-      "enable_cancer_text_screening_regex": true,
-      "enable_cancer_text_screening_llm": true,
-      "enable_structured_llm": true,
-      "document_llm_workers": 4,
-      "document_batch_max_items": 1,
-      "document_batch_max_chars": 12000,
-      "document_max_chars": 0,
-      "document_chunk_chars": 12000,
-      "document_chunk_overlap_chars": 1000,
-      "llm_timeout_seconds": 240.0,
-      "llm_connect_timeout_seconds": 5.0,
-      "llm_max_retries": 2,
-      "enable_prompt_cache": true,
-      "prompt_cache_key_prefix": "oncoparser"
-    },
     "benchmark_curation": {
       "kind": "source_curated_text_benchmark",
-      "curated_at": "2026-11-03T18:35:51.286950+00:00",
-      "basis": "OpenAI GPT-6 Sol/xhigh extraction, independently checked against the original note",
-      "original_extraction_sha256": "6a03cac3567069bf33e438dd25f6d0bb5200171f53d1223dc42a7ce2d7ff1350",
+      "curated_at": "2026-12-12T15:38:04+00:00",
       "source_sha256": "b835212d1e9f7acee42ef990a70bf2695bf4efde5d1621ee0e89e515ea3f6376",
-      "llm_calls_for_curation": 0,
-      "changes": [
-        "Structure the source value for ER positive: 90%.",
-        "Structure the source value for PR positive: 60%.",
-        "Structure approximately 35% Ki-67; preserve approximation in evidence/text."
-      ],
-      "preserved": "Original run_time, run_config and llm_usage describe the seed extraction, not this curation."
-    }
-  },
-  "llm_usage": {
-    "total": {
-      "calls": 3,
-      "input_tokens": 72276,
-      "cached_input_tokens": 55711,
-      "uncached_input_tokens": 16565,
-      "output_tokens": 12435,
-      "total_tokens": 84711,
-      "time_elapsed": 81.0,
-      "estimated_cost_usd": 0.1766747,
-      "cost_estimate_available": true,
-      "clock_time_elapsed": 83.6
+      "prior_reference_sha256": "ac3e2470c97941f9603243e30d4a1e769726351779c390bdfef26ded65938f0a",
+      "prior_reference": "olodbrok/cancer-datasets@349f188",
+      "extraction_sha256": "3c48a29f6182dd82b5e7c7925782daf0c88fbe0414693913a1bb176e39782ca9",
+      "review": "Kept documented stage IIIB, invasive disease, confirmed regional nodal involvement and negative distant staging. Removed the symptom-derived T4 assignment. Retained both HER2 status and expression and kept the neoadjuvant plan separate from receipt.",
+      "removed_records": [
+        "Removed biomarkers/HER2 expression low",
+        "Removed organ_function/adequate bone marrow function",
+        "Removed ajcc_t/cT4"
+      ]
+    },
+    "sequence_reference": {
+      "file": "test_06.sequence.json",
+      "sha256": "82b1615ce57319680a3fc50a2d2cb8d694201c950236952d2fb826eefbdc80e0"
     }
   },
   "episodes": [
@@ -3154,10 +3098,8 @@
         "fact-12ce6fd2b70bfe83",
         "fact-c158a2facd287726",
         "fact-9f2f9291c6fafa52",
-        "fact-70df734e7768580e",
-        "fact-ecb28c41c1bf537b",
         "fact-ada209e24ed9ed0b",
-        "fact-a531fcaa0dc3f928",
+        "fact-8973b4bb8e4e3713",
         "fact-9b3a2609bf1a3587",
         "fact-5b3318808e57e79d",
         "fact-bdb5d68cd5c4b495",
@@ -3174,7 +3116,7 @@
         "fact-7e15398702388b0b",
         "fact-cc742812c57635b8",
         "fact-98d8364726b50735",
-        "fact-be2b9907d73b9115",
+        "fact-da1a4d94eddad13c",
         "fact-a60f48e10e048734",
         "fact-f10bc0f7ca9c7b84",
         "fact-51ca18c8ff91ec8f",
@@ -3205,6 +3147,1097 @@
         "fact-c15dc38ec3c80f94"
       ],
       "ambiguities": []
+    }
+  ],
+  "episode_chronology": [
+    {
+      "episode_ref": "episode-aa77868e9e0b94",
+      "observations": [
+        {
+          "fact_id": "fact-7858d0b9c852fa75",
+          "category": "solid_tumor_extent",
+          "term": "locally advanced",
+          "review_position": 1
+        },
+        {
+          "fact_id": "fact-08e81f717916b238",
+          "category": "cancers",
+          "term": "Breast Cancer",
+          "review_position": 2
+        },
+        {
+          "fact_id": "fact-17bc875af966a290",
+          "category": "solid_tumor_extent",
+          "term": "lymph node(s) positive",
+          "review_position": 2
+        },
+        {
+          "fact_id": "fact-426c74f25c7ba7fa",
+          "category": "disease_status",
+          "term": "newly diagnosed disease",
+          "review_position": 2
+        },
+        {
+          "fact_id": "fact-4a73756ae7d7b034",
+          "category": "histologic_invasiveness",
+          "term": "invasive",
+          "review_position": 2
+        },
+        {
+          "fact_id": "fact-58fe2be084c8f83d",
+          "category": "histologies",
+          "term": "epithelial",
+          "review_position": 2
+        },
+        {
+          "fact_id": "fact-749b18add3396f5d",
+          "category": "solid_tumor_extent",
+          "term": "no distant metastases",
+          "review_position": 2
+        },
+        {
+          "fact_id": "fact-8fb2053779715def",
+          "category": "solid_tumor_extent",
+          "term": "regional lymph node(s) positive",
+          "review_position": 2
+        },
+        {
+          "fact_id": "fact-98d8364726b50735",
+          "category": "metastatic_sites",
+          "term": "no bone metastases",
+          "review_position": 2
+        },
+        {
+          "fact_id": "fact-9f2f9291c6fafa52",
+          "category": "ajcc_m",
+          "term": "cM0",
+          "review_position": 2
+        },
+        {
+          "fact_id": "fact-b4fd5c43aec363fe",
+          "category": "therapies",
+          "term": "biopsy",
+          "review_position": 2
+        },
+        {
+          "fact_id": "fact-c158a2facd287726",
+          "category": "ajcc_m",
+          "term": "M0",
+          "review_position": 2
+        },
+        {
+          "fact_id": "fact-c15dc38ec3c80f94",
+          "category": "cancers",
+          "term": "Solid Tumor",
+          "review_position": 2
+        },
+        {
+          "fact_id": "fact-cb6445271f72e7e4",
+          "category": "therapies",
+          "term": "biopsy",
+          "review_position": 2
+        },
+        {
+          "fact_id": "fact-dd48f9135fb254cb",
+          "category": "histologies",
+          "term": "carcinoma",
+          "review_position": 2
+        },
+        {
+          "fact_id": "fact-161de7db67d1d0fa",
+          "category": "biomarkers",
+          "term": "PR positive",
+          "review_position": 3
+        },
+        {
+          "fact_id": "fact-5b3318808e57e79d",
+          "category": "biomarkers",
+          "term": "HR positive",
+          "review_position": 3
+        },
+        {
+          "fact_id": "fact-8973b4bb8e4e3713",
+          "category": "biomarkers",
+          "term": "HER2 expression low",
+          "review_position": 3
+        },
+        {
+          "fact_id": "fact-9b3a2609bf1a3587",
+          "category": "biomarkers",
+          "term": "HER2 status negative",
+          "review_position": 3
+        },
+        {
+          "fact_id": "fact-ada209e24ed9ed0b",
+          "category": "biomarkers",
+          "term": "ER positive",
+          "review_position": 3
+        },
+        {
+          "fact_id": "fact-b715439a11315d84",
+          "category": "biomarkers",
+          "term": "No HER2 amplification detected",
+          "review_position": 3
+        },
+        {
+          "fact_id": "fact-bdb5d68cd5c4b495",
+          "category": "biomarkers",
+          "term": "Ki-67 expression high",
+          "review_position": 3
+        },
+        {
+          "fact_id": "fact-3b86576c582dc0c4",
+          "category": "stages",
+          "term": "Stage IIIB",
+          "review_position": 4
+        },
+        {
+          "fact_id": "fact-51ca18c8ff91ec8f",
+          "category": "performance",
+          "term": "ECOG 1",
+          "review_position": 4
+        },
+        {
+          "fact_id": "fact-5451400d14d85bc1",
+          "category": "stages",
+          "term": "Stage III",
+          "review_position": 4
+        },
+        {
+          "fact_id": "fact-59d6f0d801e8f817",
+          "category": "broad_disease_stage",
+          "term": "advanced stage",
+          "review_position": 4
+        },
+        {
+          "fact_id": "fact-7e15398702388b0b",
+          "category": "lab_values",
+          "term": "CA 15-3 value reported",
+          "review_position": 4
+        },
+        {
+          "fact_id": "fact-a60f48e10e048734",
+          "category": "organ_function",
+          "term": "adequate hematologic function",
+          "review_position": 4
+        },
+        {
+          "fact_id": "fact-cc742812c57635b8",
+          "category": "lines_of_therapy",
+          "term": "untreated",
+          "review_position": 4
+        },
+        {
+          "fact_id": "fact-da1a4d94eddad13c",
+          "category": "organ_function",
+          "term": "adequate bone marrow function",
+          "review_position": 4
+        },
+        {
+          "fact_id": "fact-f10bc0f7ca9c7b84",
+          "category": "organ_function",
+          "term": "adequate organ function",
+          "review_position": 4
+        }
+      ],
+      "corroboration": [],
+      "order_links": [
+        {
+          "earlier": "fact-08e81f717916b238",
+          "later": "fact-161de7db67d1d0fa",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-08e81f717916b238",
+          "later": "fact-5b3318808e57e79d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-08e81f717916b238",
+          "later": "fact-8973b4bb8e4e3713",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-08e81f717916b238",
+          "later": "fact-9b3a2609bf1a3587",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-08e81f717916b238",
+          "later": "fact-ada209e24ed9ed0b",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-08e81f717916b238",
+          "later": "fact-b715439a11315d84",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-08e81f717916b238",
+          "later": "fact-bdb5d68cd5c4b495",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-161de7db67d1d0fa",
+          "later": "fact-3b86576c582dc0c4",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-161de7db67d1d0fa",
+          "later": "fact-51ca18c8ff91ec8f",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-161de7db67d1d0fa",
+          "later": "fact-5451400d14d85bc1",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-161de7db67d1d0fa",
+          "later": "fact-59d6f0d801e8f817",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-161de7db67d1d0fa",
+          "later": "fact-7e15398702388b0b",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-161de7db67d1d0fa",
+          "later": "fact-a60f48e10e048734",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-161de7db67d1d0fa",
+          "later": "fact-cc742812c57635b8",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-161de7db67d1d0fa",
+          "later": "fact-da1a4d94eddad13c",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-161de7db67d1d0fa",
+          "later": "fact-f10bc0f7ca9c7b84",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-17bc875af966a290",
+          "later": "fact-161de7db67d1d0fa",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-17bc875af966a290",
+          "later": "fact-5b3318808e57e79d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-17bc875af966a290",
+          "later": "fact-8973b4bb8e4e3713",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-17bc875af966a290",
+          "later": "fact-9b3a2609bf1a3587",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-17bc875af966a290",
+          "later": "fact-ada209e24ed9ed0b",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-17bc875af966a290",
+          "later": "fact-b715439a11315d84",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-17bc875af966a290",
+          "later": "fact-bdb5d68cd5c4b495",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-426c74f25c7ba7fa",
+          "later": "fact-161de7db67d1d0fa",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-426c74f25c7ba7fa",
+          "later": "fact-5b3318808e57e79d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-426c74f25c7ba7fa",
+          "later": "fact-8973b4bb8e4e3713",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-426c74f25c7ba7fa",
+          "later": "fact-9b3a2609bf1a3587",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-426c74f25c7ba7fa",
+          "later": "fact-ada209e24ed9ed0b",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-426c74f25c7ba7fa",
+          "later": "fact-b715439a11315d84",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-426c74f25c7ba7fa",
+          "later": "fact-bdb5d68cd5c4b495",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-4a73756ae7d7b034",
+          "later": "fact-161de7db67d1d0fa",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-4a73756ae7d7b034",
+          "later": "fact-5b3318808e57e79d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-4a73756ae7d7b034",
+          "later": "fact-8973b4bb8e4e3713",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-4a73756ae7d7b034",
+          "later": "fact-9b3a2609bf1a3587",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-4a73756ae7d7b034",
+          "later": "fact-ada209e24ed9ed0b",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-4a73756ae7d7b034",
+          "later": "fact-b715439a11315d84",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-4a73756ae7d7b034",
+          "later": "fact-bdb5d68cd5c4b495",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-58fe2be084c8f83d",
+          "later": "fact-161de7db67d1d0fa",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-58fe2be084c8f83d",
+          "later": "fact-5b3318808e57e79d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-58fe2be084c8f83d",
+          "later": "fact-8973b4bb8e4e3713",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-58fe2be084c8f83d",
+          "later": "fact-9b3a2609bf1a3587",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-58fe2be084c8f83d",
+          "later": "fact-ada209e24ed9ed0b",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-58fe2be084c8f83d",
+          "later": "fact-b715439a11315d84",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-58fe2be084c8f83d",
+          "later": "fact-bdb5d68cd5c4b495",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-5b3318808e57e79d",
+          "later": "fact-3b86576c582dc0c4",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-5b3318808e57e79d",
+          "later": "fact-51ca18c8ff91ec8f",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-5b3318808e57e79d",
+          "later": "fact-5451400d14d85bc1",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-5b3318808e57e79d",
+          "later": "fact-59d6f0d801e8f817",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-5b3318808e57e79d",
+          "later": "fact-7e15398702388b0b",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-5b3318808e57e79d",
+          "later": "fact-a60f48e10e048734",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-5b3318808e57e79d",
+          "later": "fact-cc742812c57635b8",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-5b3318808e57e79d",
+          "later": "fact-da1a4d94eddad13c",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-5b3318808e57e79d",
+          "later": "fact-f10bc0f7ca9c7b84",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-749b18add3396f5d",
+          "later": "fact-161de7db67d1d0fa",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-749b18add3396f5d",
+          "later": "fact-5b3318808e57e79d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-749b18add3396f5d",
+          "later": "fact-8973b4bb8e4e3713",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-749b18add3396f5d",
+          "later": "fact-9b3a2609bf1a3587",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-749b18add3396f5d",
+          "later": "fact-ada209e24ed9ed0b",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-749b18add3396f5d",
+          "later": "fact-b715439a11315d84",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-749b18add3396f5d",
+          "later": "fact-bdb5d68cd5c4b495",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-7858d0b9c852fa75",
+          "later": "fact-08e81f717916b238",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-7858d0b9c852fa75",
+          "later": "fact-17bc875af966a290",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-7858d0b9c852fa75",
+          "later": "fact-426c74f25c7ba7fa",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-7858d0b9c852fa75",
+          "later": "fact-4a73756ae7d7b034",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-7858d0b9c852fa75",
+          "later": "fact-58fe2be084c8f83d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-7858d0b9c852fa75",
+          "later": "fact-749b18add3396f5d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-7858d0b9c852fa75",
+          "later": "fact-8fb2053779715def",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-7858d0b9c852fa75",
+          "later": "fact-98d8364726b50735",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-7858d0b9c852fa75",
+          "later": "fact-9f2f9291c6fafa52",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-7858d0b9c852fa75",
+          "later": "fact-b4fd5c43aec363fe",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-7858d0b9c852fa75",
+          "later": "fact-c158a2facd287726",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-7858d0b9c852fa75",
+          "later": "fact-c15dc38ec3c80f94",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-7858d0b9c852fa75",
+          "later": "fact-cb6445271f72e7e4",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-7858d0b9c852fa75",
+          "later": "fact-dd48f9135fb254cb",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-8973b4bb8e4e3713",
+          "later": "fact-3b86576c582dc0c4",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-8973b4bb8e4e3713",
+          "later": "fact-51ca18c8ff91ec8f",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-8973b4bb8e4e3713",
+          "later": "fact-5451400d14d85bc1",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-8973b4bb8e4e3713",
+          "later": "fact-59d6f0d801e8f817",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-8973b4bb8e4e3713",
+          "later": "fact-7e15398702388b0b",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-8973b4bb8e4e3713",
+          "later": "fact-a60f48e10e048734",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-8973b4bb8e4e3713",
+          "later": "fact-cc742812c57635b8",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-8973b4bb8e4e3713",
+          "later": "fact-da1a4d94eddad13c",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-8973b4bb8e4e3713",
+          "later": "fact-f10bc0f7ca9c7b84",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-8fb2053779715def",
+          "later": "fact-161de7db67d1d0fa",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-8fb2053779715def",
+          "later": "fact-5b3318808e57e79d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-8fb2053779715def",
+          "later": "fact-8973b4bb8e4e3713",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-8fb2053779715def",
+          "later": "fact-9b3a2609bf1a3587",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-8fb2053779715def",
+          "later": "fact-ada209e24ed9ed0b",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-8fb2053779715def",
+          "later": "fact-b715439a11315d84",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-8fb2053779715def",
+          "later": "fact-bdb5d68cd5c4b495",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-98d8364726b50735",
+          "later": "fact-161de7db67d1d0fa",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-98d8364726b50735",
+          "later": "fact-5b3318808e57e79d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-98d8364726b50735",
+          "later": "fact-8973b4bb8e4e3713",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-98d8364726b50735",
+          "later": "fact-9b3a2609bf1a3587",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-98d8364726b50735",
+          "later": "fact-ada209e24ed9ed0b",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-98d8364726b50735",
+          "later": "fact-b715439a11315d84",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-98d8364726b50735",
+          "later": "fact-bdb5d68cd5c4b495",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-9b3a2609bf1a3587",
+          "later": "fact-3b86576c582dc0c4",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-9b3a2609bf1a3587",
+          "later": "fact-51ca18c8ff91ec8f",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-9b3a2609bf1a3587",
+          "later": "fact-5451400d14d85bc1",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-9b3a2609bf1a3587",
+          "later": "fact-59d6f0d801e8f817",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-9b3a2609bf1a3587",
+          "later": "fact-7e15398702388b0b",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-9b3a2609bf1a3587",
+          "later": "fact-a60f48e10e048734",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-9b3a2609bf1a3587",
+          "later": "fact-cc742812c57635b8",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-9b3a2609bf1a3587",
+          "later": "fact-da1a4d94eddad13c",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-9b3a2609bf1a3587",
+          "later": "fact-f10bc0f7ca9c7b84",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-9f2f9291c6fafa52",
+          "later": "fact-161de7db67d1d0fa",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-9f2f9291c6fafa52",
+          "later": "fact-5b3318808e57e79d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-9f2f9291c6fafa52",
+          "later": "fact-8973b4bb8e4e3713",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-9f2f9291c6fafa52",
+          "later": "fact-9b3a2609bf1a3587",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-9f2f9291c6fafa52",
+          "later": "fact-ada209e24ed9ed0b",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-9f2f9291c6fafa52",
+          "later": "fact-b715439a11315d84",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-9f2f9291c6fafa52",
+          "later": "fact-bdb5d68cd5c4b495",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-ada209e24ed9ed0b",
+          "later": "fact-3b86576c582dc0c4",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-ada209e24ed9ed0b",
+          "later": "fact-51ca18c8ff91ec8f",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-ada209e24ed9ed0b",
+          "later": "fact-5451400d14d85bc1",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-ada209e24ed9ed0b",
+          "later": "fact-59d6f0d801e8f817",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-ada209e24ed9ed0b",
+          "later": "fact-7e15398702388b0b",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-ada209e24ed9ed0b",
+          "later": "fact-a60f48e10e048734",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-ada209e24ed9ed0b",
+          "later": "fact-cc742812c57635b8",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-ada209e24ed9ed0b",
+          "later": "fact-da1a4d94eddad13c",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-ada209e24ed9ed0b",
+          "later": "fact-f10bc0f7ca9c7b84",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-b4fd5c43aec363fe",
+          "later": "fact-161de7db67d1d0fa",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-b4fd5c43aec363fe",
+          "later": "fact-5b3318808e57e79d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-b4fd5c43aec363fe",
+          "later": "fact-8973b4bb8e4e3713",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-b4fd5c43aec363fe",
+          "later": "fact-9b3a2609bf1a3587",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-b4fd5c43aec363fe",
+          "later": "fact-ada209e24ed9ed0b",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-b4fd5c43aec363fe",
+          "later": "fact-b715439a11315d84",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-b4fd5c43aec363fe",
+          "later": "fact-bdb5d68cd5c4b495",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-b715439a11315d84",
+          "later": "fact-3b86576c582dc0c4",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-b715439a11315d84",
+          "later": "fact-51ca18c8ff91ec8f",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-b715439a11315d84",
+          "later": "fact-5451400d14d85bc1",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-b715439a11315d84",
+          "later": "fact-59d6f0d801e8f817",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-b715439a11315d84",
+          "later": "fact-7e15398702388b0b",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-b715439a11315d84",
+          "later": "fact-a60f48e10e048734",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-b715439a11315d84",
+          "later": "fact-cc742812c57635b8",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-b715439a11315d84",
+          "later": "fact-da1a4d94eddad13c",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-b715439a11315d84",
+          "later": "fact-f10bc0f7ca9c7b84",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-bdb5d68cd5c4b495",
+          "later": "fact-3b86576c582dc0c4",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-bdb5d68cd5c4b495",
+          "later": "fact-51ca18c8ff91ec8f",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-bdb5d68cd5c4b495",
+          "later": "fact-5451400d14d85bc1",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-bdb5d68cd5c4b495",
+          "later": "fact-59d6f0d801e8f817",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-bdb5d68cd5c4b495",
+          "later": "fact-7e15398702388b0b",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-bdb5d68cd5c4b495",
+          "later": "fact-a60f48e10e048734",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-bdb5d68cd5c4b495",
+          "later": "fact-cc742812c57635b8",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-bdb5d68cd5c4b495",
+          "later": "fact-da1a4d94eddad13c",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-bdb5d68cd5c4b495",
+          "later": "fact-f10bc0f7ca9c7b84",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-c158a2facd287726",
+          "later": "fact-161de7db67d1d0fa",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-c158a2facd287726",
+          "later": "fact-5b3318808e57e79d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-c158a2facd287726",
+          "later": "fact-8973b4bb8e4e3713",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-c158a2facd287726",
+          "later": "fact-9b3a2609bf1a3587",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-c158a2facd287726",
+          "later": "fact-ada209e24ed9ed0b",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-c158a2facd287726",
+          "later": "fact-b715439a11315d84",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-c158a2facd287726",
+          "later": "fact-bdb5d68cd5c4b495",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-c15dc38ec3c80f94",
+          "later": "fact-161de7db67d1d0fa",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-c15dc38ec3c80f94",
+          "later": "fact-5b3318808e57e79d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-c15dc38ec3c80f94",
+          "later": "fact-8973b4bb8e4e3713",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-c15dc38ec3c80f94",
+          "later": "fact-9b3a2609bf1a3587",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-c15dc38ec3c80f94",
+          "later": "fact-ada209e24ed9ed0b",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-c15dc38ec3c80f94",
+          "later": "fact-b715439a11315d84",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-c15dc38ec3c80f94",
+          "later": "fact-bdb5d68cd5c4b495",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-cb6445271f72e7e4",
+          "later": "fact-161de7db67d1d0fa",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-cb6445271f72e7e4",
+          "later": "fact-5b3318808e57e79d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-cb6445271f72e7e4",
+          "later": "fact-8973b4bb8e4e3713",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-cb6445271f72e7e4",
+          "later": "fact-9b3a2609bf1a3587",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-cb6445271f72e7e4",
+          "later": "fact-ada209e24ed9ed0b",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-cb6445271f72e7e4",
+          "later": "fact-b715439a11315d84",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-cb6445271f72e7e4",
+          "later": "fact-bdb5d68cd5c4b495",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-dd48f9135fb254cb",
+          "later": "fact-161de7db67d1d0fa",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-dd48f9135fb254cb",
+          "later": "fact-5b3318808e57e79d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-dd48f9135fb254cb",
+          "later": "fact-8973b4bb8e4e3713",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-dd48f9135fb254cb",
+          "later": "fact-9b3a2609bf1a3587",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-dd48f9135fb254cb",
+          "later": "fact-ada209e24ed9ed0b",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-dd48f9135fb254cb",
+          "later": "fact-b715439a11315d84",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-dd48f9135fb254cb",
+          "later": "fact-bdb5d68cd5c4b495",
+          "basis": "document_sequence"
+        }
+      ]
+    }
+  ],
+  "observation_sequences": [
+    {
+      "episode_ref": "episode-aa77868e9e0b94",
+      "category": "therapies",
+      "node": "biopsy",
+      "axis": "terms",
+      "observations": [
+        {
+          "fact_id": "fact-b4fd5c43aec363fe",
+          "term": "biopsy",
+          "polarity": "positive"
+        },
+        {
+          "fact_id": "fact-cb6445271f72e7e4",
+          "term": "biopsy",
+          "polarity": "positive"
+        }
+      ]
     }
   ],
   "source_evidence_path": "benchmark/extract/test_06.evidence.json"

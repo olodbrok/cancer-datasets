@@ -1,172 +1,176 @@
 patient_id:	4867c923-f61f-8182-c2bf-66be8356998a
 bundle_path:	mcode/Aaron697_Koelpin146_4867c923-f61f-8182-c2bf-66be8356998a.json
 input_type:	fhir_bundle
-run_time:	2026-12-11T19:41:20Z
+run_time:	2026-12-15T06:25:21Z
+# episode_position orders facts and treatment decisions within each episode. Ties leave order open. Blanks are unplaced.
+# sequence orders observations on one clinical axis within the cancer context (# established, ~ approximate, #? unresolved).
+# Planned dates describe intended treatment. The decision position uses note order or documentation time.
+# course_id groups treatment events. course_relationship shows components, ordered steps or alternatives. ? marks unresolved grouping.
 matched_terms:
-date	documentation_date	cancer	status	category	term	sequence	value	source_key
-1977-02-10	1977-02-10	unknown	fact	clinical_conditions	BMI high	#?		http://snomed.info/sct|162864005
-unknown	1977-02-10	unknown	fact	clinical_conditions	BMI high	#?		
-1989-02-23	1989-02-23	unknown	fact	clinical_conditions	anemia	#?		http://snomed.info/sct|271737000
-1989-02-23	1989-02-23	unknown	fact	lab_values	Hb low			http://snomed.info/sct|271737000
-unknown	1989-02-23	unknown	fact	clinical_conditions	anemia	#?		
-unknown	1989-02-23	unknown	fact	lab_values	Hb low			
-2012-06-29	2012-06-29	unknown	fact	lab_values	PSA normal		1.0296 ng/mL	http://loinc.org|2857-1
-2012-07-05	2012-07-05	unknown	fact	clinical_conditions	BMI high	#?	27.62 kg/m2	http://loinc.org|39156-5
-2012-07-05	2012-07-05	unknown	fact	lab_values	HCT normal		39.815 %	http://loinc.org|4544-3
-2012-07-05	2012-07-05	unknown	fact	lab_values	Hb normal		17.147 g/dL	http://loinc.org|718-7
-2012-07-05	2012-07-05	unknown	fact	lab_values	RBC normal		4.5314 10*6/uL	http://loinc.org|789-8
-2012-07-05	2012-07-05	unknown	fact	lab_values	WBC normal		4.1571 10*3/uL	http://loinc.org|6690-2
-2012-07-05	2012-07-05	unknown	fact	lab_values	creatinine normal		0.93 mg/dL	http://loinc.org|38483-4
-2012-07-05	2012-07-05	unknown	fact	lab_values	platelet count normal		326.69 10*3/uL	http://loinc.org|777-3
-2013-07-11	2013-07-11	unknown	fact	clinical_conditions	BMI high	#?	27.62 kg/m2	http://loinc.org|39156-5
-2013-07-11	2013-07-11	unknown	fact	lab_values	PSA normal		3.4686 ng/mL	http://loinc.org|2857-1
-2013-07-11	2013-07-11	unknown	fact	lab_values	creatinine normal		0.76 mg/dL	http://loinc.org|38483-4
-2014-07-11	2014-07-11	unknown	fact	lab_values	PSA normal		0.6469 ng/mL	http://loinc.org|2857-1
-2014-07-17	2014-07-17	unknown	fact	clinical_conditions	BMI high	#?	27.62 kg/m2	http://loinc.org|39156-5
-2014-07-17	2014-07-17	unknown	fact	lab_values	creatinine normal		0.74 mg/dL	http://loinc.org|38483-4
-2015-07-23	2015-07-23	unknown	fact	clinical_conditions	BMI high	#?	27.62 kg/m2	http://loinc.org|39156-5
-2015-07-23	2015-07-23	unknown	fact	lab_values	PSA normal		3.3889 ng/mL	http://loinc.org|2857-1
-2015-07-23	2015-07-23	unknown	fact	lab_values	creatinine normal		0.9 mg/dL	http://loinc.org|38483-4
-2016-07-22	2016-07-22	Prostate Cancer	fact	cancers	Prostate Cancer			http://snomed.info/sct|92691004
-2016-07-22	2016-07-22	Prostate Cancer	fact	cancers	Solid Tumor			http://snomed.info/sct|92691004
-2016-07-22	2016-07-22	Prostate Cancer	fact	histologic_invasiveness	in situ			http://snomed.info/sct|92691004
-2016-07-22	2016-07-22	Prostate Cancer	fact	histologies	carcinoma			http://snomed.info/sct|92691004
-2016-07-22	2016-07-22	Prostate Cancer	fact	histologies	epithelial			http://snomed.info/sct|92691004
-2016-07-22	2016-07-22	Prostate Cancer	fact	lab_values	ALT high		57.068 U/L	http://loinc.org|1742-6
-2016-07-22	2016-07-22	Prostate Cancer	fact	lab_values	AST normal		22.244 U/L	http://loinc.org|1920-8
-2016-07-22	2016-07-22	Prostate Cancer	fact	lab_values	HCT normal		46.811 %	http://loinc.org|4544-3
-2016-07-22	2016-07-22	Prostate Cancer	fact	lab_values	Hb normal		15.772 g/dL	http://loinc.org|718-7
-2016-07-22	2016-07-22	Prostate Cancer	fact	lab_values	PSA high		5.7604 ng/mL	http://loinc.org|2857-1
-2016-07-22	2016-07-22	Prostate Cancer	fact	lab_values	RBC normal		5.134 10*6/uL	http://loinc.org|789-8
-2016-07-22	2016-07-22	Prostate Cancer	fact	lab_values	WBC low		1.1121 10*3/uL	http://loinc.org|6690-2
-2016-07-22	2016-07-22	Prostate Cancer	fact	lab_values	albumin normal		4.092 g/dL	http://loinc.org|1751-7
-2016-07-22	2016-07-22	Prostate Cancer	fact	lab_values	alkaline phosphatase value reported		34.844 U/L	http://loinc.org|6768-6
-2016-07-22	2016-07-22	Prostate Cancer	fact	lab_values	bilirubin normal		0.48801 mg/dL	http://loinc.org|1975-2
-2016-07-22	2016-07-22	Prostate Cancer	fact	lab_values	creatinine high		3.3037 mg/dL	http://loinc.org|38483-4
-2016-07-22	2016-07-22	Prostate Cancer	fact	lab_values	inadequate GFR		25.455 mL/min	http://loinc.org|33914-3
-2016-07-22	2016-07-22	Prostate Cancer	fact	lab_values	platelet count normal		447.39 10*3/uL	http://loinc.org|777-3
-2016-07-22	2016-07-22	Prostate Cancer	fact	lab_values	urine protein high		264.02 mg/dL	http://loinc.org|5804-0
-2016-07-22	2016-07-22	Prostate Cancer	fact	lab_values	urine protein high		Urine protein test = +++ (finding)	http://loinc.org|20454-5
-2016-07-22	2016-07-22	Prostate Cancer	fact	therapies	biopsy		Surgical biopsy result abnormal	http://loinc.org|46288-7
-2016-07-22	unknown	Prostate Cancer	fact	therapies	biopsy			http://snomed.info/sct|65575008
-2016-07-22	unknown	Prostate Cancer	fact	therapies	cancer surgery			http://snomed.info/sct|90470006
-2016-07-22	unknown	Prostate Cancer	fact	therapies	cancer-directed therapy			http://snomed.info/sct|90470006
-2016-07-22	unknown	Prostate Cancer	fact	therapies	radical resection			http://snomed.info/sct|90470006
-2016-07-22	unknown	Prostate Cancer	fact	therapies	tumor resection			http://snomed.info/sct|90470006
-unknown	2016-07-22	Prostate Cancer	fact	cancers	Prostate Cancer			
-unknown	2016-07-22	Prostate Cancer	fact	cancers	Prostate Cancer			
-unknown	2016-07-22	Prostate Cancer	fact	cancers	Solid Tumor			
-unknown	2016-07-22	Prostate Cancer	fact	cancers	Solid Tumor			
-unknown	2016-07-22	Prostate Cancer	fact	histologic_invasiveness	in situ			
-unknown	2016-07-22	Prostate Cancer	fact	histologic_invasiveness	in situ			
-unknown	2016-07-22	Prostate Cancer	fact	histologies	carcinoma			
-unknown	2016-07-22	Prostate Cancer	fact	histologies	carcinoma			
-unknown	2016-07-22	Prostate Cancer	fact	histologies	epithelial			
-unknown	2016-07-22	Prostate Cancer	fact	histologies	epithelial			
-unknown	2016-07-22	Prostate Cancer	fact	therapies	biopsy			
-unknown	2016-07-22	Prostate Cancer	fact	therapies	cancer surgery			
-unknown	2016-07-22	Prostate Cancer	fact	therapies	cancer-directed therapy			
-unknown	2016-07-22	Prostate Cancer	planned	drugs	docetaxel			
-unknown	2016-07-22	Prostate Cancer	planned	drug_classes	microtubule inhibitors			
-unknown	2016-07-22	Prostate Cancer	planned	drug_classes	taxanes			
-unknown	2016-07-22	Prostate Cancer	planned	therapies	chemotherapy			
-unknown	2016-07-22	Prostate Cancer	planned	therapies	cancer-directed therapy			
-unknown	2016-07-22	Prostate Cancer	planned	therapies	systemic therapy			
-unknown	2016-07-22	Prostate Cancer	planned	drugs	leuprolide			
-unknown	2016-07-22	Prostate Cancer	planned	drug_classes	GnRH agonists			
-unknown	2016-07-22	Prostate Cancer	planned	drug_classes	hormonal therapy			
-unknown	2016-07-22	Prostate Cancer	planned	therapies	endocrine therapy			
-unknown	2016-07-22	Prostate Cancer	planned	therapies	cancer-directed therapy			
-unknown	2016-07-22	Prostate Cancer	planned	therapies	systemic therapy			
-unknown	2016-07-22	Prostate Cancer	planned	drugs	docetaxel			
-unknown	2016-07-22	Prostate Cancer	planned	drug_classes	microtubule inhibitors			
-unknown	2016-07-22	Prostate Cancer	planned	drug_classes	taxanes			
-unknown	2016-07-22	Prostate Cancer	planned	therapies	chemotherapy			
-unknown	2016-07-22	Prostate Cancer	planned	therapies	cancer-directed therapy			
-unknown	2016-07-22	Prostate Cancer	planned	therapies	systemic therapy			
-unknown	2016-07-22	Prostate Cancer	planned	drugs	leuprolide			
-unknown	2016-07-22	Prostate Cancer	planned	drug_classes	GnRH agonists			
-unknown	2016-07-22	Prostate Cancer	planned	drug_classes	hormonal therapy			
-unknown	2016-07-22	Prostate Cancer	planned	therapies	endocrine therapy			
-unknown	2016-07-22	Prostate Cancer	planned	therapies	cancer-directed therapy			
-unknown	2016-07-22	Prostate Cancer	planned	therapies	systemic therapy			
-2016-07-28	2016-07-28	Prostate Cancer	fact	clinical_conditions	BMI high	#?	27.62 kg/m2	http://loinc.org|39156-5
-2016-07-28	2016-07-28	Prostate Cancer	fact	lab_values	creatinine normal		0.72 mg/dL	http://loinc.org|38483-4
-2016-10-20	2016-10-20	Prostate Cancer	fact	lab_values	ALT high		42.314 U/L	http://loinc.org|1742-6
-2016-10-20	2016-10-20	Prostate Cancer	fact	lab_values	AST normal		15.749 U/L	http://loinc.org|1920-8
-2016-10-20	2016-10-20	Prostate Cancer	fact	lab_values	HCT normal		49.963 %	http://loinc.org|4544-3
-2016-10-20	2016-10-20	Prostate Cancer	fact	lab_values	Hb low		12.441 g/dL	http://loinc.org|718-7
-2016-10-20	2016-10-20	Prostate Cancer	fact	lab_values	RBC normal		4.5632 10*6/uL	http://loinc.org|789-8
-2016-10-20	2016-10-20	Prostate Cancer	fact	lab_values	WBC low		2.4333 10*3/uL	http://loinc.org|6690-2
-2016-10-20	2016-10-20	Prostate Cancer	fact	lab_values	albumin normal		4.8105 g/dL	http://loinc.org|1751-7
-2016-10-20	2016-10-20	Prostate Cancer	fact	lab_values	alkaline phosphatase value reported		124.64 U/L	http://loinc.org|6768-6
-2016-10-20	2016-10-20	Prostate Cancer	fact	lab_values	bilirubin normal		0.45836 mg/dL	http://loinc.org|1975-2
-2016-10-20	2016-10-20	Prostate Cancer	fact	lab_values	creatinine high		3.0301 mg/dL	http://loinc.org|38483-4
-2016-10-20	2016-10-20	Prostate Cancer	fact	lab_values	inadequate GFR		12.184 mL/min	http://loinc.org|33914-3
-2016-10-20	2016-10-20	Prostate Cancer	fact	lab_values	platelet count normal		151.21 10*3/uL	http://loinc.org|777-3
-2016-10-20	2016-10-20	Prostate Cancer	fact	lab_values	urine protein high		Urine protein test = +++ (finding)	http://loinc.org|20454-5
-2016-10-20	2016-10-20	Prostate Cancer	fact	lab_values	urine protein high		424.25 mg/dL	http://loinc.org|5804-0
-2017-08-03	2017-08-03	Prostate Cancer	fact	clinical_conditions	BMI high	#?	27.62 kg/m2	http://loinc.org|39156-5
-2017-08-03	2017-08-03	Prostate Cancer	fact	lab_values	HCT normal		40.277 %	http://loinc.org|4544-3
-2017-08-03	2017-08-03	Prostate Cancer	fact	lab_values	Hb normal		16.092 g/dL	http://loinc.org|718-7
-2017-08-03	2017-08-03	Prostate Cancer	fact	lab_values	RBC normal		4.1823 10*6/uL	http://loinc.org|789-8
-2017-08-03	2017-08-03	Prostate Cancer	fact	lab_values	WBC normal		5.1215 10*3/uL	http://loinc.org|6690-2
-2017-08-03	2017-08-03	Prostate Cancer	fact	lab_values	creatinine normal		0.71 mg/dL	http://loinc.org|38483-4
-2017-08-03	2017-08-03	Prostate Cancer	fact	lab_values	platelet count normal		294.18 10*3/uL	http://loinc.org|777-3
-2018-08-09	2018-08-09	Prostate Cancer	fact	clinical_conditions	BMI high	#?	27.62 kg/m2	http://loinc.org|39156-5
-2018-08-09	2018-08-09	Prostate Cancer	fact	lab_values	creatinine normal		0.7 mg/dL	http://loinc.org|38483-4
-2019-08-15	2019-08-15	Prostate Cancer	fact	clinical_conditions	BMI high	#?	27.62 kg/m2	http://loinc.org|39156-5
-2019-08-15	2019-08-15	Prostate Cancer	fact	lab_values	creatinine normal		0.68 mg/dL	http://loinc.org|38483-4
-2020-02-13	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-unknown	2020-02-13	Prostate Cancer	fact	therapies	hospice care			
-2020-02-14	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-02-15	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-02-16	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-02-17	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-02-18	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-02-19	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-02-20	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-02-21	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-02-22	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-02-23	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-02-24	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-02-25	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-02-26	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-02-27	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-02-28	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-02-29	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-03-01	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-03-02	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-03-03	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-03-04	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-03-05	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-03-06	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-03-07	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-03-08	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-03-09	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-03-10	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-03-11	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-03-12	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-03-13	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-03-14	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-03-15	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-03-16	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-03-17	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-03-18	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-03-19	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-03-20	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-03-21	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-03-22	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-03-23	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-03-24	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-03-25	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-03-26	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-03-27	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-03-28	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-03-29	unknown	Prostate Cancer	fact	therapies	hospice care			http://snomed.info/sct|385763009
-2020-08-20	2020-08-20	Prostate Cancer	fact	clinical_conditions	BMI high	#?	27.62 kg/m2	http://loinc.org|39156-5
-2020-08-20	2020-08-20	Prostate Cancer	fact	lab_values	creatinine normal		0.74 mg/dL	http://loinc.org|38483-4
-2021-08-26	2021-08-26	Prostate Cancer	fact	age	age >= 80			
-2021-08-26	2021-08-26	Prostate Cancer	fact	gender	male			
-2021-08-26	2021-08-26	Prostate Cancer	fact	clinical_conditions	BMI high	#?	27.62 kg/m2	http://loinc.org|39156-5
-2021-08-26	2021-08-26	Prostate Cancer	fact	lab_values	creatinine normal		0.7 mg/dL	http://loinc.org|38483-4
+date	end_date	documented	cancer	episode_position	type	category	term	value	sequence	status	course_id	course_relationship
+1977-02-10	unknown	1977-02-10	unknown	1	fact	clinical_conditions	BMI high		~1			
+1977-02-10	unknown	1977-02-10	unknown	1	fact	clinical_conditions	BMI high		~1			
+1989-02-23	unknown	1989-02-23	unknown	2	fact	clinical_conditions	anemia		#?			
+1989-02-23	unknown	1989-02-23	unknown	2	fact	clinical_conditions	anemia		#?			
+1989-02-23	unknown	1989-02-23	unknown	2	fact	lab_values	Hb low		~1			
+1989-02-23	unknown	1989-02-23	unknown	2	fact	lab_values	Hb low		~1			
+2012-06-29	unknown	2012-06-29	unknown	3	fact	lab_values	PSA normal	1.0296 ng/mL				
+2012-07-05	unknown	2012-07-05	unknown	4	fact	clinical_conditions	BMI high	27.62 kg/m2	#3			
+2012-07-05	unknown	2012-07-05	unknown	4	fact	lab_values	HCT normal	39.815 %				
+2012-07-05	unknown	2012-07-05	unknown	4	fact	lab_values	Hb normal	17.147 g/dL	#3			
+2012-07-05	unknown	2012-07-05	unknown	4	fact	lab_values	RBC normal	4.5314 10*6/uL				
+2012-07-05	unknown	2012-07-05	unknown	4	fact	lab_values	WBC normal	4.1571 10*3/uL				
+2012-07-05	unknown	2012-07-05	unknown	4	fact	lab_values	creatinine normal	0.93 mg/dL				
+2012-07-05	unknown	2012-07-05	unknown	4	fact	lab_values	platelet count normal	326.69 10*3/uL				
+2013-07-11	unknown	2013-07-11	unknown	5	fact	clinical_conditions	BMI high	27.62 kg/m2	#4			
+2013-07-11	unknown	2013-07-11	unknown	5	fact	lab_values	PSA normal	3.4686 ng/mL				
+2013-07-11	unknown	2013-07-11	unknown	5	fact	lab_values	creatinine normal	0.76 mg/dL				
+2014-07-11	unknown	2014-07-11	unknown	6	fact	lab_values	PSA normal	0.6469 ng/mL				
+2014-07-17	unknown	2014-07-17	unknown	7	fact	clinical_conditions	BMI high	27.62 kg/m2	#5			
+2014-07-17	unknown	2014-07-17	unknown	7	fact	lab_values	creatinine normal	0.74 mg/dL				
+2015-07-23	unknown	2015-07-23	unknown	8	fact	clinical_conditions	BMI high	27.62 kg/m2	#6			
+2015-07-23	unknown	2015-07-23	unknown	8	fact	lab_values	PSA normal	3.3889 ng/mL				
+2015-07-23	unknown	2015-07-23	unknown	8	fact	lab_values	creatinine normal	0.9 mg/dL				
+2016-07-22	unknown	2016-07-22	Prostate Cancer	9	fact	cancers	Prostate Cancer		#?			
+2016-07-22	unknown	2016-07-22	Prostate Cancer	9	fact	cancers	Prostate Cancer		#?			
+2016-07-22	unknown	2016-07-22	Prostate Cancer	9	fact	cancers	Prostate Cancer		#?			
+2016-07-22	unknown	2016-07-22	Prostate Cancer	9	fact	cancers	Solid Tumor		#?			
+2016-07-22	unknown	2016-07-22	Prostate Cancer	9	fact	cancers	Solid Tumor		#?			
+2016-07-22	unknown	2016-07-22	Prostate Cancer	9	fact	cancers	Solid Tumor		#?			
+2016-07-22	unknown	2016-07-22	Prostate Cancer	9	fact	histologic_invasiveness	in situ		#?			
+2016-07-22	unknown	2016-07-22	Prostate Cancer	9	fact	histologic_invasiveness	in situ		#?			
+2016-07-22	unknown	2016-07-22	Prostate Cancer	9	fact	histologic_invasiveness	in situ		#?			
+2016-07-22	unknown	2016-07-22	Prostate Cancer	9	fact	histologies	carcinoma		#?			
+2016-07-22	unknown	2016-07-22	Prostate Cancer	9	fact	histologies	carcinoma		#?			
+2016-07-22	unknown	2016-07-22	Prostate Cancer	9	fact	histologies	carcinoma		#?			
+2016-07-22	unknown	2016-07-22	Prostate Cancer	9	fact	histologies	epithelial		#?			
+2016-07-22	unknown	2016-07-22	Prostate Cancer	9	fact	histologies	epithelial		#?			
+2016-07-22	unknown	2016-07-22	Prostate Cancer	9	fact	histologies	epithelial		#?			
+2016-07-22	unknown	2016-07-22	Prostate Cancer	9	fact	lab_values	ALT high	57.068 U/L				
+2016-07-22	unknown	2016-07-22	Prostate Cancer	9	fact	lab_values	AST normal	22.244 U/L				
+2016-07-22	unknown	2016-07-22	Prostate Cancer	9	fact	lab_values	HCT normal	46.811 %				
+2016-07-22	unknown	2016-07-22	Prostate Cancer	9	fact	lab_values	Hb normal	15.772 g/dL	#4			
+2016-07-22	unknown	2016-07-22	Prostate Cancer	9	fact	lab_values	PSA high	5.7604 ng/mL				
+2016-07-22	unknown	2016-07-22	Prostate Cancer	9	fact	lab_values	RBC normal	5.134 10*6/uL				
+2016-07-22	unknown	2016-07-22	Prostate Cancer	9	fact	lab_values	WBC low	1.1121 10*3/uL				
+2016-07-22	unknown	2016-07-22	Prostate Cancer	9	fact	lab_values	albumin normal	4.092 g/dL				
+2016-07-22	unknown	2016-07-22	Prostate Cancer	9	fact	lab_values	alkaline phosphatase value reported	34.844 U/L				
+2016-07-22	unknown	2016-07-22	Prostate Cancer	9	fact	lab_values	bilirubin normal	0.48801 mg/dL				
+2016-07-22	unknown	2016-07-22	Prostate Cancer	9	fact	lab_values	creatinine high	3.3037 mg/dL				
+2016-07-22	unknown	2016-07-22	Prostate Cancer	9	fact	lab_values	inadequate GFR	25.455 mL/min				
+2016-07-22	unknown	2016-07-22	Prostate Cancer	9	fact	lab_values	platelet count normal	447.39 10*3/uL				
+2016-07-22	unknown	2016-07-22	Prostate Cancer	9	fact	lab_values	urine protein high	264.02 mg/dL				
+2016-07-22	unknown	2016-07-22	Prostate Cancer	9	fact	lab_values	urine protein high	Urine protein test = +++ (finding)				
+2016-07-22	unknown	2016-07-22	Prostate Cancer	9	fact	therapies	biopsy	Surgical biopsy result abnormal	#?	performed		
+2016-07-22	unknown	2016-07-22	Prostate Cancer	9	fact	therapies	biopsy		#?	performed		
+2016-07-22	2016-07-22	unknown	Prostate Cancer	9	fact	therapies	biopsy		#?	performed		
+2016-07-22	2016-07-22	unknown	Prostate Cancer	9	fact	therapies	cancer surgery		#?	performed		
+2016-07-22	2016-07-22	unknown	Prostate Cancer	9	fact	therapies	cancer-directed therapy		#?	performed		
+2016-07-22	2016-07-22	unknown	Prostate Cancer	9	fact	therapies	radical resection			performed		
+2016-07-22	2016-07-22	unknown	Prostate Cancer	9	fact	therapies	tumor resection			performed		
+2016-07-22	unknown	2016-07-22	Prostate Cancer	10	fact	therapies	cancer surgery		#?	performed		
+2016-07-22	unknown	2016-07-22	Prostate Cancer	10	fact	therapies	cancer-directed therapy		#?	performed		
+unknown	unknown	2016-07-22	Prostate Cancer	11	planned	drugs	docetaxel			planned		single
+unknown	unknown	2016-07-22	Prostate Cancer	11	planned	drug_classes	microtubule inhibitors			planned		single
+unknown	unknown	2016-07-22	Prostate Cancer	11	planned	drug_classes	taxanes			planned		single
+unknown	unknown	2016-07-22	Prostate Cancer	11	planned	therapies	chemotherapy			planned		single
+unknown	unknown	2016-07-22	Prostate Cancer	11	planned	therapies	cancer-directed therapy			planned		single
+unknown	unknown	2016-07-22	Prostate Cancer	11	planned	therapies	systemic therapy			planned		single
+unknown	unknown	2016-07-22	Prostate Cancer	11	planned	drugs	leuprolide			planned		single
+unknown	unknown	2016-07-22	Prostate Cancer	11	planned	drug_classes	GnRH agonists			planned		single
+unknown	unknown	2016-07-22	Prostate Cancer	11	planned	drug_classes	hormonal therapy			planned		single
+unknown	unknown	2016-07-22	Prostate Cancer	11	planned	therapies	endocrine therapy			planned		single
+unknown	unknown	2016-07-22	Prostate Cancer	11	planned	therapies	cancer-directed therapy			planned		single
+unknown	unknown	2016-07-22	Prostate Cancer	11	planned	therapies	systemic therapy			planned		single
+2016-07-28	unknown	2016-07-28	Prostate Cancer	12	fact	clinical_conditions	BMI high	27.62 kg/m2	#7			
+2016-07-28	unknown	2016-07-28	Prostate Cancer	12	fact	lab_values	creatinine normal	0.72 mg/dL				
+2016-10-20	unknown	2016-10-20	Prostate Cancer	13	fact	lab_values	ALT high	42.314 U/L				
+2016-10-20	unknown	2016-10-20	Prostate Cancer	13	fact	lab_values	AST normal	15.749 U/L				
+2016-10-20	unknown	2016-10-20	Prostate Cancer	13	fact	lab_values	HCT normal	49.963 %				
+2016-10-20	unknown	2016-10-20	Prostate Cancer	13	fact	lab_values	Hb low	12.441 g/dL	#5			
+2016-10-20	unknown	2016-10-20	Prostate Cancer	13	fact	lab_values	RBC normal	4.5632 10*6/uL				
+2016-10-20	unknown	2016-10-20	Prostate Cancer	13	fact	lab_values	WBC low	2.4333 10*3/uL				
+2016-10-20	unknown	2016-10-20	Prostate Cancer	13	fact	lab_values	albumin normal	4.8105 g/dL				
+2016-10-20	unknown	2016-10-20	Prostate Cancer	13	fact	lab_values	alkaline phosphatase value reported	124.64 U/L				
+2016-10-20	unknown	2016-10-20	Prostate Cancer	13	fact	lab_values	bilirubin normal	0.45836 mg/dL				
+2016-10-20	unknown	2016-10-20	Prostate Cancer	13	fact	lab_values	creatinine high	3.0301 mg/dL				
+2016-10-20	unknown	2016-10-20	Prostate Cancer	13	fact	lab_values	inadequate GFR	12.184 mL/min				
+2016-10-20	unknown	2016-10-20	Prostate Cancer	13	fact	lab_values	platelet count normal	151.21 10*3/uL				
+2016-10-20	unknown	2016-10-20	Prostate Cancer	13	fact	lab_values	urine protein high	Urine protein test = +++ (finding)				
+2016-10-20	unknown	2016-10-20	Prostate Cancer	13	fact	lab_values	urine protein high	424.25 mg/dL				
+2017-08-03	unknown	2017-08-03	Prostate Cancer	14	fact	clinical_conditions	BMI high	27.62 kg/m2	#8			
+2017-08-03	unknown	2017-08-03	Prostate Cancer	14	fact	lab_values	HCT normal	40.277 %				
+2017-08-03	unknown	2017-08-03	Prostate Cancer	14	fact	lab_values	Hb normal	16.092 g/dL	#6			
+2017-08-03	unknown	2017-08-03	Prostate Cancer	14	fact	lab_values	RBC normal	4.1823 10*6/uL				
+2017-08-03	unknown	2017-08-03	Prostate Cancer	14	fact	lab_values	WBC normal	5.1215 10*3/uL				
+2017-08-03	unknown	2017-08-03	Prostate Cancer	14	fact	lab_values	creatinine normal	0.71 mg/dL				
+2017-08-03	unknown	2017-08-03	Prostate Cancer	14	fact	lab_values	platelet count normal	294.18 10*3/uL				
+2018-08-09	unknown	2018-08-09	Prostate Cancer	15	fact	clinical_conditions	BMI high	27.62 kg/m2	#9			
+2018-08-09	unknown	2018-08-09	Prostate Cancer	15	fact	lab_values	creatinine normal	0.7 mg/dL				
+2019-08-15	unknown	2019-08-15	Prostate Cancer	16	fact	clinical_conditions	BMI high	27.62 kg/m2	#10			
+2019-08-15	unknown	2019-08-15	Prostate Cancer	16	fact	lab_values	creatinine normal	0.68 mg/dL				
+unknown	unknown	2020-02-13	Prostate Cancer	17	fact	therapies	hospice care		~1	received		
+2020-02-13	2020-02-13	unknown	Prostate Cancer	17	fact	therapies	hospice care		~1	completed		
+2020-02-14	2020-02-14	unknown	Prostate Cancer	18	fact	therapies	hospice care		~2	completed		
+2020-02-15	2020-02-15	unknown	Prostate Cancer	19	fact	therapies	hospice care		~3	completed		
+2020-02-16	2020-02-16	unknown	Prostate Cancer	20	fact	therapies	hospice care		~4	completed		
+2020-02-17	2020-02-17	unknown	Prostate Cancer	21	fact	therapies	hospice care		~5	completed		
+2020-02-18	2020-02-18	unknown	Prostate Cancer	22	fact	therapies	hospice care		~6	completed		
+2020-02-19	2020-02-19	unknown	Prostate Cancer	23	fact	therapies	hospice care		~7	completed		
+2020-02-20	2020-02-20	unknown	Prostate Cancer	24	fact	therapies	hospice care		~8	completed		
+2020-02-21	2020-02-21	unknown	Prostate Cancer	25	fact	therapies	hospice care		~9	completed		
+2020-02-22	2020-02-22	unknown	Prostate Cancer	26	fact	therapies	hospice care		~10	completed		
+2020-02-23	2020-02-23	unknown	Prostate Cancer	27	fact	therapies	hospice care		~11	completed		
+2020-02-24	2020-02-24	unknown	Prostate Cancer	28	fact	therapies	hospice care		~12	completed		
+2020-02-25	2020-02-25	unknown	Prostate Cancer	29	fact	therapies	hospice care		~13	completed		
+2020-02-26	2020-02-26	unknown	Prostate Cancer	30	fact	therapies	hospice care		~14	completed		
+2020-02-27	2020-02-27	unknown	Prostate Cancer	31	fact	therapies	hospice care		~15	completed		
+2020-02-28	2020-02-28	unknown	Prostate Cancer	32	fact	therapies	hospice care		~16	completed		
+2020-02-29	2020-02-29	unknown	Prostate Cancer	33	fact	therapies	hospice care		~17	completed		
+2020-03-01	2020-03-01	unknown	Prostate Cancer	34	fact	therapies	hospice care		~18	completed		
+2020-03-02	2020-03-02	unknown	Prostate Cancer	35	fact	therapies	hospice care		~19	completed		
+2020-03-03	2020-03-03	unknown	Prostate Cancer	36	fact	therapies	hospice care		~20	completed		
+2020-03-04	2020-03-04	unknown	Prostate Cancer	37	fact	therapies	hospice care		~21	completed		
+2020-03-05	2020-03-05	unknown	Prostate Cancer	38	fact	therapies	hospice care		~22	completed		
+2020-03-06	2020-03-06	unknown	Prostate Cancer	39	fact	therapies	hospice care		~23	completed		
+2020-03-07	2020-03-07	unknown	Prostate Cancer	40	fact	therapies	hospice care		~24	completed		
+2020-03-08	2020-03-08	unknown	Prostate Cancer	41	fact	therapies	hospice care		~25	completed		
+2020-03-09	2020-03-09	unknown	Prostate Cancer	42	fact	therapies	hospice care		~26	completed		
+2020-03-10	2020-03-10	unknown	Prostate Cancer	43	fact	therapies	hospice care		~27	completed		
+2020-03-11	2020-03-11	unknown	Prostate Cancer	44	fact	therapies	hospice care		~28	completed		
+2020-03-12	2020-03-12	unknown	Prostate Cancer	45	fact	therapies	hospice care		~29	completed		
+2020-03-13	2020-03-13	unknown	Prostate Cancer	46	fact	therapies	hospice care		~30	completed		
+2020-03-14	2020-03-14	unknown	Prostate Cancer	47	fact	therapies	hospice care		~31	completed		
+2020-03-15	2020-03-15	unknown	Prostate Cancer	48	fact	therapies	hospice care		~32	completed		
+2020-03-16	2020-03-16	unknown	Prostate Cancer	49	fact	therapies	hospice care		~33	completed		
+2020-03-17	2020-03-17	unknown	Prostate Cancer	50	fact	therapies	hospice care		~34	completed		
+2020-03-18	2020-03-18	unknown	Prostate Cancer	51	fact	therapies	hospice care		~35	completed		
+2020-03-19	2020-03-19	unknown	Prostate Cancer	52	fact	therapies	hospice care		~36	completed		
+2020-03-20	2020-03-20	unknown	Prostate Cancer	53	fact	therapies	hospice care		~37	completed		
+2020-03-21	2020-03-21	unknown	Prostate Cancer	54	fact	therapies	hospice care		~38	completed		
+2020-03-22	2020-03-22	unknown	Prostate Cancer	55	fact	therapies	hospice care		~39	completed		
+2020-03-23	2020-03-23	unknown	Prostate Cancer	56	fact	therapies	hospice care		~40	completed		
+2020-03-24	2020-03-24	unknown	Prostate Cancer	57	fact	therapies	hospice care		~41	completed		
+2020-03-25	2020-03-25	unknown	Prostate Cancer	58	fact	therapies	hospice care		~42	completed		
+2020-03-26	2020-03-26	unknown	Prostate Cancer	59	fact	therapies	hospice care		~43	completed		
+2020-03-27	2020-03-27	unknown	Prostate Cancer	60	fact	therapies	hospice care		~44	completed		
+2020-03-28	2020-03-28	unknown	Prostate Cancer	61	fact	therapies	hospice care		~45	completed		
+2020-03-29	2020-03-29	unknown	Prostate Cancer	62	fact	therapies	hospice care		~46	completed		
+2020-08-20	unknown	2020-08-20	Prostate Cancer	63	fact	clinical_conditions	BMI high	27.62 kg/m2	#11			
+2020-08-20	unknown	2020-08-20	Prostate Cancer	63	fact	lab_values	creatinine normal	0.74 mg/dL				
+2021-08-26	unknown	2021-08-26	Prostate Cancer	64	fact	clinical_conditions	BMI high	27.62 kg/m2	#12			
+2021-08-26	unknown	2021-08-26	Prostate Cancer	64	fact	lab_values	creatinine normal	0.7 mg/dL				
+unknown	unknown	2016-07-22	Prostate Cancer		planned	drugs	docetaxel			planned		
+unknown	unknown	2016-07-22	Prostate Cancer		planned	drug_classes	microtubule inhibitors			planned		
+unknown	unknown	2016-07-22	Prostate Cancer		planned	drug_classes	taxanes			planned		
+unknown	unknown	2016-07-22	Prostate Cancer		planned	therapies	chemotherapy			planned		
+unknown	unknown	2016-07-22	Prostate Cancer		planned	therapies	cancer-directed therapy			planned		
+unknown	unknown	2016-07-22	Prostate Cancer		planned	therapies	systemic therapy			planned		
+unknown	unknown	2016-07-22	Prostate Cancer		planned	drugs	leuprolide			planned		
+unknown	unknown	2016-07-22	Prostate Cancer		planned	drug_classes	GnRH agonists			planned		
+unknown	unknown	2016-07-22	Prostate Cancer		planned	drug_classes	hormonal therapy			planned		
+unknown	unknown	2016-07-22	Prostate Cancer		planned	therapies	endocrine therapy			planned		
+unknown	unknown	2016-07-22	Prostate Cancer		planned	therapies	cancer-directed therapy			planned		
+unknown	unknown	2016-07-22	Prostate Cancer		planned	therapies	systemic therapy			planned		
+2021-08-26	unknown	2021-08-26	Prostate Cancer		fact	age	age >= 80					
+2021-08-26	unknown	2021-08-26	Prostate Cancer		fact	gender	male					

@@ -3,19 +3,20 @@
   "bundle_path": "mcode/Abel832_Labadie908_725c30e0-6e3a-1935-0685-081cea7bd8fe.json",
   "input_type": "fhir_bundle",
   "run_time": "2026-11-06T19:26:58Z",
-  "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+  "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
   "journey_schema_version": "oncojourney/2",
   "journey_rules": {
-    "temporal_object_literal": "An authenticated temporal object owns the literal date and role.",
-    "temporal_object": "Resolve one source-connected anchor; preserve unknown calendar time.",
+    "temporal_object_literal": "Use the extracted calendar date or endpoints with their stated roles.",
+    "temporal_object": "Resolve one source-connected anchor and preserve unknown calendar time.",
     "direct_calendar_offset": "Derive conservative bounds from one literal anchor and a stated non-approximate offset.",
     "explicit_relative_time": "Preserve supported order without manufacturing a calendar date.",
-    "transitive_order": "Compose whole-event before/after order with all supporting source facts; no offset or boundary arithmetic.",
+    "transitive_order": "Compose whole-event before/after order with all supporting source facts. Keep offsets and boundaries separate.",
     "calendar_units": "Month/year windows use anchored calendar arithmetic, with target month-end clamping.",
     "structured_time": "Retain structured clinical time, independently of documentation time.",
-    "literal_time": "Use a single dated source observation; keep explicit start/end roles.",
-    "adjacent_header": "A pure date heading may date the observation immediately after it.",
-    "unknown_time": "Otherwise leave clinical time unknown; retain the source fact.",
+    "extracted_time": "Keep the extracted clinical date or period at its source precision.",
+    "excluded_time": "Preserve the source verdict, intended dates and uncertainty outside established clinical time.",
+    "conflicting_literal_objects": "Leave contradictory calendar evidence unresolved.",
+    "unknown_time": "Otherwise leave clinical time unknown and retain the source fact.",
     "source_group": "Group treatment only inside the same quoted course/component.",
     "source_member_time": "A group can reuse the identical explicit time of all its members.",
     "source_observation": "Separate dated observations never merge through a repeated drug name.",
@@ -26,244 +27,12 @@
   },
   "journey_decisions": [
     {
-      "rule": "structured_time",
-      "source_fact_ids": [
-        "fact-57fbf056a40993f0"
-      ],
-      "reason": "Structured clinical time retained independently of documentation time.",
-      "result": "unknown"
-    },
-    {
-      "rule": "unknown_time",
-      "source_fact_ids": [
-        "fact-3e9425345cfda866"
-      ],
-      "reason": "No established source time.",
-      "result": "unknown"
-    },
-    {
-      "rule": "unknown_time",
-      "source_fact_ids": [
-        "fact-3555ef17473dfee3"
-      ],
-      "reason": "No established source time.",
-      "result": "unknown"
-    },
-    {
-      "rule": "unknown_time",
-      "source_fact_ids": [
-        "fact-357cca3482fc3a81"
-      ],
-      "reason": "No established source time.",
-      "result": "unknown"
-    },
-    {
-      "rule": "unknown_time",
-      "source_fact_ids": [
-        "fact-67a11e0849d9ad43"
-      ],
-      "reason": "No established source time.",
-      "result": "unknown"
-    },
-    {
-      "rule": "unknown_time",
-      "source_fact_ids": [
-        "fact-710b1fa7646d431d"
-      ],
-      "reason": "No established source time.",
-      "result": "unknown"
-    },
-    {
-      "rule": "unknown_time",
-      "source_fact_ids": [
-        "fact-76fb50d4015c280f"
-      ],
-      "reason": "No established source time.",
-      "result": "unknown"
-    },
-    {
-      "rule": "unknown_time",
-      "source_fact_ids": [
-        "fact-ebfb6244c9492f0e"
-      ],
-      "reason": "No established source time.",
-      "result": "unknown"
-    },
-    {
-      "rule": "unknown_time",
-      "source_fact_ids": [
-        "fact-ed7abc930c909094"
-      ],
-      "reason": "No established source time.",
-      "result": "unknown"
-    },
-    {
-      "rule": "unknown_time",
-      "source_fact_ids": [
-        "fact-124ae778d7b9e1d4"
-      ],
-      "reason": "No established source time.",
-      "result": "unknown"
-    },
-    {
-      "rule": "unknown_time",
-      "source_fact_ids": [
-        "fact-9dcad9a3c3420c37"
-      ],
-      "reason": "No established source time.",
-      "result": "unknown"
-    },
-    {
-      "rule": "unknown_time",
-      "source_fact_ids": [
-        "fact-a7aef3ea3ac23946"
-      ],
-      "reason": "No established source time.",
-      "result": "unknown"
-    },
-    {
-      "rule": "unknown_time",
-      "source_fact_ids": [
-        "fact-3f31d4fcd417c4f3"
-      ],
-      "reason": "No established source time.",
-      "result": "unknown"
-    },
-    {
-      "rule": "unknown_time",
-      "source_fact_ids": [
-        "fact-a1af4f55c524c2bd"
-      ],
-      "reason": "No established source time.",
-      "result": "unknown"
-    },
-    {
-      "rule": "temporal_object_literal",
-      "source_fact_ids": [
-        "fact-3d0b4b5240430654"
-      ],
-      "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
-    },
-    {
-      "rule": "temporal_object_literal",
-      "source_fact_ids": [
-        "fact-1326da4fc8ef2c03"
-      ],
-      "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
-    },
-    {
-      "rule": "temporal_object_literal",
-      "source_fact_ids": [
-        "fact-5319563b74b73f3a"
-      ],
-      "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
-    },
-    {
-      "rule": "temporal_object_literal",
-      "source_fact_ids": [
-        "fact-2ff22a0f70e24496"
-      ],
-      "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
-    },
-    {
-      "rule": "temporal_object_literal",
-      "source_fact_ids": [
-        "fact-1f1e217ba68f852b"
-      ],
-      "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
-    },
-    {
-      "rule": "temporal_object_literal",
-      "source_fact_ids": [
-        "fact-0478419ba610840b"
-      ],
-      "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
-    },
-    {
-      "rule": "temporal_object_literal",
-      "source_fact_ids": [
-        "fact-1b480f44fccae3df"
-      ],
-      "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
-    },
-    {
-      "rule": "temporal_object_literal",
-      "source_fact_ids": [
-        "fact-22b7cf392921f7f2"
-      ],
-      "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
-    },
-    {
-      "rule": "temporal_object_literal",
-      "source_fact_ids": [
-        "fact-3894b56d0691f1fb"
-      ],
-      "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
-    },
-    {
-      "rule": "temporal_object_literal",
-      "source_fact_ids": [
-        "fact-4cd7a004b667353b"
-      ],
-      "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
-    },
-    {
-      "rule": "temporal_object_literal",
-      "source_fact_ids": [
-        "fact-52880c7d8c7b2ee7"
-      ],
-      "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
-    },
-    {
-      "rule": "temporal_object_literal",
-      "source_fact_ids": [
-        "fact-5c7c15aaaefc3500"
-      ],
-      "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
-    },
-    {
       "rule": "temporal_object_literal",
       "source_fact_ids": [
         "fact-a16cbdd43d88080f"
       ],
       "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
-    },
-    {
-      "rule": "temporal_object_literal",
-      "source_fact_ids": [
-        "fact-a5d19872aef3893a"
-      ],
-      "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
-    },
-    {
-      "rule": "temporal_object_literal",
-      "source_fact_ids": [
-        "fact-d81a39e37d125a36"
-      ],
-      "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
-    },
-    {
-      "rule": "temporal_object_literal",
-      "source_fact_ids": [
-        "fact-f6cd16d717f65572"
-      ],
-      "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
     },
     {
       "rule": "temporal_object_literal",
@@ -271,71 +40,15 @@
         "fact-4ac06e1bc43ce0f3"
       ],
       "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
     },
     {
       "rule": "temporal_object_literal",
       "source_fact_ids": [
-        "fact-517fc8bb7c9f6026"
+        "fact-3894b56d0691f1fb"
       ],
       "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
-    },
-    {
-      "rule": "temporal_object_literal",
-      "source_fact_ids": [
-        "fact-c3e069cd2b9bba97"
-      ],
-      "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
-    },
-    {
-      "rule": "temporal_object_literal",
-      "source_fact_ids": [
-        "fact-26d6c3acc9103ba1"
-      ],
-      "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
-    },
-    {
-      "rule": "temporal_object_literal",
-      "source_fact_ids": [
-        "fact-f4de17d7311f4fed"
-      ],
-      "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
-    },
-    {
-      "rule": "temporal_object_literal",
-      "source_fact_ids": [
-        "fact-0309995a3e5bd5bd"
-      ],
-      "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
-    },
-    {
-      "rule": "temporal_object_literal",
-      "source_fact_ids": [
-        "fact-88d0b5b06cd2bcf6"
-      ],
-      "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
-    },
-    {
-      "rule": "temporal_object_literal",
-      "source_fact_ids": [
-        "fact-0b91ca81a315c7f9"
-      ],
-      "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
-    },
-    {
-      "rule": "temporal_object_literal",
-      "source_fact_ids": [
-        "fact-8c34997ebbefb3d5"
-      ],
-      "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
     },
     {
       "rule": "temporal_object_literal",
@@ -343,63 +56,15 @@
         "fact-0df62f89cfca8749"
       ],
       "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
     },
     {
       "rule": "temporal_object_literal",
       "source_fact_ids": [
-        "fact-1886a1814ea0ab44"
+        "fact-0478419ba610840b"
       ],
       "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
-    },
-    {
-      "rule": "temporal_object_literal",
-      "source_fact_ids": [
-        "fact-2523bbb0729dc73f"
-      ],
-      "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
-    },
-    {
-      "rule": "temporal_object_literal",
-      "source_fact_ids": [
-        "fact-3a6d674ada113feb"
-      ],
-      "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
-    },
-    {
-      "rule": "temporal_object_literal",
-      "source_fact_ids": [
-        "fact-447fead5a24584f2"
-      ],
-      "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
-    },
-    {
-      "rule": "temporal_object_literal",
-      "source_fact_ids": [
-        "fact-63fc1dc9866fe3eb"
-      ],
-      "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
-    },
-    {
-      "rule": "temporal_object_literal",
-      "source_fact_ids": [
-        "fact-a03bfc1f6fbd01a6"
-      ],
-      "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
-    },
-    {
-      "rule": "temporal_object_literal",
-      "source_fact_ids": [
-        "fact-b9e32af1e4b334fb"
-      ],
-      "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
     },
     {
       "rule": "temporal_object_literal",
@@ -407,15 +72,55 @@
         "fact-c3ef86b02f52bdd2"
       ],
       "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
     },
     {
       "rule": "temporal_object_literal",
       "source_fact_ids": [
-        "fact-fd28f2347036959e"
+        "fact-5c7c15aaaefc3500"
       ],
       "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
+    },
+    {
+      "rule": "temporal_object_literal",
+      "source_fact_ids": [
+        "fact-c3e069cd2b9bba97"
+      ],
+      "result": "known",
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
+    },
+    {
+      "rule": "temporal_object_literal",
+      "source_fact_ids": [
+        "fact-f4de17d7311f4fed"
+      ],
+      "result": "known",
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
+    },
+    {
+      "rule": "temporal_object_literal",
+      "source_fact_ids": [
+        "fact-0309995a3e5bd5bd"
+      ],
+      "result": "known",
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
+    },
+    {
+      "rule": "temporal_object_literal",
+      "source_fact_ids": [
+        "fact-0b91ca81a315c7f9"
+      ],
+      "result": "known",
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
+    },
+    {
+      "rule": "temporal_object_literal",
+      "source_fact_ids": [
+        "fact-2523bbb0729dc73f"
+      ],
+      "result": "known",
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
     },
     {
       "rule": "temporal_object_literal",
@@ -423,31 +128,39 @@
         "fact-1d4cfdf41df2e2fe"
       ],
       "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
     },
     {
       "rule": "temporal_object_literal",
       "source_fact_ids": [
-        "fact-4cba72249cbe00fd"
+        "fact-52880c7d8c7b2ee7"
       ],
       "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
     },
     {
       "rule": "temporal_object_literal",
       "source_fact_ids": [
-        "fact-4b7b4cb3714fc8f0"
+        "fact-3a6d674ada113feb"
       ],
       "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
     },
     {
       "rule": "temporal_object_literal",
       "source_fact_ids": [
-        "fact-d8cacc3cb28681b2"
+        "fact-f6cd16d717f65572"
       ],
       "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
+    },
+    {
+      "rule": "temporal_object_literal",
+      "source_fact_ids": [
+        "fact-63fc1dc9866fe3eb"
+      ],
+      "result": "known",
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
     },
     {
       "rule": "temporal_object_literal",
@@ -455,127 +168,151 @@
         "fact-5a58ff44031a3dac"
       ],
       "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
     },
     {
       "rule": "temporal_object_literal",
       "source_fact_ids": [
-        "fact-0fdfe15b701198f6"
+        "fact-5319563b74b73f3a"
       ],
       "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
     },
     {
       "rule": "temporal_object_literal",
       "source_fact_ids": [
-        "fact-1059d95c5423e5d9"
+        "fact-2ff22a0f70e24496"
       ],
       "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
     },
     {
       "rule": "temporal_object_literal",
       "source_fact_ids": [
-        "fact-1bbc6044dd0e971c"
+        "fact-1f1e217ba68f852b"
       ],
       "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
     },
     {
       "rule": "temporal_object_literal",
       "source_fact_ids": [
-        "fact-2a0c0a8900a4389a"
+        "fact-22b7cf392921f7f2"
       ],
       "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
     },
     {
       "rule": "temporal_object_literal",
       "source_fact_ids": [
-        "fact-30aa3c4500034f2d"
+        "fact-fd28f2347036959e"
       ],
       "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
     },
     {
       "rule": "temporal_object_literal",
       "source_fact_ids": [
-        "fact-39d2060bf513f8fe"
+        "fact-d81a39e37d125a36"
       ],
       "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
     },
     {
       "rule": "temporal_object_literal",
       "source_fact_ids": [
-        "fact-3dcf425f502cdfd0"
+        "fact-b9e32af1e4b334fb"
       ],
       "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
     },
     {
       "rule": "temporal_object_literal",
       "source_fact_ids": [
-        "fact-43d11c68eec9f614"
+        "fact-a5d19872aef3893a"
       ],
       "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
     },
     {
       "rule": "temporal_object_literal",
       "source_fact_ids": [
-        "fact-46031f8924a123e1"
+        "fact-517fc8bb7c9f6026"
       ],
       "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
     },
     {
       "rule": "temporal_object_literal",
       "source_fact_ids": [
-        "fact-5ff67abc8db85837"
+        "fact-26d6c3acc9103ba1"
       ],
       "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
     },
     {
       "rule": "temporal_object_literal",
       "source_fact_ids": [
-        "fact-60ae1672d0f05921"
+        "fact-88d0b5b06cd2bcf6"
       ],
       "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
     },
     {
       "rule": "temporal_object_literal",
       "source_fact_ids": [
-        "fact-7561829b99a4a9ba"
+        "fact-8c34997ebbefb3d5"
       ],
       "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
     },
     {
       "rule": "temporal_object_literal",
       "source_fact_ids": [
-        "fact-8120aa0db606a2fa"
+        "fact-447fead5a24584f2"
       ],
       "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
     },
     {
       "rule": "temporal_object_literal",
       "source_fact_ids": [
-        "fact-84d99f111261c6ee"
+        "fact-4cba72249cbe00fd"
       ],
       "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
     },
     {
       "rule": "temporal_object_literal",
       "source_fact_ids": [
-        "fact-9910c2a011f7d487"
+        "fact-4cd7a004b667353b"
       ],
       "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
+    },
+    {
+      "rule": "temporal_object_literal",
+      "source_fact_ids": [
+        "fact-1886a1814ea0ab44"
+      ],
+      "result": "known",
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
+    },
+    {
+      "rule": "temporal_object_literal",
+      "source_fact_ids": [
+        "fact-1b480f44fccae3df"
+      ],
+      "result": "known",
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
+    },
+    {
+      "rule": "temporal_object_literal",
+      "source_fact_ids": [
+        "fact-a03bfc1f6fbd01a6"
+      ],
+      "result": "known",
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
     },
     {
       "rule": "temporal_object_literal",
@@ -583,23 +320,7 @@
         "fact-b06df319832219b1"
       ],
       "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
-    },
-    {
-      "rule": "temporal_object_literal",
-      "source_fact_ids": [
-        "fact-bb084b529c0eb872"
-      ],
-      "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
-    },
-    {
-      "rule": "temporal_object_literal",
-      "source_fact_ids": [
-        "fact-cbec32dc659bf795"
-      ],
-      "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
     },
     {
       "rule": "temporal_object_literal",
@@ -607,7 +328,55 @@
         "fact-d9942df1b0cbac99"
       ],
       "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
+    },
+    {
+      "rule": "temporal_object_literal",
+      "source_fact_ids": [
+        "fact-2a0c0a8900a4389a"
+      ],
+      "result": "known",
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
+    },
+    {
+      "rule": "temporal_object_literal",
+      "source_fact_ids": [
+        "fact-cbec32dc659bf795"
+      ],
+      "result": "known",
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
+    },
+    {
+      "rule": "temporal_object_literal",
+      "source_fact_ids": [
+        "fact-30aa3c4500034f2d"
+      ],
+      "result": "known",
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
+    },
+    {
+      "rule": "temporal_object_literal",
+      "source_fact_ids": [
+        "fact-46031f8924a123e1"
+      ],
+      "result": "known",
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
+    },
+    {
+      "rule": "temporal_object_literal",
+      "source_fact_ids": [
+        "fact-9910c2a011f7d487"
+      ],
+      "result": "known",
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
+    },
+    {
+      "rule": "temporal_object_literal",
+      "source_fact_ids": [
+        "fact-0fdfe15b701198f6"
+      ],
+      "result": "known",
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
     },
     {
       "rule": "temporal_object_literal",
@@ -615,15 +384,15 @@
         "fact-e005578a20fcaf0b"
       ],
       "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
     },
     {
       "rule": "temporal_object_literal",
       "source_fact_ids": [
-        "fact-faf4760b4de7e428"
+        "fact-8120aa0db606a2fa"
       ],
       "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
     },
     {
       "rule": "temporal_object_literal",
@@ -631,7 +400,215 @@
         "fact-fe15ae168531fe40"
       ],
       "result": "known",
-      "reason": "An authenticated temporal object owns the literal clinical date or endpoints."
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
+    },
+    {
+      "rule": "temporal_object_literal",
+      "source_fact_ids": [
+        "fact-39d2060bf513f8fe"
+      ],
+      "result": "known",
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
+    },
+    {
+      "rule": "temporal_object_literal",
+      "source_fact_ids": [
+        "fact-43d11c68eec9f614"
+      ],
+      "result": "known",
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
+    },
+    {
+      "rule": "temporal_object_literal",
+      "source_fact_ids": [
+        "fact-7561829b99a4a9ba"
+      ],
+      "result": "known",
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
+    },
+    {
+      "rule": "temporal_object_literal",
+      "source_fact_ids": [
+        "fact-84d99f111261c6ee"
+      ],
+      "result": "known",
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
+    },
+    {
+      "rule": "temporal_object_literal",
+      "source_fact_ids": [
+        "fact-3dcf425f502cdfd0"
+      ],
+      "result": "known",
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
+    },
+    {
+      "rule": "temporal_object_literal",
+      "source_fact_ids": [
+        "fact-faf4760b4de7e428"
+      ],
+      "result": "known",
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
+    },
+    {
+      "rule": "temporal_object_literal",
+      "source_fact_ids": [
+        "fact-1bbc6044dd0e971c"
+      ],
+      "result": "known",
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
+    },
+    {
+      "rule": "temporal_object_literal",
+      "source_fact_ids": [
+        "fact-5ff67abc8db85837"
+      ],
+      "result": "known",
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
+    },
+    {
+      "rule": "temporal_object_literal",
+      "source_fact_ids": [
+        "fact-60ae1672d0f05921"
+      ],
+      "result": "known",
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
+    },
+    {
+      "rule": "temporal_object_literal",
+      "source_fact_ids": [
+        "fact-bb084b529c0eb872"
+      ],
+      "result": "known",
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
+    },
+    {
+      "rule": "temporal_object_literal",
+      "source_fact_ids": [
+        "fact-1059d95c5423e5d9"
+      ],
+      "result": "known",
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
+    },
+    {
+      "rule": "temporal_object_literal",
+      "source_fact_ids": [
+        "fact-4b7b4cb3714fc8f0"
+      ],
+      "result": "known",
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
+    },
+    {
+      "rule": "temporal_object_literal",
+      "source_fact_ids": [
+        "fact-d8cacc3cb28681b2"
+      ],
+      "result": "known",
+      "reason": "Use the extracted calendar date or endpoints with their stated roles."
+    },
+    {
+      "rule": "excluded_time",
+      "source_fact_ids": [
+        "fact-3e9425345cfda866"
+      ],
+      "result": "unknown",
+      "reason": "Preserve the source verdict, intended dates and uncertainty outside established clinical time."
+    },
+    {
+      "rule": "excluded_time",
+      "source_fact_ids": [
+        "fact-3555ef17473dfee3"
+      ],
+      "result": "unknown",
+      "reason": "Preserve the source verdict, intended dates and uncertainty outside established clinical time."
+    },
+    {
+      "rule": "excluded_time",
+      "source_fact_ids": [
+        "fact-357cca3482fc3a81"
+      ],
+      "result": "unknown",
+      "reason": "Preserve the source verdict, intended dates and uncertainty outside established clinical time."
+    },
+    {
+      "rule": "excluded_time",
+      "source_fact_ids": [
+        "fact-67a11e0849d9ad43"
+      ],
+      "result": "unknown",
+      "reason": "Preserve the source verdict, intended dates and uncertainty outside established clinical time."
+    },
+    {
+      "rule": "excluded_time",
+      "source_fact_ids": [
+        "fact-710b1fa7646d431d"
+      ],
+      "result": "unknown",
+      "reason": "Preserve the source verdict, intended dates and uncertainty outside established clinical time."
+    },
+    {
+      "rule": "excluded_time",
+      "source_fact_ids": [
+        "fact-76fb50d4015c280f"
+      ],
+      "result": "unknown",
+      "reason": "Preserve the source verdict, intended dates and uncertainty outside established clinical time."
+    },
+    {
+      "rule": "excluded_time",
+      "source_fact_ids": [
+        "fact-ebfb6244c9492f0e"
+      ],
+      "result": "unknown",
+      "reason": "Preserve the source verdict, intended dates and uncertainty outside established clinical time."
+    },
+    {
+      "rule": "excluded_time",
+      "source_fact_ids": [
+        "fact-ed7abc930c909094"
+      ],
+      "result": "unknown",
+      "reason": "Preserve the source verdict, intended dates and uncertainty outside established clinical time."
+    },
+    {
+      "rule": "excluded_time",
+      "source_fact_ids": [
+        "fact-124ae778d7b9e1d4"
+      ],
+      "result": "unknown",
+      "reason": "Preserve the source verdict, intended dates and uncertainty outside established clinical time."
+    },
+    {
+      "rule": "excluded_time",
+      "source_fact_ids": [
+        "fact-9dcad9a3c3420c37"
+      ],
+      "result": "unknown",
+      "reason": "Preserve the source verdict, intended dates and uncertainty outside established clinical time."
+    },
+    {
+      "rule": "excluded_time",
+      "source_fact_ids": [
+        "fact-a7aef3ea3ac23946"
+      ],
+      "result": "unknown",
+      "reason": "Preserve the source verdict, intended dates and uncertainty outside established clinical time."
+    },
+    {
+      "rule": "excluded_time",
+      "source_fact_ids": [
+        "fact-3f31d4fcd417c4f3"
+      ],
+      "result": "unknown",
+      "reason": "Preserve the source verdict, intended dates and uncertainty outside established clinical time."
+    },
+    {
+      "rule": "excluded_time",
+      "source_fact_ids": [
+        "fact-a1af4f55c524c2bd"
+      ],
+      "result": "unknown",
+      "reason": "Preserve the source verdict, intended dates and uncertainty outside established clinical time."
     }
   ],
   "journey_relations": [],
@@ -25746,6 +25723,70 @@
       "temporal_evidence": [
         {
           "kind": "calendar",
+          "role": "assessment",
+          "value": "1961-12-23",
+          "approximate": false,
+          "evidence": "Condition/d6f49036-88a5-8111-a9c8-27a03a3b2674 Condition.onsetDateTime: 1961-12-23T18:49:16-05:00"
+        },
+        {
+          "kind": "calendar",
+          "role": "documentation",
+          "value": "1961-12-23",
+          "approximate": false,
+          "evidence": "Condition/d6f49036-88a5-8111-a9c8-27a03a3b2674 Condition.recordedDate: 1961-12-23T18:49:16-05:00"
+        }
+      ],
+      "polarity": "positive",
+      "group": "lab_values",
+      "term": "Hb low",
+      "date": "1961-12-23",
+      "source": "structured",
+      "source_key": "http://snomed.info/sct|271737000",
+      "resource_type": "Condition",
+      "resource_id": "d6f49036-88a5-8111-a9c8-27a03a3b2674",
+      "evidence": "Condition/d6f49036-88a5-8111-a9c8-27a03a3b2674 Condition.code: Anemia (disorder) | active; confirmed; Encounter Diagnosis",
+      "rationale": "established by scoped catalog relationships",
+      "confidence": 1.0,
+      "source_concept": {
+        "system": "http://snomed.info/sct",
+        "code": "271737000",
+        "display": "Anemia (disorder)",
+        "source_kind": "disorder_code",
+        "source_kind_reason": "SNOMED display indicates a disorder or cancer concept."
+      },
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "anemia-to-low-hb"
+        ],
+        "source_fact_ids": [
+          "fact-4ac06e1bc43ce0f3"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "Condition/d6f49036-88a5-8111-a9c8-27a03a3b2674:Condition.code",
+      "documentation_date": "1961-12-23",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "lab_values",
+        "node": "hb",
+        "axis": "results",
+        "state": "low"
+      },
+      "qualifiers": {
+        "journey_time": {
+          "rule": "temporal_object_literal"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-ed9a373a3a8fdbd9"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
           "role": "documentation",
           "value": "1964-12-26",
           "approximate": false,
@@ -30360,6 +30401,72 @@
     {
       "temporal_evidence": [
         {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2000-10-11",
+          "approximate": false,
+          "evidence": "Observation/f4041e34-0bad-70fb-35f8-c3c1600c2354 Observation.effectiveDateTime: 2000-10-10T22:33:03-04:00"
+        },
+        {
+          "kind": "calendar",
+          "role": "documentation",
+          "value": "2000-10-11",
+          "approximate": false,
+          "evidence": "Observation/f4041e34-0bad-70fb-35f8-c3c1600c2354 Observation.issued: 2000-10-10T22:33:03.697-04:00"
+        }
+      ],
+      "polarity": "positive",
+      "group": "lab_values",
+      "term": "Hb value reported",
+      "date": "2000-10-11",
+      "source": "structured",
+      "source_key": "http://loinc.org|57905-2",
+      "resource_type": "Observation",
+      "resource_id": "f4041e34-0bad-70fb-35f8-c3c1600c2354",
+      "evidence": "Observation/f4041e34-0bad-70fb-35f8-c3c1600c2354 Observation.code: Hemoglobin.gastrointestinal [Presence] in Stool by Immunologic method | 169.85 ng/mL | laboratory",
+      "rationale": "Fecal hemoglobin is not blood hemoglobin concentration. Preserve the exact stool measurement in cancer-related unmatched evidence.",
+      "confidence": 1.0,
+      "source_concept": {
+        "system": "http://loinc.org",
+        "code": "57905-2",
+        "display": "Hemoglobin.gastrointestinal [Presence] in Stool by Immunologic method",
+        "source_kind": "observation_code",
+        "source_kind_reason": "LOINC observation code defines what is observed; patient result must come from value, interpretation, qualifier, or text."
+      },
+      "source_value": {
+        "value": 169.85,
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "ng/mL",
+          "display": "ng/mL"
+        }
+      },
+      "establishment": "direct",
+      "validation": "unsupported",
+      "source_ref": "Observation/f4041e34-0bad-70fb-35f8-c3c1600c2354:Observation.code",
+      "documentation_date": "2000-10-11",
+      "temporal_role": "assessment",
+      "concept_ref": {
+        "category": "lab_values",
+        "node": "hb",
+        "axis": "observation",
+        "state": "reported"
+      },
+      "qualifiers": {
+        "benchmark_source_repair": "Exact original FHIR resource/code; no clinical identity inferred.",
+        "benchmark_rejected_mapping": {
+          "reason": "Fecal hemoglobin is not blood hemoglobin concentration. Preserve the exact stool measurement in cancer-related unmatched evidence.",
+          "reference": "https://loinc.org/57905-2",
+          "original_validation": "supported",
+          "original_rationale": "Reported laboratory measurement; reference interpretation not established."
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-57fbf056a40993f0"
+    },
+    {
+      "temporal_evidence": [
+        {
           "kind": "period",
           "role": "procedure",
           "start": "2000-10-11",
@@ -30631,10 +30738,10 @@
         "state": "colon_cancer"
       },
       "qualifiers": {
+        "cancer_binding_basis": "established_primary",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "established_primary"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-5319563b74b73f3a"
@@ -30691,10 +30798,10 @@
         "state": "colorectal_cancer"
       },
       "qualifiers": {
+        "cancer_binding_basis": "explicit_source_context",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "explicit_source_context"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-2ff22a0f70e24496"
@@ -30751,10 +30858,10 @@
         "state": "solid_tumor"
       },
       "qualifiers": {
+        "cancer_binding_basis": "explicit_source_context",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "explicit_source_context"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-1f1e217ba68f852b"
@@ -31035,10 +31142,10 @@
       },
       "qualifiers": {
         "source_status": "final",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-22b7cf392921f7f2"
@@ -31152,10 +31259,10 @@
       },
       "qualifiers": {
         "source_status": "final",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-fd28f2347036959e"
@@ -31603,10 +31710,10 @@
       },
       "qualifiers": {
         "source_status": "final",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-d81a39e37d125a36"
@@ -31720,10 +31827,10 @@
       },
       "qualifiers": {
         "source_status": "final",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-b9e32af1e4b334fb"
@@ -31961,10 +32068,10 @@
       },
       "qualifiers": {
         "source_status": "final",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-a5d19872aef3893a"
@@ -32078,10 +32185,10 @@
       },
       "qualifiers": {
         "source_status": "final",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-517fc8bb7c9f6026"
@@ -32152,10 +32259,10 @@
       },
       "qualifiers": {
         "source_status": "final",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-26d6c3acc9103ba1"
@@ -32226,10 +32333,10 @@
       },
       "qualifiers": {
         "source_status": "final",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-88d0b5b06cd2bcf6"
@@ -32300,10 +32407,10 @@
       },
       "qualifiers": {
         "source_status": "final",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-8c34997ebbefb3d5"
@@ -32374,10 +32481,10 @@
       },
       "qualifiers": {
         "source_status": "final",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-447fead5a24584f2"
@@ -32448,10 +32555,10 @@
       },
       "qualifiers": {
         "source_status": "final",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-4cba72249cbe00fd"
@@ -32689,10 +32796,10 @@
       },
       "qualifiers": {
         "source_status": "final",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-4cd7a004b667353b"
@@ -32806,10 +32913,10 @@
       },
       "qualifiers": {
         "source_status": "final",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-1886a1814ea0ab44"
@@ -33047,10 +33154,10 @@
       },
       "qualifiers": {
         "source_status": "final",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-1b480f44fccae3df"
@@ -33164,10 +33271,10 @@
       },
       "qualifiers": {
         "source_status": "final",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-a03bfc1f6fbd01a6"
@@ -33331,10 +33438,10 @@
       },
       "qualifiers": {
         "source_status": "completed",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-b06df319832219b1"
@@ -33393,10 +33500,10 @@
       },
       "qualifiers": {
         "source_status": "completed",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-d9942df1b0cbac99"
@@ -33455,10 +33562,10 @@
       },
       "qualifiers": {
         "source_status": "completed",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-2a0c0a8900a4389a"
@@ -33517,10 +33624,10 @@
       },
       "qualifiers": {
         "source_status": "completed",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-cbec32dc659bf795"
@@ -33579,10 +33686,10 @@
       },
       "qualifiers": {
         "source_status": "completed",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-30aa3c4500034f2d"
@@ -33641,10 +33748,10 @@
       },
       "qualifiers": {
         "source_status": "completed",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-46031f8924a123e1"
@@ -33703,10 +33810,10 @@
       },
       "qualifiers": {
         "source_status": "completed",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-9910c2a011f7d487"
@@ -33765,10 +33872,10 @@
       },
       "qualifiers": {
         "source_status": "completed",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-0fdfe15b701198f6"
@@ -33827,10 +33934,10 @@
       },
       "qualifiers": {
         "source_status": "completed",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-e005578a20fcaf0b"
@@ -33889,10 +33996,10 @@
       },
       "qualifiers": {
         "source_status": "completed",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-8120aa0db606a2fa"
@@ -33951,10 +34058,10 @@
       },
       "qualifiers": {
         "source_status": "completed",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-fe15ae168531fe40"
@@ -34013,10 +34120,10 @@
       },
       "qualifiers": {
         "source_status": "completed",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-39d2060bf513f8fe"
@@ -34075,10 +34182,10 @@
       },
       "qualifiers": {
         "source_status": "completed",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-43d11c68eec9f614"
@@ -34137,10 +34244,10 @@
       },
       "qualifiers": {
         "source_status": "completed",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-7561829b99a4a9ba"
@@ -34199,10 +34306,10 @@
       },
       "qualifiers": {
         "source_status": "completed",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-84d99f111261c6ee"
@@ -34261,10 +34368,10 @@
       },
       "qualifiers": {
         "source_status": "completed",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-3dcf425f502cdfd0"
@@ -34323,10 +34430,10 @@
       },
       "qualifiers": {
         "source_status": "completed",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-faf4760b4de7e428"
@@ -34385,10 +34492,10 @@
       },
       "qualifiers": {
         "source_status": "completed",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-1bbc6044dd0e971c"
@@ -34447,10 +34554,10 @@
       },
       "qualifiers": {
         "source_status": "completed",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-5ff67abc8db85837"
@@ -34509,10 +34616,10 @@
       },
       "qualifiers": {
         "source_status": "completed",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-60ae1672d0f05921"
@@ -34571,10 +34678,10 @@
       },
       "qualifiers": {
         "source_status": "completed",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-bb084b529c0eb872"
@@ -34633,10 +34740,10 @@
       },
       "qualifiers": {
         "source_status": "completed",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-1059d95c5423e5d9"
@@ -34698,10 +34805,7 @@
         "state": "70_age_80"
       },
       "qualifiers": {
-        "cancer_binding_basis": "last_established_cancer",
-        "journey_time": {
-          "rule": "temporal_object_literal"
-        }
+        "cancer_binding_basis": "last_established_cancer"
       },
       "relative_timing": [],
       "fact_id": "fact-3d0b4b5240430654"
@@ -34819,10 +34923,7 @@
         "state": "male"
       },
       "qualifiers": {
-        "cancer_binding_basis": "last_established_cancer",
-        "journey_time": {
-          "rule": "temporal_object_literal"
-        }
+        "cancer_binding_basis": "last_established_cancer"
       },
       "relative_timing": [],
       "fact_id": "fact-1326da4fc8ef2c03"
@@ -34936,10 +35037,10 @@
       },
       "qualifiers": {
         "source_status": "final",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-4b7b4cb3714fc8f0"
@@ -34997,10 +35098,10 @@
       },
       "qualifiers": {
         "source_status": "final",
+        "cancer_binding_basis": "last_established_cancer",
         "journey_time": {
           "rule": "temporal_object_literal"
-        },
-        "cancer_binding_basis": "last_established_cancer"
+        }
       },
       "relative_timing": [],
       "fact_id": "fact-d8cacc3cb28681b2"
@@ -35046,9 +35147,15 @@
           "date": "2000-10-19",
           "source_frame_ref": "frame-6e5c712d34f0f0cfb4"
         },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-6e5c712d34f0f0cfb4",
+          "basis": "dated_section",
+          "temporal_role": "assessment"
+        },
         "validation_method": "semantic_verification",
         "journey_time": {
-          "rule": "unknown_time"
+          "rule": "excluded_time"
         }
       },
       "relative_timing": [],
@@ -35080,7 +35187,7 @@
       "cancer_context_ref": "cancer:colon_cancer",
       "derivation": {
         "action": "catalog_implication",
-        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
         "rule_ids": [
           "b0f4dc8d73f97186"
         ],
@@ -35105,9 +35212,15 @@
           "date": "2000-10-19",
           "source_frame_ref": "frame-6e5c712d34f0f0cfb4"
         },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-6e5c712d34f0f0cfb4",
+          "basis": "dated_section",
+          "temporal_role": "assessment"
+        },
         "validation_method": "semantic_verification",
         "journey_time": {
-          "rule": "unknown_time"
+          "rule": "excluded_time"
         }
       },
       "relative_timing": [],
@@ -35139,7 +35252,7 @@
       "cancer_context_ref": "cancer:colon_cancer",
       "derivation": {
         "action": "catalog_implication",
-        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
         "rule_ids": [
           "7f987c420affb20c",
           "b0f4dc8d73f97186"
@@ -35165,9 +35278,15 @@
           "date": "2000-10-19",
           "source_frame_ref": "frame-6e5c712d34f0f0cfb4"
         },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-6e5c712d34f0f0cfb4",
+          "basis": "dated_section",
+          "temporal_role": "assessment"
+        },
         "validation_method": "semantic_verification",
         "journey_time": {
-          "rule": "unknown_time"
+          "rule": "excluded_time"
         }
       },
       "relative_timing": [],
@@ -35220,9 +35339,15 @@
         "proposed_temporal": {
           "source_frame_ref": "frame-c847f753aca2cb672d"
         },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-c847f753aca2cb672d",
+          "basis": "dated_section",
+          "temporal_role": "assessment"
+        },
         "validation_method": "semantic_verification",
         "journey_time": {
-          "rule": "unknown_time"
+          "rule": "excluded_time"
         }
       },
       "relative_timing": [],
@@ -35275,9 +35400,15 @@
         "proposed_temporal": {
           "source_frame_ref": "frame-f835c6c59a20c73c7d"
         },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-f835c6c59a20c73c7d",
+          "basis": "dated_section",
+          "temporal_role": "assessment"
+        },
         "validation_method": "semantic_verification",
         "journey_time": {
-          "rule": "unknown_time"
+          "rule": "excluded_time"
         }
       },
       "relative_timing": [],
@@ -35331,9 +35462,15 @@
         "proposed_temporal": {
           "source_frame_ref": "frame-937a735f978051b63c"
         },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-937a735f978051b63c",
+          "basis": "dated_section",
+          "temporal_role": "assessment"
+        },
         "validation_method": "semantic_verification",
         "journey_time": {
-          "rule": "unknown_time"
+          "rule": "excluded_time"
         }
       },
       "relative_timing": [],
@@ -35387,9 +35524,15 @@
           "date": "1948-12-04",
           "source_frame_ref": "frame-932ae3d1adac23b415"
         },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-932ae3d1adac23b415",
+          "basis": "dated_section",
+          "temporal_role": "assessment"
+        },
         "validation_method": "semantic_verification",
         "journey_time": {
-          "rule": "unknown_time"
+          "rule": "excluded_time"
         }
       },
       "relative_timing": [],
@@ -35442,9 +35585,15 @@
         "proposed_temporal": {
           "source_frame_ref": "frame-ee1176eb887d63ffda"
         },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-ee1176eb887d63ffda",
+          "basis": "dated_section",
+          "temporal_role": "assessment"
+        },
         "validation_method": "semantic_verification",
         "journey_time": {
-          "rule": "unknown_time"
+          "rule": "excluded_time"
         }
       },
       "relative_timing": [],
@@ -35497,9 +35646,15 @@
         "proposed_temporal": {
           "source_frame_ref": "frame-e77aee71aa3c1debaa"
         },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-e77aee71aa3c1debaa",
+          "basis": "dated_section",
+          "temporal_role": "assessment"
+        },
         "validation_method": "semantic_verification",
         "journey_time": {
-          "rule": "unknown_time"
+          "rule": "excluded_time"
         }
       },
       "relative_timing": [],
@@ -35552,9 +35707,15 @@
         "proposed_temporal": {
           "source_frame_ref": "frame-1a651695c5e8de06f9"
         },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-1a651695c5e8de06f9",
+          "basis": "dated_section",
+          "temporal_role": "assessment"
+        },
         "validation_method": "semantic_verification",
         "journey_time": {
-          "rule": "unknown_time"
+          "rule": "excluded_time"
         }
       },
       "relative_timing": [],
@@ -35599,9 +35760,15 @@
         "proposed_temporal": {
           "source_frame_ref": "frame-e77aee71aa3c1debaa"
         },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-e77aee71aa3c1debaa",
+          "basis": "dated_section",
+          "temporal_role": "assessment"
+        },
         "validation_method": "deterministic_validation",
         "journey_time": {
-          "rule": "unknown_time"
+          "rule": "excluded_time"
         }
       },
       "relative_timing": [],
@@ -35647,9 +35814,15 @@
           "date": "1961-12-23",
           "source_frame_ref": "frame-4bd2cb141efa0dc770"
         },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-4bd2cb141efa0dc770",
+          "basis": "dated_section",
+          "temporal_role": "assessment"
+        },
         "validation_method": "deterministic_validation",
         "journey_time": {
-          "rule": "unknown_time"
+          "rule": "excluded_time"
         }
       },
       "relative_timing": [],
@@ -35694,9 +35867,15 @@
         "proposed_temporal": {
           "source_frame_ref": "frame-f835c6c59a20c73c7d"
         },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-f835c6c59a20c73c7d",
+          "basis": "dated_section",
+          "temporal_role": "assessment"
+        },
         "validation_method": "deterministic_validation",
         "journey_time": {
-          "rule": "unknown_time"
+          "rule": "excluded_time"
         }
       },
       "relative_timing": [],
@@ -35706,203 +35885,25 @@
       "temporal_evidence": [
         {
           "kind": "calendar",
-          "role": "assessment",
-          "value": "2000-10-11",
-          "approximate": false,
-          "evidence": "Observation/f4041e34-0bad-70fb-35f8-c3c1600c2354 Observation.effectiveDateTime: 2000-10-10T22:33:03-04:00"
-        },
-        {
-          "kind": "calendar",
           "role": "documentation",
-          "value": "2000-10-11",
+          "value": "1967-12-30",
           "approximate": false,
-          "evidence": "Observation/f4041e34-0bad-70fb-35f8-c3c1600c2354 Observation.issued: 2000-10-10T22:33:03.697-04:00"
-        }
-      ],
-      "polarity": "positive",
-      "group": "lab_values",
-      "term": "Hb value reported",
-      "source": "structured",
-      "source_key": "http://loinc.org|57905-2",
-      "resource_type": "Observation",
-      "resource_id": "f4041e34-0bad-70fb-35f8-c3c1600c2354",
-      "evidence": "Observation/f4041e34-0bad-70fb-35f8-c3c1600c2354 Observation.code: Hemoglobin.gastrointestinal [Presence] in Stool by Immunologic method | 169.85 ng/mL | laboratory",
-      "rationale": "Fecal hemoglobin is not blood hemoglobin concentration. Preserve the exact stool measurement in cancer-related unmatched evidence.",
-      "confidence": 1.0,
-      "source_concept": {
-        "system": "http://loinc.org",
-        "code": "57905-2",
-        "display": "Hemoglobin.gastrointestinal [Presence] in Stool by Immunologic method",
-        "source_kind": "observation_code",
-        "source_kind_reason": "LOINC observation code defines what is observed; patient result must come from value, interpretation, qualifier, or text."
-      },
-      "source_value": {
-        "value": 169.85,
-        "unit": {
-          "system": "http://unitsofmeasure.org",
-          "code": "ng/mL",
-          "display": "ng/mL"
-        }
-      },
-      "establishment": "direct",
-      "validation": "unsupported",
-      "source_ref": "Observation/f4041e34-0bad-70fb-35f8-c3c1600c2354:Observation.code",
-      "documentation_date": "2000-10-11",
-      "temporal_role": "assessment",
-      "concept_ref": {
-        "category": "lab_values",
-        "node": "hb",
-        "axis": "observation",
-        "state": "reported"
-      },
-      "qualifiers": {
-        "benchmark_source_repair": "Exact original FHIR resource/code; no clinical identity inferred.",
-        "benchmark_rejected_mapping": {
-          "reason": "Fecal hemoglobin is not blood hemoglobin concentration. Preserve the exact stool measurement in cancer-related unmatched evidence.",
-          "reference": "https://loinc.org/57905-2",
-          "original_validation": "supported",
-          "original_rationale": "Reported laboratory measurement; reference interpretation not established."
-        },
-        "journey_time": {
-          "rule": "structured_time"
-        }
-      },
-      "relative_timing": [],
-      "fact_id": "fact-57fbf056a40993f0"
-    },
-    {
-      "temporal_evidence": [
-        {
-          "kind": "calendar",
-          "role": "documentation",
-          "value": "2000-10-10",
-          "approximate": false,
-          "evidence": "2000-10-10"
+          "evidence": "1967-12-30"
         },
         {
           "kind": "unknown",
-          "role": "procedure",
-          "approximate": false,
-          "evidence": "The following procedures were conducted: - colonoscopy - screening for occult blood in feces (procedure) - rectal polypectomy - biopsy of colon"
-        }
-      ],
-      "polarity": "positive",
-      "group": "therapies",
-      "term": "biopsy",
-      "source": "document",
-      "evidence": "The following procedures were conducted: - colonoscopy - screening for occult blood in feces (procedure) - rectal polypectomy - biopsy of colon",
-      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
-      "confidence": 1.0,
-      "establishment": "direct",
-      "validation": "supported",
-      "source_ref": "DocumentReference/12d10b66-c469-7b16-ac32-ecde581289de:DocumentReference.content.attachment",
-      "documentation_date": "2000-10-11",
-      "temporal_role": "unknown",
-      "source_frame_ref": "frame-ed5be23da191c3b620",
-      "concept_ref": {
-        "category": "therapies",
-        "node": "biopsy",
-        "axis": "terms",
-        "state": "biopsy"
-      },
-      "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-ed5be23da191c3b620"
-        },
-        "validation_method": "deterministic_validation",
-        "journey_time": {
-          "rule": "unknown_time"
-        }
-      },
-      "relative_timing": [],
-      "fact_id": "fact-3f31d4fcd417c4f3"
-    },
-    {
-      "temporal_evidence": [
-        {
-          "kind": "calendar",
-          "role": "documentation",
-          "value": "2005-09-10",
-          "approximate": false,
-          "evidence": "2005-09-10"
-        },
-        {
-          "kind": "unknown",
-          "role": "therapy_occurrence",
-          "approximate": false,
-          "evidence": "The following procedures were conducted: - certification procedure (procedure) - notifications (procedure) - initial patient assessment (procedure) - development of individualized plan of care (procedure) - hospice care (regime/therapy)"
-        }
-      ],
-      "polarity": "positive",
-      "group": "therapies",
-      "term": "hospice care",
-      "source": "document",
-      "evidence": "The following procedures were conducted: - certification procedure (procedure) - notifications (procedure) - initial patient assessment (procedure) - development of individualized plan of care (procedure) - hospice care (regime/therapy)",
-      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:colon_cancer",
-      "establishment": "direct",
-      "validation": "supported",
-      "treatment_status": "received",
-      "source_ref": "DocumentReference/3d680c20-c227-f851-afb0-56a60f2ba4c7:DocumentReference.content.attachment",
-      "documentation_date": "2005-09-10",
-      "temporal_role": "unknown",
-      "source_frame_ref": "frame-11678e53d0ff7eb53b",
-      "concept_ref": {
-        "category": "therapies",
-        "node": "hospice_care",
-        "axis": "terms",
-        "state": "hospice_care"
-      },
-      "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-11678e53d0ff7eb53b"
-        },
-        "validation_method": "deterministic_validation",
-        "treatment_status_evidence": "The following procedures were conducted:\n- certification procedure (procedure)\n- notifications (procedure)\n- initial patient assessment (procedure)\n- development of individualized plan of care (procedure)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n",
-        "journey_time": {
-          "rule": "unknown_time"
-        },
-        "cancer_binding_basis": "last_established_cancer"
-      },
-      "relative_timing": [],
-      "fact_id": "fact-a1af4f55c524c2bd"
-    },
-    {
-      "temporal_evidence": [
-        {
-          "kind": "calendar",
           "role": "assessment",
-          "value": "1961-12-23",
           "approximate": false,
-          "evidence": "Condition/d6f49036-88a5-8111-a9c8-27a03a3b2674 Condition.onsetDateTime: 1961-12-23T18:49:16-05:00"
-        },
-        {
-          "kind": "calendar",
-          "role": "documentation",
-          "value": "1961-12-23",
-          "approximate": false,
-          "evidence": "Condition/d6f49036-88a5-8111-a9c8-27a03a3b2674 Condition.recordedDate: 1961-12-23T18:49:16-05:00"
+          "evidence": "Patient has a history of full-time employment (finding), anemia (disorder)"
         }
       ],
       "polarity": "positive",
       "group": "lab_values",
       "term": "Hb low",
-      "date": "1961-12-23",
-      "source": "structured",
-      "source_key": "http://snomed.info/sct|271737000",
-      "resource_type": "Condition",
-      "resource_id": "d6f49036-88a5-8111-a9c8-27a03a3b2674",
-      "evidence": "Condition/d6f49036-88a5-8111-a9c8-27a03a3b2674 Condition.code: Anemia (disorder) | active; confirmed; Encounter Diagnosis",
+      "source": "document",
+      "evidence": "Patient has a history of full-time employment (finding), anemia (disorder)",
       "rationale": "established by scoped catalog relationships",
       "confidence": 1.0,
-      "source_concept": {
-        "system": "http://snomed.info/sct",
-        "code": "271737000",
-        "display": "Anemia (disorder)",
-        "source_kind": "disorder_code",
-        "source_kind_reason": "SNOMED display indicates a disorder or cancer concept."
-      },
       "derivation": {
         "action": "catalog_implication",
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
@@ -35910,14 +35911,15 @@
           "anemia-to-low-hb"
         ],
         "source_fact_ids": [
-          "fact-4ac06e1bc43ce0f3"
+          "fact-a7aef3ea3ac23946"
         ]
       },
       "establishment": "derived",
       "validation": "supported",
-      "source_ref": "Condition/d6f49036-88a5-8111-a9c8-27a03a3b2674:Condition.code",
-      "documentation_date": "1961-12-23",
-      "temporal_role": "assessment",
+      "source_ref": "DocumentReference/90c72a07-a514-55a4-83f0-766dffc5c344:DocumentReference.content.attachment",
+      "documentation_date": "1967-12-30",
+      "temporal_role": "unknown",
+      "source_frame_ref": "frame-f835c6c59a20c73c7d",
       "concept_ref": {
         "category": "lab_values",
         "node": "hb",
@@ -35925,12 +35927,22 @@
         "state": "low"
       },
       "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-f835c6c59a20c73c7d"
+        },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-f835c6c59a20c73c7d",
+          "basis": "dated_section",
+          "temporal_role": "assessment"
+        },
+        "validation_method": "deterministic_validation",
         "journey_time": {
-          "rule": "temporal_object_literal"
+          "rule": "excluded_time"
         }
       },
       "relative_timing": [],
-      "fact_id": "fact-ed9a373a3a8fdbd9"
+      "fact_id": "fact-128939fbf4f5457f"
     },
     {
       "temporal_evidence": [
@@ -35981,9 +35993,15 @@
         "proposed_temporal": {
           "source_frame_ref": "frame-e77aee71aa3c1debaa"
         },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-e77aee71aa3c1debaa",
+          "basis": "dated_section",
+          "temporal_role": "assessment"
+        },
         "validation_method": "deterministic_validation",
         "journey_time": {
-          "rule": "unknown_time"
+          "rule": "excluded_time"
         }
       },
       "relative_timing": [],
@@ -36039,9 +36057,15 @@
           "date": "1961-12-23",
           "source_frame_ref": "frame-4bd2cb141efa0dc770"
         },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-4bd2cb141efa0dc770",
+          "basis": "dated_section",
+          "temporal_role": "assessment"
+        },
         "validation_method": "deterministic_validation",
         "journey_time": {
-          "rule": "unknown_time"
+          "rule": "excluded_time"
         }
       },
       "relative_timing": [],
@@ -36052,57 +36076,104 @@
         {
           "kind": "calendar",
           "role": "documentation",
-          "value": "1967-12-30",
+          "value": "2000-10-10",
           "approximate": false,
-          "evidence": "1967-12-30"
+          "evidence": "2000-10-10"
         },
         {
           "kind": "unknown",
-          "role": "assessment",
+          "role": "procedure",
           "approximate": false,
-          "evidence": "Patient has a history of full-time employment (finding), anemia (disorder)"
+          "evidence": "The following procedures were conducted: - colonoscopy - screening for occult blood in feces (procedure) - rectal polypectomy - biopsy of colon"
         }
       ],
       "polarity": "positive",
-      "group": "lab_values",
-      "term": "Hb low",
+      "group": "therapies",
+      "term": "biopsy",
       "source": "document",
-      "evidence": "Patient has a history of full-time employment (finding), anemia (disorder)",
-      "rationale": "established by scoped catalog relationships",
+      "evidence": "The following procedures were conducted: - colonoscopy - screening for occult blood in feces (procedure) - rectal polypectomy - biopsy of colon",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
-      "derivation": {
-        "action": "catalog_implication",
-        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
-        "rule_ids": [
-          "anemia-to-low-hb"
-        ],
-        "source_fact_ids": [
-          "fact-a7aef3ea3ac23946"
-        ]
-      },
-      "establishment": "derived",
+      "establishment": "direct",
       "validation": "supported",
-      "source_ref": "DocumentReference/90c72a07-a514-55a4-83f0-766dffc5c344:DocumentReference.content.attachment",
-      "documentation_date": "1967-12-30",
+      "source_ref": "DocumentReference/12d10b66-c469-7b16-ac32-ecde581289de:DocumentReference.content.attachment",
+      "documentation_date": "2000-10-11",
       "temporal_role": "unknown",
-      "source_frame_ref": "frame-f835c6c59a20c73c7d",
+      "source_frame_ref": "frame-ed5be23da191c3b620",
       "concept_ref": {
-        "category": "lab_values",
-        "node": "hb",
-        "axis": "results",
-        "state": "low"
+        "category": "therapies",
+        "node": "biopsy",
+        "axis": "terms",
+        "state": "biopsy"
       },
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-f835c6c59a20c73c7d"
+          "source_frame_ref": "frame-ed5be23da191c3b620"
+        },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-ed5be23da191c3b620",
+          "basis": "dated_section",
+          "temporal_role": "procedure"
         },
         "validation_method": "deterministic_validation",
         "journey_time": {
-          "rule": "unknown_time"
+          "rule": "excluded_time"
         }
       },
       "relative_timing": [],
-      "fact_id": "fact-128939fbf4f5457f"
+      "fact_id": "fact-3f31d4fcd417c4f3"
+    },
+    {
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "documentation",
+          "value": "2005-09-10",
+          "approximate": false,
+          "evidence": "2005-09-10"
+        },
+        {
+          "kind": "unknown",
+          "role": "therapy_occurrence",
+          "approximate": false,
+          "evidence": "The following procedures were conducted: - certification procedure (procedure) - notifications (procedure) - initial patient assessment (procedure) - development of individualized plan of care (procedure) - hospice care (regime/therapy)"
+        }
+      ],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "hospice care",
+      "source": "document",
+      "evidence": "The following procedures were conducted: - certification procedure (procedure) - notifications (procedure) - initial patient assessment (procedure) - development of individualized plan of care (procedure) - hospice care (regime/therapy)",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:colon_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": "received",
+      "source_ref": "DocumentReference/3d680c20-c227-f851-afb0-56a60f2ba4c7:DocumentReference.content.attachment",
+      "documentation_date": "2005-09-10",
+      "temporal_role": "unknown",
+      "source_frame_ref": "frame-11678e53d0ff7eb53b",
+      "concept_ref": {
+        "category": "therapies",
+        "node": "hospice_care",
+        "axis": "terms",
+        "state": "hospice_care"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-11678e53d0ff7eb53b"
+        },
+        "validation_method": "deterministic_validation",
+        "treatment_status_evidence": "The following procedures were conducted:\n- certification procedure (procedure)\n- notifications (procedure)\n- initial patient assessment (procedure)\n- development of individualized plan of care (procedure)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n- hospice care (regime/therapy)\n",
+        "cancer_binding_basis": "last_established_cancer",
+        "journey_time": {
+          "rule": "excluded_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-a1af4f55c524c2bd"
     }
   ],
   "final_terms": {
@@ -36186,16 +36257,16 @@
           7,
           9,
           11,
-          14,
-          16,
-          18,
-          20,
-          22,
-          24,
-          26,
-          28,
-          30,
-          32
+          15,
+          17,
+          19,
+          21,
+          23,
+          25,
+          27,
+          29,
+          31,
+          33
         ],
         "evidence": [
           {
@@ -36259,7 +36330,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 14,
+            "matched_term_index": 15,
             "date": "1964-12-26",
             "source": "document",
             "source_key": null,
@@ -36269,7 +36340,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 16,
+            "matched_term_index": 17,
             "date": "1967-12-30",
             "source": "document",
             "source_key": null,
@@ -36279,7 +36350,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 18,
+            "matched_term_index": 19,
             "date": "1970-03-21",
             "source": "document",
             "source_key": null,
@@ -36289,7 +36360,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 20,
+            "matched_term_index": 21,
             "date": "1970-03-23",
             "source": "document",
             "source_key": null,
@@ -36299,7 +36370,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 22,
+            "matched_term_index": 23,
             "date": "1970-10-17",
             "source": "document",
             "source_key": null,
@@ -36309,7 +36380,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 24,
+            "matched_term_index": 25,
             "date": "1972-05-20",
             "source": "document",
             "source_key": null,
@@ -36319,7 +36390,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 26,
+            "matched_term_index": 27,
             "date": "1974-10-26",
             "source": "document",
             "source_key": null,
@@ -36329,7 +36400,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 28,
+            "matched_term_index": 29,
             "date": "1976-10-30",
             "source": "document",
             "source_key": null,
@@ -36339,7 +36410,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 30,
+            "matched_term_index": 31,
             "date": "1977-06-25",
             "source": "document",
             "source_key": null,
@@ -36349,7 +36420,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 32,
+            "matched_term_index": 33,
             "date": "1978-11-04",
             "source": "document",
             "source_key": null,
@@ -36370,20 +36441,20 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          34,
-          36,
-          38,
-          40,
-          42,
-          44,
-          46,
-          48,
-          50,
-          52
+          35,
+          37,
+          39,
+          41,
+          43,
+          45,
+          47,
+          49,
+          51,
+          53
         ],
         "evidence": [
           {
-            "matched_term_index": 34,
+            "matched_term_index": 35,
             "date": "1980-10-11",
             "source": "document",
             "source_key": null,
@@ -36393,7 +36464,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 36,
+            "matched_term_index": 37,
             "date": "1981-10-17",
             "source": "document",
             "source_key": null,
@@ -36403,7 +36474,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 38,
+            "matched_term_index": 39,
             "date": "1982-10-23",
             "source": "document",
             "source_key": null,
@@ -36413,7 +36484,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 40,
+            "matched_term_index": 41,
             "date": "1983-10-29",
             "source": "document",
             "source_key": null,
@@ -36423,7 +36494,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 42,
+            "matched_term_index": 43,
             "date": "1984-11-03",
             "source": "document",
             "source_key": null,
@@ -36433,7 +36504,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 44,
+            "matched_term_index": 45,
             "date": "1985-11-09",
             "source": "document",
             "source_key": null,
@@ -36443,7 +36514,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 46,
+            "matched_term_index": 47,
             "date": "1986-11-15",
             "source": "document",
             "source_key": null,
@@ -36453,7 +36524,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 48,
+            "matched_term_index": 49,
             "date": "1987-11-21",
             "source": "document",
             "source_key": null,
@@ -36463,7 +36534,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 50,
+            "matched_term_index": 51,
             "date": "1988-11-26",
             "source": "document",
             "source_key": null,
@@ -36473,7 +36544,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 52,
+            "matched_term_index": 53,
             "date": "1989-12-02",
             "source": "document",
             "source_key": null,
@@ -36494,25 +36565,25 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          54,
-          56,
-          58,
-          60,
-          62,
-          64,
-          66,
-          68,
-          70,
-          74,
-          78,
-          87,
-          89,
-          93,
-          97
+          55,
+          57,
+          59,
+          61,
+          63,
+          65,
+          67,
+          69,
+          71,
+          75,
+          79,
+          88,
+          90,
+          94,
+          98
         ],
         "evidence": [
           {
-            "matched_term_index": 54,
+            "matched_term_index": 55,
             "date": "1990-12-08",
             "source": "document",
             "source_key": null,
@@ -36522,7 +36593,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 56,
+            "matched_term_index": 57,
             "date": "1991-12-14",
             "source": "document",
             "source_key": null,
@@ -36532,7 +36603,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 58,
+            "matched_term_index": 59,
             "date": "1992-12-19",
             "source": "document",
             "source_key": null,
@@ -36542,7 +36613,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 60,
+            "matched_term_index": 61,
             "date": "1993-12-25",
             "source": "document",
             "source_key": null,
@@ -36552,7 +36623,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 62,
+            "matched_term_index": 63,
             "date": "1995-03-30",
             "source": "document",
             "source_key": null,
@@ -36562,7 +36633,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 64,
+            "matched_term_index": 65,
             "date": "1995-07-16",
             "source": "document",
             "source_key": null,
@@ -36572,7 +36643,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 66,
+            "matched_term_index": 67,
             "date": "1995-07-29",
             "source": "document",
             "source_key": null,
@@ -36582,7 +36653,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 68,
+            "matched_term_index": 69,
             "date": "1995-10-11",
             "source": "document",
             "source_key": null,
@@ -36592,7 +36663,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 70,
+            "matched_term_index": 71,
             "date": "1996-01-06",
             "source": "document",
             "source_key": null,
@@ -36602,7 +36673,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 74,
+            "matched_term_index": 75,
             "date": "1997-01-11",
             "source": "document",
             "source_key": null,
@@ -36612,7 +36683,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 78,
+            "matched_term_index": 79,
             "date": "1998-01-17",
             "source": "document",
             "source_key": null,
@@ -36622,7 +36693,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 87,
+            "matched_term_index": 88,
             "date": "1998-04-10",
             "source": "document",
             "source_key": null,
@@ -36632,7 +36703,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 89,
+            "matched_term_index": 90,
             "date": "1999-01-23",
             "source": "document",
             "source_key": null,
@@ -36642,7 +36713,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 93,
+            "matched_term_index": 94,
             "date": "2000-01-29",
             "source": "document",
             "source_key": null,
@@ -36652,7 +36723,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 97,
+            "matched_term_index": 98,
             "date": "2000-10-10",
             "source": "document",
             "source_key": null,
@@ -36674,27 +36745,27 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          100,
           102,
-          107,
+          104,
           109,
-          113,
+          111,
           115,
           117,
           119,
-          123,
+          121,
           125,
-          134,
+          127,
           136,
-          140,
+          138,
           142,
-          146,
-          171,
-          170
+          144,
+          148,
+          173,
+          172
         ],
         "evidence": [
           {
-            "matched_term_index": 100,
+            "matched_term_index": 102,
             "date": "2000-10-12",
             "source": "document",
             "source_key": null,
@@ -36704,7 +36775,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 102,
+            "matched_term_index": 104,
             "date": "2000-10-19",
             "source": "document",
             "source_key": null,
@@ -36714,7 +36785,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 107,
+            "matched_term_index": 109,
             "date": "2000-10-28",
             "source": "document",
             "source_key": null,
@@ -36724,7 +36795,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 109,
+            "matched_term_index": 111,
             "date": "2001-02-03",
             "source": "document",
             "source_key": null,
@@ -36734,7 +36805,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 113,
+            "matched_term_index": 115,
             "date": "2001-03-01",
             "source": "document",
             "source_key": null,
@@ -36744,7 +36815,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 115,
+            "matched_term_index": 117,
             "date": "2001-03-20",
             "source": "document",
             "source_key": null,
@@ -36754,7 +36825,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 117,
+            "matched_term_index": 119,
             "date": "2001-07-26",
             "source": "document",
             "source_key": null,
@@ -36764,7 +36835,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 119,
+            "matched_term_index": 121,
             "date": "2002-02-09",
             "source": "document",
             "source_key": null,
@@ -36774,7 +36845,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 123,
+            "matched_term_index": 125,
             "date": "2003-01-31",
             "source": "document",
             "source_key": null,
@@ -36784,7 +36855,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 125,
+            "matched_term_index": 127,
             "date": "2003-02-15",
             "source": "document",
             "source_key": null,
@@ -36794,7 +36865,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 134,
+            "matched_term_index": 136,
             "date": "2003-06-20",
             "source": "document",
             "source_key": null,
@@ -36804,7 +36875,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 136,
+            "matched_term_index": 138,
             "date": "2004-02-21",
             "source": "document",
             "source_key": null,
@@ -36814,7 +36885,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 140,
+            "matched_term_index": 142,
             "date": "2004-04-04",
             "source": "document",
             "source_key": null,
@@ -36824,7 +36895,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 142,
+            "matched_term_index": 144,
             "date": "2005-02-26",
             "source": "document",
             "source_key": null,
@@ -36834,7 +36905,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 146,
+            "matched_term_index": 148,
             "date": "2005-09-10",
             "source": "document",
             "source_key": null,
@@ -36844,7 +36915,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 171,
+            "matched_term_index": 173,
             "date": "2005-10-08",
             "source": "document",
             "source_key": null,
@@ -36854,7 +36925,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 170,
+            "matched_term_index": 172,
             "date": "2005-10-08",
             "source": "structured",
             "source_key": "http://hl7.org/fhir/StructureDefinition/Patient|birthDate",
@@ -36873,80 +36944,6 @@
     "broad_disease_stage": {},
     "cancers": {
       "Colon Cancer": {
-        "first_date": "2000-10-19",
-        "last_date": "2000-10-19",
-        "occurrence_count": 2,
-        "source_counts": {
-          "document": 1,
-          "structured": 1
-        },
-        "confidence_min": 1.0,
-        "confidence_max": 1.0,
-        "matched_term_indexes": [
-          103,
-          176
-        ],
-        "evidence": [
-          {
-            "matched_term_index": 103,
-            "date": "2000-10-19",
-            "source": "structured",
-            "source_key": "http://snomed.info/sct|109838007",
-            "evidence": "Condition/d35d9c5d-6ae2-17f4-8a8f-58dc82b6414e Condition.code: Overlapping malignant neoplasm of colon | active; confirmed; Encounter Diagnosis",
-            "resource_type": "Condition",
-            "resource_id": "d35d9c5d-6ae2-17f4-8a8f-58dc82b6414e",
-            "confidence": 1.0
-          },
-          {
-            "matched_term_index": 176,
-            "date": null,
-            "source": "document",
-            "source_key": null,
-            "evidence": "Patient is presenting with overlapping malignant neoplasm of colon.",
-            "resource_type": null,
-            "resource_id": null,
-            "confidence": 1.0
-          }
-        ]
-      },
-      "Colorectal Cancer": {
-        "first_date": "2000-10-19",
-        "last_date": "2000-10-19",
-        "occurrence_count": 2,
-        "source_counts": {
-          "document": 1,
-          "structured": 1
-        },
-        "confidence_min": 1.0,
-        "confidence_max": 1.0,
-        "matched_term_indexes": [
-          104,
-          177
-        ],
-        "evidence": [
-          {
-            "matched_term_index": 104,
-            "date": "2000-10-19",
-            "source": "structured",
-            "source_key": "http://snomed.info/sct|109838007",
-            "evidence": "Condition/d35d9c5d-6ae2-17f4-8a8f-58dc82b6414e Condition.code: Overlapping malignant neoplasm of colon | active; confirmed; Encounter Diagnosis",
-            "resource_type": "Condition",
-            "resource_id": "d35d9c5d-6ae2-17f4-8a8f-58dc82b6414e",
-            "confidence": 1.0
-          },
-          {
-            "matched_term_index": 177,
-            "date": null,
-            "source": "document",
-            "source_key": null,
-            "evidence": "Patient is presenting with overlapping malignant neoplasm of colon.",
-            "resource_type": null,
-            "resource_id": null,
-            "confidence": 1.0
-          }
-        ]
-      },
-      "Solid Tumor": {
         "first_date": "2000-10-19",
         "last_date": "2000-10-19",
         "occurrence_count": 2,
@@ -36982,6 +36979,80 @@
             "confidence": 1.0
           }
         ]
+      },
+      "Colorectal Cancer": {
+        "first_date": "2000-10-19",
+        "last_date": "2000-10-19",
+        "occurrence_count": 2,
+        "source_counts": {
+          "document": 1,
+          "structured": 1
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          106,
+          179
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 106,
+            "date": "2000-10-19",
+            "source": "structured",
+            "source_key": "http://snomed.info/sct|109838007",
+            "evidence": "Condition/d35d9c5d-6ae2-17f4-8a8f-58dc82b6414e Condition.code: Overlapping malignant neoplasm of colon | active; confirmed; Encounter Diagnosis",
+            "resource_type": "Condition",
+            "resource_id": "d35d9c5d-6ae2-17f4-8a8f-58dc82b6414e",
+            "confidence": 1.0
+          },
+          {
+            "matched_term_index": 179,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "Patient is presenting with overlapping malignant neoplasm of colon.",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      },
+      "Solid Tumor": {
+        "first_date": "2000-10-19",
+        "last_date": "2000-10-19",
+        "occurrence_count": 2,
+        "source_counts": {
+          "document": 1,
+          "structured": 1
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          107,
+          180
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 107,
+            "date": "2000-10-19",
+            "source": "structured",
+            "source_key": "http://snomed.info/sct|109838007",
+            "evidence": "Condition/d35d9c5d-6ae2-17f4-8a8f-58dc82b6414e Condition.code: Overlapping malignant neoplasm of colon | active; confirmed; Encounter Diagnosis",
+            "resource_type": "Condition",
+            "resource_id": "d35d9c5d-6ae2-17f4-8a8f-58dc82b6414e",
+            "confidence": 1.0
+          },
+          {
+            "matched_term_index": 180,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "Patient is presenting with overlapping malignant neoplasm of colon.",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
       }
     },
     "clinical_conditions": {
@@ -36997,23 +37068,23 @@
         "confidence_max": 1.0,
         "matched_term_indexes": [
           3,
-          71,
-          75,
-          79,
-          90,
-          94,
-          110,
-          120,
-          126,
-          137,
-          143,
-          179,
-          180,
+          72,
+          76,
+          80,
+          91,
+          95,
+          112,
+          122,
+          128,
+          139,
+          145,
           181,
           182,
           183,
           184,
-          185
+          185,
+          186,
+          187
         ],
         "evidence": [
           {
@@ -37027,7 +37098,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 71,
+            "matched_term_index": 72,
             "date": "1996-01-06",
             "source": "structured",
             "source_key": "http://loinc.org|39156-5",
@@ -37037,7 +37108,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 75,
+            "matched_term_index": 76,
             "date": "1997-01-11",
             "source": "structured",
             "source_key": "http://loinc.org|39156-5",
@@ -37047,7 +37118,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 79,
+            "matched_term_index": 80,
             "date": "1998-01-17",
             "source": "structured",
             "source_key": "http://loinc.org|39156-5",
@@ -37057,7 +37128,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 90,
+            "matched_term_index": 91,
             "date": "1999-01-23",
             "source": "structured",
             "source_key": "http://loinc.org|39156-5",
@@ -37067,7 +37138,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 94,
+            "matched_term_index": 95,
             "date": "2000-01-29",
             "source": "structured",
             "source_key": "http://loinc.org|39156-5",
@@ -37077,7 +37148,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 110,
+            "matched_term_index": 112,
             "date": "2001-02-03",
             "source": "structured",
             "source_key": "http://loinc.org|39156-5",
@@ -37087,7 +37158,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 120,
+            "matched_term_index": 122,
             "date": "2002-02-09",
             "source": "structured",
             "source_key": "http://loinc.org|39156-5",
@@ -37097,7 +37168,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 126,
+            "matched_term_index": 128,
             "date": "2003-02-15",
             "source": "structured",
             "source_key": "http://loinc.org|39156-5",
@@ -37107,7 +37178,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 137,
+            "matched_term_index": 139,
             "date": "2004-02-21",
             "source": "structured",
             "source_key": "http://loinc.org|39156-5",
@@ -37117,7 +37188,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 143,
+            "matched_term_index": 145,
             "date": "2005-02-26",
             "source": "structured",
             "source_key": "http://loinc.org|39156-5",
@@ -37127,7 +37198,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 179,
+            "matched_term_index": 181,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -37137,7 +37208,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 180,
+            "matched_term_index": 182,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -37147,7 +37218,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 183,
+            "matched_term_index": 185,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -37157,7 +37228,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 185,
+            "matched_term_index": 187,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -37180,9 +37251,9 @@
         "confidence_max": 1.0,
         "matched_term_indexes": [
           12,
-          186,
-          187,
-          188
+          188,
+          189,
+          190
         ],
         "evidence": [
           {
@@ -37196,7 +37267,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 186,
+            "matched_term_index": 188,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -37206,7 +37277,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 187,
+            "matched_term_index": 189,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -37216,7 +37287,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 188,
+            "matched_term_index": 190,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -37249,58 +37320,58 @@
           8,
           10,
           13,
-          15,
-          17,
-          19,
-          21,
-          23,
-          25,
-          27,
-          29,
-          31,
-          33,
-          35,
-          37,
-          39,
-          41,
-          43,
-          45,
-          47,
-          49,
-          51,
-          53,
-          55,
-          57,
-          59,
-          61,
-          63,
-          65,
-          67,
-          69,
-          72,
-          76,
-          80,
-          88,
-          91,
-          95,
-          98,
-          101,
-          106,
+          16,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30,
+          32,
+          34,
+          36,
+          38,
+          40,
+          42,
+          44,
+          46,
+          48,
+          50,
+          52,
+          54,
+          56,
+          58,
+          60,
+          62,
+          64,
+          66,
+          68,
+          70,
+          73,
+          77,
+          81,
+          89,
+          92,
+          96,
+          99,
+          103,
           108,
-          111,
-          114,
+          110,
+          113,
           116,
           118,
-          121,
-          124,
-          127,
-          135,
-          138,
-          141,
-          144,
-          147,
-          173,
-          172
+          120,
+          123,
+          126,
+          129,
+          137,
+          140,
+          143,
+          146,
+          149,
+          175,
+          174
         ],
         "evidence": [
           {
@@ -37364,7 +37435,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 15,
+            "matched_term_index": 16,
             "date": "1964-12-26",
             "source": "document",
             "source_key": null,
@@ -37374,7 +37445,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 17,
+            "matched_term_index": 18,
             "date": "1967-12-30",
             "source": "document",
             "source_key": null,
@@ -37384,7 +37455,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 19,
+            "matched_term_index": 20,
             "date": "1970-03-21",
             "source": "document",
             "source_key": null,
@@ -37394,7 +37465,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 21,
+            "matched_term_index": 22,
             "date": "1970-03-23",
             "source": "document",
             "source_key": null,
@@ -37404,7 +37475,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 23,
+            "matched_term_index": 24,
             "date": "1970-10-17",
             "source": "document",
             "source_key": null,
@@ -37414,7 +37485,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 25,
+            "matched_term_index": 26,
             "date": "1972-05-20",
             "source": "document",
             "source_key": null,
@@ -37424,7 +37495,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 27,
+            "matched_term_index": 28,
             "date": "1974-10-26",
             "source": "document",
             "source_key": null,
@@ -37434,7 +37505,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 29,
+            "matched_term_index": 30,
             "date": "1976-10-30",
             "source": "document",
             "source_key": null,
@@ -37444,7 +37515,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 31,
+            "matched_term_index": 32,
             "date": "1977-06-25",
             "source": "document",
             "source_key": null,
@@ -37454,7 +37525,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 33,
+            "matched_term_index": 34,
             "date": "1978-11-04",
             "source": "document",
             "source_key": null,
@@ -37464,7 +37535,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 35,
+            "matched_term_index": 36,
             "date": "1980-10-11",
             "source": "document",
             "source_key": null,
@@ -37474,7 +37545,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 37,
+            "matched_term_index": 38,
             "date": "1981-10-17",
             "source": "document",
             "source_key": null,
@@ -37484,7 +37555,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 39,
+            "matched_term_index": 40,
             "date": "1982-10-23",
             "source": "document",
             "source_key": null,
@@ -37494,7 +37565,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 41,
+            "matched_term_index": 42,
             "date": "1983-10-29",
             "source": "document",
             "source_key": null,
@@ -37504,7 +37575,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 43,
+            "matched_term_index": 44,
             "date": "1984-11-03",
             "source": "document",
             "source_key": null,
@@ -37514,7 +37585,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 45,
+            "matched_term_index": 46,
             "date": "1985-11-09",
             "source": "document",
             "source_key": null,
@@ -37524,7 +37595,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 47,
+            "matched_term_index": 48,
             "date": "1986-11-15",
             "source": "document",
             "source_key": null,
@@ -37534,7 +37605,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 49,
+            "matched_term_index": 50,
             "date": "1987-11-21",
             "source": "document",
             "source_key": null,
@@ -37544,7 +37615,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 51,
+            "matched_term_index": 52,
             "date": "1988-11-26",
             "source": "document",
             "source_key": null,
@@ -37554,7 +37625,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 53,
+            "matched_term_index": 54,
             "date": "1989-12-02",
             "source": "document",
             "source_key": null,
@@ -37564,7 +37635,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 55,
+            "matched_term_index": 56,
             "date": "1990-12-08",
             "source": "document",
             "source_key": null,
@@ -37574,7 +37645,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 57,
+            "matched_term_index": 58,
             "date": "1991-12-14",
             "source": "document",
             "source_key": null,
@@ -37584,7 +37655,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 59,
+            "matched_term_index": 60,
             "date": "1992-12-19",
             "source": "document",
             "source_key": null,
@@ -37594,7 +37665,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 61,
+            "matched_term_index": 62,
             "date": "1993-12-25",
             "source": "document",
             "source_key": null,
@@ -37604,7 +37675,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 63,
+            "matched_term_index": 64,
             "date": "1995-03-30",
             "source": "document",
             "source_key": null,
@@ -37614,7 +37685,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 65,
+            "matched_term_index": 66,
             "date": "1995-07-16",
             "source": "document",
             "source_key": null,
@@ -37624,7 +37695,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 67,
+            "matched_term_index": 68,
             "date": "1995-07-29",
             "source": "document",
             "source_key": null,
@@ -37634,7 +37705,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 69,
+            "matched_term_index": 70,
             "date": "1995-10-11",
             "source": "document",
             "source_key": null,
@@ -37644,7 +37715,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 72,
+            "matched_term_index": 73,
             "date": "1996-01-06",
             "source": "document",
             "source_key": null,
@@ -37654,7 +37725,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 76,
+            "matched_term_index": 77,
             "date": "1997-01-11",
             "source": "document",
             "source_key": null,
@@ -37664,7 +37735,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 80,
+            "matched_term_index": 81,
             "date": "1998-01-17",
             "source": "document",
             "source_key": null,
@@ -37674,7 +37745,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 88,
+            "matched_term_index": 89,
             "date": "1998-04-10",
             "source": "document",
             "source_key": null,
@@ -37684,7 +37755,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 91,
+            "matched_term_index": 92,
             "date": "1999-01-23",
             "source": "document",
             "source_key": null,
@@ -37694,7 +37765,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 95,
+            "matched_term_index": 96,
             "date": "2000-01-29",
             "source": "document",
             "source_key": null,
@@ -37704,7 +37775,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 98,
+            "matched_term_index": 99,
             "date": "2000-10-10",
             "source": "document",
             "source_key": null,
@@ -37714,7 +37785,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 101,
+            "matched_term_index": 103,
             "date": "2000-10-12",
             "source": "document",
             "source_key": null,
@@ -37724,7 +37795,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 106,
+            "matched_term_index": 108,
             "date": "2000-10-19",
             "source": "document",
             "source_key": null,
@@ -37734,7 +37805,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 108,
+            "matched_term_index": 110,
             "date": "2000-10-28",
             "source": "document",
             "source_key": null,
@@ -37744,7 +37815,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 111,
+            "matched_term_index": 113,
             "date": "2001-02-03",
             "source": "document",
             "source_key": null,
@@ -37754,7 +37825,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 114,
+            "matched_term_index": 116,
             "date": "2001-03-01",
             "source": "document",
             "source_key": null,
@@ -37764,7 +37835,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 116,
+            "matched_term_index": 118,
             "date": "2001-03-20",
             "source": "document",
             "source_key": null,
@@ -37774,7 +37845,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 118,
+            "matched_term_index": 120,
             "date": "2001-07-26",
             "source": "document",
             "source_key": null,
@@ -37784,7 +37855,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 121,
+            "matched_term_index": 123,
             "date": "2002-02-09",
             "source": "document",
             "source_key": null,
@@ -37794,7 +37865,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 124,
+            "matched_term_index": 126,
             "date": "2003-01-31",
             "source": "document",
             "source_key": null,
@@ -37804,7 +37875,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 127,
+            "matched_term_index": 129,
             "date": "2003-02-15",
             "source": "document",
             "source_key": null,
@@ -37814,7 +37885,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 135,
+            "matched_term_index": 137,
             "date": "2003-06-20",
             "source": "document",
             "source_key": null,
@@ -37824,7 +37895,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 138,
+            "matched_term_index": 140,
             "date": "2004-02-21",
             "source": "document",
             "source_key": null,
@@ -37834,7 +37905,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 141,
+            "matched_term_index": 143,
             "date": "2004-04-04",
             "source": "document",
             "source_key": null,
@@ -37844,7 +37915,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 144,
+            "matched_term_index": 146,
             "date": "2005-02-26",
             "source": "document",
             "source_key": null,
@@ -37854,7 +37925,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 147,
+            "matched_term_index": 149,
             "date": "2005-09-10",
             "source": "document",
             "source_key": null,
@@ -37864,7 +37935,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 173,
+            "matched_term_index": 175,
             "date": "2005-10-08",
             "source": "document",
             "source_key": null,
@@ -37874,7 +37945,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 172,
+            "matched_term_index": 174,
             "date": "2005-10-08",
             "source": "structured",
             "source_key": "http://hl7.org/fhir/administrative-gender|male",
@@ -37891,6 +37962,65 @@
     "histologic_invasiveness": {},
     "histologies": {},
     "lab_values": {
+      "Hb low": {
+        "first_date": "1961-12-23",
+        "last_date": "1961-12-23",
+        "occurrence_count": 4,
+        "source_counts": {
+          "document": 3,
+          "structured": 1
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          14,
+          191,
+          192,
+          193
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 14,
+            "date": "1961-12-23",
+            "source": "structured",
+            "source_key": "http://snomed.info/sct|271737000",
+            "evidence": "Condition/d6f49036-88a5-8111-a9c8-27a03a3b2674 Condition.code: Anemia (disorder) | active; confirmed; Encounter Diagnosis",
+            "resource_type": "Condition",
+            "resource_id": "d6f49036-88a5-8111-a9c8-27a03a3b2674",
+            "confidence": 1.0
+          },
+          {
+            "matched_term_index": 191,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "Patient has a history of full-time employment (finding), anemia (disorder)",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          },
+          {
+            "matched_term_index": 192,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "Patient has a history of full-time employment (finding), anemia (disorder), prediabetes, chronic sinusitis (disorder), body mass index 30+ - obesity (finding), received certificate of high school equivalency (finding), stress (finding).",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          },
+          {
+            "matched_term_index": 193,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "Patient is presenting with anemia (disorder).",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      },
       "creatinine normal": {
         "first_date": "1996-01-06",
         "last_date": "2005-02-26",
@@ -37901,20 +38031,20 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          73,
-          77,
-          85,
-          92,
-          96,
-          112,
-          122,
-          132,
-          139,
-          145
+          74,
+          78,
+          86,
+          93,
+          97,
+          114,
+          124,
+          134,
+          141,
+          147
         ],
         "evidence": [
           {
-            "matched_term_index": 73,
+            "matched_term_index": 74,
             "date": "1996-01-06",
             "source": "structured",
             "source_key": "http://loinc.org|38483-4",
@@ -37924,7 +38054,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 77,
+            "matched_term_index": 78,
             "date": "1997-01-11",
             "source": "structured",
             "source_key": "http://loinc.org|38483-4",
@@ -37934,7 +38064,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 85,
+            "matched_term_index": 86,
             "date": "1998-01-17",
             "source": "structured",
             "source_key": "http://loinc.org|38483-4",
@@ -37944,7 +38074,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 92,
+            "matched_term_index": 93,
             "date": "1999-01-23",
             "source": "structured",
             "source_key": "http://loinc.org|38483-4",
@@ -37954,7 +38084,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 96,
+            "matched_term_index": 97,
             "date": "2000-01-29",
             "source": "structured",
             "source_key": "http://loinc.org|38483-4",
@@ -37964,7 +38094,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 112,
+            "matched_term_index": 114,
             "date": "2001-02-03",
             "source": "structured",
             "source_key": "http://loinc.org|38483-4",
@@ -37974,7 +38104,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 122,
+            "matched_term_index": 124,
             "date": "2002-02-09",
             "source": "structured",
             "source_key": "http://loinc.org|38483-4",
@@ -37984,7 +38114,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 132,
+            "matched_term_index": 134,
             "date": "2003-02-15",
             "source": "structured",
             "source_key": "http://loinc.org|38483-4",
@@ -37994,7 +38124,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 139,
+            "matched_term_index": 141,
             "date": "2004-02-21",
             "source": "structured",
             "source_key": "http://loinc.org|38483-4",
@@ -38004,7 +38134,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 145,
+            "matched_term_index": 147,
             "date": "2005-02-26",
             "source": "structured",
             "source_key": "http://loinc.org|38483-4",
@@ -38025,12 +38155,12 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          81,
-          128
+          82,
+          130
         ],
         "evidence": [
           {
-            "matched_term_index": 81,
+            "matched_term_index": 82,
             "date": "1998-01-17",
             "source": "structured",
             "source_key": "http://loinc.org|4544-3",
@@ -38040,7 +38170,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 128,
+            "matched_term_index": 130,
             "date": "2003-02-15",
             "source": "structured",
             "source_key": "http://loinc.org|4544-3",
@@ -38061,12 +38191,12 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          82,
-          129
+          83,
+          131
         ],
         "evidence": [
           {
-            "matched_term_index": 82,
+            "matched_term_index": 83,
             "date": "1998-01-17",
             "source": "structured",
             "source_key": "http://loinc.org|718-7",
@@ -38076,7 +38206,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 129,
+            "matched_term_index": 131,
             "date": "2003-02-15",
             "source": "structured",
             "source_key": "http://loinc.org|718-7",
@@ -38097,12 +38227,12 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          83,
-          130
+          84,
+          132
         ],
         "evidence": [
           {
-            "matched_term_index": 83,
+            "matched_term_index": 84,
             "date": "1998-01-17",
             "source": "structured",
             "source_key": "http://loinc.org|789-8",
@@ -38112,7 +38242,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 130,
+            "matched_term_index": 132,
             "date": "2003-02-15",
             "source": "structured",
             "source_key": "http://loinc.org|789-8",
@@ -38133,12 +38263,12 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          84,
-          131
+          85,
+          133
         ],
         "evidence": [
           {
-            "matched_term_index": 84,
+            "matched_term_index": 85,
             "date": "1998-01-17",
             "source": "structured",
             "source_key": "http://loinc.org|6690-2",
@@ -38148,7 +38278,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 131,
+            "matched_term_index": 133,
             "date": "2003-02-15",
             "source": "structured",
             "source_key": "http://loinc.org|6690-2",
@@ -38169,12 +38299,12 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          86,
-          133
+          87,
+          135
         ],
         "evidence": [
           {
-            "matched_term_index": 86,
+            "matched_term_index": 87,
             "date": "1998-01-17",
             "source": "structured",
             "source_key": "http://loinc.org|777-3",
@@ -38184,72 +38314,13 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 133,
+            "matched_term_index": 135,
             "date": "2003-02-15",
             "source": "structured",
             "source_key": "http://loinc.org|777-3",
             "evidence": "Observation/eb714345-9cae-1c3f-1077-20c0dccde957 Observation.code: Platelets [#/volume] in Blood by Automated count | 180.96 10*3/uL | laboratory",
             "resource_type": "Observation",
             "resource_id": "eb714345-9cae-1c3f-1077-20c0dccde957",
-            "confidence": 1.0
-          }
-        ]
-      },
-      "Hb low": {
-        "first_date": "1961-12-23",
-        "last_date": "1961-12-23",
-        "occurrence_count": 4,
-        "source_counts": {
-          "document": 3,
-          "structured": 1
-        },
-        "confidence_min": 1.0,
-        "confidence_max": 1.0,
-        "matched_term_indexes": [
-          192,
-          193,
-          194,
-          195
-        ],
-        "evidence": [
-          {
-            "matched_term_index": 192,
-            "date": "1961-12-23",
-            "source": "structured",
-            "source_key": "http://snomed.info/sct|271737000",
-            "evidence": "Condition/d6f49036-88a5-8111-a9c8-27a03a3b2674 Condition.code: Anemia (disorder) | active; confirmed; Encounter Diagnosis",
-            "resource_type": "Condition",
-            "resource_id": "d6f49036-88a5-8111-a9c8-27a03a3b2674",
-            "confidence": 1.0
-          },
-          {
-            "matched_term_index": 193,
-            "date": null,
-            "source": "document",
-            "source_key": null,
-            "evidence": "Patient has a history of full-time employment (finding), anemia (disorder), prediabetes, chronic sinusitis (disorder), body mass index 30+ - obesity (finding), received certificate of high school equivalency (finding), stress (finding).",
-            "resource_type": null,
-            "resource_id": null,
-            "confidence": 1.0
-          },
-          {
-            "matched_term_index": 194,
-            "date": null,
-            "source": "document",
-            "source_key": null,
-            "evidence": "Patient is presenting with anemia (disorder).",
-            "resource_type": null,
-            "resource_id": null,
-            "confidence": 1.0
-          },
-          {
-            "matched_term_index": 195,
-            "date": null,
-            "source": "document",
-            "source_key": null,
-            "evidence": "Patient has a history of full-time employment (finding), anemia (disorder)",
-            "resource_type": null,
-            "resource_id": null,
             "confidence": 1.0
           }
         ]
@@ -38270,12 +38341,12 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          174,
-          175
+          176,
+          177
         ],
         "evidence": [
           {
-            "matched_term_index": 174,
+            "matched_term_index": 176,
             "date": "2005-10-08",
             "source": "structured",
             "source_key": "http://loinc.org|69453-9",
@@ -38285,7 +38356,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 175,
+            "matched_term_index": 177,
             "date": "2005-10-08",
             "source": "structured",
             "source_key": "http://loinc.org|69409-1",
@@ -38316,12 +38387,12 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          99,
-          190
+          101,
+          194
         ],
         "evidence": [
           {
-            "matched_term_index": 99,
+            "matched_term_index": 101,
             "date": "2000-10-11",
             "source": "structured",
             "source_key": "http://snomed.info/sct|76164006",
@@ -38331,7 +38402,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 190,
+            "matched_term_index": 194,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -38353,8 +38424,6 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          148,
-          149,
           150,
           151,
           152,
@@ -38375,11 +38444,13 @@
           167,
           168,
           169,
-          191
+          170,
+          171,
+          195
         ],
         "evidence": [
           {
-            "matched_term_index": 148,
+            "matched_term_index": 150,
             "date": "2005-09-10",
             "source": "structured",
             "source_key": "http://snomed.info/sct|385763009",
@@ -38389,7 +38460,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 149,
+            "matched_term_index": 151,
             "date": "2005-09-11",
             "source": "structured",
             "source_key": "http://snomed.info/sct|385763009",
@@ -38399,7 +38470,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 150,
+            "matched_term_index": 152,
             "date": "2005-09-12",
             "source": "structured",
             "source_key": "http://snomed.info/sct|385763009",
@@ -38409,7 +38480,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 151,
+            "matched_term_index": 153,
             "date": "2005-09-13",
             "source": "structured",
             "source_key": "http://snomed.info/sct|385763009",
@@ -38419,7 +38490,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 152,
+            "matched_term_index": 154,
             "date": "2005-09-14",
             "source": "structured",
             "source_key": "http://snomed.info/sct|385763009",
@@ -38429,7 +38500,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 153,
+            "matched_term_index": 155,
             "date": "2005-09-15",
             "source": "structured",
             "source_key": "http://snomed.info/sct|385763009",
@@ -38439,7 +38510,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 154,
+            "matched_term_index": 156,
             "date": "2005-09-16",
             "source": "structured",
             "source_key": "http://snomed.info/sct|385763009",
@@ -38449,7 +38520,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 155,
+            "matched_term_index": 157,
             "date": "2005-09-17",
             "source": "structured",
             "source_key": "http://snomed.info/sct|385763009",
@@ -38459,7 +38530,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 156,
+            "matched_term_index": 158,
             "date": "2005-09-18",
             "source": "structured",
             "source_key": "http://snomed.info/sct|385763009",
@@ -38469,7 +38540,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 157,
+            "matched_term_index": 159,
             "date": "2005-09-19",
             "source": "structured",
             "source_key": "http://snomed.info/sct|385763009",
@@ -38479,7 +38550,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 158,
+            "matched_term_index": 160,
             "date": "2005-09-20",
             "source": "structured",
             "source_key": "http://snomed.info/sct|385763009",
@@ -38489,7 +38560,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 159,
+            "matched_term_index": 161,
             "date": "2005-09-21",
             "source": "structured",
             "source_key": "http://snomed.info/sct|385763009",
@@ -38499,7 +38570,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 160,
+            "matched_term_index": 162,
             "date": "2005-09-22",
             "source": "structured",
             "source_key": "http://snomed.info/sct|385763009",
@@ -38509,7 +38580,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 161,
+            "matched_term_index": 163,
             "date": "2005-09-23",
             "source": "structured",
             "source_key": "http://snomed.info/sct|385763009",
@@ -38519,7 +38590,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 162,
+            "matched_term_index": 164,
             "date": "2005-09-24",
             "source": "structured",
             "source_key": "http://snomed.info/sct|385763009",
@@ -38529,7 +38600,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 163,
+            "matched_term_index": 165,
             "date": "2005-09-25",
             "source": "structured",
             "source_key": "http://snomed.info/sct|385763009",
@@ -38539,7 +38610,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 164,
+            "matched_term_index": 166,
             "date": "2005-09-26",
             "source": "structured",
             "source_key": "http://snomed.info/sct|385763009",
@@ -38549,7 +38620,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 165,
+            "matched_term_index": 167,
             "date": "2005-09-27",
             "source": "structured",
             "source_key": "http://snomed.info/sct|385763009",
@@ -38559,7 +38630,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 166,
+            "matched_term_index": 168,
             "date": "2005-09-28",
             "source": "structured",
             "source_key": "http://snomed.info/sct|385763009",
@@ -38569,7 +38640,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 167,
+            "matched_term_index": 169,
             "date": "2005-09-29",
             "source": "structured",
             "source_key": "http://snomed.info/sct|385763009",
@@ -38579,7 +38650,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 168,
+            "matched_term_index": 170,
             "date": "2005-09-30",
             "source": "structured",
             "source_key": "http://snomed.info/sct|385763009",
@@ -38589,7 +38660,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 169,
+            "matched_term_index": 171,
             "date": "2005-10-01",
             "source": "structured",
             "source_key": "http://snomed.info/sct|385763009",
@@ -38599,7 +38670,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 191,
+            "matched_term_index": 195,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -39579,7 +39650,9 @@
       "version": 1,
       "reviewed_at": "2026-11-06T20:22:52.920108+00:00",
       "review_method": "Codex-assisted original FHIR and decoded-note review; not independent clinician adjudication.",
+      "source_bundle": "mcode/Abel832_Labadie908_725c30e0-6e3a-1935-0685-081cea7bd8fe.json",
       "source_bundle_sha256": "90f5c0e76c3616be20bbf28ae776734f9b6ceacc8b6e42571b5f849caeb12dd5",
+      "seed_output": "output/extract/mcode_Abel832_Labadie908_725c30e0-6e3a-1935-0685-081cea7bd8fe.evidence.json",
       "seed_sha256": "e93522844a8ce586b81ac4120043a13ad343023fc2874efc6769af0fe866dc6a",
       "seed_run_time": "2026-11-06T19:26:58Z",
       "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
@@ -39651,6 +39724,19 @@
           "This cohort supplies no source-supported numerical before/after offsets for oncology events."
         ]
       }
+    },
+    "catalog_migration": {
+      "date": "2026-12-12",
+      "previous_catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+      "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+      "previous_extraction_sha256": "0fe4e43f86354e37637e95e25b863c45b828394637eec2ce8a89d0092b10798d",
+      "method": "Validated all retained terms and references against the original and current catalogs. Original extraction and curation decisions preserved.",
+      "llm_calls": 0,
+      "fhir_reference_refresh": {
+        "new_field_sources": 60,
+        "facts_with_restored_source": 62,
+        "method": "Resolved typed resource and encounter references from the verified original bundle. Preserved original note quotation positions and clinical facts."
+      }
     }
   },
   "llm_usage": {
@@ -39711,6 +39797,7 @@
         "fact-278d1f4e4eda4aaf",
         "fact-4ac06e1bc43ce0f3",
         "fact-2fd1bcfbb0aac400",
+        "fact-ed9a373a3a8fdbd9",
         "fact-6e5df85538792e56",
         "fact-999b3543c6e7fac1",
         "fact-35a05d39bd07c85f",
@@ -39886,6 +39973,9 @@
         "fact-124ae778d7b9e1d4",
         "fact-9dcad9a3c3420c37",
         "fact-a7aef3ea3ac23946",
+        "fact-128939fbf4f5457f",
+        "fact-2ed7389c0b703442",
+        "fact-44886ffdead66db0",
         "fact-3f31d4fcd417c4f3",
         "fact-a1af4f55c524c2bd"
       ],
@@ -39933,6 +40023,1211 @@
         "fact-7d0dc4671da169aa"
       ],
       "ambiguities": []
+    }
+  ],
+  "episode_chronology": [
+    {
+      "episode_ref": "episode-14a3b85b664780",
+      "observations": [
+        {
+          "fact_id": "fact-124ae778d7b9e1d4",
+          "category": "clinical_conditions",
+          "term": "anemia",
+          "review_position": 1,
+          "on_or_before": {
+            "date": "1964-12-26",
+            "source_fact_id": "fact-124ae778d7b9e1d4",
+            "basis": "documentation"
+          }
+        },
+        {
+          "fact_id": "fact-128939fbf4f5457f",
+          "category": "lab_values",
+          "term": "Hb low",
+          "review_position": 1,
+          "on_or_before": {
+            "date": "1967-12-30",
+            "source_fact_id": "fact-128939fbf4f5457f",
+            "basis": "documentation"
+          }
+        },
+        {
+          "fact_id": "fact-2ed7389c0b703442",
+          "category": "lab_values",
+          "term": "Hb low",
+          "review_position": 1,
+          "on_or_before": {
+            "date": "1964-12-26",
+            "source_fact_id": "fact-2ed7389c0b703442",
+            "basis": "documentation"
+          }
+        },
+        {
+          "fact_id": "fact-3555ef17473dfee3",
+          "category": "clinical_conditions",
+          "term": "BMI high",
+          "review_position": 1,
+          "on_or_before": {
+            "date": "1961-12-23",
+            "source_fact_id": "fact-3555ef17473dfee3",
+            "basis": "documentation"
+          }
+        },
+        {
+          "fact_id": "fact-76fb50d4015c280f",
+          "category": "clinical_conditions",
+          "term": "BMI high",
+          "review_position": 1,
+          "on_or_before": {
+            "date": "1949-12-10",
+            "source_fact_id": "fact-76fb50d4015c280f",
+            "basis": "documentation"
+          }
+        },
+        {
+          "fact_id": "fact-a16cbdd43d88080f",
+          "category": "clinical_conditions",
+          "term": "BMI high",
+          "clinical_bounds": {
+            "start": "1948-12-04",
+            "end": "1948-12-04",
+            "precision": "day"
+          },
+          "review_position": 1
+        },
+        {
+          "fact_id": "fact-a1af4f55c524c2bd",
+          "category": "therapies",
+          "term": "hospice care",
+          "review_position": 1,
+          "on_or_before": {
+            "date": "2005-09-10",
+            "source_fact_id": "fact-a1af4f55c524c2bd",
+            "basis": "documentation"
+          }
+        },
+        {
+          "fact_id": "fact-a7aef3ea3ac23946",
+          "category": "clinical_conditions",
+          "term": "anemia",
+          "review_position": 1,
+          "on_or_before": {
+            "date": "1967-12-30",
+            "source_fact_id": "fact-a7aef3ea3ac23946",
+            "basis": "documentation"
+          }
+        },
+        {
+          "fact_id": "fact-ed7abc930c909094",
+          "category": "clinical_conditions",
+          "term": "BMI high",
+          "review_position": 1,
+          "on_or_before": {
+            "date": "1958-12-20",
+            "source_fact_id": "fact-ed7abc930c909094",
+            "basis": "documentation"
+          }
+        },
+        {
+          "fact_id": "fact-4ac06e1bc43ce0f3",
+          "category": "clinical_conditions",
+          "term": "anemia",
+          "clinical_bounds": {
+            "start": "1961-12-23",
+            "end": "1961-12-23",
+            "precision": "day"
+          },
+          "review_position": 2
+        },
+        {
+          "fact_id": "fact-ed9a373a3a8fdbd9",
+          "category": "lab_values",
+          "term": "Hb low",
+          "clinical_bounds": {
+            "start": "1961-12-23",
+            "end": "1961-12-23",
+            "precision": "day"
+          },
+          "review_position": 2
+        },
+        {
+          "fact_id": "fact-0df62f89cfca8749",
+          "category": "lab_values",
+          "term": "creatinine normal",
+          "clinical_bounds": {
+            "start": "1996-01-06",
+            "end": "1996-01-06",
+            "precision": "day"
+          },
+          "review_position": 3
+        },
+        {
+          "fact_id": "fact-3894b56d0691f1fb",
+          "category": "clinical_conditions",
+          "term": "BMI high",
+          "clinical_bounds": {
+            "start": "1996-01-06",
+            "end": "1996-01-06",
+            "precision": "day"
+          },
+          "review_position": 3
+        },
+        {
+          "fact_id": "fact-0478419ba610840b",
+          "category": "clinical_conditions",
+          "term": "BMI high",
+          "clinical_bounds": {
+            "start": "1997-01-11",
+            "end": "1997-01-11",
+            "precision": "day"
+          },
+          "review_position": 4
+        },
+        {
+          "fact_id": "fact-c3ef86b02f52bdd2",
+          "category": "lab_values",
+          "term": "creatinine normal",
+          "clinical_bounds": {
+            "start": "1997-01-11",
+            "end": "1997-01-11",
+            "precision": "day"
+          },
+          "review_position": 4
+        },
+        {
+          "fact_id": "fact-0309995a3e5bd5bd",
+          "category": "lab_values",
+          "term": "RBC normal",
+          "clinical_bounds": {
+            "start": "1998-01-17",
+            "end": "1998-01-17",
+            "precision": "day"
+          },
+          "review_position": 5
+        },
+        {
+          "fact_id": "fact-0b91ca81a315c7f9",
+          "category": "lab_values",
+          "term": "WBC normal",
+          "clinical_bounds": {
+            "start": "1998-01-17",
+            "end": "1998-01-17",
+            "precision": "day"
+          },
+          "review_position": 5
+        },
+        {
+          "fact_id": "fact-1d4cfdf41df2e2fe",
+          "category": "lab_values",
+          "term": "platelet count normal",
+          "clinical_bounds": {
+            "start": "1998-01-17",
+            "end": "1998-01-17",
+            "precision": "day"
+          },
+          "review_position": 5
+        },
+        {
+          "fact_id": "fact-2523bbb0729dc73f",
+          "category": "lab_values",
+          "term": "creatinine normal",
+          "clinical_bounds": {
+            "start": "1998-01-17",
+            "end": "1998-01-17",
+            "precision": "day"
+          },
+          "review_position": 5
+        },
+        {
+          "fact_id": "fact-5c7c15aaaefc3500",
+          "category": "clinical_conditions",
+          "term": "BMI high",
+          "clinical_bounds": {
+            "start": "1998-01-17",
+            "end": "1998-01-17",
+            "precision": "day"
+          },
+          "review_position": 5
+        },
+        {
+          "fact_id": "fact-c3e069cd2b9bba97",
+          "category": "lab_values",
+          "term": "HCT normal",
+          "clinical_bounds": {
+            "start": "1998-01-17",
+            "end": "1998-01-17",
+            "precision": "day"
+          },
+          "review_position": 5
+        },
+        {
+          "fact_id": "fact-f4de17d7311f4fed",
+          "category": "lab_values",
+          "term": "Hb normal",
+          "clinical_bounds": {
+            "start": "1998-01-17",
+            "end": "1998-01-17",
+            "precision": "day"
+          },
+          "review_position": 5
+        },
+        {
+          "fact_id": "fact-3a6d674ada113feb",
+          "category": "lab_values",
+          "term": "creatinine normal",
+          "clinical_bounds": {
+            "start": "1999-01-23",
+            "end": "1999-01-23",
+            "precision": "day"
+          },
+          "review_position": 6
+        },
+        {
+          "fact_id": "fact-52880c7d8c7b2ee7",
+          "category": "clinical_conditions",
+          "term": "BMI high",
+          "clinical_bounds": {
+            "start": "1999-01-23",
+            "end": "1999-01-23",
+            "precision": "day"
+          },
+          "review_position": 6
+        },
+        {
+          "fact_id": "fact-63fc1dc9866fe3eb",
+          "category": "lab_values",
+          "term": "creatinine normal",
+          "clinical_bounds": {
+            "start": "2000-01-29",
+            "end": "2000-01-29",
+            "precision": "day"
+          },
+          "review_position": 7
+        },
+        {
+          "fact_id": "fact-f6cd16d717f65572",
+          "category": "clinical_conditions",
+          "term": "BMI high",
+          "clinical_bounds": {
+            "start": "2000-01-29",
+            "end": "2000-01-29",
+            "precision": "day"
+          },
+          "review_position": 7
+        },
+        {
+          "fact_id": "fact-5a58ff44031a3dac",
+          "category": "therapies",
+          "term": "biopsy",
+          "clinical_bounds": {
+            "start": "2000-10-11",
+            "end": "2000-10-11",
+            "precision": "day",
+            "start_date": "2000-10-11",
+            "end_date": "2000-10-11"
+          },
+          "review_position": 8
+        },
+        {
+          "fact_id": "fact-1f1e217ba68f852b",
+          "category": "cancers",
+          "term": "Solid Tumor",
+          "clinical_bounds": {
+            "start": "2000-10-19",
+            "end": "2000-10-19",
+            "precision": "day"
+          },
+          "review_position": 9
+        },
+        {
+          "fact_id": "fact-2ff22a0f70e24496",
+          "category": "cancers",
+          "term": "Colorectal Cancer",
+          "clinical_bounds": {
+            "start": "2000-10-19",
+            "end": "2000-10-19",
+            "precision": "day"
+          },
+          "review_position": 9
+        },
+        {
+          "fact_id": "fact-5319563b74b73f3a",
+          "category": "cancers",
+          "term": "Colon Cancer",
+          "clinical_bounds": {
+            "start": "2000-10-19",
+            "end": "2000-10-19",
+            "precision": "day"
+          },
+          "review_position": 9
+        },
+        {
+          "fact_id": "fact-22b7cf392921f7f2",
+          "category": "clinical_conditions",
+          "term": "BMI high",
+          "clinical_bounds": {
+            "start": "2001-02-03",
+            "end": "2001-02-03",
+            "precision": "day"
+          },
+          "review_position": 10
+        },
+        {
+          "fact_id": "fact-fd28f2347036959e",
+          "category": "lab_values",
+          "term": "creatinine normal",
+          "clinical_bounds": {
+            "start": "2001-02-03",
+            "end": "2001-02-03",
+            "precision": "day"
+          },
+          "review_position": 10
+        },
+        {
+          "fact_id": "fact-b9e32af1e4b334fb",
+          "category": "lab_values",
+          "term": "creatinine normal",
+          "clinical_bounds": {
+            "start": "2002-02-09",
+            "end": "2002-02-09",
+            "precision": "day"
+          },
+          "review_position": 11
+        },
+        {
+          "fact_id": "fact-d81a39e37d125a36",
+          "category": "clinical_conditions",
+          "term": "BMI high",
+          "clinical_bounds": {
+            "start": "2002-02-09",
+            "end": "2002-02-09",
+            "precision": "day"
+          },
+          "review_position": 11
+        },
+        {
+          "fact_id": "fact-26d6c3acc9103ba1",
+          "category": "lab_values",
+          "term": "Hb normal",
+          "clinical_bounds": {
+            "start": "2003-02-15",
+            "end": "2003-02-15",
+            "precision": "day"
+          },
+          "review_position": 12
+        },
+        {
+          "fact_id": "fact-447fead5a24584f2",
+          "category": "lab_values",
+          "term": "creatinine normal",
+          "clinical_bounds": {
+            "start": "2003-02-15",
+            "end": "2003-02-15",
+            "precision": "day"
+          },
+          "review_position": 12
+        },
+        {
+          "fact_id": "fact-4cba72249cbe00fd",
+          "category": "lab_values",
+          "term": "platelet count normal",
+          "clinical_bounds": {
+            "start": "2003-02-15",
+            "end": "2003-02-15",
+            "precision": "day"
+          },
+          "review_position": 12
+        },
+        {
+          "fact_id": "fact-517fc8bb7c9f6026",
+          "category": "lab_values",
+          "term": "HCT normal",
+          "clinical_bounds": {
+            "start": "2003-02-15",
+            "end": "2003-02-15",
+            "precision": "day"
+          },
+          "review_position": 12
+        },
+        {
+          "fact_id": "fact-88d0b5b06cd2bcf6",
+          "category": "lab_values",
+          "term": "RBC normal",
+          "clinical_bounds": {
+            "start": "2003-02-15",
+            "end": "2003-02-15",
+            "precision": "day"
+          },
+          "review_position": 12
+        },
+        {
+          "fact_id": "fact-8c34997ebbefb3d5",
+          "category": "lab_values",
+          "term": "WBC normal",
+          "clinical_bounds": {
+            "start": "2003-02-15",
+            "end": "2003-02-15",
+            "precision": "day"
+          },
+          "review_position": 12
+        },
+        {
+          "fact_id": "fact-a5d19872aef3893a",
+          "category": "clinical_conditions",
+          "term": "BMI high",
+          "clinical_bounds": {
+            "start": "2003-02-15",
+            "end": "2003-02-15",
+            "precision": "day"
+          },
+          "review_position": 12
+        },
+        {
+          "fact_id": "fact-1886a1814ea0ab44",
+          "category": "lab_values",
+          "term": "creatinine normal",
+          "clinical_bounds": {
+            "start": "2004-02-21",
+            "end": "2004-02-21",
+            "precision": "day"
+          },
+          "review_position": 13
+        },
+        {
+          "fact_id": "fact-4cd7a004b667353b",
+          "category": "clinical_conditions",
+          "term": "BMI high",
+          "clinical_bounds": {
+            "start": "2004-02-21",
+            "end": "2004-02-21",
+            "precision": "day"
+          },
+          "review_position": 13
+        },
+        {
+          "fact_id": "fact-1b480f44fccae3df",
+          "category": "clinical_conditions",
+          "term": "BMI high",
+          "clinical_bounds": {
+            "start": "2005-02-26",
+            "end": "2005-02-26",
+            "precision": "day"
+          },
+          "review_position": 14
+        },
+        {
+          "fact_id": "fact-a03bfc1f6fbd01a6",
+          "category": "lab_values",
+          "term": "creatinine normal",
+          "clinical_bounds": {
+            "start": "2005-02-26",
+            "end": "2005-02-26",
+            "precision": "day"
+          },
+          "review_position": 14
+        },
+        {
+          "fact_id": "fact-b06df319832219b1",
+          "category": "therapies",
+          "term": "hospice care",
+          "clinical_bounds": {
+            "start": "2005-09-10",
+            "end": "2005-09-11",
+            "precision": "day",
+            "start_date": "2005-09-10",
+            "end_date": "2005-09-11"
+          },
+          "review_position": 15
+        },
+        {
+          "fact_id": "fact-d9942df1b0cbac99",
+          "category": "therapies",
+          "term": "hospice care",
+          "clinical_bounds": {
+            "start": "2005-09-11",
+            "end": "2005-09-12",
+            "precision": "day",
+            "start_date": "2005-09-11",
+            "end_date": "2005-09-12"
+          },
+          "review_position": 15
+        },
+        {
+          "fact_id": "fact-2a0c0a8900a4389a",
+          "category": "therapies",
+          "term": "hospice care",
+          "clinical_bounds": {
+            "start": "2005-09-12",
+            "end": "2005-09-13",
+            "precision": "day",
+            "start_date": "2005-09-12",
+            "end_date": "2005-09-13"
+          },
+          "review_position": 16
+        },
+        {
+          "fact_id": "fact-cbec32dc659bf795",
+          "category": "therapies",
+          "term": "hospice care",
+          "clinical_bounds": {
+            "start": "2005-09-13",
+            "end": "2005-09-14",
+            "precision": "day",
+            "start_date": "2005-09-13",
+            "end_date": "2005-09-14"
+          },
+          "review_position": 16
+        },
+        {
+          "fact_id": "fact-30aa3c4500034f2d",
+          "category": "therapies",
+          "term": "hospice care",
+          "clinical_bounds": {
+            "start": "2005-09-14",
+            "end": "2005-09-15",
+            "precision": "day",
+            "start_date": "2005-09-14",
+            "end_date": "2005-09-15"
+          },
+          "review_position": 17
+        },
+        {
+          "fact_id": "fact-46031f8924a123e1",
+          "category": "therapies",
+          "term": "hospice care",
+          "clinical_bounds": {
+            "start": "2005-09-15",
+            "end": "2005-09-16",
+            "precision": "day",
+            "start_date": "2005-09-15",
+            "end_date": "2005-09-16"
+          },
+          "review_position": 17
+        },
+        {
+          "fact_id": "fact-0fdfe15b701198f6",
+          "category": "therapies",
+          "term": "hospice care",
+          "clinical_bounds": {
+            "start": "2005-09-17",
+            "end": "2005-09-18",
+            "precision": "day",
+            "start_date": "2005-09-17",
+            "end_date": "2005-09-18"
+          },
+          "review_position": 18
+        },
+        {
+          "fact_id": "fact-9910c2a011f7d487",
+          "category": "therapies",
+          "term": "hospice care",
+          "clinical_bounds": {
+            "start": "2005-09-16",
+            "end": "2005-09-17",
+            "precision": "day",
+            "start_date": "2005-09-16",
+            "end_date": "2005-09-17"
+          },
+          "review_position": 18
+        },
+        {
+          "fact_id": "fact-8120aa0db606a2fa",
+          "category": "therapies",
+          "term": "hospice care",
+          "clinical_bounds": {
+            "start": "2005-09-19",
+            "end": "2005-09-20",
+            "precision": "day",
+            "start_date": "2005-09-19",
+            "end_date": "2005-09-20"
+          },
+          "review_position": 19
+        },
+        {
+          "fact_id": "fact-e005578a20fcaf0b",
+          "category": "therapies",
+          "term": "hospice care",
+          "clinical_bounds": {
+            "start": "2005-09-18",
+            "end": "2005-09-19",
+            "precision": "day",
+            "start_date": "2005-09-18",
+            "end_date": "2005-09-19"
+          },
+          "review_position": 19
+        },
+        {
+          "fact_id": "fact-39d2060bf513f8fe",
+          "category": "therapies",
+          "term": "hospice care",
+          "clinical_bounds": {
+            "start": "2005-09-21",
+            "end": "2005-09-22",
+            "precision": "day",
+            "start_date": "2005-09-21",
+            "end_date": "2005-09-22"
+          },
+          "review_position": 20
+        },
+        {
+          "fact_id": "fact-fe15ae168531fe40",
+          "category": "therapies",
+          "term": "hospice care",
+          "clinical_bounds": {
+            "start": "2005-09-20",
+            "end": "2005-09-21",
+            "precision": "day",
+            "start_date": "2005-09-20",
+            "end_date": "2005-09-21"
+          },
+          "review_position": 20
+        },
+        {
+          "fact_id": "fact-43d11c68eec9f614",
+          "category": "therapies",
+          "term": "hospice care",
+          "clinical_bounds": {
+            "start": "2005-09-22",
+            "end": "2005-09-23",
+            "precision": "day",
+            "start_date": "2005-09-22",
+            "end_date": "2005-09-23"
+          },
+          "review_position": 21
+        },
+        {
+          "fact_id": "fact-7561829b99a4a9ba",
+          "category": "therapies",
+          "term": "hospice care",
+          "clinical_bounds": {
+            "start": "2005-09-23",
+            "end": "2005-09-24",
+            "precision": "day",
+            "start_date": "2005-09-23",
+            "end_date": "2005-09-24"
+          },
+          "review_position": 21
+        },
+        {
+          "fact_id": "fact-3dcf425f502cdfd0",
+          "category": "therapies",
+          "term": "hospice care",
+          "clinical_bounds": {
+            "start": "2005-09-25",
+            "end": "2005-09-26",
+            "precision": "day",
+            "start_date": "2005-09-25",
+            "end_date": "2005-09-26"
+          },
+          "review_position": 22
+        },
+        {
+          "fact_id": "fact-84d99f111261c6ee",
+          "category": "therapies",
+          "term": "hospice care",
+          "clinical_bounds": {
+            "start": "2005-09-24",
+            "end": "2005-09-25",
+            "precision": "day",
+            "start_date": "2005-09-24",
+            "end_date": "2005-09-25"
+          },
+          "review_position": 22
+        },
+        {
+          "fact_id": "fact-1bbc6044dd0e971c",
+          "category": "therapies",
+          "term": "hospice care",
+          "clinical_bounds": {
+            "start": "2005-09-27",
+            "end": "2005-09-28",
+            "precision": "day",
+            "start_date": "2005-09-27",
+            "end_date": "2005-09-28"
+          },
+          "review_position": 23
+        },
+        {
+          "fact_id": "fact-faf4760b4de7e428",
+          "category": "therapies",
+          "term": "hospice care",
+          "clinical_bounds": {
+            "start": "2005-09-26",
+            "end": "2005-09-27",
+            "precision": "day",
+            "start_date": "2005-09-26",
+            "end_date": "2005-09-27"
+          },
+          "review_position": 23
+        },
+        {
+          "fact_id": "fact-5ff67abc8db85837",
+          "category": "therapies",
+          "term": "hospice care",
+          "clinical_bounds": {
+            "start": "2005-09-28",
+            "end": "2005-09-29",
+            "precision": "day",
+            "start_date": "2005-09-28",
+            "end_date": "2005-09-29"
+          },
+          "review_position": 24
+        },
+        {
+          "fact_id": "fact-60ae1672d0f05921",
+          "category": "therapies",
+          "term": "hospice care",
+          "clinical_bounds": {
+            "start": "2005-09-29",
+            "end": "2005-09-30",
+            "precision": "day",
+            "start_date": "2005-09-29",
+            "end_date": "2005-09-30"
+          },
+          "review_position": 24
+        },
+        {
+          "fact_id": "fact-1059d95c5423e5d9",
+          "category": "therapies",
+          "term": "hospice care",
+          "clinical_bounds": {
+            "start": "2005-10-01",
+            "end": "2005-10-02",
+            "precision": "day",
+            "start_date": "2005-10-01",
+            "end_date": "2005-10-02"
+          },
+          "review_position": 25
+        },
+        {
+          "fact_id": "fact-bb084b529c0eb872",
+          "category": "therapies",
+          "term": "hospice care",
+          "clinical_bounds": {
+            "start": "2005-09-30",
+            "end": "2005-10-01",
+            "precision": "day",
+            "start_date": "2005-09-30",
+            "end_date": "2005-10-01"
+          },
+          "review_position": 25
+        },
+        {
+          "fact_id": "fact-4b7b4cb3714fc8f0",
+          "category": "performance",
+          "term": "deceased",
+          "clinical_bounds": {
+            "start": "2005-10-08",
+            "end": "2005-10-08",
+            "precision": "day"
+          },
+          "review_position": 26
+        },
+        {
+          "fact_id": "fact-d8cacc3cb28681b2",
+          "category": "performance",
+          "term": "deceased",
+          "clinical_bounds": {
+            "start": "2005-10-08",
+            "end": "2005-10-08",
+            "precision": "day"
+          },
+          "review_position": 26
+        },
+        {
+          "fact_id": "fact-2c71cbf7730a7d78",
+          "category": "cancers",
+          "term": "Colorectal Cancer"
+        },
+        {
+          "fact_id": "fact-357cca3482fc3a81",
+          "category": "clinical_conditions",
+          "term": "BMI high"
+        },
+        {
+          "fact_id": "fact-3e9425345cfda866",
+          "category": "cancers",
+          "term": "Colon Cancer"
+        },
+        {
+          "fact_id": "fact-3f31d4fcd417c4f3",
+          "category": "therapies",
+          "term": "biopsy"
+        },
+        {
+          "fact_id": "fact-44886ffdead66db0",
+          "category": "lab_values",
+          "term": "Hb low"
+        },
+        {
+          "fact_id": "fact-67a11e0849d9ad43",
+          "category": "clinical_conditions",
+          "term": "BMI high"
+        },
+        {
+          "fact_id": "fact-710b1fa7646d431d",
+          "category": "clinical_conditions",
+          "term": "BMI high"
+        },
+        {
+          "fact_id": "fact-7d0dc4671da169aa",
+          "category": "cancers",
+          "term": "Solid Tumor"
+        },
+        {
+          "fact_id": "fact-9dcad9a3c3420c37",
+          "category": "clinical_conditions",
+          "term": "anemia"
+        },
+        {
+          "fact_id": "fact-ebfb6244c9492f0e",
+          "category": "clinical_conditions",
+          "term": "BMI high"
+        }
+      ],
+      "corroboration": [],
+      "order_links": []
+    }
+  ],
+  "observation_sequences": [
+    {
+      "episode_ref": "episode-14a3b85b664780",
+      "category": "clinical_conditions",
+      "node": "anemia",
+      "axis": "severity",
+      "observations": [
+        {
+          "fact_id": "fact-124ae778d7b9e1d4",
+          "term": "anemia",
+          "polarity": "positive"
+        },
+        {
+          "fact_id": "fact-4ac06e1bc43ce0f3",
+          "term": "anemia",
+          "polarity": "positive",
+          "effective": {
+            "start": "1961-12-23",
+            "end": "1961-12-23",
+            "precision": "day"
+          }
+        },
+        {
+          "fact_id": "fact-9dcad9a3c3420c37",
+          "term": "anemia",
+          "polarity": "positive"
+        },
+        {
+          "fact_id": "fact-a7aef3ea3ac23946",
+          "term": "anemia",
+          "polarity": "positive"
+        }
+      ]
+    },
+    {
+      "episode_ref": "episode-14a3b85b664780",
+      "category": "clinical_conditions",
+      "node": "bmi",
+      "axis": "value_bucket",
+      "observations": [
+        {
+          "fact_id": "fact-3555ef17473dfee3",
+          "term": "BMI high",
+          "polarity": "positive",
+          "approximate_sequence": 1,
+          "sequence_basis": "episode_chronology"
+        },
+        {
+          "fact_id": "fact-76fb50d4015c280f",
+          "term": "BMI high",
+          "polarity": "positive",
+          "approximate_sequence": 1,
+          "sequence_basis": "episode_chronology"
+        },
+        {
+          "fact_id": "fact-a16cbdd43d88080f",
+          "term": "BMI high",
+          "polarity": "positive",
+          "effective": {
+            "start": "1948-12-04",
+            "end": "1948-12-04",
+            "precision": "day"
+          },
+          "approximate_sequence": 1,
+          "sequence_basis": "partial_order"
+        },
+        {
+          "fact_id": "fact-ed7abc930c909094",
+          "term": "BMI high",
+          "polarity": "positive",
+          "approximate_sequence": 1,
+          "sequence_basis": "episode_chronology"
+        },
+        {
+          "fact_id": "fact-3894b56d0691f1fb",
+          "term": "BMI high",
+          "polarity": "positive",
+          "effective": {
+            "start": "1996-01-06",
+            "end": "1996-01-06",
+            "precision": "day"
+          },
+          "preceded_by": [
+            "fact-a16cbdd43d88080f"
+          ],
+          "approximate_sequence": 2,
+          "inferred_predecessors": [
+            "fact-3555ef17473dfee3",
+            "fact-76fb50d4015c280f",
+            "fact-ed7abc930c909094"
+          ],
+          "sequence_basis": "episode_chronology"
+        },
+        {
+          "fact_id": "fact-0478419ba610840b",
+          "term": "BMI high",
+          "polarity": "positive",
+          "effective": {
+            "start": "1997-01-11",
+            "end": "1997-01-11",
+            "precision": "day"
+          },
+          "preceded_by": [
+            "fact-3894b56d0691f1fb",
+            "fact-a16cbdd43d88080f"
+          ],
+          "approximate_sequence": 3,
+          "inferred_predecessors": [
+            "fact-3555ef17473dfee3",
+            "fact-76fb50d4015c280f",
+            "fact-ed7abc930c909094"
+          ],
+          "sequence_basis": "episode_chronology"
+        },
+        {
+          "fact_id": "fact-5c7c15aaaefc3500",
+          "term": "BMI high",
+          "polarity": "positive",
+          "effective": {
+            "start": "1998-01-17",
+            "end": "1998-01-17",
+            "precision": "day"
+          },
+          "preceded_by": [
+            "fact-0478419ba610840b",
+            "fact-3894b56d0691f1fb",
+            "fact-a16cbdd43d88080f"
+          ],
+          "approximate_sequence": 4,
+          "inferred_predecessors": [
+            "fact-3555ef17473dfee3",
+            "fact-76fb50d4015c280f",
+            "fact-ed7abc930c909094"
+          ],
+          "sequence_basis": "episode_chronology"
+        },
+        {
+          "fact_id": "fact-52880c7d8c7b2ee7",
+          "term": "BMI high",
+          "polarity": "positive",
+          "effective": {
+            "start": "1999-01-23",
+            "end": "1999-01-23",
+            "precision": "day"
+          },
+          "preceded_by": [
+            "fact-0478419ba610840b",
+            "fact-3894b56d0691f1fb",
+            "fact-5c7c15aaaefc3500",
+            "fact-a16cbdd43d88080f"
+          ],
+          "approximate_sequence": 5,
+          "inferred_predecessors": [
+            "fact-3555ef17473dfee3",
+            "fact-76fb50d4015c280f",
+            "fact-ed7abc930c909094"
+          ],
+          "sequence_basis": "episode_chronology"
+        },
+        {
+          "fact_id": "fact-f6cd16d717f65572",
+          "term": "BMI high",
+          "polarity": "positive",
+          "effective": {
+            "start": "2000-01-29",
+            "end": "2000-01-29",
+            "precision": "day"
+          },
+          "preceded_by": [
+            "fact-0478419ba610840b",
+            "fact-3894b56d0691f1fb",
+            "fact-52880c7d8c7b2ee7",
+            "fact-5c7c15aaaefc3500",
+            "fact-a16cbdd43d88080f"
+          ],
+          "approximate_sequence": 6,
+          "inferred_predecessors": [
+            "fact-3555ef17473dfee3",
+            "fact-76fb50d4015c280f",
+            "fact-ed7abc930c909094"
+          ],
+          "sequence_basis": "episode_chronology"
+        },
+        {
+          "fact_id": "fact-22b7cf392921f7f2",
+          "term": "BMI high",
+          "polarity": "positive",
+          "effective": {
+            "start": "2001-02-03",
+            "end": "2001-02-03",
+            "precision": "day"
+          },
+          "preceded_by": [
+            "fact-0478419ba610840b",
+            "fact-3894b56d0691f1fb",
+            "fact-52880c7d8c7b2ee7",
+            "fact-5c7c15aaaefc3500",
+            "fact-a16cbdd43d88080f",
+            "fact-f6cd16d717f65572"
+          ],
+          "approximate_sequence": 7,
+          "inferred_predecessors": [
+            "fact-3555ef17473dfee3",
+            "fact-76fb50d4015c280f",
+            "fact-ed7abc930c909094"
+          ],
+          "sequence_basis": "episode_chronology"
+        },
+        {
+          "fact_id": "fact-d81a39e37d125a36",
+          "term": "BMI high",
+          "polarity": "positive",
+          "effective": {
+            "start": "2002-02-09",
+            "end": "2002-02-09",
+            "precision": "day"
+          },
+          "preceded_by": [
+            "fact-0478419ba610840b",
+            "fact-22b7cf392921f7f2",
+            "fact-3894b56d0691f1fb",
+            "fact-52880c7d8c7b2ee7",
+            "fact-5c7c15aaaefc3500",
+            "fact-a16cbdd43d88080f",
+            "fact-f6cd16d717f65572"
+          ],
+          "approximate_sequence": 8,
+          "inferred_predecessors": [
+            "fact-3555ef17473dfee3",
+            "fact-76fb50d4015c280f",
+            "fact-ed7abc930c909094"
+          ],
+          "sequence_basis": "episode_chronology"
+        },
+        {
+          "fact_id": "fact-a5d19872aef3893a",
+          "term": "BMI high",
+          "polarity": "positive",
+          "effective": {
+            "start": "2003-02-15",
+            "end": "2003-02-15",
+            "precision": "day"
+          },
+          "preceded_by": [
+            "fact-0478419ba610840b",
+            "fact-22b7cf392921f7f2",
+            "fact-3894b56d0691f1fb",
+            "fact-52880c7d8c7b2ee7",
+            "fact-5c7c15aaaefc3500",
+            "fact-a16cbdd43d88080f",
+            "fact-d81a39e37d125a36",
+            "fact-f6cd16d717f65572"
+          ],
+          "approximate_sequence": 9,
+          "inferred_predecessors": [
+            "fact-3555ef17473dfee3",
+            "fact-76fb50d4015c280f",
+            "fact-ed7abc930c909094"
+          ],
+          "sequence_basis": "episode_chronology"
+        },
+        {
+          "fact_id": "fact-4cd7a004b667353b",
+          "term": "BMI high",
+          "polarity": "positive",
+          "effective": {
+            "start": "2004-02-21",
+            "end": "2004-02-21",
+            "precision": "day"
+          },
+          "preceded_by": [
+            "fact-0478419ba610840b",
+            "fact-22b7cf392921f7f2",
+            "fact-3894b56d0691f1fb",
+            "fact-52880c7d8c7b2ee7",
+            "fact-5c7c15aaaefc3500",
+            "fact-a16cbdd43d88080f",
+            "fact-a5d19872aef3893a",
+            "fact-d81a39e37d125a36",
+            "fact-f6cd16d717f65572"
+          ],
+          "approximate_sequence": 10,
+          "inferred_predecessors": [
+            "fact-3555ef17473dfee3",
+            "fact-76fb50d4015c280f",
+            "fact-ed7abc930c909094"
+          ],
+          "sequence_basis": "episode_chronology"
+        },
+        {
+          "fact_id": "fact-1b480f44fccae3df",
+          "term": "BMI high",
+          "polarity": "positive",
+          "effective": {
+            "start": "2005-02-26",
+            "end": "2005-02-26",
+            "precision": "day"
+          },
+          "preceded_by": [
+            "fact-0478419ba610840b",
+            "fact-22b7cf392921f7f2",
+            "fact-3894b56d0691f1fb",
+            "fact-4cd7a004b667353b",
+            "fact-52880c7d8c7b2ee7",
+            "fact-5c7c15aaaefc3500",
+            "fact-a16cbdd43d88080f",
+            "fact-a5d19872aef3893a",
+            "fact-d81a39e37d125a36",
+            "fact-f6cd16d717f65572"
+          ],
+          "approximate_sequence": 11,
+          "inferred_predecessors": [
+            "fact-3555ef17473dfee3",
+            "fact-76fb50d4015c280f",
+            "fact-ed7abc930c909094"
+          ],
+          "sequence_basis": "episode_chronology"
+        },
+        {
+          "fact_id": "fact-357cca3482fc3a81",
+          "term": "BMI high",
+          "polarity": "positive"
+        },
+        {
+          "fact_id": "fact-67a11e0849d9ad43",
+          "term": "BMI high",
+          "polarity": "positive"
+        },
+        {
+          "fact_id": "fact-710b1fa7646d431d",
+          "term": "BMI high",
+          "polarity": "positive"
+        },
+        {
+          "fact_id": "fact-ebfb6244c9492f0e",
+          "term": "BMI high",
+          "polarity": "positive"
+        }
+      ]
     }
   ],
   "source_evidence_path": "benchmark/extract/mcode_Abel832_Labadie908_725c30e0-6e3a-1935-0685-081cea7bd8fe.evidence.json"

@@ -2,58 +2,59 @@ patient_id:	test_10
 bundle_path:	textfiles/test_10.txt
 input_type:	plain_text
 run_time:	2026-11-02T21:01:54Z
+# episode_position orders facts and treatment decisions within each source cancer context. Ties leave order open. Blanks are unplaced.
+# sequence orders observations on one clinical axis within the cancer context (# established, ~ approximate, #? unresolved).
 matched_terms:
-date	documentation_date	cancer	status	category	term	value	source_key
-2018-03	unknown	Follicular Lymphoma	fact	biomarkers	CD20 positive		
-2018-03	unknown	Follicular Lymphoma	fact	broad_disease_stage	advanced stage		
-2018-03	unknown	Follicular Lymphoma	fact	cancers	Follicular Lymphoma		
-2018-03	unknown	Follicular Lymphoma	fact	disease_status	newly diagnosed disease		
-2018-03	unknown	Follicular Lymphoma	fact	hematologic_extent	disseminated or systemic		
-2018-03	unknown	Follicular Lymphoma	fact	histologies	follicular		
-2018-03	unknown	Follicular Lymphoma	fact	stages	Stage IV		
-2018-03	unknown	Follicular Lymphoma	fact	therapies	biopsy		
-2018-03	unknown	Follicular Lymphoma	fact	therapies	biopsy		
-2018-03	unknown	Follicular Lymphoma	fact	therapies	biopsy		
-2018-03	unknown	Follicular Lymphoma	fact	recurrence_risk	high risk of recurrence or progression		
-2018-04	unknown	Follicular Lymphoma	fact	lines_of_therapy	first line		
-2018-04	unknown	Follicular Lymphoma	fact	drugs	bendamustine		
-2018-04	unknown	Follicular Lymphoma	fact	drugs	rituximab		
-2018-04	unknown	Follicular Lymphoma	fact	regimens	BR		
-2018-11	unknown	Follicular Lymphoma	fact	therapeutic_response	complete response		
-2018-11	unknown	Follicular Lymphoma	fact	residual_disease	no residual disease		
-2021-06	unknown	Follicular Lymphoma	fact	disease_status	relapsed disease		
-2021-06	unknown	Follicular Lymphoma	fact	disease_status	recurrent disease		
-2021-06	unknown	Follicular Lymphoma	fact	therapies	biopsy		
-2021-07	unknown	Follicular Lymphoma	fact	lines_of_therapy	second line		
-2021-07	unknown	Follicular Lymphoma	fact	regimens	R-CHOP		
-2022-02	unknown	Follicular Lymphoma	fact	residual_disease	residual disease		
-2022-02	unknown	Follicular Lymphoma	fact	therapeutic_response	partial response		
-2023-10	unknown	Follicular Lymphoma	fact	disease_status	relapsed disease		
-2023-10	unknown	Follicular Lymphoma	fact	therapeutic_response	progressive disease		
-2023-10	unknown	Follicular Lymphoma	fact	tumor_bulk	bulky disease		
-2023-10	unknown	Follicular Lymphoma	fact	therapies	biopsy		
-2024-01	unknown	Follicular Lymphoma	fact	lines_of_therapy	third line		
-2024-01	unknown	Follicular Lymphoma	fact	drugs	obinutuzumab		
-2024-01	unknown	Follicular Lymphoma	fact	drugs	lenalidomide		
-unknown	unknown	unknown	fact	age	60 <= age < 70		
-unknown	unknown	unknown	fact	gender	female		
-unknown	unknown	Follicular Lymphoma	fact	clinical_conditions	neutropenia		
-unknown	unknown	Follicular Lymphoma	fact	clinical_conditions	neutropenia		
-unknown	unknown	Follicular Lymphoma	fact	clinical_conditions	anemia		
-unknown	unknown	Follicular Lymphoma	fact	lab_values	Hb value reported	10.4 g/dL	
-unknown	unknown	Follicular Lymphoma	fact	lab_values	WBC value reported	3.2 x10^9/L	
-unknown	unknown	Follicular Lymphoma	fact	lab_values	ANC value reported	1.4 x10^9/L	
-unknown	unknown	Follicular Lymphoma	fact	lab_values	platelet count value reported	118.0 x10^9/L	
-unknown	unknown	Follicular Lymphoma	fact	lab_values	LDH high		
-unknown	unknown	Follicular Lymphoma	fact	lab_values	creatinine value reported	1.1 mg/dL	
-unknown	unknown	Follicular Lymphoma	fact	organ_function	hypertension		
-unknown	unknown	Follicular Lymphoma	fact	performance	ECOG 1	1.0	
-unknown	unknown	Follicular Lymphoma	fact	residual_disease	residual disease		
-unknown	unknown	Follicular Lymphoma	fact	therapeutic_response	progressive disease		
-unknown	unknown	Follicular Lymphoma	fact	treatment_setting	maintenance		
-unknown	unknown	Follicular Lymphoma	fact	drugs	rituximab		
-unknown	unknown	Follicular Lymphoma	fact	therapies	systemic therapy		
-unknown	unknown	Follicular Lymphoma	option	drug_classes	CAR-T therapy		
-unknown	unknown	Follicular Lymphoma	option	therapies	cellular therapy		
-unknown	unknown	Follicular Lymphoma	option	therapies	cellular therapy		
-unknown	unknown	Follicular Lymphoma	option	drug_classes	bispecific antibodies		
+date	end_date	documented	cancer	episode_position	type	category	term	value	sequence	status
+2018-03	unknown	unknown	Follicular Lymphoma	1	fact	biomarkers	CD20 positive			
+2018-03	unknown	unknown	Follicular Lymphoma	1	fact	cancers	Follicular Lymphoma			
+2018-03	unknown	unknown	Follicular Lymphoma	1	fact	disease_status	newly diagnosed disease		#1	
+2018-03	unknown	unknown	Follicular Lymphoma	1	fact	histologies	follicular			
+2018-03	unknown	unknown	Follicular Lymphoma	1	fact	therapies	biopsy		~1	
+2018-03	unknown	unknown	Follicular Lymphoma	2	fact	broad_disease_stage	advanced stage			
+2018-03	unknown	unknown	Follicular Lymphoma	2	fact	hematologic_extent	disseminated or systemic			
+2018-03	unknown	unknown	Follicular Lymphoma	2	fact	stages	Stage IV			
+2018-03	unknown	unknown	Follicular Lymphoma	2	fact	therapies	biopsy		~2	
+2018-03	unknown	unknown	Follicular Lymphoma	2	fact	recurrence_risk	high risk of recurrence or progression			
+2018-04	unknown	unknown	Follicular Lymphoma	3	fact	lines_of_therapy	first line			
+2018-04	2018-10	unknown	Follicular Lymphoma	3	fact	drugs	bendamustine			received
+2018-04	2018-10	unknown	Follicular Lymphoma	3	fact	drugs	rituximab		~1	received
+2018-04	2018-10	unknown	Follicular Lymphoma	3	fact	regimens	BR			received
+unknown	unknown	unknown	Follicular Lymphoma	3	fact	clinical_conditions	neutropenia		~1	
+2018-11	unknown	unknown	Follicular Lymphoma	4	fact	therapeutic_response	complete response		~1	
+2018-11	unknown	unknown	Follicular Lymphoma	4	fact	residual_disease	no residual disease		~1	
+unknown	unknown	unknown	Follicular Lymphoma	5	fact	treatment_setting	maintenance			
+unknown	2020-12	unknown	Follicular Lymphoma	5	fact	drugs	rituximab		~2	received
+2021-06	unknown	unknown	Follicular Lymphoma	6	fact	disease_status	relapsed disease		~2	
+2021-06	unknown	unknown	Follicular Lymphoma	6	fact	disease_status	recurrent disease		~2	
+2021-06	unknown	unknown	Follicular Lymphoma	6	fact	therapies	biopsy		#3	
+2021-07	unknown	unknown	Follicular Lymphoma	7	fact	lines_of_therapy	second line			
+2021-07	2022-01	unknown	Follicular Lymphoma	7	fact	regimens	R-CHOP			completed
+unknown	unknown	unknown	Follicular Lymphoma	7	fact	clinical_conditions	neutropenia		~2	
+unknown	unknown	unknown	Follicular Lymphoma	7	fact	clinical_conditions	anemia			
+2022-02	unknown	unknown	Follicular Lymphoma	8	fact	residual_disease	residual disease		~2	
+2022-02	unknown	unknown	Follicular Lymphoma	8	fact	therapeutic_response	partial response		~2	
+2023-10	unknown	unknown	Follicular Lymphoma	9	fact	disease_status	relapsed disease		#4	
+2023-10	unknown	unknown	Follicular Lymphoma	9	fact	therapeutic_response	progressive disease		~3	
+2023-10	unknown	unknown	Follicular Lymphoma	9	fact	tumor_bulk	bulky disease			
+2023-10	unknown	unknown	Follicular Lymphoma	10	fact	therapies	biopsy		#4	
+2024-01	unknown	unknown	Follicular Lymphoma	11	fact	lines_of_therapy	third line			
+2024-01	unknown	unknown	Follicular Lymphoma	11	fact	drugs	obinutuzumab			started
+2024-01	unknown	unknown	Follicular Lymphoma	11	fact	drugs	lenalidomide			started
+unknown	unknown	unknown	Follicular Lymphoma	12	fact	residual_disease	residual disease		~3	
+unknown	unknown	unknown	Follicular Lymphoma	13	fact	lab_values	Hb value reported	10.4 g/dL		
+unknown	unknown	unknown	Follicular Lymphoma	13	fact	lab_values	WBC value reported	3.2 x10^9/L		
+unknown	unknown	unknown	Follicular Lymphoma	13	fact	lab_values	ANC value reported	1.4 x10^9/L		
+unknown	unknown	unknown	Follicular Lymphoma	13	fact	lab_values	platelet count value reported	118.0 x10^9/L		
+unknown	unknown	unknown	Follicular Lymphoma	13	fact	lab_values	LDH high			
+unknown	unknown	unknown	Follicular Lymphoma	13	fact	lab_values	creatinine value reported	1.1 mg/dL		
+unknown	unknown	unknown	Follicular Lymphoma	13	fact	performance	ECOG 1	1.0		
+unknown	unknown	unknown	Follicular Lymphoma	13	fact	therapeutic_response	progressive disease		~4	
+unknown	unknown	unknown	Follicular Lymphoma	13	fact	therapies	systemic therapy			received
+unknown	unknown	unknown	Follicular Lymphoma	14	option	drug_classes	CAR-T therapy			under consideration
+unknown	unknown	unknown	Follicular Lymphoma	14	option	therapies	cellular therapy			under consideration
+unknown	unknown	unknown	Follicular Lymphoma	14	option	therapies	cellular therapy			under consideration
+unknown	unknown	unknown	Follicular Lymphoma	14	option	drug_classes	bispecific antibodies			under consideration
+unknown	unknown	unknown	Follicular Lymphoma		fact	organ_function	hypertension			
+unknown	unknown	unknown	unknown		fact	age	60 <= age < 70			
+unknown	unknown	unknown	unknown		fact	gender	female			

@@ -3,13 +3,20 @@
   "bundle_path": "textfiles/test_08.txt",
   "input_type": "plain_text",
   "run_time": "2026-11-02T20:58:01Z",
-  "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+  "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
   "journey_schema_version": "oncojourney/2",
   "journey_rules": {
+    "temporal_object_literal": "Use the extracted calendar date or endpoints with their stated roles.",
+    "temporal_object": "Resolve one source-connected anchor and preserve unknown calendar time.",
+    "direct_calendar_offset": "Derive conservative bounds from one literal anchor and a stated non-approximate offset.",
+    "explicit_relative_time": "Preserve supported order without manufacturing a calendar date.",
+    "transitive_order": "Compose whole-event before/after order with all supporting source facts. Keep offsets and boundaries separate.",
+    "calendar_units": "Month/year windows use anchored calendar arithmetic, with target month-end clamping.",
     "structured_time": "Retain structured clinical time, independently of documentation time.",
-    "literal_time": "Use a single dated source observation; keep explicit start/end roles.",
-    "adjacent_header": "A pure date heading may date the observation immediately after it.",
-    "unknown_time": "Otherwise leave clinical time unknown; retain the source fact.",
+    "extracted_time": "Keep the extracted clinical date or period at its source precision.",
+    "excluded_time": "Preserve the source verdict, intended dates and uncertainty outside established clinical time.",
+    "conflicting_literal_objects": "Leave contradictory calendar evidence unresolved.",
+    "unknown_time": "Otherwise leave clinical time unknown and retain the source fact.",
     "source_group": "Group treatment only inside the same quoted course/component.",
     "source_member_time": "A group can reuse the identical explicit time of all its members.",
     "source_observation": "Separate dated observations never merge through a repeated drug name.",
@@ -20,236 +27,212 @@
   },
   "journey_decisions": [
     {
-      "rule": "literal_time",
+      "rule": "extracted_time",
       "source_fact_ids": [
         "fact-a65f0d00c9927f50"
       ],
-      "reason": "A local dated observation or adjacent date header supports this time.",
-      "result": "known"
+      "result": "known",
+      "reason": "Keep the extracted clinical date or period at its source precision."
     },
     {
-      "rule": "unknown_time",
+      "rule": "extracted_time",
       "source_fact_ids": [
         "fact-422ffdc88a468336"
       ],
-      "reason": "No single local observation or adjacent date header supports this time.",
-      "result": "unknown",
-      "source_time": {
-        "date": "2024",
-        "period": null
-      }
+      "result": "known",
+      "reason": "Keep the extracted clinical date or period at its source precision."
     },
     {
-      "rule": "unknown_time",
+      "rule": "extracted_time",
       "source_fact_ids": [
         "fact-96fca73090243fe3"
       ],
-      "reason": "No single local observation or adjacent date header supports this time.",
-      "result": "unknown",
-      "source_time": {
-        "date": "2024",
-        "period": null
-      }
+      "result": "known",
+      "reason": "Keep the extracted clinical date or period at its source precision."
     },
     {
-      "rule": "unknown_time",
+      "rule": "extracted_time",
       "source_fact_ids": [
         "fact-2c2d5002ce923b9d"
       ],
-      "reason": "No single local observation or adjacent date header supports this time.",
-      "result": "unknown",
-      "source_time": {
-        "date": "2024",
-        "period": null
-      }
+      "result": "known",
+      "reason": "Keep the extracted clinical date or period at its source precision."
     },
     {
-      "rule": "unknown_time",
+      "rule": "extracted_time",
       "source_fact_ids": [
         "fact-74c6352d54f3167d"
       ],
-      "reason": "No single local observation or adjacent date header supports this time.",
-      "result": "unknown",
-      "source_time": {
-        "date": "2024",
-        "period": null
-      }
+      "result": "known",
+      "reason": "Keep the extracted clinical date or period at its source precision."
     },
     {
-      "rule": "literal_time",
+      "rule": "extracted_time",
       "source_fact_ids": [
         "fact-58ff2bf92b82e29d"
       ],
-      "reason": "A local dated observation or adjacent date header supports this time.",
-      "result": "known"
+      "result": "known",
+      "reason": "Keep the extracted clinical date or period at its source precision."
     },
     {
-      "rule": "literal_time",
+      "rule": "extracted_time",
       "source_fact_ids": [
         "fact-5ba550479166b630"
       ],
-      "reason": "A local dated observation or adjacent date header supports this time.",
-      "result": "known"
+      "result": "known",
+      "reason": "Keep the extracted clinical date or period at its source precision."
     },
     {
-      "rule": "literal_time",
+      "rule": "extracted_time",
       "source_fact_ids": [
         "fact-00ada06e1ae7b580"
       ],
-      "reason": "A local dated observation or adjacent date header supports this time.",
-      "result": "known"
+      "result": "known",
+      "reason": "Keep the extracted clinical date or period at its source precision."
     },
     {
-      "rule": "literal_time",
+      "rule": "extracted_time",
       "source_fact_ids": [
         "fact-6142765927134b95"
       ],
-      "reason": "A local dated observation or adjacent date header supports this time.",
-      "result": "known"
+      "result": "known",
+      "reason": "Keep the extracted clinical date or period at its source precision."
     },
     {
-      "rule": "unknown_time",
+      "rule": "extracted_time",
       "source_fact_ids": [
         "fact-a22f9a313dc2e907"
       ],
-      "reason": "No single local observation or adjacent date header supports this time.",
-      "result": "unknown",
-      "source_time": {
-        "date": "2024",
-        "period": null
-      }
+      "result": "known",
+      "reason": "Keep the extracted clinical date or period at its source precision."
     },
     {
-      "rule": "unknown_time",
+      "rule": "extracted_time",
       "source_fact_ids": [
         "fact-504aada102766001"
       ],
-      "reason": "No single local observation or adjacent date header supports this time.",
-      "result": "unknown",
-      "source_time": {
-        "date": "2024",
-        "period": null
-      }
+      "result": "known",
+      "reason": "Keep the extracted clinical date or period at its source precision."
     },
     {
-      "rule": "literal_time",
+      "rule": "extracted_time",
       "source_fact_ids": [
         "fact-c64b8cd8ad0dd59b"
       ],
-      "reason": "A local dated observation or adjacent date header supports this time.",
-      "result": "known"
+      "result": "known",
+      "reason": "Keep the extracted clinical date or period at its source precision."
     },
     {
-      "rule": "literal_time",
+      "rule": "extracted_time",
       "source_fact_ids": [
         "fact-05120e3c5e4664ca"
       ],
-      "reason": "A local dated observation or adjacent date header supports this time.",
-      "result": "known"
+      "result": "known",
+      "reason": "Keep the extracted clinical date or period at its source precision."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-e0354a7be3b85ee6"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-cb38fe21c0a374a6"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-b68c62fd1365b861"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-583c1f1455366a11"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-9e8872b67a19a4b2"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-3e045e410d3debca"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
-    },
-    {
-      "rule": "unknown_time",
-      "source_fact_ids": [
-        "fact-88a30e005a5169dd"
-      ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-6112a4957a296e76"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
-      "rule": "unknown_time",
+      "rule": "excluded_time",
       "source_fact_ids": [
-        "fact-75ee7d1800640f97"
+        "fact-e3b08ffb767e98ed"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Preserve the source verdict, intended dates and uncertainty outside established clinical time."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-2de0f43b6d00ff6a"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
+    },
+    {
+      "rule": "unknown_time",
+      "source_fact_ids": [
+        "fact-c71cfb8123abbf57"
+      ],
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-a2b67a73ba696fd8"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-5f56ca48dad96135"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "unknown_time",
       "source_fact_ids": [
         "fact-3516e64ea3dd5734"
       ],
-      "reason": "No established source time.",
-      "result": "unknown"
+      "result": "unknown",
+      "reason": "Otherwise leave clinical time unknown and retain the source fact."
     },
     {
       "rule": "response_link",
@@ -286,6 +269,7 @@
       "evidence": "He was started on first-line osimertinib, achieving a good partial response that lasted approximately 10 months."
     }
   ],
+  "temporal_relations": [],
   "source_documents": [
     {
       "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
@@ -295,6 +279,8 @@
   "source_frames": [],
   "facts": [
     {
+      "document_sequence": 1,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "ajcc_m",
       "term": "M1",
@@ -315,8 +301,7 @@
       "establishment": "derived",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024. At diagnosis, disease involved bilateral pulmonary lesions and osseous metastases.",
-      "temporal_role": "assessment",
+      "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024. At diagnosis, disease involved bilateral pulmonary\nlesions and osseous metastases.",
       "concept_ref": {
         "category": "ajcc_m",
         "node": "m1",
@@ -326,13 +311,235 @@
       "qualifiers": {
         "validation_method": "semantic_verification",
         "journey_time": {
-          "rule": "literal_time"
+          "rule": "extracted_time"
         }
       },
       "relative_timing": [],
       "fact_id": "fact-a65f0d00c9927f50"
     },
     {
+      "document_sequence": 2,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "biomarkers",
+      "term": "EGFR aberration detected",
+      "date": "2024",
+      "source": "document",
+      "evidence": "Molecular testing at diagnosis demonstrated an EGFR exon 19 deletion.",
+      "rationale": "established by scoped catalog relationships",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "2c512c7623070250",
+          "b9caba3c9322c699"
+        ],
+        "source_fact_ids": [
+          "fact-422ffdc88a468336"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
+      "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024. At diagnosis, disease involved bilateral pulmonary\nlesions and osseous metastases. His ECOG performance status is currently 1.\nMolecular testing at diagnosis demonstrated an EGFR exon 19 deletion.",
+      "concept_ref": {
+        "category": "biomarkers",
+        "node": "egfr",
+        "axis": "results",
+        "state": "positive"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "journey_time": {
+          "rule": "extracted_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-85285d52311842bf"
+    },
+    {
+      "document_sequence": 2,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "biomarkers",
+      "term": "EGFR exon 19 deletion detected",
+      "date": "2024",
+      "source": "document",
+      "evidence": "Molecular testing at diagnosis demonstrated an EGFR exon 19 deletion.",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
+      "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024. At diagnosis, disease involved bilateral pulmonary\nlesions and osseous metastases. His ECOG performance status is currently 1.\nMolecular testing at diagnosis demonstrated an EGFR exon 19 deletion.",
+      "concept_ref": {
+        "category": "biomarkers",
+        "node": "egfr_exon_19",
+        "axis": "results",
+        "state": "positive"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "journey_time": {
+          "rule": "extracted_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-422ffdc88a468336"
+    },
+    {
+      "document_sequence": 2,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "biomarkers",
+      "term": "EGFR mutation detected",
+      "date": "2024",
+      "source": "document",
+      "evidence": "Molecular testing at diagnosis demonstrated an EGFR exon 19 deletion.",
+      "rationale": "established by scoped catalog relationships",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "b9caba3c9322c699"
+        ],
+        "source_fact_ids": [
+          "fact-422ffdc88a468336"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
+      "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024. At diagnosis, disease involved bilateral pulmonary\nlesions and osseous metastases. His ECOG performance status is currently 1.\nMolecular testing at diagnosis demonstrated an EGFR exon 19 deletion.",
+      "concept_ref": {
+        "category": "biomarkers",
+        "node": "egfr_mutation",
+        "axis": "results",
+        "state": "positive"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "journey_time": {
+          "rule": "extracted_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-ba6a2c66b2f36377"
+    },
+    {
+      "document_sequence": 2,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "biomarkers",
+      "term": "No ALK rearrangement detected",
+      "date": "2024",
+      "source": "document",
+      "evidence": "negative testing for ALK and ROS1 rearrangements.",
+      "rationale": "Testing for ALK rearrangements was negative.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
+      "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024. At diagnosis, disease involved bilateral pulmonary\nlesions and osseous metastases. His ECOG performance status is currently 1.\nMolecular testing at diagnosis demonstrated an EGFR exon 19 deletion. PD-L1\nexpression was 20%, with negative testing for ALK and ROS1 rearrangements.",
+      "concept_ref": {
+        "category": "biomarkers",
+        "node": "alk_rearrangement",
+        "axis": "results",
+        "state": "negative"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "journey_time": {
+          "rule": "extracted_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-96fca73090243fe3"
+    },
+    {
+      "document_sequence": 2,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "biomarkers",
+      "term": "No ROS1 rearrangement detected",
+      "date": "2024",
+      "source": "document",
+      "evidence": "negative testing for ALK and ROS1 rearrangements.",
+      "rationale": "Testing for ROS1 rearrangements was negative.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
+      "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024. At diagnosis, disease involved bilateral pulmonary\nlesions and osseous metastases. His ECOG performance status is currently 1.\nMolecular testing at diagnosis demonstrated an EGFR exon 19 deletion. PD-L1\nexpression was 20%, with negative testing for ALK and ROS1 rearrangements.",
+      "concept_ref": {
+        "category": "biomarkers",
+        "node": "ros1_rearrangement",
+        "axis": "results",
+        "state": "negative"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "journey_time": {
+          "rule": "extracted_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-2c2d5002ce923b9d"
+    },
+    {
+      "document_sequence": 2,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "biomarkers",
+      "term": "PD-L1 value reported",
+      "date": "2024",
+      "source": "document",
+      "evidence": "PD-L1 expression was 20%",
+      "rationale": "Reported source measurement; no reference interpretation inferred.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "source_value": {
+        "type": "Quantity",
+        "value": 20.0,
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "%",
+          "display": "%"
+        },
+        "codings": [],
+        "text": "PD-L1 expression was 20%",
+        "reference_ranges": []
+      },
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
+      "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024. At diagnosis, disease involved bilateral pulmonary\nlesions and osseous metastases. His ECOG performance status is currently 1.\nMolecular testing at diagnosis demonstrated an EGFR exon 19 deletion. PD-L1\nexpression was 20%",
+      "concept_ref": {
+        "category": "biomarkers",
+        "node": "pd_l1_expression",
+        "axis": "observation",
+        "state": "reported"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "benchmark_curation": "Consolidate duplicate mentions of the diagnosis-time PD-L1 result into one dated 20% reported measurement; assay axis remains unspecified.",
+        "journey_time": {
+          "rule": "extracted_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-74c6352d54f3167d"
+    },
+    {
+      "document_sequence": 1,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "broad_disease_stage",
       "term": "advanced stage",
@@ -353,8 +560,7 @@
       "establishment": "derived",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024. At diagnosis, disease involved bilateral pulmonary lesions and osseous metastases.",
-      "temporal_role": "assessment",
+      "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024. At diagnosis, disease involved bilateral pulmonary\nlesions and osseous metastases.",
       "concept_ref": {
         "category": "broad_disease_stage",
         "node": "broad_disease_stage",
@@ -364,13 +570,15 @@
       "qualifiers": {
         "validation_method": "semantic_verification",
         "journey_time": {
-          "rule": "literal_time"
+          "rule": "extracted_time"
         }
       },
       "relative_timing": [],
       "fact_id": "fact-58ff2bf92b82e29d"
     },
     {
+      "document_sequence": 1,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "cancers",
       "term": "Lung Cancer",
@@ -382,7 +590,7 @@
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
       "derivation": {
         "action": "catalog_implication",
-        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
         "rule_ids": [
           "9658c0a03145183c"
         ],
@@ -393,8 +601,7 @@
       "establishment": "derived",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024.",
-      "temporal_role": "assessment",
+      "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024.",
       "concept_ref": {
         "category": "cancers",
         "node": "lung_cancer",
@@ -404,13 +611,15 @@
       "qualifiers": {
         "validation_method": "deterministic_validation",
         "journey_time": {
-          "rule": "literal_time"
+          "rule": "extracted_time"
         }
       },
       "relative_timing": [],
       "fact_id": "fact-7bd2300be0e2c9c0"
     },
     {
+      "document_sequence": 1,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "cancers",
       "term": "Non-Small Cell Lung Cancer",
@@ -423,8 +632,7 @@
       "establishment": "direct",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024.",
-      "temporal_role": "assessment",
+      "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024.",
       "concept_ref": {
         "category": "cancers",
         "node": "non_small_cell_lung_cancer",
@@ -434,13 +642,15 @@
       "qualifiers": {
         "validation_method": "deterministic_validation",
         "journey_time": {
-          "rule": "literal_time"
+          "rule": "extracted_time"
         }
       },
       "relative_timing": [],
       "fact_id": "fact-5ba550479166b630"
     },
     {
+      "document_sequence": 1,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "cancers",
       "term": "Solid Tumor",
@@ -452,7 +662,7 @@
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
       "derivation": {
         "action": "catalog_implication",
-        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
         "rule_ids": [
           "68c757b68dcadec9",
           "9658c0a03145183c"
@@ -464,8 +674,7 @@
       "establishment": "derived",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024.",
-      "temporal_role": "assessment",
+      "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024.",
       "concept_ref": {
         "category": "cancers",
         "node": "solid_tumor",
@@ -475,13 +684,15 @@
       "qualifiers": {
         "validation_method": "deterministic_validation",
         "journey_time": {
-          "rule": "literal_time"
+          "rule": "extracted_time"
         }
       },
       "relative_timing": [],
       "fact_id": "fact-771faddc72704d75"
     },
     {
+      "document_sequence": 1,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "disease_status",
       "term": "newly diagnosed disease",
@@ -502,8 +713,7 @@
       "establishment": "derived",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024. At diagnosis, disease involved bilateral pulmonary lesions and osseous metastases.",
-      "temporal_role": "assessment",
+      "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024. At diagnosis, disease involved bilateral pulmonary\nlesions and osseous metastases.",
       "concept_ref": {
         "category": "disease_status",
         "node": "disease_status",
@@ -513,13 +723,15 @@
       "qualifiers": {
         "validation_method": "semantic_verification",
         "journey_time": {
-          "rule": "literal_time"
+          "rule": "extracted_time"
         }
       },
       "relative_timing": [],
       "fact_id": "fact-00ada06e1ae7b580"
     },
     {
+      "document_sequence": 1,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "histologic_invasiveness",
       "term": "invasive",
@@ -540,8 +752,7 @@
       "establishment": "derived",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024.",
-      "temporal_role": "assessment",
+      "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024.",
       "concept_ref": {
         "category": "histologic_invasiveness",
         "node": "histologic_invasiveness",
@@ -551,13 +762,129 @@
       "qualifiers": {
         "validation_method": "semantic_verification",
         "journey_time": {
-          "rule": "literal_time"
+          "rule": "extracted_time"
         }
       },
       "relative_timing": [],
       "fact_id": "fact-6142765927134b95"
     },
     {
+      "document_sequence": 1,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "histologies",
+      "term": "adenocarcinoma",
+      "date": "2024",
+      "source": "document",
+      "evidence": "non-small cell lung cancer (adenocarcinoma subtype)",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
+      "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024.",
+      "concept_ref": {
+        "category": "histologies",
+        "node": "adenocarcinoma",
+        "axis": "terms",
+        "state": "adenocarcinoma"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "journey_time": {
+          "rule": "extracted_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-a22f9a313dc2e907"
+    },
+    {
+      "document_sequence": 1,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "histologies",
+      "term": "carcinoma",
+      "date": "2024",
+      "source": "document",
+      "evidence": "non-small cell lung cancer (adenocarcinoma subtype)",
+      "rationale": "established by scoped catalog relationships",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "a173a27344b9f0de"
+        ],
+        "source_fact_ids": [
+          "fact-a22f9a313dc2e907"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
+      "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024.",
+      "concept_ref": {
+        "category": "histologies",
+        "node": "carcinoma",
+        "axis": "terms",
+        "state": "carcinoma"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "journey_time": {
+          "rule": "extracted_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-4d55917fa33839bc"
+    },
+    {
+      "document_sequence": 1,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "histologies",
+      "term": "epithelial",
+      "date": "2024",
+      "source": "document",
+      "evidence": "non-small cell lung cancer (adenocarcinoma subtype)",
+      "rationale": "established by scoped catalog relationships",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "a173a27344b9f0de",
+          "rule-eea37d36c45acf3b"
+        ],
+        "source_fact_ids": [
+          "fact-a22f9a313dc2e907"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
+      "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024.",
+      "concept_ref": {
+        "category": "histologies",
+        "node": "epithelial",
+        "axis": "terms",
+        "state": "epithelial"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "journey_time": {
+          "rule": "extracted_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-43d3dd47da0e4699"
+    },
+    {
+      "document_sequence": 1,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "histologies",
       "term": "non-small cell",
@@ -569,7 +896,7 @@
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
       "derivation": {
         "action": "catalog_implication",
-        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
         "rule_ids": [
           "495a19e952cc2714"
         ],
@@ -580,8 +907,7 @@
       "establishment": "derived",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024.",
-      "temporal_role": "assessment",
+      "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024.",
       "concept_ref": {
         "category": "histologies",
         "node": "non_small_cell",
@@ -591,13 +917,46 @@
       "qualifiers": {
         "validation_method": "deterministic_validation",
         "journey_time": {
-          "rule": "literal_time"
+          "rule": "extracted_time"
         }
       },
       "relative_timing": [],
       "fact_id": "fact-b11b088eef1f2147"
     },
     {
+      "document_sequence": 1,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "metastatic_sites",
+      "term": "bone metastases",
+      "date": "2024",
+      "source": "document",
+      "evidence": "At diagnosis, disease involved bilateral pulmonary lesions and osseous metastases.",
+      "rationale": "Osseous metastases are bone metastases.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
+      "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024. At diagnosis, disease involved bilateral pulmonary\nlesions and osseous metastases.",
+      "concept_ref": {
+        "category": "metastatic_sites",
+        "node": "bone_metastases",
+        "axis": "results",
+        "state": "positive"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "journey_time": {
+          "rule": "extracted_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-504aada102766001"
+    },
+    {
+      "document_sequence": 1,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "solid_tumor_extent",
       "term": "distant metastases",
@@ -610,8 +969,7 @@
       "establishment": "direct",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024. At diagnosis, disease involved bilateral pulmonary lesions and osseous metastases.",
-      "temporal_role": "assessment",
+      "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024. At diagnosis, disease involved bilateral pulmonary\nlesions and osseous metastases.",
       "concept_ref": {
         "category": "solid_tumor_extent",
         "node": "distant_metastases",
@@ -621,13 +979,15 @@
       "qualifiers": {
         "validation_method": "deterministic_validation",
         "journey_time": {
-          "rule": "literal_time"
+          "rule": "extracted_time"
         }
       },
       "relative_timing": [],
       "fact_id": "fact-c64b8cd8ad0dd59b"
     },
     {
+      "document_sequence": 1,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "stages",
       "term": "Stage IV",
@@ -648,8 +1008,7 @@
       "establishment": "derived",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024. At diagnosis, disease involved bilateral pulmonary lesions and osseous metastases.",
-      "temporal_role": "assessment",
+      "date_evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma\nsubtype) in 2024. At diagnosis, disease involved bilateral pulmonary\nlesions and osseous metastases.",
       "concept_ref": {
         "category": "stages",
         "node": "stage_iv",
@@ -659,13 +1018,14 @@
       "qualifiers": {
         "validation_method": "semantic_verification",
         "journey_time": {
-          "rule": "literal_time"
+          "rule": "extracted_time"
         }
       },
       "relative_timing": [],
       "fact_id": "fact-05120e3c5e4664ca"
     },
     {
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "age",
       "term": "60 <= age < 70",
@@ -711,6 +1071,8 @@
       "fact_id": "fact-e048c5e02a09fffb"
     },
     {
+      "document_sequence": 5,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "ajcc_m",
       "term": "M1",
@@ -721,7 +1083,7 @@
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
       "derivation": {
         "action": "catalog_implication",
-        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
         "rule_ids": [
           "extent-to-m-stage:1"
         ],
@@ -732,7 +1094,7 @@
       "establishment": "derived",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "Known bone metastases appear stable.",
       "concept_ref": {
         "category": "ajcc_m",
         "node": "m1",
@@ -749,208 +1111,8 @@
       "fact_id": "fact-2f1139cba6237306"
     },
     {
-      "polarity": "positive",
-      "group": "biomarkers",
-      "term": "EGFR aberration detected",
-      "source": "document",
-      "evidence": "Molecular testing at diagnosis demonstrated an EGFR exon 19 deletion.",
-      "rationale": "established by scoped catalog relationships",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-      "derivation": {
-        "action": "catalog_implication",
-        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
-        "rule_ids": [
-          "2c512c7623070250",
-          "b9caba3c9322c699"
-        ],
-        "source_fact_ids": [
-          "fact-422ffdc88a468336"
-        ]
-      },
-      "establishment": "derived",
-      "validation": "supported",
-      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "temporal_role": "unknown",
-      "concept_ref": {
-        "category": "biomarkers",
-        "node": "egfr",
-        "axis": "results",
-        "state": "positive"
-      },
-      "qualifiers": {
-        "validation_method": "deterministic_validation",
-        "journey_time": {
-          "rule": "unknown_time"
-        }
-      },
-      "relative_timing": [],
-      "fact_id": "fact-85285d52311842bf"
-    },
-    {
-      "polarity": "positive",
-      "group": "biomarkers",
-      "term": "EGFR exon 19 deletion detected",
-      "source": "document",
-      "evidence": "Molecular testing at diagnosis demonstrated an EGFR exon 19 deletion.",
-      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-      "establishment": "direct",
-      "validation": "supported",
-      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "temporal_role": "unknown",
-      "concept_ref": {
-        "category": "biomarkers",
-        "node": "egfr_exon_19",
-        "axis": "results",
-        "state": "positive"
-      },
-      "qualifiers": {
-        "validation_method": "deterministic_validation",
-        "journey_time": {
-          "rule": "unknown_time"
-        }
-      },
-      "relative_timing": [],
-      "fact_id": "fact-422ffdc88a468336"
-    },
-    {
-      "polarity": "positive",
-      "group": "biomarkers",
-      "term": "EGFR mutation detected",
-      "source": "document",
-      "evidence": "Molecular testing at diagnosis demonstrated an EGFR exon 19 deletion.",
-      "rationale": "established by scoped catalog relationships",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-      "derivation": {
-        "action": "catalog_implication",
-        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
-        "rule_ids": [
-          "b9caba3c9322c699"
-        ],
-        "source_fact_ids": [
-          "fact-422ffdc88a468336"
-        ]
-      },
-      "establishment": "derived",
-      "validation": "supported",
-      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "temporal_role": "unknown",
-      "concept_ref": {
-        "category": "biomarkers",
-        "node": "egfr_mutation",
-        "axis": "results",
-        "state": "positive"
-      },
-      "qualifiers": {
-        "validation_method": "deterministic_validation",
-        "journey_time": {
-          "rule": "unknown_time"
-        }
-      },
-      "relative_timing": [],
-      "fact_id": "fact-ba6a2c66b2f36377"
-    },
-    {
-      "polarity": "positive",
-      "group": "biomarkers",
-      "term": "No ALK rearrangement detected",
-      "source": "document",
-      "evidence": "negative testing for ALK and ROS1 rearrangements.",
-      "rationale": "Testing for ALK rearrangements was negative.",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-      "establishment": "direct",
-      "validation": "supported",
-      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "temporal_role": "unknown",
-      "concept_ref": {
-        "category": "biomarkers",
-        "node": "alk_rearrangement",
-        "axis": "results",
-        "state": "negative"
-      },
-      "qualifiers": {
-        "validation_method": "semantic_verification",
-        "journey_time": {
-          "rule": "unknown_time"
-        }
-      },
-      "relative_timing": [],
-      "fact_id": "fact-96fca73090243fe3"
-    },
-    {
-      "polarity": "positive",
-      "group": "biomarkers",
-      "term": "No ROS1 rearrangement detected",
-      "source": "document",
-      "evidence": "negative testing for ALK and ROS1 rearrangements.",
-      "rationale": "Testing for ROS1 rearrangements was negative.",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-      "establishment": "direct",
-      "validation": "supported",
-      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "temporal_role": "unknown",
-      "concept_ref": {
-        "category": "biomarkers",
-        "node": "ros1_rearrangement",
-        "axis": "results",
-        "state": "negative"
-      },
-      "qualifiers": {
-        "validation_method": "semantic_verification",
-        "journey_time": {
-          "rule": "unknown_time"
-        }
-      },
-      "relative_timing": [],
-      "fact_id": "fact-2c2d5002ce923b9d"
-    },
-    {
-      "polarity": "positive",
-      "group": "biomarkers",
-      "term": "PD-L1 value reported",
-      "source": "document",
-      "evidence": "PD-L1 expression was 20%",
-      "rationale": "Reported source measurement; no reference interpretation inferred.",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-      "source_value": {
-        "type": "Quantity",
-        "value": 20.0,
-        "unit": {
-          "system": "http://unitsofmeasure.org",
-          "code": "%",
-          "display": "%"
-        },
-        "codings": [],
-        "text": "PD-L1 expression was 20%",
-        "reference_ranges": []
-      },
-      "establishment": "direct",
-      "validation": "supported",
-      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "temporal_role": "unknown",
-      "concept_ref": {
-        "category": "biomarkers",
-        "node": "pd_l1_expression",
-        "axis": "observation",
-        "state": "reported"
-      },
-      "qualifiers": {
-        "validation_method": "deterministic_validation",
-        "benchmark_curation": "Consolidate duplicate mentions of the diagnosis-time PD-L1 result into one dated 20% reported measurement; assay axis remains unspecified.",
-        "journey_time": {
-          "rule": "unknown_time"
-        }
-      },
-      "relative_timing": [],
-      "fact_id": "fact-74c6352d54f3167d"
-    },
-    {
+      "document_sequence": 6,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "clinical_conditions",
       "term": "anemia",
@@ -962,7 +1124,7 @@
       "establishment": "direct",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "Laboratory\nevaluation shows mild anemia",
       "concept_ref": {
         "category": "clinical_conditions",
         "node": "anemia",
@@ -979,6 +1141,8 @@
       "fact_id": "fact-e0354a7be3b85ee6"
     },
     {
+      "document_sequence": 3,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "drug_classes",
       "term": "EGFR inhibitors",
@@ -989,7 +1153,7 @@
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
       "derivation": {
         "action": "catalog_implication",
-        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
         "rule_ids": [
           "96be83d6fa823d98"
         ],
@@ -1001,7 +1165,7 @@
       "validation": "supported",
       "treatment_status": "started",
       "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "He was started on first-line osimertinib",
       "course_ref": "course-ac6959f861a329d5",
       "concept_ref": {
         "category": "drug_classes",
@@ -1020,6 +1184,8 @@
       "fact_id": "fact-647a557589f7feeb"
     },
     {
+      "document_sequence": 3,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "drug_classes",
       "term": "EGFR inhibitors",
@@ -1040,7 +1206,7 @@
       "validation": "supported",
       "treatment_status": "documented",
       "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "disease progression on first-line EGFR-targeted therapy",
       "concept_ref": {
         "category": "drug_classes",
         "node": "egfr_inhibitors",
@@ -1057,6 +1223,8 @@
       "fact_id": "fact-cb38fe21c0a374a6"
     },
     {
+      "document_sequence": 3,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "drug_classes",
       "term": "EGFR tyrosine kinase inhibitors",
@@ -1067,7 +1235,7 @@
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
       "derivation": {
         "action": "catalog_implication",
-        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
         "rule_ids": [
           "33e75b4455feff3c"
         ],
@@ -1079,7 +1247,7 @@
       "validation": "supported",
       "treatment_status": "started",
       "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "He was started on first-line osimertinib",
       "course_ref": "course-ac6959f861a329d5",
       "concept_ref": {
         "category": "drug_classes",
@@ -1098,6 +1266,8 @@
       "fact_id": "fact-36040ef23773e863"
     },
     {
+      "document_sequence": 3,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "drug_classes",
       "term": "tyrosine kinase inhibitors",
@@ -1108,7 +1278,7 @@
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
       "derivation": {
         "action": "catalog_implication",
-        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
         "rule_ids": [
           "f3970e5605d05dd6"
         ],
@@ -1120,7 +1290,7 @@
       "validation": "supported",
       "treatment_status": "started",
       "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "He was started on first-line osimertinib",
       "course_ref": "course-ac6959f861a329d5",
       "concept_ref": {
         "category": "drug_classes",
@@ -1139,6 +1309,8 @@
       "fact_id": "fact-d66bbb93ee28443b"
     },
     {
+      "document_sequence": 3,
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "drugs",
       "term": "osimertinib",
@@ -1151,7 +1323,7 @@
       "validation": "supported",
       "treatment_status": "started",
       "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "He was started on first-line osimertinib",
       "course_ref": "course-ac6959f861a329d5",
       "concept_ref": {
         "category": "drugs",
@@ -1170,6 +1342,7 @@
       "fact_id": "fact-b68c62fd1365b861"
     },
     {
+      "temporal_evidence": [],
       "polarity": "positive",
       "group": "gender",
       "term": "male",
@@ -1196,674 +1369,7 @@
       "fact_id": "fact-abe8be5c266ead88"
     },
     {
-      "polarity": "positive",
-      "group": "histologies",
-      "term": "adenocarcinoma",
-      "source": "document",
-      "evidence": "non-small cell lung cancer (adenocarcinoma subtype)",
-      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-      "establishment": "direct",
-      "validation": "supported",
-      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "temporal_role": "unknown",
-      "concept_ref": {
-        "category": "histologies",
-        "node": "adenocarcinoma",
-        "axis": "terms",
-        "state": "adenocarcinoma"
-      },
-      "qualifiers": {
-        "validation_method": "deterministic_validation",
-        "journey_time": {
-          "rule": "unknown_time"
-        }
-      },
-      "relative_timing": [],
-      "fact_id": "fact-a22f9a313dc2e907"
-    },
-    {
-      "polarity": "positive",
-      "group": "histologies",
-      "term": "carcinoma",
-      "source": "document",
-      "evidence": "non-small cell lung cancer (adenocarcinoma subtype)",
-      "rationale": "established by scoped catalog relationships",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-      "derivation": {
-        "action": "catalog_implication",
-        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
-        "rule_ids": [
-          "a173a27344b9f0de"
-        ],
-        "source_fact_ids": [
-          "fact-a22f9a313dc2e907"
-        ]
-      },
-      "establishment": "derived",
-      "validation": "supported",
-      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "temporal_role": "unknown",
-      "concept_ref": {
-        "category": "histologies",
-        "node": "carcinoma",
-        "axis": "terms",
-        "state": "carcinoma"
-      },
-      "qualifiers": {
-        "validation_method": "deterministic_validation",
-        "journey_time": {
-          "rule": "unknown_time"
-        }
-      },
-      "relative_timing": [],
-      "fact_id": "fact-4d55917fa33839bc"
-    },
-    {
-      "polarity": "positive",
-      "group": "histologies",
-      "term": "epithelial",
-      "source": "document",
-      "evidence": "non-small cell lung cancer (adenocarcinoma subtype)",
-      "rationale": "established by scoped catalog relationships",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-      "derivation": {
-        "action": "catalog_implication",
-        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
-        "rule_ids": [
-          "a173a27344b9f0de",
-          "rule-eea37d36c45acf3b"
-        ],
-        "source_fact_ids": [
-          "fact-a22f9a313dc2e907"
-        ]
-      },
-      "establishment": "derived",
-      "validation": "supported",
-      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "temporal_role": "unknown",
-      "concept_ref": {
-        "category": "histologies",
-        "node": "epithelial",
-        "axis": "terms",
-        "state": "epithelial"
-      },
-      "qualifiers": {
-        "validation_method": "deterministic_validation",
-        "journey_time": {
-          "rule": "unknown_time"
-        }
-      },
-      "relative_timing": [],
-      "fact_id": "fact-43d3dd47da0e4699"
-    },
-    {
-      "polarity": "positive",
-      "group": "lab_values",
-      "term": "LDH high",
-      "source": "document",
-      "evidence": "elevated LDH",
-      "rationale": "LDH is explicitly described as elevated.",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-      "establishment": "direct",
-      "validation": "supported",
-      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "temporal_role": "unknown",
-      "concept_ref": {
-        "category": "lab_values",
-        "node": "ldh",
-        "axis": "results",
-        "state": "high"
-      },
-      "qualifiers": {
-        "validation_method": "semantic_verification",
-        "journey_time": {
-          "rule": "unknown_time"
-        }
-      },
-      "relative_timing": [],
-      "fact_id": "fact-583c1f1455366a11"
-    },
-    {
-      "polarity": "positive",
-      "group": "lines_of_therapy",
-      "term": "first line",
-      "source": "document",
-      "evidence": "He was started on first-line osimertinib",
-      "rationale": "The received osimertinib treatment is explicitly called first-line.",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-      "establishment": "direct",
-      "validation": "supported",
-      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "temporal_role": "unknown",
-      "concept_ref": {
-        "category": "lines_of_therapy",
-        "node": "first_line",
-        "axis": "terms",
-        "state": "first_line"
-      },
-      "line_number": 1,
-      "qualifiers": {
-        "validation_method": "semantic_verification",
-        "journey_time": {
-          "rule": "unknown_time"
-        }
-      },
-      "relative_timing": [],
-      "fact_id": "fact-9e8872b67a19a4b2"
-    },
-    {
-      "polarity": "positive",
-      "group": "metastatic_sites",
-      "term": "bone metastases",
-      "source": "document",
-      "evidence": "Known bone metastases appear stable.",
-      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-      "establishment": "direct",
-      "validation": "supported",
-      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "temporal_role": "unknown",
-      "concept_ref": {
-        "category": "metastatic_sites",
-        "node": "bone_metastases",
-        "axis": "results",
-        "state": "positive"
-      },
-      "qualifiers": {
-        "validation_method": "deterministic_validation",
-        "journey_time": {
-          "rule": "unknown_time"
-        }
-      },
-      "relative_timing": [],
-      "fact_id": "fact-3e045e410d3debca"
-    },
-    {
-      "polarity": "positive",
-      "group": "metastatic_sites",
-      "term": "bone metastases",
-      "source": "document",
-      "evidence": "At diagnosis, disease involved bilateral pulmonary lesions and osseous metastases.",
-      "rationale": "Osseous metastases are bone metastases.",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-      "establishment": "direct",
-      "validation": "supported",
-      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "temporal_role": "unknown",
-      "concept_ref": {
-        "category": "metastatic_sites",
-        "node": "bone_metastases",
-        "axis": "results",
-        "state": "positive"
-      },
-      "qualifiers": {
-        "validation_method": "semantic_verification",
-        "journey_time": {
-          "rule": "unknown_time"
-        }
-      },
-      "relative_timing": [],
-      "fact_id": "fact-504aada102766001"
-    },
-    {
-      "polarity": "positive",
-      "group": "metastatic_sites",
-      "term": "liver metastases",
-      "source": "document",
-      "evidence": "Recent CT imaging demonstrates progression of the primary right upper lobe tumor, now measuring 4.5 cm, progression of pulmonary metastases, and the appearance of new liver lesions up to 2.0 cm.",
-      "rationale": "CT shows new liver lesions during progression, but does not establish that those lesions are metastases.",
-      "confidence": 0.6,
-      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-      "establishment": "derived",
-      "validation": "unresolved",
-      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "temporal_role": "unknown",
-      "concept_ref": {
-        "category": "metastatic_sites",
-        "node": "liver_metastases",
-        "axis": "results",
-        "state": "positive"
-      },
-      "qualifiers": {
-        "validation_method": "semantic_verification",
-        "journey_time": {
-          "rule": "unknown_time"
-        }
-      },
-      "relative_timing": [],
-      "fact_id": "fact-88a30e005a5169dd"
-    },
-    {
-      "polarity": "positive",
-      "group": "metastatic_sites",
-      "term": "lung metastases",
-      "source": "document",
-      "evidence": "progression of pulmonary metastases",
-      "rationale": "Pulmonary metastases are explicitly documented.",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-      "establishment": "direct",
-      "validation": "supported",
-      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "temporal_role": "unknown",
-      "concept_ref": {
-        "category": "metastatic_sites",
-        "node": "lung_metastases",
-        "axis": "results",
-        "state": "positive"
-      },
-      "qualifiers": {
-        "validation_method": "semantic_verification",
-        "journey_time": {
-          "rule": "unknown_time"
-        }
-      },
-      "relative_timing": [],
-      "fact_id": "fact-6112a4957a296e76"
-    },
-    {
-      "polarity": "positive",
-      "group": "metastatic_sites",
-      "term": "visceral metastases",
-      "source": "document",
-      "evidence": "progression of pulmonary metastases",
-      "rationale": "established by scoped catalog relationships",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-      "derivation": {
-        "action": "catalog_implication",
-        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
-        "rule_ids": [
-          "visceral-site:lung_metastases"
-        ],
-        "source_fact_ids": [
-          "fact-6112a4957a296e76"
-        ]
-      },
-      "establishment": "derived",
-      "validation": "supported",
-      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "temporal_role": "unknown",
-      "concept_ref": {
-        "category": "metastatic_sites",
-        "node": "visceral_metastases",
-        "axis": "results",
-        "state": "positive"
-      },
-      "qualifiers": {
-        "validation_method": "semantic_verification",
-        "journey_time": {
-          "rule": "unknown_time"
-        }
-      },
-      "relative_timing": [],
-      "fact_id": "fact-10b01c00de201a34"
-    },
-    {
-      "polarity": "positive",
-      "group": "performance",
-      "term": "ECOG 1",
-      "source": "document",
-      "evidence": "His ECOG performance status is currently 1.",
-      "rationale": "The current ECOG performance status is explicitly 1.",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-      "establishment": "direct",
-      "validation": "supported",
-      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "temporal_role": "unknown",
-      "concept_ref": {
-        "category": "performance",
-        "node": "ecog",
-        "axis": "terms",
-        "state": "1"
-      },
-      "qualifiers": {
-        "validation_method": "semantic_verification",
-        "journey_time": {
-          "rule": "unknown_time"
-        }
-      },
-      "relative_timing": [],
-      "fact_id": "fact-75ee7d1800640f97"
-    },
-    {
-      "polarity": "positive",
-      "group": "solid_tumor_extent",
-      "term": "distant metastases",
-      "source": "document",
-      "evidence": "Known bone metastases appear stable.",
-      "rationale": "Known bone metastases in a patient with primary lung cancer establish distant metastases, even though the bone lesions appear stable.",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-      "derivation": {
-        "action": "semantic_verification",
-        "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-        "evidence": "Known bone metastases appear stable.",
-        "reason": "Known bone metastases in a patient with primary lung cancer establish distant metastases, even though the bone lesions appear stable.",
-        "source_fact_ids": [],
-        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c"
-      },
-      "establishment": "derived",
-      "validation": "supported",
-      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "temporal_role": "unknown",
-      "concept_ref": {
-        "category": "solid_tumor_extent",
-        "node": "distant_metastases",
-        "axis": "results",
-        "state": "positive"
-      },
-      "qualifiers": {
-        "validation_method": "semantic_verification",
-        "journey_time": {
-          "rule": "unknown_time"
-        }
-      },
-      "relative_timing": [],
-      "fact_id": "fact-2de0f43b6d00ff6a"
-    },
-    {
-      "polarity": "positive",
-      "group": "stages",
-      "term": "Stage IV",
-      "source": "document",
-      "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024. | Known bone metastases appear stable.",
-      "rationale": "established by scoped catalog relationships",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-      "derivation": {
-        "action": "catalog_implication",
-        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
-        "rule_ids": [
-          "9658c0a03145183c",
-          "extent-to-m-stage:1",
-          "metastatic-stage-iv:lung_cancer"
-        ],
-        "source_fact_ids": [
-          "fact-5ba550479166b630",
-          "fact-2de0f43b6d00ff6a"
-        ]
-      },
-      "establishment": "derived",
-      "validation": "supported",
-      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "temporal_role": "unknown",
-      "concept_ref": {
-        "category": "stages",
-        "node": "stage_iv",
-        "axis": "terms",
-        "state": "stage_iv"
-      },
-      "qualifiers": {
-        "validation_method": "semantic_verification",
-        "journey_time": {
-          "rule": "unknown_time"
-        }
-      },
-      "relative_timing": [],
-      "fact_id": "fact-f351366002a37c7d"
-    },
-    {
-      "polarity": "positive",
-      "group": "therapeutic_response",
-      "term": "partial response",
-      "source": "document",
-      "evidence": "He was started on first-line osimertinib, achieving a good partial response that lasted approximately 10 months.",
-      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-      "establishment": "direct",
-      "validation": "supported",
-      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "temporal_role": "unknown",
-      "concept_ref": {
-        "category": "therapeutic_response",
-        "node": "therapeutic_response",
-        "axis": "results",
-        "state": "partial_response"
-      },
-      "qualifiers": {
-        "validation_method": "deterministic_validation",
-        "journey_time": {
-          "rule": "unknown_time"
-        },
-        "therapy_source_fact_ids": [
-          "fact-b68c62fd1365b861"
-        ],
-        "therapy_binding_basis": "shared_source_quotation"
-      },
-      "relative_timing": [],
-      "fact_id": "fact-a2b67a73ba696fd8"
-    },
-    {
-      "polarity": "positive",
-      "group": "therapeutic_response",
-      "term": "progressive disease",
-      "source": "document",
-      "evidence": "Recent CT imaging demonstrates progression of the primary right upper lobe tumor, now measuring 4.5 cm, progression of pulmonary metastases, and the appearance of new liver lesions up to 2.0 cm.",
-      "rationale": "CT explicitly documents progression of the primary tumor and pulmonary metastases after treatment.",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-      "establishment": "direct",
-      "validation": "supported",
-      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "temporal_role": "unknown",
-      "concept_ref": {
-        "category": "therapeutic_response",
-        "node": "therapeutic_response",
-        "axis": "results",
-        "state": "progressive_disease"
-      },
-      "qualifiers": {
-        "validation_method": "semantic_verification",
-        "journey_time": {
-          "rule": "unknown_time"
-        }
-      },
-      "relative_timing": [],
-      "fact_id": "fact-5f56ca48dad96135"
-    },
-    {
-      "polarity": "positive",
-      "group": "therapies",
-      "term": "cancer-directed therapy",
-      "source": "document",
-      "evidence": "disease progression on first-line EGFR-targeted therapy",
-      "rationale": "established by scoped catalog relationships",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-      "derivation": {
-        "action": "catalog_implication",
-        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
-        "rule_ids": [
-          "fe9e3d70f558d792"
-        ],
-        "source_fact_ids": [
-          "fact-cb38fe21c0a374a6"
-        ]
-      },
-      "establishment": "derived",
-      "validation": "supported",
-      "treatment_status": "documented",
-      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "temporal_role": "unknown",
-      "concept_ref": {
-        "category": "therapies",
-        "node": "cancer_directed_therapy",
-        "axis": "terms",
-        "state": "cancer_directed_therapy"
-      },
-      "qualifiers": {
-        "validation_method": "semantic_verification",
-        "journey_time": {
-          "rule": "unknown_time"
-        }
-      },
-      "relative_timing": [],
-      "fact_id": "fact-37760c4960876c7a"
-    },
-    {
-      "polarity": "positive",
-      "group": "therapies",
-      "term": "cancer-directed therapy",
-      "source": "document",
-      "evidence": "He was started on first-line osimertinib",
-      "rationale": "established by scoped catalog relationships",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-      "derivation": {
-        "action": "catalog_implication",
-        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
-        "rule_ids": [
-          "7943023b2abd9fbf"
-        ],
-        "source_fact_ids": [
-          "fact-b68c62fd1365b861"
-        ]
-      },
-      "establishment": "derived",
-      "validation": "supported",
-      "treatment_status": "started",
-      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "temporal_role": "unknown",
-      "course_ref": "course-ac6959f861a329d5",
-      "concept_ref": {
-        "category": "therapies",
-        "node": "cancer_directed_therapy",
-        "axis": "terms",
-        "state": "cancer_directed_therapy"
-      },
-      "qualifiers": {
-        "validation_method": "deterministic_validation",
-        "journey_time": {
-          "rule": "unknown_time"
-        },
-        "course_binding_basis": "shared_source_quotation"
-      },
-      "relative_timing": [],
-      "fact_id": "fact-61128a40e35bcefb"
-    },
-    {
-      "polarity": "positive",
-      "group": "therapies",
-      "term": "systemic therapy",
-      "source": "document",
-      "evidence": "He was started on first-line osimertinib",
-      "rationale": "established by scoped catalog relationships",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-      "derivation": {
-        "action": "catalog_implication",
-        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
-        "rule_ids": [
-          "a5921f8b772f5fa5"
-        ],
-        "source_fact_ids": [
-          "fact-b68c62fd1365b861"
-        ]
-      },
-      "establishment": "derived",
-      "validation": "supported",
-      "treatment_status": "started",
-      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "temporal_role": "unknown",
-      "course_ref": "course-ac6959f861a329d5",
-      "concept_ref": {
-        "category": "therapies",
-        "node": "systemic_therapy",
-        "axis": "terms",
-        "state": "systemic_therapy"
-      },
-      "qualifiers": {
-        "validation_method": "deterministic_validation",
-        "journey_time": {
-          "rule": "unknown_time"
-        },
-        "course_binding_basis": "shared_source_quotation"
-      },
-      "relative_timing": [],
-      "fact_id": "fact-f2e8f4f91760f62f"
-    },
-    {
-      "polarity": "positive",
-      "group": "therapies",
-      "term": "targeted therapy",
-      "source": "document",
-      "evidence": "disease progression on first-line EGFR-targeted therapy",
-      "rationale": "The received treatment is explicitly described as EGFR-targeted therapy.",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-      "establishment": "direct",
-      "validation": "supported",
-      "treatment_status": "documented",
-      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "temporal_role": "unknown",
-      "concept_ref": {
-        "category": "therapies",
-        "node": "targeted_therapy",
-        "axis": "terms",
-        "state": "targeted_therapy"
-      },
-      "qualifiers": {
-        "validation_method": "semantic_verification",
-        "journey_time": {
-          "rule": "unknown_time"
-        }
-      },
-      "relative_timing": [],
-      "fact_id": "fact-3516e64ea3dd5734"
-    },
-    {
-      "polarity": "positive",
-      "group": "therapies",
-      "term": "targeted therapy",
-      "source": "document",
-      "evidence": "He was started on first-line osimertinib",
-      "rationale": "established by scoped catalog relationships",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
-      "derivation": {
-        "action": "catalog_implication",
-        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
-        "rule_ids": [
-          "ecd1561558382cc8"
-        ],
-        "source_fact_ids": [
-          "fact-b68c62fd1365b861"
-        ]
-      },
-      "establishment": "derived",
-      "validation": "supported",
-      "treatment_status": "started",
-      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "temporal_role": "unknown",
-      "course_ref": "course-ac6959f861a329d5",
-      "concept_ref": {
-        "category": "therapies",
-        "node": "targeted_therapy",
-        "axis": "terms",
-        "state": "targeted_therapy"
-      },
-      "qualifiers": {
-        "validation_method": "deterministic_validation",
-        "journey_time": {
-          "rule": "unknown_time"
-        },
-        "course_binding_basis": "shared_source_quotation"
-      },
-      "relative_timing": [],
-      "fact_id": "fact-f9277dc2d50e4f5b"
-    },
-    {
+      "document_sequence": 6,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "lab_values",
@@ -1886,7 +1392,7 @@
       "establishment": "derived",
       "validation": "supported",
       "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "temporal_role": "unknown",
+      "date_evidence": "Laboratory\nevaluation shows mild anemia",
       "concept_ref": {
         "category": "lab_values",
         "node": "hb",
@@ -1901,6 +1407,598 @@
       },
       "relative_timing": [],
       "fact_id": "fact-37dc70f1f7326fe4"
+    },
+    {
+      "document_sequence": 6,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "lab_values",
+      "term": "LDH high",
+      "source": "document",
+      "evidence": "elevated LDH",
+      "rationale": "LDH is explicitly described as elevated.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
+      "date_evidence": "elevated LDH",
+      "concept_ref": {
+        "category": "lab_values",
+        "node": "ldh",
+        "axis": "results",
+        "state": "high"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "journey_time": {
+          "rule": "unknown_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-583c1f1455366a11"
+    },
+    {
+      "document_sequence": 3,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "lines_of_therapy",
+      "term": "first line",
+      "source": "document",
+      "evidence": "He was started on first-line osimertinib",
+      "rationale": "The received osimertinib treatment is explicitly called first-line.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
+      "date_evidence": "He was started on first-line osimertinib",
+      "concept_ref": {
+        "category": "lines_of_therapy",
+        "node": "first_line",
+        "axis": "terms",
+        "state": "first_line"
+      },
+      "line_number": 1,
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "journey_time": {
+          "rule": "unknown_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-9e8872b67a19a4b2"
+    },
+    {
+      "document_sequence": 5,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "metastatic_sites",
+      "term": "bone metastases",
+      "source": "document",
+      "evidence": "Known bone metastases appear stable.",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
+      "date_evidence": "Known bone metastases appear stable.",
+      "concept_ref": {
+        "category": "metastatic_sites",
+        "node": "bone_metastases",
+        "axis": "results",
+        "state": "positive"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "journey_time": {
+          "rule": "unknown_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-3e045e410d3debca"
+    },
+    {
+      "document_sequence": 5,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "metastatic_sites",
+      "term": "lung metastases",
+      "source": "document",
+      "evidence": "progression of pulmonary metastases",
+      "rationale": "Pulmonary metastases are explicitly documented.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
+      "date_evidence": "progression of pulmonary metastases",
+      "concept_ref": {
+        "category": "metastatic_sites",
+        "node": "lung_metastases",
+        "axis": "results",
+        "state": "positive"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "journey_time": {
+          "rule": "unknown_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-6112a4957a296e76"
+    },
+    {
+      "document_sequence": 5,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "metastatic_sites",
+      "term": "visceral metastases",
+      "source": "document",
+      "evidence": "progression of pulmonary metastases",
+      "rationale": "established by scoped catalog relationships",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "visceral-site:lung_metastases"
+        ],
+        "source_fact_ids": [
+          "fact-6112a4957a296e76"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
+      "date_evidence": "progression of pulmonary metastases",
+      "concept_ref": {
+        "category": "metastatic_sites",
+        "node": "visceral_metastases",
+        "axis": "results",
+        "state": "positive"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "journey_time": {
+          "rule": "unknown_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-10b01c00de201a34"
+    },
+    {
+      "document_sequence": 6,
+      "temporal_evidence": [
+        {
+          "kind": "unknown",
+          "role": "assessment",
+          "approximate": false,
+          "evidence": "His ECOG performance status is currently 1."
+        }
+      ],
+      "polarity": "positive",
+      "group": "performance",
+      "term": "ECOG 1",
+      "source": "document",
+      "evidence": "His ECOG performance status is currently 1.",
+      "rationale": "The current ECOG performance status is explicitly 1.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "source_value": {
+        "type": "Quantity",
+        "value": 1.0,
+        "codings": [],
+        "text": "1",
+        "reference_ranges": []
+      },
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
+      "date_evidence": "His ECOG performance status is currently 1.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-fa051d4d1bd5fde10d",
+      "concept_ref": {
+        "category": "performance",
+        "node": "ecog",
+        "axis": "terms",
+        "state": "1"
+      },
+      "qualifiers": {
+        "proposed_temporal": {
+          "source_frame_ref": "frame-fa051d4d1bd5fde10d"
+        },
+        "validation_method": "semantic_verification",
+        "journey_time": {
+          "rule": "excluded_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-e3b08ffb767e98ed"
+    },
+    {
+      "document_sequence": 5,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "solid_tumor_extent",
+      "term": "distant metastases",
+      "source": "document",
+      "evidence": "Known bone metastases appear stable.",
+      "rationale": "Known bone metastases in a patient with primary lung cancer establish distant metastases, even though the bone lesions appear stable.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
+        "evidence": "Known bone metastases appear stable.",
+        "reason": "Known bone metastases in a patient with primary lung cancer establish distant metastases, even though the bone lesions appear stable.",
+        "source_fact_ids": [],
+        "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
+      "date_evidence": "Known bone metastases appear stable.",
+      "concept_ref": {
+        "category": "solid_tumor_extent",
+        "node": "distant_metastases",
+        "axis": "results",
+        "state": "positive"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "journey_time": {
+          "rule": "unknown_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-2de0f43b6d00ff6a"
+    },
+    {
+      "document_sequence": 5,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "solid_tumor_extent",
+      "term": "distant metastases",
+      "source": "document",
+      "evidence": "progression of pulmonary metastases",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "benchmark_source_review"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
+      "concept_ref": {
+        "category": "solid_tumor_extent",
+        "node": "distant_metastases",
+        "axis": "results",
+        "state": "positive"
+      },
+      "qualifiers": {
+        "journey_time": {
+          "rule": "unknown_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-c71cfb8123abbf57"
+    },
+    {
+      "document_sequence": 5,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "stages",
+      "term": "Stage IV",
+      "source": "document",
+      "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024. | Known bone metastases appear stable.",
+      "rationale": "established by scoped catalog relationships",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "9658c0a03145183c",
+          "extent-to-m-stage:1",
+          "metastatic-stage-iv:lung_cancer"
+        ],
+        "source_fact_ids": [
+          "fact-5ba550479166b630",
+          "fact-2de0f43b6d00ff6a"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
+      "date_evidence": "Known bone metastases appear stable.",
+      "concept_ref": {
+        "category": "stages",
+        "node": "stage_iv",
+        "axis": "terms",
+        "state": "stage_iv"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "journey_time": {
+          "rule": "unknown_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-f351366002a37c7d"
+    },
+    {
+      "document_sequence": 4,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "therapeutic_response",
+      "term": "partial response",
+      "source": "document",
+      "evidence": "He was started on first-line osimertinib, achieving a good partial response that lasted approximately 10 months.",
+      "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
+      "date_evidence": "He was started on first-line osimertinib, achieving a good partial response\nthat lasted approximately 10 months.",
+      "concept_ref": {
+        "category": "therapeutic_response",
+        "node": "therapeutic_response",
+        "axis": "results",
+        "state": "partial_response"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "journey_time": {
+          "rule": "unknown_time"
+        },
+        "therapy_source_fact_ids": [
+          "fact-b68c62fd1365b861"
+        ],
+        "therapy_binding_basis": "shared_source_quotation"
+      },
+      "relative_timing": [],
+      "duration": {
+        "value": 10.0,
+        "unit": "mo",
+        "approximate": true,
+        "evidence": "good partial response that lasted approximately 10 months"
+      },
+      "fact_id": "fact-a2b67a73ba696fd8"
+    },
+    {
+      "document_sequence": 5,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "therapeutic_response",
+      "term": "progressive disease",
+      "source": "document",
+      "evidence": "Recent CT imaging demonstrates progression of the primary right upper lobe tumor, now measuring 4.5 cm, progression of pulmonary metastases, and the appearance of new liver lesions up to 2.0 cm.",
+      "rationale": "CT explicitly documents progression of the primary tumor and pulmonary metastases after treatment.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
+      "date_evidence": "Recent CT imaging demonstrates\nprogression of the primary right upper lobe tumor, now measuring 4.5 cm,\nprogression of pulmonary metastases, and the appearance of new liver\nlesions up to 2.0 cm.",
+      "concept_ref": {
+        "category": "therapeutic_response",
+        "node": "therapeutic_response",
+        "axis": "results",
+        "state": "progressive_disease"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "journey_time": {
+          "rule": "unknown_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-5f56ca48dad96135"
+    },
+    {
+      "document_sequence": 3,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "cancer-directed therapy",
+      "source": "document",
+      "evidence": "disease progression on first-line EGFR-targeted therapy",
+      "rationale": "established by scoped catalog relationships",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "fe9e3d70f558d792"
+        ],
+        "source_fact_ids": [
+          "fact-cb38fe21c0a374a6"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "treatment_status": "documented",
+      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
+      "date_evidence": "disease progression on first-line EGFR-targeted therapy",
+      "concept_ref": {
+        "category": "therapies",
+        "node": "cancer_directed_therapy",
+        "axis": "terms",
+        "state": "cancer_directed_therapy"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "journey_time": {
+          "rule": "unknown_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-37760c4960876c7a"
+    },
+    {
+      "document_sequence": 3,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "cancer-directed therapy",
+      "source": "document",
+      "evidence": "He was started on first-line osimertinib",
+      "rationale": "established by scoped catalog relationships",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "7943023b2abd9fbf"
+        ],
+        "source_fact_ids": [
+          "fact-b68c62fd1365b861"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "treatment_status": "started",
+      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
+      "date_evidence": "He was started on first-line osimertinib",
+      "course_ref": "course-ac6959f861a329d5",
+      "concept_ref": {
+        "category": "therapies",
+        "node": "cancer_directed_therapy",
+        "axis": "terms",
+        "state": "cancer_directed_therapy"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "journey_time": {
+          "rule": "unknown_time"
+        },
+        "course_binding_basis": "shared_source_quotation"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-61128a40e35bcefb"
+    },
+    {
+      "document_sequence": 3,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "systemic therapy",
+      "source": "document",
+      "evidence": "He was started on first-line osimertinib",
+      "rationale": "established by scoped catalog relationships",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "a5921f8b772f5fa5"
+        ],
+        "source_fact_ids": [
+          "fact-b68c62fd1365b861"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "treatment_status": "started",
+      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
+      "date_evidence": "He was started on first-line osimertinib",
+      "course_ref": "course-ac6959f861a329d5",
+      "concept_ref": {
+        "category": "therapies",
+        "node": "systemic_therapy",
+        "axis": "terms",
+        "state": "systemic_therapy"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "journey_time": {
+          "rule": "unknown_time"
+        },
+        "course_binding_basis": "shared_source_quotation"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-f2e8f4f91760f62f"
+    },
+    {
+      "document_sequence": 3,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "targeted therapy",
+      "source": "document",
+      "evidence": "disease progression on first-line EGFR-targeted therapy",
+      "rationale": "The received treatment is explicitly described as EGFR-targeted therapy.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "establishment": "direct",
+      "validation": "supported",
+      "treatment_status": "documented",
+      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
+      "date_evidence": "disease progression on first-line EGFR-targeted therapy",
+      "concept_ref": {
+        "category": "therapies",
+        "node": "targeted_therapy",
+        "axis": "terms",
+        "state": "targeted_therapy"
+      },
+      "qualifiers": {
+        "validation_method": "semantic_verification",
+        "journey_time": {
+          "rule": "unknown_time"
+        }
+      },
+      "relative_timing": [],
+      "fact_id": "fact-3516e64ea3dd5734"
+    },
+    {
+      "document_sequence": 3,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "therapies",
+      "term": "targeted therapy",
+      "source": "document",
+      "evidence": "He was started on first-line osimertinib",
+      "rationale": "established by scoped catalog relationships",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "derivation": {
+        "action": "catalog_implication",
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
+        "rule_ids": [
+          "ecd1561558382cc8"
+        ],
+        "source_fact_ids": [
+          "fact-b68c62fd1365b861"
+        ]
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "treatment_status": "started",
+      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
+      "date_evidence": "He was started on first-line osimertinib",
+      "course_ref": "course-ac6959f861a329d5",
+      "concept_ref": {
+        "category": "therapies",
+        "node": "targeted_therapy",
+        "axis": "terms",
+        "state": "targeted_therapy"
+      },
+      "qualifiers": {
+        "validation_method": "deterministic_validation",
+        "journey_time": {
+          "rule": "unknown_time"
+        },
+        "course_binding_basis": "shared_source_quotation"
+      },
+      "relative_timing": [],
+      "fact_id": "fact-f9277dc2d50e4f5b"
     }
   ],
   "final_terms": {
@@ -1951,10 +2049,10 @@
       "invasive"
     ],
     "histologies": [
-      "non-small cell",
       "adenocarcinoma",
       "carcinoma",
-      "epithelial"
+      "epithelial",
+      "non-small cell"
     ],
     "lab_values": [
       "Hb low",
@@ -2009,11 +2107,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          10
+          20
         ],
         "evidence": [
           {
-            "matched_term_index": 10,
+            "matched_term_index": 20,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -2037,7 +2135,7 @@
         "confidence_max": 1.0,
         "matched_term_indexes": [
           0,
-          11
+          21
         ],
         "evidence": [
           {
@@ -2051,7 +2149,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 11,
+            "matched_term_index": 21,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -2067,8 +2165,8 @@
     "ajcc_t": {},
     "biomarkers": {
       "EGFR aberration detected": {
-        "first_date": null,
-        "last_date": null,
+        "first_date": "2024",
+        "last_date": "2024",
         "occurrence_count": 1,
         "source_counts": {
           "document": 1
@@ -2076,12 +2174,12 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          12
+          1
         ],
         "evidence": [
           {
-            "matched_term_index": 12,
-            "date": null,
+            "matched_term_index": 1,
+            "date": "2024",
             "source": "document",
             "source_key": null,
             "evidence": "Molecular testing at diagnosis demonstrated an EGFR exon 19 deletion.",
@@ -2092,8 +2190,8 @@
         ]
       },
       "EGFR exon 19 deletion detected": {
-        "first_date": null,
-        "last_date": null,
+        "first_date": "2024",
+        "last_date": "2024",
         "occurrence_count": 1,
         "source_counts": {
           "document": 1
@@ -2101,12 +2199,12 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          13
+          2
         ],
         "evidence": [
           {
-            "matched_term_index": 13,
-            "date": null,
+            "matched_term_index": 2,
+            "date": "2024",
             "source": "document",
             "source_key": null,
             "evidence": "Molecular testing at diagnosis demonstrated an EGFR exon 19 deletion.",
@@ -2117,8 +2215,8 @@
         ]
       },
       "EGFR mutation detected": {
-        "first_date": null,
-        "last_date": null,
+        "first_date": "2024",
+        "last_date": "2024",
         "occurrence_count": 1,
         "source_counts": {
           "document": 1
@@ -2126,12 +2224,12 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          14
+          3
         ],
         "evidence": [
           {
-            "matched_term_index": 14,
-            "date": null,
+            "matched_term_index": 3,
+            "date": "2024",
             "source": "document",
             "source_key": null,
             "evidence": "Molecular testing at diagnosis demonstrated an EGFR exon 19 deletion.",
@@ -2142,8 +2240,8 @@
         ]
       },
       "No ALK rearrangement detected": {
-        "first_date": null,
-        "last_date": null,
+        "first_date": "2024",
+        "last_date": "2024",
         "occurrence_count": 1,
         "source_counts": {
           "document": 1
@@ -2151,12 +2249,12 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          15
+          4
         ],
         "evidence": [
           {
-            "matched_term_index": 15,
-            "date": null,
+            "matched_term_index": 4,
+            "date": "2024",
             "source": "document",
             "source_key": null,
             "evidence": "negative testing for ALK and ROS1 rearrangements.",
@@ -2167,8 +2265,8 @@
         ]
       },
       "No ROS1 rearrangement detected": {
-        "first_date": null,
-        "last_date": null,
+        "first_date": "2024",
+        "last_date": "2024",
         "occurrence_count": 1,
         "source_counts": {
           "document": 1
@@ -2176,12 +2274,12 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          16
+          5
         ],
         "evidence": [
           {
-            "matched_term_index": 16,
-            "date": null,
+            "matched_term_index": 5,
+            "date": "2024",
             "source": "document",
             "source_key": null,
             "evidence": "negative testing for ALK and ROS1 rearrangements.",
@@ -2192,8 +2290,8 @@
         ]
       },
       "PD-L1 value reported": {
-        "first_date": null,
-        "last_date": null,
+        "first_date": "2024",
+        "last_date": "2024",
         "occurrence_count": 1,
         "source_counts": {
           "document": 1
@@ -2201,12 +2299,12 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          17
+          6
         ],
         "evidence": [
           {
-            "matched_term_index": 17,
-            "date": null,
+            "matched_term_index": 6,
+            "date": "2024",
             "source": "document",
             "source_key": null,
             "evidence": "PD-L1 expression was 20%",
@@ -2228,11 +2326,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          1
+          7
         ],
         "evidence": [
           {
-            "matched_term_index": 1,
+            "matched_term_index": 7,
             "date": "2024",
             "source": "document",
             "source_key": null,
@@ -2255,11 +2353,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          2
+          8
         ],
         "evidence": [
           {
-            "matched_term_index": 2,
+            "matched_term_index": 8,
             "date": "2024",
             "source": "document",
             "source_key": null,
@@ -2280,11 +2378,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          3
+          9
         ],
         "evidence": [
           {
-            "matched_term_index": 3,
+            "matched_term_index": 9,
             "date": "2024",
             "source": "document",
             "source_key": null,
@@ -2305,11 +2403,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          4
+          10
         ],
         "evidence": [
           {
-            "matched_term_index": 4,
+            "matched_term_index": 10,
             "date": "2024",
             "source": "document",
             "source_key": null,
@@ -2332,11 +2430,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          18
+          22
         ],
         "evidence": [
           {
-            "matched_term_index": 18,
+            "matched_term_index": 22,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -2359,11 +2457,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          5
+          11
         ],
         "evidence": [
           {
-            "matched_term_index": 5,
+            "matched_term_index": 11,
             "date": "2024",
             "source": "document",
             "source_key": null,
@@ -2386,12 +2484,12 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          19,
-          20
+          23,
+          24
         ],
         "evidence": [
           {
-            "matched_term_index": 19,
+            "matched_term_index": 23,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -2401,7 +2499,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 20,
+            "matched_term_index": 24,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -2422,11 +2520,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          21
+          25
         ],
         "evidence": [
           {
-            "matched_term_index": 21,
+            "matched_term_index": 25,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -2447,11 +2545,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          22
+          26
         ],
         "evidence": [
           {
-            "matched_term_index": 22,
+            "matched_term_index": 26,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -2474,11 +2572,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          23
+          27
         ],
         "evidence": [
           {
-            "matched_term_index": 23,
+            "matched_term_index": 27,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -2501,11 +2599,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          24
+          28
         ],
         "evidence": [
           {
-            "matched_term_index": 24,
+            "matched_term_index": 28,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -2530,11 +2628,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          6
+          12
         ],
         "evidence": [
           {
-            "matched_term_index": 6,
+            "matched_term_index": 12,
             "date": "2024",
             "source": "document",
             "source_key": null,
@@ -2547,7 +2645,7 @@
       }
     },
     "histologies": {
-      "non-small cell": {
+      "adenocarcinoma": {
         "first_date": "2024",
         "last_date": "2024",
         "occurrence_count": 1,
@@ -2557,37 +2655,12 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          7
+          13
         ],
         "evidence": [
           {
-            "matched_term_index": 7,
+            "matched_term_index": 13,
             "date": "2024",
-            "source": "document",
-            "source_key": null,
-            "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024.",
-            "resource_type": null,
-            "resource_id": null,
-            "confidence": 1.0
-          }
-        ]
-      },
-      "adenocarcinoma": {
-        "first_date": null,
-        "last_date": null,
-        "occurrence_count": 1,
-        "source_counts": {
-          "document": 1
-        },
-        "confidence_min": 1.0,
-        "confidence_max": 1.0,
-        "matched_term_indexes": [
-          25
-        ],
-        "evidence": [
-          {
-            "matched_term_index": 25,
-            "date": null,
             "source": "document",
             "source_key": null,
             "evidence": "non-small cell lung cancer (adenocarcinoma subtype)",
@@ -2598,8 +2671,8 @@
         ]
       },
       "carcinoma": {
-        "first_date": null,
-        "last_date": null,
+        "first_date": "2024",
+        "last_date": "2024",
         "occurrence_count": 1,
         "source_counts": {
           "document": 1
@@ -2607,12 +2680,12 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          26
+          14
         ],
         "evidence": [
           {
-            "matched_term_index": 26,
-            "date": null,
+            "matched_term_index": 14,
+            "date": "2024",
             "source": "document",
             "source_key": null,
             "evidence": "non-small cell lung cancer (adenocarcinoma subtype)",
@@ -2623,8 +2696,8 @@
         ]
       },
       "epithelial": {
-        "first_date": null,
-        "last_date": null,
+        "first_date": "2024",
+        "last_date": "2024",
         "occurrence_count": 1,
         "source_counts": {
           "document": 1
@@ -2632,12 +2705,12 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          27
+          15
         ],
         "evidence": [
           {
-            "matched_term_index": 27,
-            "date": null,
+            "matched_term_index": 15,
+            "date": "2024",
             "source": "document",
             "source_key": null,
             "evidence": "non-small cell lung cancer (adenocarcinoma subtype)",
@@ -2646,12 +2719,10 @@
             "confidence": 1.0
           }
         ]
-      }
-    },
-    "lab_values": {
-      "LDH high": {
-        "first_date": null,
-        "last_date": null,
+      },
+      "non-small cell": {
+        "first_date": "2024",
+        "last_date": "2024",
         "occurrence_count": 1,
         "source_counts": {
           "document": 1
@@ -2659,21 +2730,23 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          28
+          16
         ],
         "evidence": [
           {
-            "matched_term_index": 28,
-            "date": null,
+            "matched_term_index": 16,
+            "date": "2024",
             "source": "document",
             "source_key": null,
-            "evidence": "elevated LDH",
+            "evidence": "diagnosed with metastatic non-small cell lung cancer (adenocarcinoma subtype) in 2024.",
             "resource_type": null,
             "resource_id": null,
             "confidence": 1.0
           }
         ]
-      },
+      }
+    },
+    "lab_values": {
       "Hb low": {
         "first_date": null,
         "last_date": null,
@@ -2684,15 +2757,40 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          45
+          29
         ],
         "evidence": [
           {
-            "matched_term_index": 45,
+            "matched_term_index": 29,
             "date": null,
             "source": "document",
             "source_key": null,
             "evidence": "Laboratory evaluation shows mild anemia",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          }
+        ]
+      },
+      "LDH high": {
+        "first_date": null,
+        "last_date": null,
+        "occurrence_count": 1,
+        "source_counts": {
+          "document": 1
+        },
+        "confidence_min": 1.0,
+        "confidence_max": 1.0,
+        "matched_term_indexes": [
+          30
+        ],
+        "evidence": [
+          {
+            "matched_term_index": 30,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "elevated LDH",
             "resource_type": null,
             "resource_id": null,
             "confidence": 1.0
@@ -2711,11 +2809,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          29
+          31
         ],
         "evidence": [
           {
-            "matched_term_index": 29,
+            "matched_term_index": 31,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -2729,8 +2827,8 @@
     },
     "metastatic_sites": {
       "bone metastases": {
-        "first_date": null,
-        "last_date": null,
+        "first_date": "2024",
+        "last_date": "2024",
         "occurrence_count": 2,
         "source_counts": {
           "document": 2
@@ -2738,26 +2836,26 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          30,
-          31
+          17,
+          32
         ],
         "evidence": [
           {
-            "matched_term_index": 30,
-            "date": null,
+            "matched_term_index": 17,
+            "date": "2024",
             "source": "document",
             "source_key": null,
-            "evidence": "Known bone metastases appear stable.",
+            "evidence": "At diagnosis, disease involved bilateral pulmonary lesions and osseous metastases.",
             "resource_type": null,
             "resource_id": null,
             "confidence": 1.0
           },
           {
-            "matched_term_index": 31,
+            "matched_term_index": 32,
             "date": null,
             "source": "document",
             "source_key": null,
-            "evidence": "At diagnosis, disease involved bilateral pulmonary lesions and osseous metastases.",
+            "evidence": "Known bone metastases appear stable.",
             "resource_type": null,
             "resource_id": null,
             "confidence": 1.0
@@ -2851,19 +2949,20 @@
       "distant metastases": {
         "first_date": "2024",
         "last_date": "2024",
-        "occurrence_count": 2,
+        "occurrence_count": 3,
         "source_counts": {
-          "document": 2
+          "document": 3
         },
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          8,
-          36
+          18,
+          36,
+          37
         ],
         "evidence": [
           {
-            "matched_term_index": 8,
+            "matched_term_index": 18,
             "date": "2024",
             "source": "document",
             "source_key": null,
@@ -2878,6 +2977,16 @@
             "source": "document",
             "source_key": null,
             "evidence": "Known bone metastases appear stable.",
+            "resource_type": null,
+            "resource_id": null,
+            "confidence": 1.0
+          },
+          {
+            "matched_term_index": 37,
+            "date": null,
+            "source": "document",
+            "source_key": null,
+            "evidence": "progression of pulmonary metastases",
             "resource_type": null,
             "resource_id": null,
             "confidence": 1.0
@@ -2896,12 +3005,12 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          9,
-          37
+          19,
+          38
         ],
         "evidence": [
           {
-            "matched_term_index": 9,
+            "matched_term_index": 19,
             "date": "2024",
             "source": "document",
             "source_key": null,
@@ -2911,7 +3020,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 37,
+            "matched_term_index": 38,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -2935,11 +3044,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          38
+          39
         ],
         "evidence": [
           {
-            "matched_term_index": 38,
+            "matched_term_index": 39,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -2960,11 +3069,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          39
+          40
         ],
         "evidence": [
           {
-            "matched_term_index": 39,
+            "matched_term_index": 40,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -2987,12 +3096,12 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          40,
-          41
+          41,
+          42
         ],
         "evidence": [
           {
-            "matched_term_index": 40,
+            "matched_term_index": 41,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -3002,7 +3111,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 41,
+            "matched_term_index": 42,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -3023,11 +3132,11 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          42
+          43
         ],
         "evidence": [
           {
-            "matched_term_index": 42,
+            "matched_term_index": 43,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -3048,12 +3157,12 @@
         "confidence_min": 1.0,
         "confidence_max": 1.0,
         "matched_term_indexes": [
-          43,
-          44
+          44,
+          45
         ],
         "evidence": [
           {
-            "matched_term_index": 43,
+            "matched_term_index": 44,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -3063,7 +3172,7 @@
             "confidence": 1.0
           },
           {
-            "matched_term_index": 44,
+            "matched_term_index": 45,
             "date": null,
             "source": "document",
             "source_key": null,
@@ -3082,6 +3191,8 @@
   },
   "cancer_contexts": [
     {
+      "document_sequence": 1,
+      "temporal_evidence": [],
       "context_ref": "cancer:non_small_cell_lung_cancer",
       "cancer_term": "Non-Small Cell Lung Cancer",
       "diagnosis_date": "2024",
@@ -3091,6 +3202,9 @@
   ],
   "future_treatment_mentions": [
     {
+      "document_sequence": 7,
+      "temporal_resolution": {},
+      "temporal_evidence": [],
       "status": "under consideration",
       "line_of_therapy": "unknown",
       "modality_labels": [
@@ -3180,6 +3294,9 @@
       "context_evidence": []
     },
     {
+      "document_sequence": 7,
+      "temporal_resolution": {},
+      "temporal_evidence": [],
       "status": "under consideration",
       "line_of_therapy": "second line",
       "line_number": 2,
@@ -3325,7 +3442,7 @@
             "rule_ids": [
               "d7307723cc35560f"
             ],
-            "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+            "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
             "group_path": ""
           }
         }
@@ -3366,8 +3483,11 @@
       "confidence": "certain",
       "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
       "source_mentions": [],
+      "document_sequence": 7,
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
       "context_evidence": [],
+      "temporal_resolution": {},
+      "temporal_evidence": [],
       "qualifier_verdicts": {
         "status:under consideration": {
           "validation": "supported",
@@ -3482,7 +3602,7 @@
             "rule_ids": [
               "d7307723cc35560f"
             ],
-            "catalog_sha256": "44754304d54eb453f56faeb997d2a45b67d12367d6b1c52c681accf447c35f9c",
+            "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
             "group_path": ""
           }
         }
@@ -3495,9 +3615,12 @@
       "confidence": "certain",
       "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
       "source_mentions": [],
+      "document_sequence": 7,
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
       "line_number": 2,
       "context_evidence": [],
+      "temporal_resolution": {},
+      "temporal_evidence": [],
       "qualifier_verdicts": {
         "status:under consideration": {
           "validation": "supported",
@@ -3579,6 +3702,9 @@
   ],
   "therapy_courses": [
     {
+      "document_sequence": 3,
+      "temporal_resolution": {},
+      "temporal_evidence": [],
       "course_id": "course-ac6959f861a329d5",
       "status": "started",
       "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
@@ -3628,7 +3754,6 @@
       "outcomes": [],
       "evidence": "He was started on first-line osimertinib, achieving a good partial response that lasted approximately 10 months.",
       "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
-      "temporal_role": "unknown",
       "proposed_temporal": {},
       "source_fact_ids": [
         "fact-b68c62fd1365b861"
@@ -3637,7 +3762,59 @@
     }
   ],
   "treatment_counts": [],
-  "measurements": [],
+  "measurements": [
+    {
+      "document_sequence": 5,
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "name": "primary right upper lobe tumor diameter",
+      "value": {
+        "type": "Quantity",
+        "value": 4.5,
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "cm",
+          "display": "cm"
+        },
+        "codings": [],
+        "reference_ranges": []
+      },
+      "evidence": "now measuring 4.5 cm",
+      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "episode_ref": "episode-35da889b3419da",
+      "approximate": false,
+      "validation": "supported",
+      "source_fact_ids": [],
+      "measurement_id": "measurement-72666515ff45efce"
+    },
+    {
+      "document_sequence": 5,
+      "temporal_resolution": {},
+      "temporal_evidence": [],
+      "name": "upper reported size of liver lesions",
+      "value": {
+        "type": "Quantity",
+        "value": 2.0,
+        "comparator": "<=",
+        "unit": {
+          "system": "http://unitsofmeasure.org",
+          "code": "cm",
+          "display": "cm"
+        },
+        "codings": [],
+        "reference_ranges": []
+      },
+      "evidence": "new liver lesions up to 2.0 cm",
+      "source_ref": "PlainTextDocument/test_08:PlainTextDocument.text",
+      "cancer_context_ref": "cancer:non_small_cell_lung_cancer",
+      "episode_ref": "episode-35da889b3419da",
+      "approximate": false,
+      "validation": "supported",
+      "source_fact_ids": [],
+      "measurement_id": "measurement-938c49841b7e4724"
+    }
+  ],
   "therapy_deliveries": [
     {
       "delivery_id": "delivery-2b6ec4598773c694",
@@ -3691,7 +3868,13 @@
             "category": "therapeutic_response",
             "term": "partial response"
           },
-          "evidence": "He was started on first-line osimertinib, achieving a good partial response that lasted approximately 10 months."
+          "evidence": "He was started on first-line osimertinib, achieving a good partial response that lasted approximately 10 months.",
+          "duration": {
+            "value": 10.0,
+            "unit": "mo",
+            "approximate": true,
+            "evidence": "good partial response that lasted approximately 10 months"
+          }
         }
       ],
       "source_fact_ids": [
@@ -3854,9 +4037,7 @@
       ]
     }
   ],
-  "warnings": [
-    "Semantic evidence review retained 1 unsupported or unresolved proposals for inspection."
-  ],
+  "warnings": [],
   "errors": [],
   "drug_expansions": [
     {
@@ -3906,75 +4087,21 @@
     }
   ],
   "debug_artifacts": {
-    "run_config": {
-      "llm_provider": "openai",
-      "openrouter": {
-        "model_name": "deepseek/deepseek-v4.1-flash",
-        "models": {},
-        "reasoning_effort": "max",
-        "max_output_tokens": 128000,
-        "timeout_seconds": 1800.0,
-        "require_parameters": true,
-        "allow_fallbacks": true,
-        "quantizations": [
-          "fp8",
-          "fp16",
-          "bf16",
-          "fp32"
-        ]
-      },
-      "document_model_name": "gpt-6-sol",
-      "document_model_reasoning_effort": "xhigh",
-      "screen_cancer_text_model_name": "gpt-6-luna",
-      "screen_cancer_text_model_reasoning_effort": "xhigh",
-      "screen_cancer_text_batch_max_items": 20,
-      "screen_cancer_text_batch_max_chars": 12000,
-      "structured_model_name": "gpt-6-sol",
-      "structured_model_reasoning_effort": "xhigh",
-      "allow_interpretation": true,
-      "enable_document_llm": true,
-      "enable_semantic_verification": true,
-      "enable_cancer_text_screening": true,
-      "enable_cancer_text_screening_regex": true,
-      "enable_cancer_text_screening_llm": true,
-      "enable_structured_llm": true,
-      "document_llm_workers": 4,
-      "document_batch_max_items": 1,
-      "document_batch_max_chars": 12000,
-      "document_max_chars": 0,
-      "document_chunk_chars": 12000,
-      "document_chunk_overlap_chars": 1000,
-      "llm_timeout_seconds": 240.0,
-      "llm_connect_timeout_seconds": 5.0,
-      "llm_max_retries": 2,
-      "enable_prompt_cache": true,
-      "prompt_cache_key_prefix": "oncoparser"
-    },
     "benchmark_curation": {
       "kind": "source_curated_text_benchmark",
-      "curated_at": "2026-11-03T18:35:51.286950+00:00",
-      "basis": "OpenAI GPT-6 Sol/xhigh extraction, independently checked against the original note",
-      "original_extraction_sha256": "ba9eaf1596f847faa8eea1f7f0aafb23e5639a4f40d9bcd9f452cf14594d43fb",
+      "curated_at": "2026-12-12T15:38:04+00:00",
       "source_sha256": "b877c8da683e1bd6aedd7bba32de2016d1f942c0664fb341a99e9bb94be1b80b",
-      "llm_calls_for_curation": 0,
-      "changes": [
-        "Consolidate duplicate mentions of the diagnosis-time PD-L1 result into one dated 20% reported measurement; assay axis remains unspecified."
-      ],
-      "preserved": "Original run_time, run_config and llm_usage describe the seed extraction, not this curation."
-    }
-  },
-  "llm_usage": {
-    "total": {
-      "calls": 3,
-      "input_tokens": 74641,
-      "cached_input_tokens": 55711,
-      "uncached_input_tokens": 18930,
-      "output_tokens": 17224,
-      "total_tokens": 91865,
-      "time_elapsed": 120.2,
-      "estimated_cost_usd": 0.2305102,
-      "cost_estimate_available": true,
-      "clock_time_elapsed": 121.8
+      "prior_reference_sha256": "169c89aee564f4f44ae863bf20162137d8b0675cd440fe1736c9d885dfe1e82c",
+      "prior_reference": "olodbrok/cancer-datasets@349f188",
+      "extraction_sha256": "2afc74d8500409a9a4841fb932646468e6de56b631b568a2304ce9b687e8eb4d",
+      "review": "Kept PD-L1 as an unspecified-axis percentage. Confirmed sites are lung and bone. The new liver lesions have a documented size and no confirmed metastatic identity.",
+      "removed_records": [
+        "Removed performance/ECOG 1"
+      ]
+    },
+    "sequence_reference": {
+      "file": "test_08.sequence.json",
+      "sha256": "53d4c15358c7855b6ab2d8d7b13887adaac4f3c59eb5e55ac8e021bad85b9f53"
     }
   },
   "episodes": [
@@ -4008,23 +4135,27 @@
       },
       "member_fact_ids": [
         "fact-a65f0d00c9927f50",
-        "fact-58ff2bf92b82e29d",
-        "fact-7bd2300be0e2c9c0",
-        "fact-5ba550479166b630",
-        "fact-771faddc72704d75",
-        "fact-00ada06e1ae7b580",
-        "fact-6142765927134b95",
-        "fact-b11b088eef1f2147",
-        "fact-c64b8cd8ad0dd59b",
-        "fact-05120e3c5e4664ca",
-        "fact-e048c5e02a09fffb",
-        "fact-2f1139cba6237306",
         "fact-85285d52311842bf",
         "fact-422ffdc88a468336",
         "fact-ba6a2c66b2f36377",
         "fact-96fca73090243fe3",
         "fact-2c2d5002ce923b9d",
         "fact-74c6352d54f3167d",
+        "fact-58ff2bf92b82e29d",
+        "fact-7bd2300be0e2c9c0",
+        "fact-5ba550479166b630",
+        "fact-771faddc72704d75",
+        "fact-00ada06e1ae7b580",
+        "fact-6142765927134b95",
+        "fact-a22f9a313dc2e907",
+        "fact-4d55917fa33839bc",
+        "fact-43d3dd47da0e4699",
+        "fact-b11b088eef1f2147",
+        "fact-504aada102766001",
+        "fact-c64b8cd8ad0dd59b",
+        "fact-05120e3c5e4664ca",
+        "fact-e048c5e02a09fffb",
+        "fact-2f1139cba6237306",
         "fact-e0354a7be3b85ee6",
         "fact-647a557589f7feeb",
         "fact-cb38fe21c0a374a6",
@@ -4032,17 +4163,15 @@
         "fact-d66bbb93ee28443b",
         "fact-b68c62fd1365b861",
         "fact-abe8be5c266ead88",
-        "fact-a22f9a313dc2e907",
-        "fact-4d55917fa33839bc",
-        "fact-43d3dd47da0e4699",
+        "fact-37dc70f1f7326fe4",
         "fact-583c1f1455366a11",
         "fact-9e8872b67a19a4b2",
         "fact-3e045e410d3debca",
-        "fact-504aada102766001",
         "fact-6112a4957a296e76",
         "fact-10b01c00de201a34",
-        "fact-75ee7d1800640f97",
+        "fact-e3b08ffb767e98ed",
         "fact-2de0f43b6d00ff6a",
+        "fact-c71cfb8123abbf57",
         "fact-f351366002a37c7d",
         "fact-a2b67a73ba696fd8",
         "fact-5f56ca48dad96135",
@@ -4077,6 +4206,1745 @@
         "fact-771faddc72704d75"
       ],
       "ambiguities": []
+    }
+  ],
+  "episode_chronology": [
+    {
+      "episode_ref": "episode-35da889b3419da",
+      "observations": [
+        {
+          "fact_id": "fact-00ada06e1ae7b580",
+          "category": "disease_status",
+          "term": "newly diagnosed disease",
+          "clinical_bounds": {
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "precision": "year"
+          },
+          "review_position": 1
+        },
+        {
+          "fact_id": "fact-05120e3c5e4664ca",
+          "category": "stages",
+          "term": "Stage IV",
+          "clinical_bounds": {
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "precision": "year"
+          },
+          "review_position": 1
+        },
+        {
+          "fact_id": "fact-43d3dd47da0e4699",
+          "category": "histologies",
+          "term": "epithelial",
+          "clinical_bounds": {
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "precision": "year"
+          },
+          "review_position": 1
+        },
+        {
+          "fact_id": "fact-4d55917fa33839bc",
+          "category": "histologies",
+          "term": "carcinoma",
+          "clinical_bounds": {
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "precision": "year"
+          },
+          "review_position": 1
+        },
+        {
+          "fact_id": "fact-504aada102766001",
+          "category": "metastatic_sites",
+          "term": "bone metastases",
+          "clinical_bounds": {
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "precision": "year"
+          },
+          "review_position": 1
+        },
+        {
+          "fact_id": "fact-58ff2bf92b82e29d",
+          "category": "broad_disease_stage",
+          "term": "advanced stage",
+          "clinical_bounds": {
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "precision": "year"
+          },
+          "review_position": 1
+        },
+        {
+          "fact_id": "fact-5ba550479166b630",
+          "category": "cancers",
+          "term": "Non-Small Cell Lung Cancer",
+          "clinical_bounds": {
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "precision": "year"
+          },
+          "review_position": 1
+        },
+        {
+          "fact_id": "fact-6142765927134b95",
+          "category": "histologic_invasiveness",
+          "term": "invasive",
+          "clinical_bounds": {
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "precision": "year"
+          },
+          "review_position": 1
+        },
+        {
+          "fact_id": "fact-771faddc72704d75",
+          "category": "cancers",
+          "term": "Solid Tumor",
+          "clinical_bounds": {
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "precision": "year"
+          },
+          "review_position": 1
+        },
+        {
+          "fact_id": "fact-7bd2300be0e2c9c0",
+          "category": "cancers",
+          "term": "Lung Cancer",
+          "clinical_bounds": {
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "precision": "year"
+          },
+          "review_position": 1
+        },
+        {
+          "fact_id": "fact-a22f9a313dc2e907",
+          "category": "histologies",
+          "term": "adenocarcinoma",
+          "clinical_bounds": {
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "precision": "year"
+          },
+          "review_position": 1
+        },
+        {
+          "fact_id": "fact-a65f0d00c9927f50",
+          "category": "ajcc_m",
+          "term": "M1",
+          "clinical_bounds": {
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "precision": "year"
+          },
+          "review_position": 1
+        },
+        {
+          "fact_id": "fact-b11b088eef1f2147",
+          "category": "histologies",
+          "term": "non-small cell",
+          "clinical_bounds": {
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "precision": "year"
+          },
+          "review_position": 1
+        },
+        {
+          "fact_id": "fact-c64b8cd8ad0dd59b",
+          "category": "solid_tumor_extent",
+          "term": "distant metastases",
+          "clinical_bounds": {
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "precision": "year"
+          },
+          "review_position": 1
+        },
+        {
+          "fact_id": "fact-2c2d5002ce923b9d",
+          "category": "biomarkers",
+          "term": "No ROS1 rearrangement detected",
+          "clinical_bounds": {
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "precision": "year"
+          },
+          "review_position": 2
+        },
+        {
+          "fact_id": "fact-422ffdc88a468336",
+          "category": "biomarkers",
+          "term": "EGFR exon 19 deletion detected",
+          "clinical_bounds": {
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "precision": "year"
+          },
+          "review_position": 2
+        },
+        {
+          "fact_id": "fact-74c6352d54f3167d",
+          "category": "biomarkers",
+          "term": "PD-L1 value reported",
+          "clinical_bounds": {
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "precision": "year"
+          },
+          "review_position": 2
+        },
+        {
+          "fact_id": "fact-85285d52311842bf",
+          "category": "biomarkers",
+          "term": "EGFR aberration detected",
+          "clinical_bounds": {
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "precision": "year"
+          },
+          "review_position": 2
+        },
+        {
+          "fact_id": "fact-96fca73090243fe3",
+          "category": "biomarkers",
+          "term": "No ALK rearrangement detected",
+          "clinical_bounds": {
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "precision": "year"
+          },
+          "review_position": 2
+        },
+        {
+          "fact_id": "fact-ba6a2c66b2f36377",
+          "category": "biomarkers",
+          "term": "EGFR mutation detected",
+          "clinical_bounds": {
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "precision": "year"
+          },
+          "review_position": 2
+        },
+        {
+          "fact_id": "fact-3516e64ea3dd5734",
+          "category": "therapies",
+          "term": "targeted therapy",
+          "review_position": 3,
+          "on_or_after": {
+            "date": "2024-01-01",
+            "source_fact_id": "fact-c64b8cd8ad0dd59b",
+            "basis": "clinical",
+            "source_precision": "year"
+          }
+        },
+        {
+          "fact_id": "fact-36040ef23773e863",
+          "category": "drug_classes",
+          "term": "EGFR tyrosine kinase inhibitors",
+          "review_position": 3,
+          "on_or_after": {
+            "date": "2024-01-01",
+            "source_fact_id": "fact-c64b8cd8ad0dd59b",
+            "basis": "clinical",
+            "source_precision": "year"
+          }
+        },
+        {
+          "fact_id": "fact-37760c4960876c7a",
+          "category": "therapies",
+          "term": "cancer-directed therapy",
+          "review_position": 3,
+          "on_or_after": {
+            "date": "2024-01-01",
+            "source_fact_id": "fact-c64b8cd8ad0dd59b",
+            "basis": "clinical",
+            "source_precision": "year"
+          }
+        },
+        {
+          "fact_id": "fact-61128a40e35bcefb",
+          "category": "therapies",
+          "term": "cancer-directed therapy",
+          "review_position": 3,
+          "on_or_after": {
+            "date": "2024-01-01",
+            "source_fact_id": "fact-c64b8cd8ad0dd59b",
+            "basis": "clinical",
+            "source_precision": "year"
+          }
+        },
+        {
+          "fact_id": "fact-647a557589f7feeb",
+          "category": "drug_classes",
+          "term": "EGFR inhibitors",
+          "review_position": 3,
+          "on_or_after": {
+            "date": "2024-01-01",
+            "source_fact_id": "fact-c64b8cd8ad0dd59b",
+            "basis": "clinical",
+            "source_precision": "year"
+          }
+        },
+        {
+          "fact_id": "fact-9e8872b67a19a4b2",
+          "category": "lines_of_therapy",
+          "term": "first line",
+          "review_position": 3,
+          "on_or_after": {
+            "date": "2024-01-01",
+            "source_fact_id": "fact-c64b8cd8ad0dd59b",
+            "basis": "clinical",
+            "source_precision": "year"
+          }
+        },
+        {
+          "fact_id": "fact-b68c62fd1365b861",
+          "category": "drugs",
+          "term": "osimertinib",
+          "review_position": 3,
+          "on_or_after": {
+            "date": "2024-01-01",
+            "source_fact_id": "fact-c64b8cd8ad0dd59b",
+            "basis": "clinical",
+            "source_precision": "year"
+          }
+        },
+        {
+          "fact_id": "fact-cb38fe21c0a374a6",
+          "category": "drug_classes",
+          "term": "EGFR inhibitors",
+          "review_position": 3,
+          "on_or_after": {
+            "date": "2024-01-01",
+            "source_fact_id": "fact-c64b8cd8ad0dd59b",
+            "basis": "clinical",
+            "source_precision": "year"
+          }
+        },
+        {
+          "fact_id": "fact-d66bbb93ee28443b",
+          "category": "drug_classes",
+          "term": "tyrosine kinase inhibitors",
+          "review_position": 3,
+          "on_or_after": {
+            "date": "2024-01-01",
+            "source_fact_id": "fact-c64b8cd8ad0dd59b",
+            "basis": "clinical",
+            "source_precision": "year"
+          }
+        },
+        {
+          "fact_id": "fact-f2e8f4f91760f62f",
+          "category": "therapies",
+          "term": "systemic therapy",
+          "review_position": 3,
+          "on_or_after": {
+            "date": "2024-01-01",
+            "source_fact_id": "fact-c64b8cd8ad0dd59b",
+            "basis": "clinical",
+            "source_precision": "year"
+          }
+        },
+        {
+          "fact_id": "fact-f9277dc2d50e4f5b",
+          "category": "therapies",
+          "term": "targeted therapy",
+          "review_position": 3,
+          "on_or_after": {
+            "date": "2024-01-01",
+            "source_fact_id": "fact-c64b8cd8ad0dd59b",
+            "basis": "clinical",
+            "source_precision": "year"
+          }
+        },
+        {
+          "fact_id": "fact-a2b67a73ba696fd8",
+          "category": "therapeutic_response",
+          "term": "partial response",
+          "review_position": 4,
+          "on_or_after": {
+            "date": "2024-01-01",
+            "source_fact_id": "fact-c64b8cd8ad0dd59b",
+            "basis": "clinical",
+            "source_precision": "year"
+          }
+        },
+        {
+          "fact_id": "fact-10b01c00de201a34",
+          "category": "metastatic_sites",
+          "term": "visceral metastases",
+          "review_position": 5,
+          "on_or_after": {
+            "date": "2024-01-01",
+            "source_fact_id": "fact-c64b8cd8ad0dd59b",
+            "basis": "clinical",
+            "source_precision": "year"
+          }
+        },
+        {
+          "fact_id": "fact-2de0f43b6d00ff6a",
+          "category": "solid_tumor_extent",
+          "term": "distant metastases",
+          "review_position": 5,
+          "on_or_after": {
+            "date": "2024-01-01",
+            "source_fact_id": "fact-c64b8cd8ad0dd59b",
+            "basis": "clinical",
+            "source_precision": "year"
+          }
+        },
+        {
+          "fact_id": "fact-2f1139cba6237306",
+          "category": "ajcc_m",
+          "term": "M1",
+          "review_position": 5,
+          "on_or_after": {
+            "date": "2024-01-01",
+            "source_fact_id": "fact-c64b8cd8ad0dd59b",
+            "basis": "clinical",
+            "source_precision": "year"
+          }
+        },
+        {
+          "fact_id": "fact-3e045e410d3debca",
+          "category": "metastatic_sites",
+          "term": "bone metastases",
+          "review_position": 5,
+          "on_or_after": {
+            "date": "2024-01-01",
+            "source_fact_id": "fact-c64b8cd8ad0dd59b",
+            "basis": "clinical",
+            "source_precision": "year"
+          }
+        },
+        {
+          "fact_id": "fact-5f56ca48dad96135",
+          "category": "therapeutic_response",
+          "term": "progressive disease",
+          "review_position": 5,
+          "on_or_after": {
+            "date": "2024-01-01",
+            "source_fact_id": "fact-c64b8cd8ad0dd59b",
+            "basis": "clinical",
+            "source_precision": "year"
+          }
+        },
+        {
+          "fact_id": "fact-6112a4957a296e76",
+          "category": "metastatic_sites",
+          "term": "lung metastases",
+          "review_position": 5,
+          "on_or_after": {
+            "date": "2024-01-01",
+            "source_fact_id": "fact-c64b8cd8ad0dd59b",
+            "basis": "clinical",
+            "source_precision": "year"
+          }
+        },
+        {
+          "fact_id": "fact-c71cfb8123abbf57",
+          "category": "solid_tumor_extent",
+          "term": "distant metastases",
+          "review_position": 5,
+          "on_or_after": {
+            "date": "2024-01-01",
+            "source_fact_id": "fact-c64b8cd8ad0dd59b",
+            "basis": "clinical",
+            "source_precision": "year"
+          }
+        },
+        {
+          "fact_id": "fact-f351366002a37c7d",
+          "category": "stages",
+          "term": "Stage IV",
+          "review_position": 5,
+          "on_or_after": {
+            "date": "2024-01-01",
+            "source_fact_id": "fact-c64b8cd8ad0dd59b",
+            "basis": "clinical",
+            "source_precision": "year"
+          }
+        },
+        {
+          "fact_id": "fact-37dc70f1f7326fe4",
+          "category": "lab_values",
+          "term": "Hb low",
+          "review_position": 6,
+          "on_or_after": {
+            "date": "2024-01-01",
+            "source_fact_id": "fact-c64b8cd8ad0dd59b",
+            "basis": "clinical",
+            "source_precision": "year"
+          }
+        },
+        {
+          "fact_id": "fact-583c1f1455366a11",
+          "category": "lab_values",
+          "term": "LDH high",
+          "review_position": 6,
+          "on_or_after": {
+            "date": "2024-01-01",
+            "source_fact_id": "fact-c64b8cd8ad0dd59b",
+            "basis": "clinical",
+            "source_precision": "year"
+          }
+        },
+        {
+          "fact_id": "fact-e0354a7be3b85ee6",
+          "category": "clinical_conditions",
+          "term": "anemia",
+          "review_position": 6,
+          "on_or_after": {
+            "date": "2024-01-01",
+            "source_fact_id": "fact-c64b8cd8ad0dd59b",
+            "basis": "clinical",
+            "source_precision": "year"
+          }
+        },
+        {
+          "fact_id": "fact-e3b08ffb767e98ed",
+          "category": "performance",
+          "term": "ECOG 1",
+          "review_position": 6,
+          "on_or_after": {
+            "date": "2024-01-01",
+            "source_fact_id": "fact-c64b8cd8ad0dd59b",
+            "basis": "clinical",
+            "source_precision": "year"
+          }
+        }
+      ],
+      "corroboration": [],
+      "order_links": [
+        {
+          "earlier": "fact-00ada06e1ae7b580",
+          "later": "fact-2c2d5002ce923b9d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-00ada06e1ae7b580",
+          "later": "fact-422ffdc88a468336",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-00ada06e1ae7b580",
+          "later": "fact-74c6352d54f3167d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-00ada06e1ae7b580",
+          "later": "fact-85285d52311842bf",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-00ada06e1ae7b580",
+          "later": "fact-96fca73090243fe3",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-00ada06e1ae7b580",
+          "later": "fact-ba6a2c66b2f36377",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-05120e3c5e4664ca",
+          "later": "fact-2c2d5002ce923b9d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-05120e3c5e4664ca",
+          "later": "fact-422ffdc88a468336",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-05120e3c5e4664ca",
+          "later": "fact-74c6352d54f3167d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-05120e3c5e4664ca",
+          "later": "fact-85285d52311842bf",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-05120e3c5e4664ca",
+          "later": "fact-96fca73090243fe3",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-05120e3c5e4664ca",
+          "later": "fact-ba6a2c66b2f36377",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-10b01c00de201a34",
+          "later": "fact-37dc70f1f7326fe4",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-10b01c00de201a34",
+          "later": "fact-583c1f1455366a11",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-10b01c00de201a34",
+          "later": "fact-e0354a7be3b85ee6",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-10b01c00de201a34",
+          "later": "fact-e3b08ffb767e98ed",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-2c2d5002ce923b9d",
+          "later": "fact-3516e64ea3dd5734",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-2c2d5002ce923b9d",
+          "later": "fact-36040ef23773e863",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-2c2d5002ce923b9d",
+          "later": "fact-37760c4960876c7a",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-2c2d5002ce923b9d",
+          "later": "fact-61128a40e35bcefb",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-2c2d5002ce923b9d",
+          "later": "fact-647a557589f7feeb",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-2c2d5002ce923b9d",
+          "later": "fact-9e8872b67a19a4b2",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-2c2d5002ce923b9d",
+          "later": "fact-b68c62fd1365b861",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-2c2d5002ce923b9d",
+          "later": "fact-cb38fe21c0a374a6",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-2c2d5002ce923b9d",
+          "later": "fact-d66bbb93ee28443b",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-2c2d5002ce923b9d",
+          "later": "fact-f2e8f4f91760f62f",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-2c2d5002ce923b9d",
+          "later": "fact-f9277dc2d50e4f5b",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-2de0f43b6d00ff6a",
+          "later": "fact-37dc70f1f7326fe4",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-2de0f43b6d00ff6a",
+          "later": "fact-583c1f1455366a11",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-2de0f43b6d00ff6a",
+          "later": "fact-e0354a7be3b85ee6",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-2de0f43b6d00ff6a",
+          "later": "fact-e3b08ffb767e98ed",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-2f1139cba6237306",
+          "later": "fact-37dc70f1f7326fe4",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-2f1139cba6237306",
+          "later": "fact-583c1f1455366a11",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-2f1139cba6237306",
+          "later": "fact-e0354a7be3b85ee6",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-2f1139cba6237306",
+          "later": "fact-e3b08ffb767e98ed",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-3516e64ea3dd5734",
+          "later": "fact-a2b67a73ba696fd8",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-36040ef23773e863",
+          "later": "fact-a2b67a73ba696fd8",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-37760c4960876c7a",
+          "later": "fact-a2b67a73ba696fd8",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-3e045e410d3debca",
+          "later": "fact-37dc70f1f7326fe4",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-3e045e410d3debca",
+          "later": "fact-583c1f1455366a11",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-3e045e410d3debca",
+          "later": "fact-e0354a7be3b85ee6",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-3e045e410d3debca",
+          "later": "fact-e3b08ffb767e98ed",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-422ffdc88a468336",
+          "later": "fact-3516e64ea3dd5734",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-422ffdc88a468336",
+          "later": "fact-36040ef23773e863",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-422ffdc88a468336",
+          "later": "fact-37760c4960876c7a",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-422ffdc88a468336",
+          "later": "fact-61128a40e35bcefb",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-422ffdc88a468336",
+          "later": "fact-647a557589f7feeb",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-422ffdc88a468336",
+          "later": "fact-9e8872b67a19a4b2",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-422ffdc88a468336",
+          "later": "fact-b68c62fd1365b861",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-422ffdc88a468336",
+          "later": "fact-cb38fe21c0a374a6",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-422ffdc88a468336",
+          "later": "fact-d66bbb93ee28443b",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-422ffdc88a468336",
+          "later": "fact-f2e8f4f91760f62f",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-422ffdc88a468336",
+          "later": "fact-f9277dc2d50e4f5b",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-43d3dd47da0e4699",
+          "later": "fact-2c2d5002ce923b9d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-43d3dd47da0e4699",
+          "later": "fact-422ffdc88a468336",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-43d3dd47da0e4699",
+          "later": "fact-74c6352d54f3167d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-43d3dd47da0e4699",
+          "later": "fact-85285d52311842bf",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-43d3dd47da0e4699",
+          "later": "fact-96fca73090243fe3",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-43d3dd47da0e4699",
+          "later": "fact-ba6a2c66b2f36377",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-4d55917fa33839bc",
+          "later": "fact-2c2d5002ce923b9d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-4d55917fa33839bc",
+          "later": "fact-422ffdc88a468336",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-4d55917fa33839bc",
+          "later": "fact-74c6352d54f3167d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-4d55917fa33839bc",
+          "later": "fact-85285d52311842bf",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-4d55917fa33839bc",
+          "later": "fact-96fca73090243fe3",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-4d55917fa33839bc",
+          "later": "fact-ba6a2c66b2f36377",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-504aada102766001",
+          "later": "fact-2c2d5002ce923b9d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-504aada102766001",
+          "later": "fact-422ffdc88a468336",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-504aada102766001",
+          "later": "fact-74c6352d54f3167d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-504aada102766001",
+          "later": "fact-85285d52311842bf",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-504aada102766001",
+          "later": "fact-96fca73090243fe3",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-504aada102766001",
+          "later": "fact-ba6a2c66b2f36377",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-58ff2bf92b82e29d",
+          "later": "fact-2c2d5002ce923b9d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-58ff2bf92b82e29d",
+          "later": "fact-422ffdc88a468336",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-58ff2bf92b82e29d",
+          "later": "fact-74c6352d54f3167d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-58ff2bf92b82e29d",
+          "later": "fact-85285d52311842bf",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-58ff2bf92b82e29d",
+          "later": "fact-96fca73090243fe3",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-58ff2bf92b82e29d",
+          "later": "fact-ba6a2c66b2f36377",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-5ba550479166b630",
+          "later": "fact-2c2d5002ce923b9d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-5ba550479166b630",
+          "later": "fact-422ffdc88a468336",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-5ba550479166b630",
+          "later": "fact-74c6352d54f3167d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-5ba550479166b630",
+          "later": "fact-85285d52311842bf",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-5ba550479166b630",
+          "later": "fact-96fca73090243fe3",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-5ba550479166b630",
+          "later": "fact-ba6a2c66b2f36377",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-5f56ca48dad96135",
+          "later": "fact-37dc70f1f7326fe4",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-5f56ca48dad96135",
+          "later": "fact-583c1f1455366a11",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-5f56ca48dad96135",
+          "later": "fact-e0354a7be3b85ee6",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-5f56ca48dad96135",
+          "later": "fact-e3b08ffb767e98ed",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-61128a40e35bcefb",
+          "later": "fact-a2b67a73ba696fd8",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-6112a4957a296e76",
+          "later": "fact-37dc70f1f7326fe4",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-6112a4957a296e76",
+          "later": "fact-583c1f1455366a11",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-6112a4957a296e76",
+          "later": "fact-e0354a7be3b85ee6",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-6112a4957a296e76",
+          "later": "fact-e3b08ffb767e98ed",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-6142765927134b95",
+          "later": "fact-2c2d5002ce923b9d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-6142765927134b95",
+          "later": "fact-422ffdc88a468336",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-6142765927134b95",
+          "later": "fact-74c6352d54f3167d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-6142765927134b95",
+          "later": "fact-85285d52311842bf",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-6142765927134b95",
+          "later": "fact-96fca73090243fe3",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-6142765927134b95",
+          "later": "fact-ba6a2c66b2f36377",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-647a557589f7feeb",
+          "later": "fact-a2b67a73ba696fd8",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-74c6352d54f3167d",
+          "later": "fact-3516e64ea3dd5734",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-74c6352d54f3167d",
+          "later": "fact-36040ef23773e863",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-74c6352d54f3167d",
+          "later": "fact-37760c4960876c7a",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-74c6352d54f3167d",
+          "later": "fact-61128a40e35bcefb",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-74c6352d54f3167d",
+          "later": "fact-647a557589f7feeb",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-74c6352d54f3167d",
+          "later": "fact-9e8872b67a19a4b2",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-74c6352d54f3167d",
+          "later": "fact-b68c62fd1365b861",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-74c6352d54f3167d",
+          "later": "fact-cb38fe21c0a374a6",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-74c6352d54f3167d",
+          "later": "fact-d66bbb93ee28443b",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-74c6352d54f3167d",
+          "later": "fact-f2e8f4f91760f62f",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-74c6352d54f3167d",
+          "later": "fact-f9277dc2d50e4f5b",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-771faddc72704d75",
+          "later": "fact-2c2d5002ce923b9d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-771faddc72704d75",
+          "later": "fact-422ffdc88a468336",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-771faddc72704d75",
+          "later": "fact-74c6352d54f3167d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-771faddc72704d75",
+          "later": "fact-85285d52311842bf",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-771faddc72704d75",
+          "later": "fact-96fca73090243fe3",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-771faddc72704d75",
+          "later": "fact-ba6a2c66b2f36377",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-7bd2300be0e2c9c0",
+          "later": "fact-2c2d5002ce923b9d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-7bd2300be0e2c9c0",
+          "later": "fact-422ffdc88a468336",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-7bd2300be0e2c9c0",
+          "later": "fact-74c6352d54f3167d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-7bd2300be0e2c9c0",
+          "later": "fact-85285d52311842bf",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-7bd2300be0e2c9c0",
+          "later": "fact-96fca73090243fe3",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-7bd2300be0e2c9c0",
+          "later": "fact-ba6a2c66b2f36377",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-85285d52311842bf",
+          "later": "fact-3516e64ea3dd5734",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-85285d52311842bf",
+          "later": "fact-36040ef23773e863",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-85285d52311842bf",
+          "later": "fact-37760c4960876c7a",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-85285d52311842bf",
+          "later": "fact-61128a40e35bcefb",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-85285d52311842bf",
+          "later": "fact-647a557589f7feeb",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-85285d52311842bf",
+          "later": "fact-9e8872b67a19a4b2",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-85285d52311842bf",
+          "later": "fact-b68c62fd1365b861",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-85285d52311842bf",
+          "later": "fact-cb38fe21c0a374a6",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-85285d52311842bf",
+          "later": "fact-d66bbb93ee28443b",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-85285d52311842bf",
+          "later": "fact-f2e8f4f91760f62f",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-85285d52311842bf",
+          "later": "fact-f9277dc2d50e4f5b",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-96fca73090243fe3",
+          "later": "fact-3516e64ea3dd5734",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-96fca73090243fe3",
+          "later": "fact-36040ef23773e863",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-96fca73090243fe3",
+          "later": "fact-37760c4960876c7a",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-96fca73090243fe3",
+          "later": "fact-61128a40e35bcefb",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-96fca73090243fe3",
+          "later": "fact-647a557589f7feeb",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-96fca73090243fe3",
+          "later": "fact-9e8872b67a19a4b2",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-96fca73090243fe3",
+          "later": "fact-b68c62fd1365b861",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-96fca73090243fe3",
+          "later": "fact-cb38fe21c0a374a6",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-96fca73090243fe3",
+          "later": "fact-d66bbb93ee28443b",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-96fca73090243fe3",
+          "later": "fact-f2e8f4f91760f62f",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-96fca73090243fe3",
+          "later": "fact-f9277dc2d50e4f5b",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-9e8872b67a19a4b2",
+          "later": "fact-a2b67a73ba696fd8",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-a22f9a313dc2e907",
+          "later": "fact-2c2d5002ce923b9d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-a22f9a313dc2e907",
+          "later": "fact-422ffdc88a468336",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-a22f9a313dc2e907",
+          "later": "fact-74c6352d54f3167d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-a22f9a313dc2e907",
+          "later": "fact-85285d52311842bf",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-a22f9a313dc2e907",
+          "later": "fact-96fca73090243fe3",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-a22f9a313dc2e907",
+          "later": "fact-ba6a2c66b2f36377",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-a2b67a73ba696fd8",
+          "later": "fact-10b01c00de201a34",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-a2b67a73ba696fd8",
+          "later": "fact-2de0f43b6d00ff6a",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-a2b67a73ba696fd8",
+          "later": "fact-2f1139cba6237306",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-a2b67a73ba696fd8",
+          "later": "fact-3e045e410d3debca",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-a2b67a73ba696fd8",
+          "later": "fact-5f56ca48dad96135",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-a2b67a73ba696fd8",
+          "later": "fact-6112a4957a296e76",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-a2b67a73ba696fd8",
+          "later": "fact-c71cfb8123abbf57",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-a2b67a73ba696fd8",
+          "later": "fact-f351366002a37c7d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-a65f0d00c9927f50",
+          "later": "fact-2c2d5002ce923b9d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-a65f0d00c9927f50",
+          "later": "fact-422ffdc88a468336",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-a65f0d00c9927f50",
+          "later": "fact-74c6352d54f3167d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-a65f0d00c9927f50",
+          "later": "fact-85285d52311842bf",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-a65f0d00c9927f50",
+          "later": "fact-96fca73090243fe3",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-a65f0d00c9927f50",
+          "later": "fact-ba6a2c66b2f36377",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-b11b088eef1f2147",
+          "later": "fact-2c2d5002ce923b9d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-b11b088eef1f2147",
+          "later": "fact-422ffdc88a468336",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-b11b088eef1f2147",
+          "later": "fact-74c6352d54f3167d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-b11b088eef1f2147",
+          "later": "fact-85285d52311842bf",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-b11b088eef1f2147",
+          "later": "fact-96fca73090243fe3",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-b11b088eef1f2147",
+          "later": "fact-ba6a2c66b2f36377",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-b68c62fd1365b861",
+          "later": "fact-a2b67a73ba696fd8",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-b68c62fd1365b861",
+          "later": "fact-a2b67a73ba696fd8",
+          "basis": "response_to"
+        },
+        {
+          "earlier": "fact-ba6a2c66b2f36377",
+          "later": "fact-3516e64ea3dd5734",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-ba6a2c66b2f36377",
+          "later": "fact-36040ef23773e863",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-ba6a2c66b2f36377",
+          "later": "fact-37760c4960876c7a",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-ba6a2c66b2f36377",
+          "later": "fact-61128a40e35bcefb",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-ba6a2c66b2f36377",
+          "later": "fact-647a557589f7feeb",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-ba6a2c66b2f36377",
+          "later": "fact-9e8872b67a19a4b2",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-ba6a2c66b2f36377",
+          "later": "fact-b68c62fd1365b861",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-ba6a2c66b2f36377",
+          "later": "fact-cb38fe21c0a374a6",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-ba6a2c66b2f36377",
+          "later": "fact-d66bbb93ee28443b",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-ba6a2c66b2f36377",
+          "later": "fact-f2e8f4f91760f62f",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-ba6a2c66b2f36377",
+          "later": "fact-f9277dc2d50e4f5b",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-c64b8cd8ad0dd59b",
+          "later": "fact-2c2d5002ce923b9d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-c64b8cd8ad0dd59b",
+          "later": "fact-422ffdc88a468336",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-c64b8cd8ad0dd59b",
+          "later": "fact-74c6352d54f3167d",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-c64b8cd8ad0dd59b",
+          "later": "fact-85285d52311842bf",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-c64b8cd8ad0dd59b",
+          "later": "fact-96fca73090243fe3",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-c64b8cd8ad0dd59b",
+          "later": "fact-ba6a2c66b2f36377",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-c71cfb8123abbf57",
+          "later": "fact-37dc70f1f7326fe4",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-c71cfb8123abbf57",
+          "later": "fact-583c1f1455366a11",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-c71cfb8123abbf57",
+          "later": "fact-e0354a7be3b85ee6",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-c71cfb8123abbf57",
+          "later": "fact-e3b08ffb767e98ed",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-cb38fe21c0a374a6",
+          "later": "fact-a2b67a73ba696fd8",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-d66bbb93ee28443b",
+          "later": "fact-a2b67a73ba696fd8",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-f2e8f4f91760f62f",
+          "later": "fact-a2b67a73ba696fd8",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-f351366002a37c7d",
+          "later": "fact-37dc70f1f7326fe4",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-f351366002a37c7d",
+          "later": "fact-583c1f1455366a11",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-f351366002a37c7d",
+          "later": "fact-e0354a7be3b85ee6",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-f351366002a37c7d",
+          "later": "fact-e3b08ffb767e98ed",
+          "basis": "document_sequence"
+        },
+        {
+          "earlier": "fact-f9277dc2d50e4f5b",
+          "later": "fact-a2b67a73ba696fd8",
+          "basis": "document_sequence"
+        }
+      ]
+    }
+  ],
+  "observation_sequences": [
+    {
+      "episode_ref": "episode-35da889b3419da",
+      "category": "ajcc_m",
+      "node": "m1",
+      "axis": "terms",
+      "observations": [
+        {
+          "fact_id": "fact-a65f0d00c9927f50",
+          "term": "M1",
+          "polarity": "positive",
+          "effective": {
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "precision": "year"
+          },
+          "approximate_sequence": 1,
+          "sequence_basis": "episode_chronology"
+        },
+        {
+          "fact_id": "fact-2f1139cba6237306",
+          "term": "M1",
+          "polarity": "positive",
+          "approximate_sequence": 2,
+          "inferred_predecessors": [
+            "fact-a65f0d00c9927f50"
+          ],
+          "sequence_basis": "episode_chronology"
+        }
+      ]
+    },
+    {
+      "episode_ref": "episode-35da889b3419da",
+      "category": "drug_classes",
+      "node": "egfr_inhibitors",
+      "axis": "terms",
+      "observations": [
+        {
+          "fact_id": "fact-647a557589f7feeb",
+          "term": "EGFR inhibitors",
+          "polarity": "positive"
+        },
+        {
+          "fact_id": "fact-cb38fe21c0a374a6",
+          "term": "EGFR inhibitors",
+          "polarity": "positive"
+        }
+      ]
+    },
+    {
+      "episode_ref": "episode-35da889b3419da",
+      "category": "metastatic_sites",
+      "node": "bone_metastases",
+      "axis": "results",
+      "observations": [
+        {
+          "fact_id": "fact-504aada102766001",
+          "term": "bone metastases",
+          "polarity": "positive",
+          "effective": {
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "precision": "year"
+          },
+          "approximate_sequence": 1,
+          "sequence_basis": "episode_chronology"
+        },
+        {
+          "fact_id": "fact-3e045e410d3debca",
+          "term": "bone metastases",
+          "polarity": "positive",
+          "approximate_sequence": 2,
+          "inferred_predecessors": [
+            "fact-504aada102766001"
+          ],
+          "sequence_basis": "episode_chronology"
+        }
+      ]
+    },
+    {
+      "episode_ref": "episode-35da889b3419da",
+      "category": "solid_tumor_extent",
+      "node": "distant_metastases",
+      "axis": "results",
+      "observations": [
+        {
+          "fact_id": "fact-c64b8cd8ad0dd59b",
+          "term": "distant metastases",
+          "polarity": "positive",
+          "effective": {
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "precision": "year"
+          },
+          "approximate_sequence": 1,
+          "sequence_basis": "episode_chronology"
+        },
+        {
+          "fact_id": "fact-2de0f43b6d00ff6a",
+          "term": "distant metastases",
+          "polarity": "positive",
+          "approximate_sequence": 2,
+          "inferred_predecessors": [
+            "fact-c64b8cd8ad0dd59b"
+          ],
+          "sequence_basis": "episode_chronology"
+        },
+        {
+          "fact_id": "fact-c71cfb8123abbf57",
+          "term": "distant metastases",
+          "polarity": "positive",
+          "approximate_sequence": 2,
+          "inferred_predecessors": [
+            "fact-c64b8cd8ad0dd59b"
+          ],
+          "sequence_basis": "episode_chronology"
+        }
+      ]
+    },
+    {
+      "episode_ref": "episode-35da889b3419da",
+      "category": "stages",
+      "node": "stage_iv",
+      "axis": "terms",
+      "observations": [
+        {
+          "fact_id": "fact-05120e3c5e4664ca",
+          "term": "Stage IV",
+          "polarity": "positive",
+          "effective": {
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "precision": "year"
+          },
+          "approximate_sequence": 1,
+          "sequence_basis": "episode_chronology"
+        },
+        {
+          "fact_id": "fact-f351366002a37c7d",
+          "term": "Stage IV",
+          "polarity": "positive",
+          "approximate_sequence": 2,
+          "inferred_predecessors": [
+            "fact-05120e3c5e4664ca"
+          ],
+          "sequence_basis": "episode_chronology"
+        }
+      ]
+    },
+    {
+      "episode_ref": "episode-35da889b3419da",
+      "category": "therapeutic_response",
+      "node": "therapeutic_response",
+      "axis": "results",
+      "observations": [
+        {
+          "fact_id": "fact-a2b67a73ba696fd8",
+          "term": "partial response",
+          "polarity": "positive",
+          "approximate_sequence": 1,
+          "sequence_basis": "episode_chronology"
+        },
+        {
+          "fact_id": "fact-5f56ca48dad96135",
+          "term": "progressive disease",
+          "polarity": "positive",
+          "approximate_sequence": 2,
+          "inferred_predecessors": [
+            "fact-a2b67a73ba696fd8"
+          ],
+          "sequence_basis": "episode_chronology"
+        }
+      ]
+    },
+    {
+      "episode_ref": "episode-35da889b3419da",
+      "category": "therapies",
+      "node": "cancer_directed_therapy",
+      "axis": "terms",
+      "observations": [
+        {
+          "fact_id": "fact-37760c4960876c7a",
+          "term": "cancer-directed therapy",
+          "polarity": "positive"
+        },
+        {
+          "fact_id": "fact-61128a40e35bcefb",
+          "term": "cancer-directed therapy",
+          "polarity": "positive"
+        }
+      ]
+    },
+    {
+      "episode_ref": "episode-35da889b3419da",
+      "category": "therapies",
+      "node": "targeted_therapy",
+      "axis": "terms",
+      "observations": [
+        {
+          "fact_id": "fact-3516e64ea3dd5734",
+          "term": "targeted therapy",
+          "polarity": "positive"
+        },
+        {
+          "fact_id": "fact-f9277dc2d50e4f5b",
+          "term": "targeted therapy",
+          "polarity": "positive"
+        }
+      ]
     }
   ],
   "source_evidence_path": "benchmark/extract/test_08.evidence.json"

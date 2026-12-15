@@ -3,10 +3,12 @@
   "patient_id": "test_05",
   "bundle_path": "textfiles/test_05.txt",
   "input_type": "plain_text",
-  "run_time": "2026-12-11T18:49:55Z",
+  "run_time": "2026-12-14T06:40:33Z",
   "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
   "facts": [
     {
+      "document_sequence": null,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "age",
@@ -71,6 +73,8 @@
       "fact_id": "fact-e95e8c4e20187fc7"
     },
     {
+      "document_sequence": null,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "gender",
@@ -116,6 +120,8 @@
       "fact_id": "fact-f1aad72a5cad4501"
     },
     {
+      "document_sequence": null,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "gender",
@@ -161,92 +167,8 @@
       "fact_id": "fact-f87aae1eb75910c1"
     },
     {
-      "temporal_evidence": [
-        {
-          "kind": "calendar",
-          "role": "assessment",
-          "value": "2023",
-          "start": null,
-          "end": null,
-          "relation": null,
-          "anchor_kind": null,
-          "anchor_evidence": null,
-          "anchor_source_ref": null,
-          "anchor_boundary": null,
-          "offset": null,
-          "approximate": false,
-          "evidence": "stage IIIB\ntriple-negative invasive ductal carcinoma of the left breast diagnosed in\n2023"
-        }
-      ],
-      "polarity": "positive",
-      "group": "ajcc_m",
-      "term": "M0",
-      "date": "2023",
-      "source": "document",
-      "source_key": null,
-      "resource_type": null,
-      "resource_id": null,
-      "evidence": "stage IIIB triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023",
-      "rationale": "The historical stage IIIB breast cancer assessment implies M0 under breast cancer staging; the later metastases are a separate assessment.",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:breast_cancer",
-      "source_concept": null,
-      "source_value": null,
-      "derivation": {
-        "action": "semantic_verification",
-        "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
-        "evidence": "stage IIIB triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023",
-        "reason": "The historical stage IIIB breast cancer assessment implies M0 under breast cancer staging; the later metastases are a separate assessment.",
-        "source_fact_ids": [],
-        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
-      },
-      "establishment": "derived",
-      "validation": "supported",
-      "treatment_status": null,
-      "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
-      "documentation_date": "2026-05-14",
-      "date_evidence": "Doe is a 54-year-old female with a history of stage IIIB triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023.",
-      "temporal_role": "assessment",
-      "source_frame_ref": "frame-eaf57a3d0504eed1c7",
-      "treatment_period": null,
-      "assessment_ref": null,
-      "specimen_ref": null,
-      "course_ref": null,
-      "occurrence_ref": null,
-      "concept_ref": {
-        "category": "ajcc_m",
-        "node": "m0",
-        "axis": "terms",
-        "state": "m0"
-      },
-      "line_number": null,
-      "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-eaf57a3d0504eed1c7"
-        },
-        "frame_binding": {
-          "validation": "supported",
-          "frame_ref": "frame-eaf57a3d0504eed1c7",
-          "basis": "explicit_event",
-          "temporal_role": "assessment"
-        },
-        "validation_method": "semantic_verification",
-        "verified_assessment_dates": [
-          {
-            "kind": "calendar",
-            "role": "assessment",
-            "value": "2023",
-            "approximate": false,
-            "evidence": "stage IIIB\ntriple-negative invasive ductal carcinoma of the left breast diagnosed in\n2023"
-          }
-        ]
-      },
-      "relative_timing": [],
-      "duration": null,
-      "therapy_evidence": null,
-      "fact_id": "fact-03e038ad2ee8bb92"
-    },
-    {
+      "document_sequence": 6,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -273,7 +195,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Recent PET/CT from 05/02/2026 demonstrated multiple FDG-avid hepatic lesions, bilateral pulmonary nodules, mediastinal adenopathy, and osseous metastases involving the thoracic spine.",
-      "rationale": "The PET/CT documents thoracic-spine metastases from breast cancer, establishing clinical distant metastasis (cM1).",
+      "rationale": "The 05/02/2026 PET/CT documents “osseous metastases involving the thoracic spine”; distant metastases in this breast cancer support clinical M1.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -282,7 +204,7 @@
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
         "evidence": "Recent PET/CT from 05/02/2026 demonstrated multiple FDG-avid hepatic lesions, bilateral pulmonary nodules, mediastinal adenopathy, and osseous metastases involving the thoracic spine.",
-        "reason": "The PET/CT documents thoracic-spine metastases from breast cancer, establishing clinical distant metastasis (cM1).",
+        "reason": "The 05/02/2026 PET/CT documents “osseous metastases involving the thoracic spine”; distant metastases in this breast cancer support clinical M1.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -308,7 +230,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-6e41b71126708d7b52"
+          "date": "2026-05-02"
         },
         "frame_binding": {
           "validation": "supported",
@@ -316,16 +238,7 @@
           "basis": "explicit_event",
           "temporal_role": "assessment"
         },
-        "validation_method": "semantic_verification",
-        "verified_assessment_dates": [
-          {
-            "kind": "calendar",
-            "role": "assessment",
-            "value": "2026-05-02",
-            "approximate": false,
-            "evidence": "Recent PET/CT from 05/02/2026 demonstrated multiple FDG-avid hepatic\nlesions, bilateral pulmonary nodules, mediastinal adenopathy, and osseous\nmetastases involving the thoracic spine."
-          }
-        ]
+        "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
@@ -333,6 +246,8 @@
       "fact_id": "fact-347f551b839ae024"
     },
     {
+      "document_sequence": 7,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -359,7 +274,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Liver biopsy performed on 05/08/2026 confirmed metastatic poorly differentiated carcinoma consistent with breast primary.",
-      "rationale": "Biopsy confirmation of metastatic breast carcinoma in the liver establishes pathologically confirmed distant metastasis (pM1).",
+      "rationale": "The “liver biopsy ... confirmed metastatic ... carcinoma consistent with breast primary”; pathological confirmation at a distant site supports pM1.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -368,7 +283,7 @@
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
         "evidence": "Liver biopsy performed on 05/08/2026 confirmed metastatic poorly differentiated carcinoma consistent with breast primary.",
-        "reason": "Biopsy confirmation of metastatic breast carcinoma in the liver establishes pathologically confirmed distant metastasis (pM1).",
+        "reason": "The “liver biopsy ... confirmed metastatic ... carcinoma consistent with breast primary”; pathological confirmation at a distant site supports pM1.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -382,7 +297,7 @@
       "source_frame_ref": "frame-ec5205451858abf752",
       "treatment_period": null,
       "assessment_ref": null,
-      "specimen_ref": null,
+      "specimen_ref": "PlainTextDocument/test_05:PlainTextDocument.text#6006d94cdcb927e9",
       "course_ref": null,
       "occurrence_ref": null,
       "concept_ref": {
@@ -394,7 +309,8 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-ec5205451858abf752"
+          "date": "2026-05-08",
+          "specimen_ref": "liver-biopsy-1"
         },
         "frame_binding": {
           "validation": "supported",
@@ -402,16 +318,7 @@
           "basis": "explicit_event",
           "temporal_role": "assessment"
         },
-        "validation_method": "semantic_verification",
-        "verified_assessment_dates": [
-          {
-            "kind": "calendar",
-            "role": "assessment",
-            "value": "2026-05-08",
-            "approximate": false,
-            "evidence": "Liver biopsy performed on\n05/08/2026 confirmed metastatic poorly differentiated carcinoma consistent\nwith breast primary."
-          }
-        ]
+        "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
@@ -419,10 +326,12 @@
       "fact_id": "fact-8b6e80f28ee1d459"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
-          "role": "diagnosis",
+          "role": "assessment",
           "value": "2023",
           "start": null,
           "end": null,
@@ -433,7 +342,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "triple-negative invasive ductal carcinoma of the left breast diagnosed in\n2023"
+          "evidence": "triple-negative invasive ductal carcinoma of the left breast diagnosed in\n2023."
         }
       ],
       "polarity": "positive",
@@ -444,8 +353,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023",
-      "rationale": "The documented triple-negative breast cancer designation implies ER negativity in the historical cancer assessment.",
+      "evidence": "triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023.",
+      "rationale": "“Triple-negative ... carcinoma of the left breast” entails ER negativity for the historical breast cancer.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -453,8 +362,8 @@
       "derivation": {
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
-        "evidence": "triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023",
-        "reason": "The documented triple-negative breast cancer designation implies ER negativity in the historical cancer assessment.",
+        "evidence": "triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023.",
+        "reason": "“Triple-negative ... carcinoma of the left breast” entails ER negativity for the historical breast cancer.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -480,7 +389,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-eaf57a3d0504eed1c7"
+          "date": "2023"
         },
         "frame_binding": {
           "validation": "supported",
@@ -493,13 +402,15 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-efa228a3572eed95"
+      "fact_id": "fact-b36807c56ab23948"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
-          "role": "diagnosis",
+          "role": "assessment",
           "value": "2023",
           "start": null,
           "end": null,
@@ -510,7 +421,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "triple-negative invasive ductal carcinoma of the left breast diagnosed in\n2023"
+          "evidence": "triple-negative invasive ductal carcinoma of the left breast diagnosed in\n2023."
         }
       ],
       "polarity": "positive",
@@ -521,8 +432,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023",
-      "rationale": "The documented triple-negative breast cancer designation implies PR negativity in the historical cancer assessment.",
+      "evidence": "triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023.",
+      "rationale": "“Triple-negative ... carcinoma of the left breast” entails PR negativity for the historical breast cancer.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -530,8 +441,8 @@
       "derivation": {
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
-        "evidence": "triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023",
-        "reason": "The documented triple-negative breast cancer designation implies PR negativity in the historical cancer assessment.",
+        "evidence": "triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023.",
+        "reason": "“Triple-negative ... carcinoma of the left breast” entails PR negativity for the historical breast cancer.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -557,7 +468,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-eaf57a3d0504eed1c7"
+          "date": "2023"
         },
         "frame_binding": {
           "validation": "supported",
@@ -570,13 +481,15 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-99855c64fd369de6"
+      "fact_id": "fact-5d82e6cf7482b2b2"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
-          "role": "diagnosis",
+          "role": "assessment",
           "value": "2023",
           "start": null,
           "end": null,
@@ -587,7 +500,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "triple-negative invasive ductal carcinoma of the left breast diagnosed in\n2023"
+          "evidence": "triple-negative invasive ductal carcinoma of the left breast diagnosed in\n2023."
         }
       ],
       "polarity": "positive",
@@ -598,8 +511,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023",
-      "rationale": "The documented triple-negative breast cancer designation implies HER2-negative status in the historical cancer assessment.",
+      "evidence": "triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023.",
+      "rationale": "“Triple-negative ... carcinoma of the left breast” entails HER2-negative status for the historical breast cancer.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -607,8 +520,8 @@
       "derivation": {
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
-        "evidence": "triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023",
-        "reason": "The documented triple-negative breast cancer designation implies HER2-negative status in the historical cancer assessment.",
+        "evidence": "triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023.",
+        "reason": "“Triple-negative ... carcinoma of the left breast” entails HER2-negative status for the historical breast cancer.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -634,7 +547,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-eaf57a3d0504eed1c7"
+          "date": "2023"
         },
         "frame_binding": {
           "validation": "supported",
@@ -647,9 +560,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-f5aba6bd455585ef"
+      "fact_id": "fact-34ab408f55f8706e"
     },
     {
+      "document_sequence": 7,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -675,7 +590,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Repeat receptor testing remains ER negative (<1%), PR negative (<1%), and HER2 negative (IHC 0), consistent with metastatic triple-negative breast cancer.",
+      "evidence": "Repeat receptor testing remains ER negative (<1%)",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
@@ -716,9 +631,10 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-23fd6acdb614f06e54"
+          "specimen_ref": "liver-biopsy-1"
         },
         "validation_method": "deterministic_validation",
+        "source_specimen_ref": "PlainTextDocument/test_05:PlainTextDocument.text#e67bbcc2659d9dbf",
         "specimen_binding_basis": "unique_named_biopsy_in_local_scope",
         "specimen_evidence": "Recent PET/CT from 05/02/2026 demonstrated multiple FDG-avid hepatic lesions, bilateral pulmonary nodules, mediastinal adenopathy, and osseous metastases involving the thoracic spine. Liver biopsy performed on 05/08/2026 confirmed metastatic poorly differentiated carcinoma consistent with breast primary. Repeat receptor testing remains ER negative (<1%), PR negative (<1%), and HER2 negative (IHC 0), consistent with metastatic triple-negative breast cancer.",
         "date_basis": "shared_specimen"
@@ -726,9 +642,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-798ced2663ee4590"
+      "fact_id": "fact-83c5e022324e9431"
     },
     {
+      "document_sequence": 7,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -754,7 +672,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Repeat receptor testing remains ER negative (<1%), PR negative (<1%), and HER2 negative (IHC 0), consistent with metastatic triple-negative breast cancer.",
+      "evidence": "PR negative (<1%)",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
@@ -795,9 +713,10 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-23fd6acdb614f06e54"
+          "specimen_ref": "liver-biopsy-1"
         },
         "validation_method": "deterministic_validation",
+        "source_specimen_ref": "PlainTextDocument/test_05:PlainTextDocument.text#e67bbcc2659d9dbf",
         "specimen_binding_basis": "unique_named_biopsy_in_local_scope",
         "specimen_evidence": "Recent PET/CT from 05/02/2026 demonstrated multiple FDG-avid hepatic lesions, bilateral pulmonary nodules, mediastinal adenopathy, and osseous metastases involving the thoracic spine. Liver biopsy performed on 05/08/2026 confirmed metastatic poorly differentiated carcinoma consistent with breast primary. Repeat receptor testing remains ER negative (<1%), PR negative (<1%), and HER2 negative (IHC 0), consistent with metastatic triple-negative breast cancer.",
         "date_basis": "shared_specimen"
@@ -805,9 +724,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-4abbe1d7d62ad0b6"
+      "fact_id": "fact-b7447a632d829879"
     },
     {
+      "document_sequence": 7,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -833,7 +754,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Repeat receptor testing remains ER negative (<1%), PR negative (<1%), and HER2 negative (IHC 0), consistent with metastatic triple-negative breast cancer.",
+      "evidence": "HER2 negative (IHC 0)",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
@@ -854,8 +775,8 @@
       "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
       "documentation_date": "2026-05-14",
       "date_evidence": "Liver biopsy performed on 05/08/2026 confirmed metastatic poorly differentiated carcinoma consistent with breast primary.",
-      "temporal_role": "assessment",
-      "source_frame_ref": "frame-23fd6acdb614f06e54",
+      "temporal_role": null,
+      "source_frame_ref": null,
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": "PlainTextDocument/test_05:PlainTextDocument.text#specimen-2ddcb15d77e8c60c",
@@ -870,19 +791,22 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-23fd6acdb614f06e54"
+          "specimen_ref": "liver-biopsy-1"
         },
         "validation_method": "deterministic_validation",
+        "source_specimen_ref": "PlainTextDocument/test_05:PlainTextDocument.text#e67bbcc2659d9dbf",
         "specimen_binding_basis": "unique_named_biopsy_in_local_scope",
-        "specimen_evidence": "Recent PET/CT from 05/02/2026 demonstrated multiple FDG-avid hepatic lesions, bilateral pulmonary nodules, mediastinal adenopathy, and osseous metastases involving the thoracic spine. Liver biopsy performed on 05/08/2026 confirmed metastatic poorly differentiated carcinoma consistent with breast primary. Repeat receptor testing remains ER negative (<1%), PR negative (<1%), and HER2 negative (IHC 0), consistent with metastatic triple-negative breast cancer.",
+        "specimen_evidence": "Liver biopsy: * Metastatic poorly differentiated carcinoma compatible with breast primary * ER negative * PR negative * HER2 negative (IHC 0) * PD-L1 CPS: 3",
         "date_basis": "shared_specimen"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-31c1d02aea1c0621"
+      "fact_id": "fact-dbac79b94556aa81"
     },
     {
+      "document_sequence": 7,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -909,7 +833,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "HER2 negative (IHC 0)",
-      "rationale": "HER2 IHC 0 establishes the assay score, but without membrane-staining detail it does not distinguish zero expression from HER2-ultralow expression.",
+      "rationale": "“HER2 negative (IHC 0)” establishes the IHC score, but without a membrane-staining description it does not distinguish HER2 expression zero from ultralow.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -929,8 +853,8 @@
       "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
       "documentation_date": "2026-05-14",
       "date_evidence": "Liver biopsy performed on 05/08/2026 confirmed metastatic poorly differentiated carcinoma consistent with breast primary.",
-      "temporal_role": "assessment",
-      "source_frame_ref": "frame-23fd6acdb614f06e54",
+      "temporal_role": null,
+      "source_frame_ref": null,
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": "PlainTextDocument/test_05:PlainTextDocument.text#specimen-2ddcb15d77e8c60c",
@@ -945,9 +869,10 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-23fd6acdb614f06e54"
+          "specimen_ref": "liver-biopsy-1"
         },
         "validation_method": "semantic_verification",
+        "source_specimen_ref": "PlainTextDocument/test_05:PlainTextDocument.text#e67bbcc2659d9dbf",
         "specimen_binding_basis": "unique_named_biopsy_in_local_scope",
         "specimen_evidence": "Liver biopsy: * Metastatic poorly differentiated carcinoma compatible with breast primary * ER negative * PR negative * HER2 negative (IHC 0) * PD-L1 CPS: 3",
         "date_basis": "shared_specimen"
@@ -955,83 +880,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-bf225fa050f728c3"
+      "fact_id": "fact-0823fd5d2699c516"
     },
     {
-      "temporal_evidence": [
-        {
-          "kind": "calendar",
-          "role": "assessment",
-          "value": "2026-05-08",
-          "start": null,
-          "end": null,
-          "relation": null,
-          "anchor_kind": null,
-          "anchor_evidence": null,
-          "anchor_source_ref": null,
-          "anchor_boundary": null,
-          "offset": null,
-          "approximate": false,
-          "evidence": "Liver biopsy performed on 05/08/2026 confirmed metastatic poorly differentiated carcinoma consistent with breast primary."
-        }
-      ],
-      "polarity": "positive",
-      "group": "biomarkers",
-      "term": "HR negative",
-      "date": "2026-05-08",
-      "source": "document",
-      "source_key": null,
-      "resource_type": null,
-      "resource_id": null,
-      "evidence": "Repeat receptor testing remains ER negative (<1%), PR negative (<1%), and HER2 negative (IHC 0), consistent with metastatic triple-negative breast cancer.",
-      "rationale": "Intrinsic meaning of reviewed composition source:triple-negative breast cancer.",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:breast_cancer",
-      "source_concept": null,
-      "source_value": null,
-      "derivation": {
-        "action": "deterministic_validation",
-        "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
-        "evidence": "Repeat receptor testing remains ER negative (<1%), PR negative (<1%), and HER2 negative (IHC 0), consistent with metastatic triple-negative breast cancer.",
-        "reason": "Intrinsic meaning of reviewed composition source:triple-negative breast cancer.",
-        "source_fact_ids": [],
-        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
-      },
-      "establishment": "derived",
-      "validation": "supported",
-      "treatment_status": null,
-      "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
-      "documentation_date": "2026-05-14",
-      "date_evidence": "Liver biopsy performed on 05/08/2026 confirmed metastatic poorly differentiated carcinoma consistent with breast primary.",
-      "temporal_role": "assessment",
-      "source_frame_ref": "frame-23fd6acdb614f06e54",
-      "treatment_period": null,
-      "assessment_ref": null,
-      "specimen_ref": "PlainTextDocument/test_05:PlainTextDocument.text#specimen-2ddcb15d77e8c60c",
-      "course_ref": null,
-      "occurrence_ref": null,
-      "concept_ref": {
-        "category": "biomarkers",
-        "node": "hr",
-        "axis": "results",
-        "state": "negative"
-      },
-      "line_number": null,
-      "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-23fd6acdb614f06e54"
-        },
-        "validation_method": "deterministic_validation",
-        "specimen_binding_basis": "unique_named_biopsy_in_local_scope",
-        "specimen_evidence": "Recent PET/CT from 05/02/2026 demonstrated multiple FDG-avid hepatic lesions, bilateral pulmonary nodules, mediastinal adenopathy, and osseous metastases involving the thoracic spine. Liver biopsy performed on 05/08/2026 confirmed metastatic poorly differentiated carcinoma consistent with breast primary. Repeat receptor testing remains ER negative (<1%), PR negative (<1%), and HER2 negative (IHC 0), consistent with metastatic triple-negative breast cancer.",
-        "date_basis": "shared_specimen"
-      },
-      "relative_timing": [],
-      "duration": null,
-      "therapy_evidence": null,
-      "fact_id": "fact-b48d8648749ebf61"
-    },
-    {
+      "document_sequence": 7,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -1057,7 +910,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Liver biopsy: * Metastatic poorly differentiated carcinoma compatible with breast primary * ER negative * PR negative * HER2 negative (IHC 0) * PD-L1 CPS: 3",
+      "evidence": "PD-L1 CPS: 3",
       "rationale": "Explicit score.pd_l1_cps == 3 satisfies the reviewed interval.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
@@ -1074,7 +927,7 @@
       "derivation": {
         "action": "deterministic_validation",
         "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
-        "evidence": "Liver biopsy: * Metastatic poorly differentiated carcinoma compatible with breast primary * ER negative * PR negative * HER2 negative (IHC 0) * PD-L1 CPS: 3",
+        "evidence": "PD-L1 CPS: 3",
         "reason": "Explicit score.pd_l1_cps == 3 satisfies the reviewed interval.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
@@ -1085,8 +938,8 @@
       "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
       "documentation_date": "2026-05-14",
       "date_evidence": "Liver biopsy performed on 05/08/2026 confirmed metastatic poorly differentiated carcinoma consistent with breast primary.",
-      "temporal_role": null,
-      "source_frame_ref": null,
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-8987f051520aad03d7",
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": "PlainTextDocument/test_05:PlainTextDocument.text#specimen-2ddcb15d77e8c60c",
@@ -1101,10 +954,8 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-8987f051520aad03d7",
-          "specimen_ref": "liver-biopsy"
+          "specimen_ref": "liver-biopsy-1"
         },
-        "rejected_source_frame_ref": "frame-8987f051520aad03d7",
         "validation_method": "deterministic_validation",
         "source_specimen_ref": "PlainTextDocument/test_05:PlainTextDocument.text#40d8cf6c8f2a9ca1",
         "specimen_binding_basis": "unique_named_biopsy_in_local_scope",
@@ -1114,9 +965,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-d2a63ed7c88340c4"
+      "fact_id": "fact-382f297bf533c8cf"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -1131,7 +984,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "stage IIIB\ntriple-negative invasive ductal carcinoma of the left breast diagnosed in\n2023"
+          "evidence": "stage IIIB\ntriple-negative invasive ductal carcinoma of the left breast diagnosed in\n2023."
         }
       ],
       "polarity": "positive",
@@ -1142,8 +995,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "stage IIIB triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023",
-      "rationale": "Stage IIIB breast cancer is a locally advanced form of breast cancer, supporting an advanced broad-stage classification in the 2023 assessment.",
+      "evidence": "stage IIIB triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023.",
+      "rationale": "“Stage IIIB ... carcinoma of the left breast” identifies a locally advanced breast-cancer stage, supporting the advanced broad-stage classification in the 2023 assessment.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -1151,8 +1004,8 @@
       "derivation": {
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
-        "evidence": "stage IIIB triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023",
-        "reason": "Stage IIIB breast cancer is a locally advanced form of breast cancer, supporting an advanced broad-stage classification in the 2023 assessment.",
+        "evidence": "stage IIIB triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023.",
+        "reason": "“Stage IIIB ... carcinoma of the left breast” identifies a locally advanced breast-cancer stage, supporting the advanced broad-stage classification in the 2023 assessment.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -1178,7 +1031,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-eaf57a3d0504eed1c7"
+          "date": "2023"
         },
         "frame_binding": {
           "validation": "supported",
@@ -1186,28 +1039,21 @@
           "basis": "explicit_event",
           "temporal_role": "assessment"
         },
-        "validation_method": "semantic_verification",
-        "verified_assessment_dates": [
-          {
-            "kind": "calendar",
-            "role": "assessment",
-            "value": "2023",
-            "approximate": false,
-            "evidence": "stage IIIB\ntriple-negative invasive ductal carcinoma of the left breast diagnosed in\n2023"
-          }
-        ]
+        "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-91109a651635e364"
+      "fact_id": "fact-4f6b3c7e889c32e6"
     },
     {
+      "document_sequence": 6,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
           "role": "assessment",
-          "value": "2026-05-08",
+          "value": "2026-05-02",
           "start": null,
           "end": null,
           "relation": null,
@@ -1217,19 +1063,19 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "Liver biopsy performed on\n05/08/2026 confirmed metastatic poorly differentiated carcinoma consistent\nwith breast primary."
+          "evidence": "Recent PET/CT from 05/02/2026 demonstrated multiple FDG-avid hepatic\nlesions, bilateral pulmonary nodules, mediastinal adenopathy, and osseous\nmetastases involving the thoracic spine."
         }
       ],
       "polarity": "positive",
       "group": "broad_disease_stage",
       "term": "advanced stage",
-      "date": "2026-05-08",
+      "date": "2026-05-02",
       "source": "document",
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Liver biopsy performed on 05/08/2026 confirmed metastatic poorly differentiated carcinoma consistent with breast primary.",
-      "rationale": "Biopsy-confirmed metastatic breast cancer supports an advanced broad-stage classification at this later assessment.",
+      "evidence": "Recent PET/CT from 05/02/2026 demonstrated multiple FDG-avid hepatic lesions, bilateral pulmonary nodules, mediastinal adenopathy, and osseous metastases involving the thoracic spine.",
+      "rationale": "The PET/CT documents “osseous metastases involving the thoracic spine”; metastatic breast cancer supports an advanced broad-stage assessment.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -1237,8 +1083,8 @@
       "derivation": {
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
-        "evidence": "Liver biopsy performed on 05/08/2026 confirmed metastatic poorly differentiated carcinoma consistent with breast primary.",
-        "reason": "Biopsy-confirmed metastatic breast cancer supports an advanced broad-stage classification at this later assessment.",
+        "evidence": "Recent PET/CT from 05/02/2026 demonstrated multiple FDG-avid hepatic lesions, bilateral pulmonary nodules, mediastinal adenopathy, and osseous metastases involving the thoracic spine.",
+        "reason": "The PET/CT documents “osseous metastases involving the thoracic spine”; metastatic breast cancer supports an advanced broad-stage assessment.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -1247,9 +1093,9 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
       "documentation_date": "2026-05-14",
-      "date_evidence": "Liver biopsy performed on 05/08/2026 confirmed metastatic poorly differentiated carcinoma consistent with breast primary.",
+      "date_evidence": "Recent PET/CT from 05/02/2026 demonstrated multiple FDG-avid hepatic lesions, bilateral pulmonary nodules, mediastinal adenopathy, and osseous metastases involving the thoracic spine.",
       "temporal_role": "assessment",
-      "source_frame_ref": "frame-ec5205451858abf752",
+      "source_frame_ref": "frame-6e41b71126708d7b52",
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -1264,35 +1110,28 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-ec5205451858abf752"
+          "date": "2026-05-02"
         },
         "frame_binding": {
           "validation": "supported",
-          "frame_ref": "frame-ec5205451858abf752",
+          "frame_ref": "frame-6e41b71126708d7b52",
           "basis": "explicit_event",
           "temporal_role": "assessment"
         },
-        "validation_method": "semantic_verification",
-        "verified_assessment_dates": [
-          {
-            "kind": "calendar",
-            "role": "assessment",
-            "value": "2026-05-08",
-            "approximate": false,
-            "evidence": "Liver biopsy performed on\n05/08/2026 confirmed metastatic poorly differentiated carcinoma consistent\nwith breast primary."
-          }
-        ]
+        "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-971bcb7d52aeb5de"
+      "fact_id": "fact-cf183c1d22b7e023"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
-          "role": "diagnosis",
+          "role": "assessment",
           "value": "2023",
           "start": null,
           "end": null,
@@ -1303,7 +1142,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "triple-negative invasive ductal carcinoma of the left breast diagnosed in\n2023"
+          "evidence": "stage IIIB\ntriple-negative invasive ductal carcinoma of the left breast diagnosed in\n2023."
         }
       ],
       "polarity": "positive",
@@ -1314,8 +1153,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023",
-      "rationale": "Invasive ductal carcinoma of the left breast is breast cancer.",
+      "evidence": "stage IIIB triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023.",
+      "rationale": "“Invasive ductal carcinoma of the left breast” identifies breast cancer diagnosed in 2023.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -1343,7 +1182,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-eaf57a3d0504eed1c7"
+          "date": "2023"
         },
         "frame_binding": {
           "validation": "supported",
@@ -1356,13 +1195,15 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-a3fe6d2a7d527626"
+      "fact_id": "fact-112671f67425918f"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
-          "role": "diagnosis",
+          "role": "assessment",
           "value": "2023",
           "start": null,
           "end": null,
@@ -1373,7 +1214,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "triple-negative invasive ductal carcinoma of the left breast diagnosed in\n2023"
+          "evidence": "stage IIIB\ntriple-negative invasive ductal carcinoma of the left breast diagnosed in\n2023."
         }
       ],
       "polarity": "positive",
@@ -1384,8 +1225,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023",
-      "rationale": "The original breast cancer diagnosis in 2023, followed by initial treatment, supports newly diagnosed disease in that historical scope—not in 2026.",
+      "evidence": "stage IIIB triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023.",
+      "rationale": "The breast carcinoma was “diagnosed in 2023,” followed by “Initial treatment”; newly diagnosed describes that initial 2023 diagnosis, not the 2026 status.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -1393,8 +1234,8 @@
       "derivation": {
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
-        "evidence": "triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023",
-        "reason": "The original breast cancer diagnosis in 2023, followed by initial treatment, supports newly diagnosed disease in that historical scope—not in 2026.",
+        "evidence": "stage IIIB triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023.",
+        "reason": "The breast carcinoma was “diagnosed in 2023,” followed by “Initial treatment”; newly diagnosed describes that initial 2023 diagnosis, not the 2026 status.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -1420,7 +1261,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-eaf57a3d0504eed1c7"
+          "date": "2023"
         },
         "frame_binding": {
           "validation": "supported",
@@ -1433,9 +1274,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-5cb431303566cdb9"
+      "fact_id": "fact-6056931712f6bbef"
     },
     {
+      "document_sequence": 9,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "disease_status",
@@ -1446,7 +1289,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Disease recurrence confirmed by biopsy.",
-      "rationale": "The assessment explicitly states that disease recurrence was confirmed by biopsy.",
+      "rationale": "“Disease recurrence confirmed by biopsy” explicitly establishes recurrent disease.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -1474,7 +1317,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-cb756c37a201dc6eb8"
+          "specimen_ref": "liver-biopsy-1"
         },
         "validation_method": "semantic_verification"
       },
@@ -1484,10 +1327,12 @@
       "fact_id": "fact-f64793cf812f81dd"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
-          "role": "diagnosis",
+          "role": "assessment",
           "value": "2023",
           "start": null,
           "end": null,
@@ -1498,7 +1343,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "invasive ductal carcinoma of the left breast diagnosed in\n2023"
+          "evidence": "invasive ductal carcinoma of the left breast diagnosed in\n2023."
         }
       ],
       "polarity": "positive",
@@ -1509,7 +1354,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "invasive ductal carcinoma of the left breast diagnosed in 2023",
+      "evidence": "invasive ductal carcinoma of the left breast diagnosed in 2023.",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
@@ -1538,7 +1383,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-eaf57a3d0504eed1c7"
+          "date": "2023"
         },
         "frame_binding": {
           "validation": "supported",
@@ -1551,14 +1396,32 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-bcfa6fafb9368776"
+      "fact_id": "fact-20974c568b74dc93"
     },
     {
-      "temporal_evidence": [],
+      "document_sequence": 3,
+      "sequence_chunk": null,
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-01",
+          "start": null,
+          "end": null,
+          "relation": null,
+          "anchor_kind": null,
+          "anchor_evidence": null,
+          "anchor_source_ref": null,
+          "anchor_boundary": null,
+          "offset": null,
+          "approximate": false,
+          "evidence": "left modified radical mastectomy with axillary lymph node\ndissection in 01/2024. Surgical pathology demonstrated residual invasive\ndisease measuring 2.8 cm with 4/16 positive lymph nodes."
+        }
+      ],
       "polarity": "positive",
       "group": "histologic_invasiveness",
       "term": "invasive",
-      "date": null,
+      "date": "2024-01",
       "source": "document",
       "source_key": null,
       "resource_type": null,
@@ -1575,11 +1438,11 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
       "documentation_date": "2026-05-14",
-      "date_evidence": "Surgical pathology demonstrated residual invasive\ndisease measuring 2.8 cm with 4/16 positive lymph nodes.",
+      "date_evidence": "left modified radical mastectomy with axillary lymph node\ndissection in 01/2024. Surgical pathology demonstrated residual invasive\ndisease measuring 2.8 cm with 4/16 positive lymph nodes.",
       "temporal_role": "assessment",
       "source_frame_ref": "frame-d2d4a9fc699dc5ecab",
       "treatment_period": null,
-      "assessment_ref": null,
+      "assessment_ref": "PlainTextDocument/test_05:PlainTextDocument.text#ff11fc6a6eba4059",
       "specimen_ref": null,
       "course_ref": null,
       "occurrence_ref": null,
@@ -1592,7 +1455,9 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-d2d4a9fc699dc5ecab"
+          "date": "2024-01",
+          "date_evidence": "left modified radical mastectomy with axillary lymph node\ndissection in 01/2024. Surgical pathology demonstrated residual invasive\ndisease measuring 2.8 cm with 4/16 positive lymph nodes.",
+          "assessment_ref": "surgical-pathology-1"
         },
         "validation_method": "deterministic_validation"
       },
@@ -1602,10 +1467,12 @@
       "fact_id": "fact-54f5435fc1820e85"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
-          "role": "diagnosis",
+          "role": "assessment",
           "value": "2023",
           "start": null,
           "end": null,
@@ -1616,7 +1483,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "invasive ductal carcinoma of the left breast diagnosed in\n2023"
+          "evidence": "invasive ductal carcinoma of the left breast diagnosed in\n2023."
         }
       ],
       "polarity": "positive",
@@ -1627,7 +1494,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "invasive ductal carcinoma of the left breast diagnosed in 2023",
+      "evidence": "invasive ductal carcinoma of the left breast diagnosed in 2023.",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
@@ -1656,7 +1523,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-eaf57a3d0504eed1c7"
+          "date": "2023"
         },
         "frame_binding": {
           "validation": "supported",
@@ -1669,9 +1536,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-1cd9acf5313df7f5"
+      "fact_id": "fact-cd9e34cf13e0f116"
     },
     {
+      "document_sequence": 7,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -1714,7 +1583,7 @@
       "source_frame_ref": "frame-ec5205451858abf752",
       "treatment_period": null,
       "assessment_ref": null,
-      "specimen_ref": null,
+      "specimen_ref": "PlainTextDocument/test_05:PlainTextDocument.text#6006d94cdcb927e9",
       "course_ref": null,
       "occurrence_ref": null,
       "concept_ref": {
@@ -1726,7 +1595,8 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-ec5205451858abf752"
+          "date": "2026-05-08",
+          "specimen_ref": "liver-biopsy-1"
         },
         "frame_binding": {
           "validation": "supported",
@@ -1742,6 +1612,8 @@
       "fact_id": "fact-3e194001543679ad"
     },
     {
+      "document_sequence": 9,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "lab_values",
@@ -1787,9 +1659,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-5e96a1959528f5c02d"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -1798,6 +1668,8 @@
       "fact_id": "fact-f8ea9256d9950b63"
     },
     {
+      "document_sequence": 9,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "lab_values",
@@ -1843,9 +1715,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-5e96a1959528f5c02d"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -1854,6 +1724,8 @@
       "fact_id": "fact-c6713f2bdd8476fb"
     },
     {
+      "document_sequence": 9,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "lab_values",
@@ -1899,9 +1771,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-5e96a1959528f5c02d"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -1910,6 +1780,8 @@
       "fact_id": "fact-4cf77c199f6d4392"
     },
     {
+      "document_sequence": 9,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "lab_values",
@@ -1955,9 +1827,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-5e96a1959528f5c02d"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -1966,6 +1836,8 @@
       "fact_id": "fact-302d3007215af972"
     },
     {
+      "document_sequence": 9,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "lab_values",
@@ -2011,9 +1883,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-5e96a1959528f5c02d"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -2022,6 +1892,8 @@
       "fact_id": "fact-b534d8919cf6fb7e"
     },
     {
+      "document_sequence": 9,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "lab_values",
@@ -2067,9 +1939,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-5e96a1959528f5c02d"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -2078,6 +1948,8 @@
       "fact_id": "fact-fd329d9f03229c66"
     },
     {
+      "document_sequence": 9,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "lab_values",
@@ -2123,9 +1995,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-5e96a1959528f5c02d"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -2134,6 +2004,8 @@
       "fact_id": "fact-67193a257a4629ec"
     },
     {
+      "document_sequence": 9,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "lab_values",
@@ -2179,9 +2051,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-5e96a1959528f5c02d"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -2190,85 +2060,8 @@
       "fact_id": "fact-6380819bdac2d638"
     },
     {
-      "temporal_evidence": [
-        {
-          "kind": "calendar",
-          "role": "assessment",
-          "value": "2026-05-08",
-          "start": null,
-          "end": null,
-          "relation": null,
-          "anchor_kind": null,
-          "anchor_evidence": null,
-          "anchor_source_ref": null,
-          "anchor_boundary": null,
-          "offset": null,
-          "approximate": false,
-          "evidence": "Liver biopsy performed on\n05/08/2026 confirmed metastatic poorly differentiated carcinoma consistent\nwith breast primary."
-        }
-      ],
-      "polarity": "positive",
-      "group": "metastatic_sites",
-      "term": "liver metastases",
-      "date": "2026-05-08",
-      "source": "document",
-      "source_key": null,
-      "resource_type": null,
-      "resource_id": null,
-      "evidence": "Liver biopsy performed on 05/08/2026 confirmed metastatic poorly differentiated carcinoma consistent with breast primary.",
-      "rationale": "The liver biopsy confirmed metastatic carcinoma consistent with the breast primary, establishing liver metastasis.",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:breast_cancer",
-      "source_concept": null,
-      "source_value": null,
-      "derivation": null,
-      "establishment": "direct",
-      "validation": "supported",
-      "treatment_status": null,
-      "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
-      "documentation_date": "2026-05-14",
-      "date_evidence": "Liver biopsy performed on 05/08/2026 confirmed metastatic poorly differentiated carcinoma consistent with breast primary.",
-      "temporal_role": "assessment",
-      "source_frame_ref": "frame-ec5205451858abf752",
-      "treatment_period": null,
-      "assessment_ref": null,
-      "specimen_ref": null,
-      "course_ref": null,
-      "occurrence_ref": null,
-      "concept_ref": {
-        "category": "metastatic_sites",
-        "node": "liver_metastases",
-        "axis": "results",
-        "state": "positive"
-      },
-      "line_number": null,
-      "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-ec5205451858abf752"
-        },
-        "frame_binding": {
-          "validation": "supported",
-          "frame_ref": "frame-ec5205451858abf752",
-          "basis": "explicit_event",
-          "temporal_role": "assessment"
-        },
-        "validation_method": "semantic_verification",
-        "verified_assessment_dates": [
-          {
-            "kind": "calendar",
-            "role": "assessment",
-            "value": "2026-05-08",
-            "approximate": false,
-            "evidence": "Liver biopsy performed on\n05/08/2026 confirmed metastatic poorly differentiated carcinoma consistent\nwith breast primary."
-          }
-        ]
-      },
-      "relative_timing": [],
-      "duration": null,
-      "therapy_evidence": null,
-      "fact_id": "fact-688f765258f69cf1"
-    },
-    {
+      "document_sequence": 6,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -2295,7 +2088,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "PET/CT 05/02/2026: * Multiple hypermetabolic liver lesions * Bilateral pulmonary metastatic nodules",
-      "rationale": "The PET/CT explicitly describes bilateral pulmonary metastatic nodules.",
+      "rationale": "The dated PET/CT explicitly reports “bilateral pulmonary metastatic nodules.”",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -2323,19 +2116,9 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-4b790700daca537ed9"
+          "date": "2026-05-02"
         },
-        "rejected_source_frame_ref": "frame-4b790700daca537ed9",
-        "validation_method": "semantic_verification",
-        "verified_assessment_dates": [
-          {
-            "kind": "calendar",
-            "role": "assessment",
-            "value": "2026-05-02",
-            "approximate": false,
-            "evidence": "PET/CT 05/02/2026:\n\n* Multiple hypermetabolic liver lesions\n* Bilateral pulmonary metastatic nodules"
-          }
-        ]
+        "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
@@ -2343,6 +2126,8 @@
       "fact_id": "fact-5aa02d9f3f63650a"
     },
     {
+      "document_sequence": 6,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -2357,7 +2142,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "PET/CT 05/02/2026:\n\n* Multiple hypermetabolic liver lesions\n* Bilateral pulmonary metastatic nodules\n* Mediastinal adenopathy\n* T7 and T9 osseous metastatic lesions"
+          "evidence": "Recent PET/CT from 05/02/2026 demonstrated multiple FDG-avid hepatic\nlesions, bilateral pulmonary nodules, mediastinal adenopathy, and osseous\nmetastases involving the thoracic spine."
         }
       ],
       "polarity": "positive",
@@ -2368,8 +2153,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "PET/CT 05/02/2026: * Multiple hypermetabolic liver lesions * Bilateral pulmonary metastatic nodules * Mediastinal adenopathy * T7 and T9 osseous metastatic lesions",
-      "rationale": "The PET/CT explicitly describes osseous metastatic lesions at T7 and T9.",
+      "evidence": "Recent PET/CT from 05/02/2026 demonstrated multiple FDG-avid hepatic lesions, bilateral pulmonary nodules, mediastinal adenopathy, and osseous metastases involving the thoracic spine.",
+      "rationale": "“Osseous metastases involving the thoracic spine” establishes bone metastases on the dated PET/CT.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -2380,9 +2165,9 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
       "documentation_date": "2026-05-14",
-      "date_evidence": "PET/CT 05/02/2026:\n\n* Multiple hypermetabolic liver lesions\n* Bilateral pulmonary metastatic nodules\n* Mediastinal adenopathy\n* T7 and T9 osseous metastatic lesions",
-      "temporal_role": null,
-      "source_frame_ref": null,
+      "date_evidence": "Recent PET/CT from 05/02/2026 demonstrated multiple FDG-avid hepatic lesions, bilateral pulmonary nodules, mediastinal adenopathy, and osseous metastases involving the thoracic spine.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-6e41b71126708d7b52",
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -2397,26 +2182,104 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-4b790700daca537ed9"
+          "date": "2026-05-02"
         },
-        "rejected_source_frame_ref": "frame-4b790700daca537ed9",
-        "validation_method": "semantic_verification",
-        "verified_assessment_dates": [
-          {
-            "kind": "calendar",
-            "role": "assessment",
-            "value": "2026-05-02",
-            "approximate": false,
-            "evidence": "PET/CT 05/02/2026:\n\n* Multiple hypermetabolic liver lesions\n* Bilateral pulmonary metastatic nodules\n* Mediastinal adenopathy\n* T7 and T9 osseous metastatic lesions"
-          }
-        ]
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-6e41b71126708d7b52",
+          "basis": "explicit_event",
+          "temporal_role": "assessment"
+        },
+        "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-dd7b242cf25e7e4e"
+      "fact_id": "fact-5077a028cbe644e0"
     },
     {
+      "document_sequence": 7,
+      "sequence_chunk": null,
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2026-05-08",
+          "start": null,
+          "end": null,
+          "relation": null,
+          "anchor_kind": null,
+          "anchor_evidence": null,
+          "anchor_source_ref": null,
+          "anchor_boundary": null,
+          "offset": null,
+          "approximate": false,
+          "evidence": "Liver biopsy performed on\n05/08/2026 confirmed metastatic poorly differentiated carcinoma consistent\nwith breast primary."
+        }
+      ],
+      "polarity": "positive",
+      "group": "metastatic_sites",
+      "term": "liver metastases",
+      "date": "2026-05-08",
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "Liver biopsy performed on 05/08/2026 confirmed metastatic poorly differentiated carcinoma consistent with breast primary.",
+      "rationale": "The “liver biopsy ... confirmed metastatic ... carcinoma consistent with breast primary”; metastatic breast carcinoma in liver establishes liver metastasis.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:breast_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
+        "evidence": "Liver biopsy performed on 05/08/2026 confirmed metastatic poorly differentiated carcinoma consistent with breast primary.",
+        "reason": "The “liver biopsy ... confirmed metastatic ... carcinoma consistent with breast primary”; metastatic breast carcinoma in liver establishes liver metastasis.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
+      "documentation_date": "2026-05-14",
+      "date_evidence": "Liver biopsy performed on 05/08/2026 confirmed metastatic poorly differentiated carcinoma consistent with breast primary.",
+      "temporal_role": "assessment",
+      "source_frame_ref": "frame-ec5205451858abf752",
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": "PlainTextDocument/test_05:PlainTextDocument.text#6006d94cdcb927e9",
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "metastatic_sites",
+        "node": "liver_metastases",
+        "axis": "results",
+        "state": "positive"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {
+          "date": "2026-05-08",
+          "specimen_ref": "liver-biopsy-1"
+        },
+        "frame_binding": {
+          "validation": "supported",
+          "frame_ref": "frame-ec5205451858abf752",
+          "basis": "explicit_event",
+          "temporal_role": "assessment"
+        },
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-688f765258f69cf1"
+    },
+    {
+      "document_sequence": 8,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -2443,13 +2306,20 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "MRI brain 05/10/2026: * No intracranial metastatic disease",
-      "rationale": "The brain MRI reports no intracranial metastatic disease.",
+      "rationale": "The 05/10/2026 brain MRI reports “No intracranial metastatic disease,” which excludes brain metastases at that assessment.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
       "source_value": null,
-      "derivation": null,
-      "establishment": "direct",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
+        "evidence": "MRI brain 05/10/2026: * No intracranial metastatic disease",
+        "reason": "The 05/10/2026 brain MRI reports “No intracranial metastatic disease,” which excludes brain metastases at that assessment.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
       "validation": "supported",
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
@@ -2470,17 +2340,10 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {},
-        "validation_method": "semantic_verification",
-        "verified_assessment_dates": [
-          {
-            "kind": "calendar",
-            "role": "assessment",
-            "value": "2026-05-10",
-            "approximate": false,
-            "evidence": "MRI brain 05/10/2026:\n\n* No intracranial metastatic disease"
-          }
-        ]
+        "proposed_temporal": {
+          "date": "2026-05-10"
+        },
+        "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
@@ -2488,6 +2351,8 @@
       "fact_id": "fact-cd8be3239a0cde94"
     },
     {
+      "document_sequence": 9,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "organ_function",
@@ -2497,7 +2362,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "* Hypertension",
+      "evidence": "Hypertension",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
@@ -2509,7 +2374,7 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
       "documentation_date": "2026-05-14",
-      "date_evidence": "* Hypertension",
+      "date_evidence": "Hypertension",
       "temporal_role": "assessment",
       "source_frame_ref": "frame-2994462d6cdc2e277b",
       "treatment_period": null,
@@ -2525,17 +2390,17 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-2994462d6cdc2e277b"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-e522195be1ae7b65"
+      "fact_id": "fact-fadfe6b42953f855"
     },
     {
+      "document_sequence": 9,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "performance",
@@ -2546,7 +2411,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "ECOG performance status currently 1.",
-      "rationale": "ECOG performance status is explicitly stated as currently 1; 'currently' anchors the assessment to the dated visit.",
+      "rationale": "“ECOG performance status currently 1” states the score; “currently” anchors this assessment to the dated service visit.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -2581,9 +2446,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-1928fd921ffd4753e8"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -2592,17 +2455,35 @@
       "fact_id": "fact-09691faeea9e1117"
     },
     {
-      "temporal_evidence": [],
+      "document_sequence": 3,
+      "sequence_chunk": null,
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-01",
+          "start": null,
+          "end": null,
+          "relation": null,
+          "anchor_kind": null,
+          "anchor_evidence": null,
+          "anchor_source_ref": null,
+          "anchor_boundary": null,
+          "offset": null,
+          "approximate": false,
+          "evidence": "left modified radical mastectomy with axillary lymph node\ndissection in 01/2024. Surgical pathology demonstrated residual invasive\ndisease measuring 2.8 cm with 4/16 positive lymph nodes."
+        }
+      ],
       "polarity": "positive",
       "group": "residual_disease",
       "term": "residual disease",
-      "date": null,
+      "date": "2024-01",
       "source": "document",
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
       "evidence": "Surgical pathology demonstrated residual invasive disease measuring 2.8 cm with 4/16 positive lymph nodes.",
-      "rationale": "Surgical pathology explicitly found residual invasive disease after neoadjuvant treatment. The later disease-free interval does not negate this earlier finding.",
+      "rationale": "After neoadjuvant treatment, surgical pathology explicitly demonstrated “residual invasive disease.” The assessment pertains to the January 2024 resection.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -2613,11 +2494,11 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
       "documentation_date": "2026-05-14",
-      "date_evidence": "Surgical pathology demonstrated residual invasive\ndisease measuring 2.8 cm with 4/16 positive lymph nodes.",
+      "date_evidence": "left modified radical mastectomy with axillary lymph node\ndissection in 01/2024. Surgical pathology demonstrated residual invasive\ndisease measuring 2.8 cm with 4/16 positive lymph nodes.",
       "temporal_role": "assessment",
       "source_frame_ref": "frame-d2d4a9fc699dc5ecab",
       "treatment_period": null,
-      "assessment_ref": null,
+      "assessment_ref": "PlainTextDocument/test_05:PlainTextDocument.text#ff11fc6a6eba4059",
       "specimen_ref": null,
       "course_ref": null,
       "occurrence_ref": null,
@@ -2630,7 +2511,9 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-d2d4a9fc699dc5ecab"
+          "date": "2024-01",
+          "date_evidence": "left modified radical mastectomy with axillary lymph node\ndissection in 01/2024. Surgical pathology demonstrated residual invasive\ndisease measuring 2.8 cm with 4/16 positive lymph nodes.",
+          "assessment_ref": "surgical-pathology-1"
         },
         "validation_method": "semantic_verification"
       },
@@ -2640,6 +2523,8 @@
       "fact_id": "fact-3ad18e0e867b9bdb"
     },
     {
+      "document_sequence": 5,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "relative",
@@ -2649,11 +2534,11 @@
           "end": null,
           "relation": "until",
           "anchor_kind": "event",
-          "anchor_evidence": "when she began developing persistent dry cough, fatigue, right\nupper quadrant discomfort, and unintentional weight loss of approximately 6\nkg",
-          "anchor_source_ref": null,
-          "anchor_boundary": "occurrence",
+          "anchor_evidence": "when she began developing persistent dry cough, fatigue, right\nupper quadrant discomfort, and unintentional weight loss of approximately 6\nkg.",
+          "anchor_source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
+          "anchor_boundary": "start",
           "offset": null,
-          "approximate": true,
+          "approximate": false,
           "evidence": "The patient remained without evidence of disease until approximately 3\nmonths ago when she began developing persistent dry cough, fatigue, right\nupper quadrant discomfort, and unintentional weight loss of approximately 6\nkg."
         }
       ],
@@ -2693,9 +2578,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-8ce86957e10177233f"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -2704,6 +2587,8 @@
       "fact_id": "fact-630a940cecbd77fb"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -2718,7 +2603,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "stage IIIB\ntriple-negative invasive ductal carcinoma of the left breast diagnosed in\n2023"
+          "evidence": "stage IIIB\ntriple-negative invasive ductal carcinoma of the left breast diagnosed in\n2023."
         }
       ],
       "polarity": "positive",
@@ -2729,8 +2614,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "stage IIIB triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023",
-      "rationale": "Historical stage IIIB breast cancer supports locally advanced breast disease at that assessment, without assigning the later metastatic extent to 2023.",
+      "evidence": "stage IIIB triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023.",
+      "rationale": "“Stage IIIB ... carcinoma of the left breast” denotes locally advanced breast cancer in the historical 2023 assessment.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -2738,8 +2623,8 @@
       "derivation": {
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
-        "evidence": "stage IIIB triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023",
-        "reason": "Historical stage IIIB breast cancer supports locally advanced breast disease at that assessment, without assigning the later metastatic extent to 2023.",
+        "evidence": "stage IIIB triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023.",
+        "reason": "“Stage IIIB ... carcinoma of the left breast” denotes locally advanced breast cancer in the historical 2023 assessment.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -2765,7 +2650,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-eaf57a3d0504eed1c7"
+          "date": "2023"
         },
         "frame_binding": {
           "validation": "supported",
@@ -2773,109 +2658,16 @@
           "basis": "explicit_event",
           "temporal_role": "assessment"
         },
-        "validation_method": "semantic_verification",
-        "verified_assessment_dates": [
-          {
-            "kind": "calendar",
-            "role": "assessment",
-            "value": "2023",
-            "approximate": false,
-            "evidence": "stage IIIB\ntriple-negative invasive ductal carcinoma of the left breast diagnosed in\n2023"
-          }
-        ]
+        "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-b142086ab76454bf"
+      "fact_id": "fact-3a4116b4bb733d0c"
     },
     {
-      "temporal_evidence": [
-        {
-          "kind": "calendar",
-          "role": "assessment",
-          "value": "2023",
-          "start": null,
-          "end": null,
-          "relation": null,
-          "anchor_kind": null,
-          "anchor_evidence": null,
-          "anchor_source_ref": null,
-          "anchor_boundary": null,
-          "offset": null,
-          "approximate": false,
-          "evidence": "stage IIIB\ntriple-negative invasive ductal carcinoma of the left breast diagnosed in\n2023"
-        }
-      ],
-      "polarity": "positive",
-      "group": "solid_tumor_extent",
-      "term": "no distant metastases",
-      "date": "2023",
-      "source": "document",
-      "source_key": null,
-      "resource_type": null,
-      "resource_id": null,
-      "evidence": "stage IIIB triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023",
-      "rationale": "Stage IIIB breast cancer requires absence of distant metastases in that historical staging assessment; later metastases do not change it.",
-      "confidence": 1.0,
-      "cancer_context_ref": "cancer:breast_cancer",
-      "source_concept": null,
-      "source_value": null,
-      "derivation": {
-        "action": "semantic_verification",
-        "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
-        "evidence": "stage IIIB triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023",
-        "reason": "Stage IIIB breast cancer requires absence of distant metastases in that historical staging assessment; later metastases do not change it.",
-        "source_fact_ids": [],
-        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
-      },
-      "establishment": "derived",
-      "validation": "supported",
-      "treatment_status": null,
-      "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
-      "documentation_date": "2026-05-14",
-      "date_evidence": "Doe is a 54-year-old female with a history of stage IIIB triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023.",
-      "temporal_role": "assessment",
-      "source_frame_ref": "frame-eaf57a3d0504eed1c7",
-      "treatment_period": null,
-      "assessment_ref": null,
-      "specimen_ref": null,
-      "course_ref": null,
-      "occurrence_ref": null,
-      "concept_ref": {
-        "category": "solid_tumor_extent",
-        "node": "distant_metastases",
-        "axis": "results",
-        "state": "negative"
-      },
-      "line_number": null,
-      "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-eaf57a3d0504eed1c7"
-        },
-        "frame_binding": {
-          "validation": "supported",
-          "frame_ref": "frame-eaf57a3d0504eed1c7",
-          "basis": "explicit_event",
-          "temporal_role": "assessment"
-        },
-        "validation_method": "semantic_verification",
-        "verified_assessment_dates": [
-          {
-            "kind": "calendar",
-            "role": "assessment",
-            "value": "2023",
-            "approximate": false,
-            "evidence": "stage IIIB\ntriple-negative invasive ductal carcinoma of the left breast diagnosed in\n2023"
-          }
-        ]
-      },
-      "relative_timing": [],
-      "duration": null,
-      "therapy_evidence": null,
-      "fact_id": "fact-ed7ecf1f983a59b2"
-    },
-    {
+      "document_sequence": 3,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -2902,7 +2694,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "left modified radical mastectomy with axillary lymph node dissection in 01/2024. Surgical pathology demonstrated residual invasive disease measuring 2.8 cm with 4/16 positive lymph nodes.",
-      "rationale": "Surgical pathology found 4 of 16 positive nodes after axillary dissection; axillary nodes are regional nodes for breast cancer. The finding is tied to the January 2024 surgery.",
+      "rationale": "The January 2024 “axillary lymph node dissection” pathology found “4/16 positive lymph nodes”; axillary nodes are regional for breast cancer.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -2911,7 +2703,7 @@
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
         "evidence": "left modified radical mastectomy with axillary lymph node dissection in 01/2024. Surgical pathology demonstrated residual invasive disease measuring 2.8 cm with 4/16 positive lymph nodes.",
-        "reason": "Surgical pathology found 4 of 16 positive nodes after axillary dissection; axillary nodes are regional nodes for breast cancer. The finding is tied to the January 2024 surgery.",
+        "reason": "The January 2024 “axillary lymph node dissection” pathology found “4/16 positive lymph nodes”; axillary nodes are regional for breast cancer.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -2924,7 +2716,7 @@
       "temporal_role": null,
       "source_frame_ref": null,
       "treatment_period": null,
-      "assessment_ref": null,
+      "assessment_ref": "PlainTextDocument/test_05:PlainTextDocument.text#a61562b10ee7e3f9",
       "specimen_ref": null,
       "course_ref": null,
       "occurrence_ref": null,
@@ -2936,7 +2728,10 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {},
+        "proposed_temporal": {
+          "date": "2024-01",
+          "assessment_ref": "surgical-pathology-1"
+        },
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -2945,6 +2740,8 @@
       "fact_id": "fact-002230a3bfcdd2c2"
     },
     {
+      "document_sequence": 6,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -2971,7 +2768,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Recent PET/CT from 05/02/2026 demonstrated multiple FDG-avid hepatic lesions, bilateral pulmonary nodules, mediastinal adenopathy, and osseous metastases involving the thoracic spine.",
-      "rationale": "PET/CT-documented thoracic-spine metastases in breast cancer establish distant metastatic disease.",
+      "rationale": "“Osseous metastases involving the thoracic spine” in this breast-cancer assessment establish distant metastatic disease.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -2980,7 +2777,7 @@
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
         "evidence": "Recent PET/CT from 05/02/2026 demonstrated multiple FDG-avid hepatic lesions, bilateral pulmonary nodules, mediastinal adenopathy, and osseous metastases involving the thoracic spine.",
-        "reason": "PET/CT-documented thoracic-spine metastases in breast cancer establish distant metastatic disease.",
+        "reason": "“Osseous metastases involving the thoracic spine” in this breast-cancer assessment establish distant metastatic disease.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -3006,7 +2803,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-6e41b71126708d7b52"
+          "date": "2026-05-02"
         },
         "frame_binding": {
           "validation": "supported",
@@ -3014,16 +2811,7 @@
           "basis": "explicit_event",
           "temporal_role": "assessment"
         },
-        "validation_method": "semantic_verification",
-        "verified_assessment_dates": [
-          {
-            "kind": "calendar",
-            "role": "assessment",
-            "value": "2026-05-02",
-            "approximate": false,
-            "evidence": "Recent PET/CT from 05/02/2026 demonstrated multiple FDG-avid hepatic\nlesions, bilateral pulmonary nodules, mediastinal adenopathy, and osseous\nmetastases involving the thoracic spine."
-          }
-        ]
+        "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
@@ -3031,6 +2819,8 @@
       "fact_id": "fact-61de3793e5581412"
     },
     {
+      "document_sequence": 9,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "solid_tumor_extent",
@@ -3041,7 +2831,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "metastatic triple-negative breast cancer involving liver, lungs, mediastinal nodes, and bone",
-      "rationale": "The assessment describes metastatic breast cancer involving mediastinal nodes; mediastinal nodes are nonregional for this breast primary.",
+      "rationale": "The assessment says metastatic breast cancer is “involving ... mediastinal nodes”; mediastinal nodes are distant, not regional, nodes for breast cancer.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -3050,7 +2840,7 @@
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
         "evidence": "metastatic triple-negative breast cancer involving liver, lungs, mediastinal nodes, and bone",
-        "reason": "The assessment describes metastatic breast cancer involving mediastinal nodes; mediastinal nodes are nonregional for this breast primary.",
+        "reason": "The assessment says metastatic breast cancer is “involving ... mediastinal nodes”; mediastinal nodes are distant, not regional, nodes for breast cancer.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -3075,9 +2865,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-bec9b125f905ee27a5"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -3086,6 +2874,8 @@
       "fact_id": "fact-682d0f9d75f09dce"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -3100,7 +2890,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "stage IIIB\ntriple-negative invasive ductal carcinoma of the left breast diagnosed in\n2023"
+          "evidence": "stage IIIB\ntriple-negative invasive ductal carcinoma of the left breast diagnosed in\n2023."
         }
       ],
       "polarity": "positive",
@@ -3111,7 +2901,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "stage IIIB triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023",
+      "evidence": "stage IIIB triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023.",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
@@ -3140,7 +2930,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-eaf57a3d0504eed1c7"
+          "date": "2023"
         },
         "frame_binding": {
           "validation": "supported",
@@ -3153,9 +2943,11 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-131ece795d1601c7"
+      "fact_id": "fact-441ebfee0c87d83b"
     },
     {
+      "document_sequence": 7,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -3182,7 +2974,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Liver biopsy performed on 05/08/2026 confirmed metastatic poorly differentiated carcinoma consistent with breast primary.",
-      "rationale": "Biopsy-confirmed breast cancer metastasis in the liver supports Stage IV breast cancer at the later assessment, distinct from the historical stage IIIB.",
+      "rationale": "The 05/08/2026 “liver biopsy ... confirmed metastatic ... carcinoma consistent with breast primary”; distant metastatic breast cancer supports Stage IV in this later scope.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -3191,7 +2983,7 @@
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
         "evidence": "Liver biopsy performed on 05/08/2026 confirmed metastatic poorly differentiated carcinoma consistent with breast primary.",
-        "reason": "Biopsy-confirmed breast cancer metastasis in the liver supports Stage IV breast cancer at the later assessment, distinct from the historical stage IIIB.",
+        "reason": "The 05/08/2026 “liver biopsy ... confirmed metastatic ... carcinoma consistent with breast primary”; distant metastatic breast cancer supports Stage IV in this later scope.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -3205,7 +2997,7 @@
       "source_frame_ref": "frame-ec5205451858abf752",
       "treatment_period": null,
       "assessment_ref": null,
-      "specimen_ref": null,
+      "specimen_ref": "PlainTextDocument/test_05:PlainTextDocument.text#6006d94cdcb927e9",
       "course_ref": null,
       "occurrence_ref": null,
       "concept_ref": {
@@ -3217,7 +3009,8 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-ec5205451858abf752"
+          "date": "2026-05-08",
+          "specimen_ref": "liver-biopsy-1"
         },
         "frame_binding": {
           "validation": "supported",
@@ -3225,16 +3018,7 @@
           "basis": "explicit_event",
           "temporal_role": "assessment"
         },
-        "validation_method": "semantic_verification",
-        "verified_assessment_dates": [
-          {
-            "kind": "calendar",
-            "role": "assessment",
-            "value": "2026-05-08",
-            "approximate": false,
-            "evidence": "Liver biopsy performed on\n05/08/2026 confirmed metastatic poorly differentiated carcinoma consistent\nwith breast primary."
-          }
-        ]
+        "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
@@ -3242,7 +3026,25 @@
       "fact_id": "fact-cba31b3b90f84ef8"
     },
     {
-      "temporal_evidence": [],
+      "document_sequence": 9,
+      "sequence_chunk": null,
+      "temporal_evidence": [
+        {
+          "kind": "relative",
+          "role": "assessment",
+          "value": null,
+          "start": null,
+          "end": null,
+          "relation": "after",
+          "anchor_kind": "event",
+          "anchor_evidence": "prior anthracycline-, taxane-, and\ncapecitabine-based treatment",
+          "anchor_source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
+          "anchor_boundary": "occurrence",
+          "offset": null,
+          "approximate": false,
+          "evidence": "after progression following prior anthracycline-, taxane-, and\ncapecitabine-based treatment."
+        }
+      ],
       "polarity": "positive",
       "group": "therapeutic_response",
       "term": "progressive disease",
@@ -3252,7 +3054,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "after progression following prior anthracycline-, taxane-, and capecitabine-based treatment.",
-      "rationale": "Progression following prior breast cancer treatment is explicitly documented and supports progressive disease.",
+      "rationale": "The note explicitly describes “progression following prior ... treatment,” establishing progressive disease without specifying its event date.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -3288,6 +3090,8 @@
       "fact_id": "fact-768b5aee06d4e762"
     },
     {
+      "document_sequence": 2,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "treatment_setting",
@@ -3325,9 +3129,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-100388b7b3f1c6ffff"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -3336,10 +3138,12 @@
       "fact_id": "fact-92cf4237b6307063"
     },
     {
+      "document_sequence": 4,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
-          "role": "treatment_end",
+          "role": "assessment",
           "value": "2024-04",
           "start": null,
           "end": null,
@@ -3356,7 +3160,7 @@
       "polarity": "positive",
       "group": "treatment_setting",
       "term": "adjuvant setting",
-      "date": null,
+      "date": "2024-04",
       "source": "document",
       "source_key": null,
       "resource_type": null,
@@ -3376,13 +3180,7 @@
       "date_evidence": "subsequently completed adjuvant radiation therapy to the chest wall and regional lymphatics in 04/2024",
       "temporal_role": "therapy_occurrence",
       "source_frame_ref": "frame-eccaca39bd85d49b26",
-      "treatment_period": {
-        "start": null,
-        "end": "2024-04-30",
-        "precision": "unknown",
-        "start_date": null,
-        "end_date": "2024-04"
-      },
+      "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
       "course_ref": null,
@@ -3396,7 +3194,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-eccaca39bd85d49b26"
+          "date": "2024-04"
         },
         "frame_binding": {
           "validation": "supported",
@@ -3412,6 +3210,8 @@
       "fact_id": "fact-e7c8e97505e522fc"
     },
     {
+      "document_sequence": 4,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "treatment_setting",
@@ -3449,9 +3249,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-2fead6e5e81e5c06f2"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -3460,6 +3258,8 @@
       "fact_id": "fact-3db5aed8a58347e3"
     },
     {
+      "document_sequence": 4,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "drugs",
@@ -3497,9 +3297,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-2fead6e5e81e5c06f2"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -3508,6 +3306,8 @@
       "fact_id": "fact-c62da01485aca7b2"
     },
     {
+      "document_sequence": 2,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "drug_classes",
@@ -3517,7 +3317,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "prior anthracycline-, taxane-, and capecitabine-based treatment.",
+      "evidence": "after progression following prior anthracycline-, taxane-, and capecitabine-based treatment.",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
@@ -3529,9 +3329,9 @@
       "treatment_status": "received",
       "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
       "documentation_date": "2026-05-14",
-      "date_evidence": "prior anthracycline-, taxane-, and\ncapecitabine-based treatment.",
+      "date_evidence": "after progression following prior anthracycline-, taxane-, and\ncapecitabine-based treatment.",
       "temporal_role": "unknown",
-      "source_frame_ref": "frame-09c3f3f29ba7a52994",
+      "source_frame_ref": null,
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -3545,17 +3345,17 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-09c3f3f29ba7a52994"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-30cb9f3847c991ce"
+      "fact_id": "fact-83f67926431c69c4"
     },
     {
+      "document_sequence": 2,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "drug_classes",
@@ -3565,7 +3365,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "prior anthracycline-, taxane-, and capecitabine-based treatment.",
+      "evidence": "after progression following prior anthracycline-, taxane-, and capecitabine-based treatment.",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
@@ -3577,9 +3377,9 @@
       "treatment_status": "received",
       "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
       "documentation_date": "2026-05-14",
-      "date_evidence": "prior anthracycline-, taxane-, and\ncapecitabine-based treatment.",
+      "date_evidence": "after progression following prior anthracycline-, taxane-, and\ncapecitabine-based treatment.",
       "temporal_role": "unknown",
-      "source_frame_ref": "frame-09c3f3f29ba7a52994",
+      "source_frame_ref": null,
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -3593,17 +3393,17 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-09c3f3f29ba7a52994"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-9510212e89ad2ffb"
+      "fact_id": "fact-eabca76e40545d13"
     },
     {
+      "document_sequence": 2,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "regimens",
@@ -3613,8 +3413,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Initial treatment included neoadjuvant dose-dense AC-T chemotherapy",
-      "rationale": "“Dose-dense AC-T chemotherapy” directly names the ddAC-T regimen and is documented as received initial treatment.",
+      "evidence": "Initial treatment included neoadjuvant dose-dense AC-T chemotherapy followed by left modified radical mastectomy with axillary lymph node dissection in 01/2024.",
+      "rationale": "“Initial treatment included neoadjuvant dose-dense AC-T chemotherapy,” the stated ddAC-T regimen. The subsequent surgery date does not date the regimen.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
@@ -3625,9 +3425,9 @@
       "treatment_status": "received",
       "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
       "documentation_date": "2026-05-14",
-      "date_evidence": "Initial treatment included neoadjuvant dose-dense AC-T chemotherapy",
+      "date_evidence": "Initial treatment included neoadjuvant dose-dense AC-T chemotherapy\nfollowed by left modified radical mastectomy with axillary lymph node\ndissection in 01/2024.",
       "temporal_role": "unknown",
-      "source_frame_ref": "frame-100388b7b3f1c6ffff",
+      "source_frame_ref": null,
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -3641,17 +3441,17 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-100388b7b3f1c6ffff"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
-      "therapy_evidence": "Initial treatment included neoadjuvant dose-dense AC-T chemotherapy",
-      "fact_id": "fact-113e48dd34568c74"
+      "therapy_evidence": null,
+      "fact_id": "fact-d0a57f6f698dcadc"
     },
     {
+      "document_sequence": 2,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapies",
@@ -3661,7 +3461,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Initial treatment included neoadjuvant dose-dense AC-T chemotherapy",
+      "evidence": "Initial treatment included neoadjuvant dose-dense AC-T chemotherapy followed by left modified radical mastectomy with axillary lymph node dissection in 01/2024.",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
@@ -3673,9 +3473,9 @@
       "treatment_status": "received",
       "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
       "documentation_date": "2026-05-14",
-      "date_evidence": "Initial treatment included neoadjuvant dose-dense AC-T chemotherapy",
+      "date_evidence": "Initial treatment included neoadjuvant dose-dense AC-T chemotherapy\nfollowed by left modified radical mastectomy with axillary lymph node\ndissection in 01/2024.",
       "temporal_role": "unknown",
-      "source_frame_ref": "frame-100388b7b3f1c6ffff",
+      "source_frame_ref": null,
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -3689,17 +3489,17 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-100388b7b3f1c6ffff"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
-      "therapy_evidence": "Initial treatment included neoadjuvant dose-dense AC-T chemotherapy",
-      "fact_id": "fact-79fbd7be76359c4d"
+      "therapy_evidence": null,
+      "fact_id": "fact-cb0b0e55cd87f868"
     },
     {
+      "document_sequence": 3,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -3714,7 +3514,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "left modified radical mastectomy with axillary lymph node\ndissection in 01/2024"
+          "evidence": "Initial treatment included neoadjuvant dose-dense AC-T chemotherapy\nfollowed by left modified radical mastectomy with axillary lymph node\ndissection in 01/2024."
         }
       ],
       "polarity": "positive",
@@ -3725,28 +3525,21 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "left modified radical mastectomy with axillary lymph node dissection in 01/2024",
-      "rationale": "The documented modified radical mastectomy with axillary lymph node dissection for breast cancer constitutes cancer surgery. The procedure is explicitly dated January 2024.",
+      "evidence": "Initial treatment included neoadjuvant dose-dense AC-T chemotherapy followed by left modified radical mastectomy with axillary lymph node dissection in 01/2024.",
+      "rationale": "The initial treatment included a “left modified radical mastectomy with axillary lymph node dissection in 01/2024,” establishing cancer surgery and its month.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
       "source_concept": null,
       "source_value": null,
-      "derivation": {
-        "action": "semantic_verification",
-        "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
-        "evidence": "left modified radical mastectomy with axillary lymph node dissection in 01/2024",
-        "reason": "The documented modified radical mastectomy with axillary lymph node dissection for breast cancer constitutes cancer surgery. The procedure is explicitly dated January 2024.",
-        "source_fact_ids": [],
-        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
-      },
-      "establishment": "derived",
+      "derivation": null,
+      "establishment": "direct",
       "validation": "supported",
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
       "documentation_date": "2026-05-14",
-      "date_evidence": "followed by left modified radical mastectomy with axillary lymph node dissection in 01/2024.",
-      "temporal_role": "procedure",
-      "source_frame_ref": "frame-ffda184c20028df0b0",
+      "date_evidence": "Initial treatment included neoadjuvant dose-dense AC-T chemotherapy\nfollowed by left modified radical mastectomy with axillary lymph node\ndissection in 01/2024.",
+      "temporal_role": null,
+      "source_frame_ref": null,
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -3761,22 +3554,18 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-ffda184c20028df0b0"
-        },
-        "frame_binding": {
-          "validation": "supported",
-          "frame_ref": "frame-ffda184c20028df0b0",
-          "basis": "explicit_event",
-          "temporal_role": "procedure"
+          "date": "2024-01"
         },
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
-      "therapy_evidence": "left modified radical mastectomy with axillary lymph node\ndissection in 01/2024",
-      "fact_id": "fact-71fbdfb8490c417f"
+      "therapy_evidence": null,
+      "fact_id": "fact-2f273c79bdeebd09"
     },
     {
+      "document_sequence": 3,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -3791,7 +3580,7 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "left modified radical mastectomy with axillary lymph node\ndissection in 01/2024"
+          "evidence": "left modified radical mastectomy with axillary lymph node\ndissection in 01/2024."
         }
       ],
       "polarity": "positive",
@@ -3802,7 +3591,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "left modified radical mastectomy with axillary lymph node dissection in 01/2024",
+      "evidence": "left modified radical mastectomy with axillary lymph node dissection in 01/2024.",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:breast_cancer",
@@ -3831,7 +3620,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-ffda184c20028df0b0"
+          "date": "2024-01"
         },
         "frame_binding": {
           "validation": "supported",
@@ -3844,13 +3633,15 @@
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-0dc6c598b965a23f"
+      "fact_id": "fact-aaaa89a85b134ba5"
     },
     {
+      "document_sequence": 4,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
-          "role": "treatment_end",
+          "role": "therapy_occurrence",
           "value": "2024-04",
           "start": null,
           "end": null,
@@ -3867,7 +3658,7 @@
       "polarity": "positive",
       "group": "therapies",
       "term": "radiation therapy",
-      "date": null,
+      "date": "2024-04",
       "source": "document",
       "source_key": null,
       "resource_type": null,
@@ -3887,13 +3678,7 @@
       "date_evidence": "subsequently completed adjuvant radiation therapy to the chest wall and regional lymphatics in 04/2024",
       "temporal_role": "therapy_occurrence",
       "source_frame_ref": "frame-eccaca39bd85d49b26",
-      "treatment_period": {
-        "start": null,
-        "end": "2024-04-30",
-        "precision": "unknown",
-        "start_date": null,
-        "end_date": "2024-04"
-      },
+      "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
       "course_ref": null,
@@ -3907,7 +3692,8 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-eccaca39bd85d49b26"
+          "date": "2024-04",
+          "end_date": "2024-04"
         },
         "frame_binding": {
           "validation": "supported",
@@ -3919,10 +3705,12 @@
       },
       "relative_timing": [],
       "duration": null,
-      "therapy_evidence": "completed adjuvant radiation therapy to the chest wall and regional\nlymphatics in 04/2024",
+      "therapy_evidence": null,
       "fact_id": "fact-ae99ffa19d91b227"
     },
     {
+      "document_sequence": 7,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -3977,7 +3765,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-ec5205451858abf752"
+          "date": "2026-05-08"
         },
         "frame_binding": {
           "validation": "supported",
@@ -3993,6 +3781,8 @@
       "fact_id": "fact-ba24dee8435e6b94"
     },
     {
+      "document_sequence": null,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapies",
@@ -4038,6 +3828,8 @@
       "fact_id": "fact-aaffdc472ceee0ee"
     },
     {
+      "document_sequence": 6,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -4101,7 +3893,7 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-6e41b71126708d7b52"
+          "date": "2026-05-02"
         },
         "frame_binding": {
           "validation": "supported",
@@ -4109,16 +3901,7 @@
           "basis": "explicit_event",
           "temporal_role": "assessment"
         },
-        "validation_method": "semantic_verification",
-        "verified_assessment_dates": [
-          {
-            "kind": "calendar",
-            "role": "assessment",
-            "value": "2026-05-02",
-            "approximate": false,
-            "evidence": "Recent PET/CT from 05/02/2026 demonstrated multiple FDG-avid hepatic\nlesions, bilateral pulmonary nodules, mediastinal adenopathy, and osseous\nmetastases involving the thoracic spine."
-          }
-        ]
+        "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
@@ -4126,6 +3909,8 @@
       "fact_id": "fact-adfe8d4d867c5944"
     },
     {
+      "document_sequence": 7,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -4177,7 +3962,7 @@
       "source_frame_ref": "frame-ec5205451858abf752",
       "treatment_period": null,
       "assessment_ref": null,
-      "specimen_ref": null,
+      "specimen_ref": "PlainTextDocument/test_05:PlainTextDocument.text#6006d94cdcb927e9",
       "course_ref": null,
       "occurrence_ref": null,
       "concept_ref": {
@@ -4189,7 +3974,8 @@
       "line_number": null,
       "qualifiers": {
         "proposed_temporal": {
-          "source_frame_ref": "frame-ec5205451858abf752"
+          "date": "2026-05-08",
+          "specimen_ref": "liver-biopsy-1"
         },
         "frame_binding": {
           "validation": "supported",
@@ -4197,16 +3983,7 @@
           "basis": "explicit_event",
           "temporal_role": "assessment"
         },
-        "validation_method": "semantic_verification",
-        "verified_assessment_dates": [
-          {
-            "kind": "calendar",
-            "role": "assessment",
-            "value": "2026-05-08",
-            "approximate": false,
-            "evidence": "Liver biopsy performed on\n05/08/2026 confirmed metastatic poorly differentiated carcinoma consistent\nwith breast primary."
-          }
-        ]
+        "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
@@ -4216,6 +3993,8 @@
   ],
   "cancer_contexts": [
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "calendar",
@@ -4230,19 +4009,21 @@
           "anchor_boundary": null,
           "offset": null,
           "approximate": false,
-          "evidence": "stage IIIB\ntriple-negative invasive ductal carcinoma of the left breast diagnosed in\n2023"
+          "evidence": "stage IIIB triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023."
         }
       ],
       "context_ref": "cancer:breast_cancer",
       "cancer_term": "Breast Cancer",
       "episode_key": null,
       "diagnosis_date": "2023",
-      "evidence": "stage IIIB triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023",
+      "evidence": "stage IIIB triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023.",
       "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text"
     }
   ],
   "future_treatment_mentions": [
     {
+      "document_sequence": 9,
+      "sequence_chunk": null,
       "temporal_resolution": {},
       "temporal_evidence": [],
       "status": "planned",
@@ -4266,7 +4047,7 @@
         "status:planned": {
           "validation": "supported",
           "establishment": "direct",
-          "reason": "“Continue supportive care measures” directs ongoing care; it does not establish that any new treatment has been received.",
+          "reason": "“Continue” supports a plan to continue supportive care; it does not imply that care is newly initiated.",
           "date_validation": null,
           "source_value_validation": null
         },
@@ -4277,9 +4058,9 @@
           "action": "deterministic_validation"
         },
         "relationship:single": {
-          "validation": "supported",
+          "validation": "unsupported",
           "establishment": "direct",
-          "reason": "The quote presents one supportive-care plan, with antiemetics and pain management as included measures rather than alternatives or ordered steps.",
+          "reason": "The plan includes both antiemetics and pain management, so it does not describe a single measure.",
           "date_validation": null,
           "source_value_validation": null
         }
@@ -4309,6 +4090,8 @@
       "context_evidence": []
     },
     {
+      "document_sequence": 9,
+      "sequence_chunk": null,
       "temporal_resolution": {},
       "temporal_evidence": [],
       "status": "planned",
@@ -4334,14 +4117,14 @@
         "status:planned": {
           "validation": "supported",
           "establishment": "direct",
-          "reason": "“Initiate second-line systemic therapy with sacituzumab govitecan” explicitly states a future treatment plan, not receipt.",
+          "reason": "“Initiate” explicitly states the plan to start sacituzumab govitecan.",
           "date_validation": null,
           "source_value_validation": null
         },
         "line_of_therapy:second line": {
           "validation": "supported",
           "establishment": "direct",
-          "reason": "The proposed therapy is explicitly called “second-line.”",
+          "reason": "The proposed systemic therapy is explicitly called “second-line.”",
           "date_validation": null,
           "source_value_validation": null
         },
@@ -4360,7 +4143,7 @@
         "concepts:lines_of_therapy/second line": {
           "validation": "supported",
           "establishment": "direct",
-          "reason": "“Second-line” directly supports the second-line concept for this proposed therapy.",
+          "reason": "“Second-line” explicitly identifies this line-of-therapy concept for the proposed treatment.",
           "date_validation": null,
           "source_value_validation": null
         },
@@ -4376,12 +4159,11 @@
           "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
           "action": "deterministic_validation"
         },
-        "relationship:single": {
+        "relationship:combination": {
           "validation": "supported",
           "establishment": "direct",
-          "reason": "Systemic therapy with sacituzumab govitecan describes one treatment, not separate concurrent therapies or alternatives.",
-          "date_validation": null,
-          "source_value_validation": null
+          "reason": "The quoted proposal explicitly states this treatment relationship.",
+          "action": "deterministic_validation"
         }
       },
       "proposed_labels": {
@@ -4437,7 +4219,7 @@
           }
         ],
         "alternatives": [],
-        "relationship": "single",
+        "relationship": "combination",
         "steps": []
       },
       "concepts": [
@@ -4453,7 +4235,7 @@
           },
           "validation": "supported",
           "establishment": "direct",
-          "rationale": "“Second-line” directly supports the second-line concept for this proposed therapy.",
+          "rationale": "“Second-line” explicitly identifies this line-of-therapy concept for the proposed treatment.",
           "derivation": null
         },
         {
@@ -4489,7 +4271,7 @@
       ],
       "alternatives": [],
       "steps": [],
-      "relationship": "single",
+      "relationship": "combination",
       "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
       "documentation_date": "2026-05-14",
       "date_evidence": null,
@@ -4497,6 +4279,8 @@
       "context_evidence": []
     },
     {
+      "document_sequence": 9,
+      "sequence_chunk": null,
       "temporal_resolution": {},
       "temporal_evidence": [],
       "status": "possible option",
@@ -4520,28 +4304,28 @@
         "status:possible option": {
           "validation": "supported",
           "establishment": "derived",
-          "reason": "Referral to radiation oncology to evaluate painful thoracic spine lesions “if symptoms worsen” supports a conditional treatment option, not a commitment to deliver radiation.",
+          "reason": "A radiation-oncology evaluation for this patient's painful thoracic spine lesions is conditional on worsening symptoms. It supports a possible option, not a committed treatment.",
           "date_validation": null,
           "source_value_validation": null
         },
         "modality_labels:radiation therapy": {
           "validation": "supported",
           "establishment": "derived",
-          "reason": "Radiation-oncology evaluation of painful thoracic spine lesions clinically implies consideration of radiation therapy if symptoms worsen; delivery is not documented.",
+          "reason": "Referral to radiation oncology to evaluate painful thoracic spine lesions supports radiation therapy as a possible treatment modality under consideration, not as scheduled or delivered therapy.",
           "date_validation": null,
           "source_value_validation": null
         },
         "concepts:therapies/radiation therapy": {
           "validation": "supported",
           "establishment": "derived",
-          "reason": "The proposed radiation-oncology evaluation for painful spine lesions supports radiation therapy as a possible conditional option, not as received treatment.",
+          "reason": "The proposed conditional radiation-oncology evaluation supports radiation therapy as a possible concept for these lesions; the quote does not establish treatment receipt.",
           "date_validation": null,
           "source_value_validation": null
         },
         "relationship:single": {
           "validation": "supported",
           "establishment": "direct",
-          "reason": "The conditional referral concerns one treatment evaluation, with no alternative or ordered treatment step in the quote.",
+          "reason": "This conditional referral describes one evaluation option, with no alternative or treatment sequence in the mention.",
           "date_validation": null,
           "source_value_validation": null
         },
@@ -4598,7 +4382,7 @@
           },
           "validation": "supported",
           "establishment": "derived",
-          "rationale": "The proposed radiation-oncology evaluation for painful spine lesions supports radiation therapy as a possible conditional option, not as received treatment.",
+          "rationale": "The proposed conditional radiation-oncology evaluation supports radiation therapy as a possible concept for these lesions; the quote does not establish treatment receipt.",
           "derivation": null
         }
       ],
@@ -4612,14 +4396,14 @@
       "context_evidence": []
     },
     {
+      "document_sequence": 9,
+      "sequence_chunk": null,
       "temporal_resolution": {},
       "temporal_evidence": [],
       "status": "planned",
       "line_of_therapy": "unknown",
       "line_number": null,
-      "modality_labels": [
-        "supportive care"
-      ],
+      "modality_labels": [],
       "drug_or_regimen_mentions": [
         "zoledronic acid"
       ],
@@ -4632,19 +4416,12 @@
       "fhir_path": "PlainTextDocument.text",
       "cancer_context_ref": "cancer:breast_cancer",
       "validation": "supported",
-      "establishment": "derived",
+      "establishment": "direct",
       "qualifier_verdicts": {
         "status:planned": {
           "validation": "supported",
           "establishment": "direct",
-          "reason": "“Start zoledronic acid ... after dental clearance” states a plan contingent on dental clearance, not treatment already given.",
-          "date_validation": null,
-          "source_value_validation": null
-        },
-        "modality_labels:supportive care": {
-          "validation": "supported",
-          "establishment": "derived",
-          "reason": "“Start zoledronic acid ... for bone metastases” supports bone-directed supportive care to manage skeletal complications; it does not establish administration.",
+          "reason": "“Start zoledronic acid” states a plan, with initiation pending dental clearance; clearance is not established.",
           "date_validation": null,
           "source_value_validation": null
         },
@@ -4663,7 +4440,7 @@
         "relationship:single": {
           "validation": "supported",
           "establishment": "direct",
-          "reason": "The quote proposes one agent, zoledronic acid, without an alternative, combination regimen or ordered treatment sequence.",
+          "reason": "The mention proposes zoledronic acid as one treatment, without an alternative or combination in that mention.",
           "date_validation": null,
           "source_value_validation": null
         },
@@ -4683,9 +4460,7 @@
         ],
         "status": "planned",
         "line_of_therapy": "unknown",
-        "modality_labels": [
-          "supportive care"
-        ],
+        "modality_labels": [],
         "drug_or_regimen_mentions": [
           "zoledronic acid"
         ],
@@ -4694,7 +4469,7 @@
           {
             "group": "drug_classes",
             "term": "bone-targeted",
-            "evidence": "Start zoledronic acid every 4 weeks for bone metastases after dental\nclearance.",
+            "evidence": "Start zoledronic acid every 4 weeks for bone metastases after dental clearance.",
             "concept_ref": {
               "category": "drug_classes",
               "node": "bone_targeted",
@@ -4702,7 +4477,7 @@
               "state": "bone_targeted"
             },
             "validation": "unresolved",
-            "establishment": "derived"
+            "establishment": "direct"
           }
         ],
         "alternatives": [],
@@ -4713,7 +4488,7 @@
         {
           "group": "drug_classes",
           "term": "bone-targeted",
-          "evidence": "Start zoledronic acid every 4 weeks for bone metastases after dental\nclearance.",
+          "evidence": "Start zoledronic acid every 4 weeks for bone metastases after dental clearance.",
           "concept_ref": {
             "category": "drug_classes",
             "node": "bone_targeted",
@@ -4738,9 +4513,11 @@
   ],
   "therapy_course_mentions": [
     {
+      "document_sequence": 2,
+      "sequence_chunk": null,
       "temporal_resolution": {},
       "temporal_evidence": [],
-      "course_id": "course-341be18336aa70bb",
+      "course_id": "course-60b2d2fe209420a4",
       "status": "received",
       "episode_ref": null,
       "cancer_context_ref": "cancer:breast_cancer",
@@ -4788,17 +4565,18 @@
       "proposed_temporal": {
         "components": [
           {
-            "temporal_evidence": [],
-            "source_ref": null,
-            "source_frame_ref": "frame-100388b7b3f1c6ffff",
-            "status": "received",
-            "delivery_pattern": null,
-            "evidence": "Initial treatment included neoadjuvant dose-dense AC-T chemotherapy",
+            "document_sequence": 2,
+            "date": null,
             "date_evidence": null,
             "start_date": null,
             "end_date": null,
+            "source_ref": null,
+            "source_frame_ref": null,
+            "status": "received",
+            "delivery_pattern": null,
+            "evidence": "Initial treatment included neoadjuvant dose-dense AC-T chemotherapy",
             "confidence": "certain",
-            "cancer_context_ref": "breast-primary",
+            "cancer_context_ref": "breast-1",
             "received_drugs": [],
             "received_drug_classes": [],
             "received_regimens": [
@@ -4806,42 +4584,37 @@
             ],
             "received_therapies": [
               "chemotherapy"
-            ]
+            ],
+            "temporal_evidence": []
           },
           {
-            "temporal_evidence": [
-              {
-                "kind": "calendar",
-                "role": "procedure",
-                "value": "2024-01",
-                "start": null,
-                "end": null,
-                "relation": null,
-                "anchor_kind": null,
-                "anchor_evidence": null,
-                "anchor_source_ref": null,
-                "anchor_boundary": null,
-                "offset": null,
-                "approximate": false,
-                "evidence": "left modified radical mastectomy with axillary lymph node\ndissection in 01/2024"
-              }
-            ],
-            "source_ref": null,
-            "source_frame_ref": "frame-ffda184c20028df0b0",
-            "status": "received",
-            "delivery_pattern": null,
-            "evidence": "followed by left modified radical mastectomy with axillary lymph node\ndissection in 01/2024.",
+            "document_sequence": 3,
+            "date": "2024-01",
             "date_evidence": null,
             "start_date": null,
             "end_date": null,
+            "source_ref": null,
+            "source_frame_ref": null,
+            "status": "received",
+            "delivery_pattern": null,
+            "evidence": "left modified radical mastectomy with axillary lymph node\ndissection in 01/2024.",
             "confidence": "certain",
-            "cancer_context_ref": "breast-primary",
+            "cancer_context_ref": "breast-1",
             "received_drugs": [],
             "received_drug_classes": [],
             "received_regimens": [],
             "received_therapies": [
               "cancer surgery",
               "lymphadenectomy"
+            ],
+            "temporal_evidence": [
+              {
+                "kind": "calendar",
+                "role": "therapy_occurrence",
+                "value": "2024-01",
+                "approximate": false,
+                "evidence": "left modified radical mastectomy with axillary lymph node\ndissection in 01/2024."
+              }
             ]
           }
         ]
@@ -4849,9 +4622,11 @@
       "source_fact_ids": [],
       "components": [
         {
+          "document_sequence": 2,
+          "sequence_chunk": null,
           "temporal_resolution": {},
           "temporal_evidence": [],
-          "component_id": "component-70dd58fdd9eada6b",
+          "component_id": "component-1609264c5ff532c1",
           "concepts": [
             {
               "kind": "tx_ref",
@@ -4883,9 +4658,27 @@
           "temporal_role": null
         },
         {
+          "document_sequence": 3,
+          "sequence_chunk": null,
           "temporal_resolution": {},
-          "temporal_evidence": [],
-          "component_id": "component-abab228bce2e070e",
+          "temporal_evidence": [
+            {
+              "kind": "calendar",
+              "role": "therapy_occurrence",
+              "value": "2024-01",
+              "start": null,
+              "end": null,
+              "relation": null,
+              "anchor_kind": null,
+              "anchor_evidence": null,
+              "anchor_source_ref": null,
+              "anchor_boundary": null,
+              "offset": null,
+              "approximate": false,
+              "evidence": "left modified radical mastectomy with axillary lymph node\ndissection in 01/2024."
+            }
+          ],
+          "component_id": "component-7901aec554f9fead",
           "concepts": [
             {
               "kind": "tx_ref",
@@ -4903,11 +4696,11 @@
               "term": "cancer-directed therapy"
             }
           ],
-          "evidence": "followed by left modified radical mastectomy with axillary lymph node dissection in 01/2024.",
+          "evidence": "left modified radical mastectomy with axillary lymph node dissection in 01/2024.",
           "effective": {
-            "start": null,
-            "end": null,
-            "precision": "unknown",
+            "start": "2024-01-01",
+            "end": "2024-01-31",
+            "precision": "month",
             "start_date": null,
             "end_date": null
           },
@@ -4919,11 +4712,13 @@
       ]
     },
     {
+      "document_sequence": 4,
+      "sequence_chunk": null,
       "temporal_resolution": {},
       "temporal_evidence": [
         {
           "kind": "calendar",
-          "role": "treatment_end",
+          "role": "therapy_occurrence",
           "value": "2024-04",
           "start": null,
           "end": null,
@@ -4937,16 +4732,16 @@
           "evidence": "completed adjuvant radiation therapy to the chest wall and regional\nlymphatics in 04/2024"
         }
       ],
-      "course_id": "course-e5a1f114b2206ca4",
+      "course_id": "course-11c78a5b0bf9cb20",
       "status": "completed",
       "episode_ref": null,
       "cancer_context_ref": "cancer:breast_cancer",
       "effective": {
-        "start": null,
+        "start": "2024-04-01",
         "end": "2024-04-30",
-        "precision": "unknown",
+        "precision": "month",
         "start_date": null,
-        "end_date": "2024-04"
+        "end_date": null
       },
       "concepts": [
         {
@@ -4966,10 +4761,10 @@
       "evidence": "completed adjuvant radiation therapy to the chest wall and regional lymphatics in 04/2024",
       "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
       "source_frame_ref": "frame-eccaca39bd85d49b26",
-      "temporal_role": "treatment_period",
+      "temporal_role": "therapy_occurrence",
       "proposed_temporal": {
-        "end_date": "2024-04",
-        "source_frame_ref": "frame-eccaca39bd85d49b26"
+        "date": "2024-04",
+        "end_date": "2024-04"
       },
       "source_fact_ids": [],
       "components": []
@@ -4978,8 +4773,26 @@
   "treatment_counts": [],
   "measurements": [
     {
+      "document_sequence": 3,
+      "sequence_chunk": null,
       "temporal_resolution": {},
-      "temporal_evidence": [],
+      "temporal_evidence": [
+        {
+          "kind": "calendar",
+          "role": "assessment",
+          "value": "2024-01",
+          "start": null,
+          "end": null,
+          "relation": null,
+          "anchor_kind": null,
+          "anchor_evidence": null,
+          "anchor_source_ref": null,
+          "anchor_boundary": null,
+          "offset": null,
+          "approximate": false,
+          "evidence": "left modified radical mastectomy with axillary lymph node\ndissection in 01/2024. Surgical pathology demonstrated residual invasive\ndisease measuring 2.8 cm with 4/16 positive lymph nodes."
+        }
+      ],
       "name": "residual invasive disease",
       "value": {
         "type": "Quantity",
@@ -5013,6 +4826,8 @@
       "measurement_id": "measurement-d9f910e27ea7563b"
     },
     {
+      "document_sequence": 5,
+      "sequence_chunk": null,
       "temporal_resolution": {},
       "temporal_evidence": [],
       "name": "unintentional weight loss",
@@ -5029,7 +4844,7 @@
         "text": "6\nkg",
         "reference_ranges": []
       },
-      "evidence": "unintentional weight loss of approximately 6\nkg",
+      "evidence": "unintentional weight loss of approximately 6\nkg.",
       "source_ref": "PlainTextDocument/test_05:PlainTextDocument.text",
       "date": null,
       "documentation_date": "2026-05-14",
@@ -5041,9 +4856,11 @@
       "approximate": true,
       "validation": "supported",
       "source_fact_ids": [],
-      "measurement_id": "measurement-bf510bda0ec2b35f"
+      "measurement_id": "measurement-e23b1847fb7a6fbb"
     },
     {
+      "document_sequence": null,
+      "sequence_chunk": null,
       "temporal_resolution": {},
       "temporal_evidence": [],
       "name": "positive lymph node count",
@@ -5075,6 +4892,8 @@
       "measurement_id": "measurement-d10ea28545223c7a"
     },
     {
+      "document_sequence": null,
+      "sequence_chunk": null,
       "temporal_resolution": {},
       "temporal_evidence": [],
       "name": "examined lymph node count",
@@ -5115,6 +4934,7 @@
       "source_order": 0,
       "encounter_refs": [],
       "reason_refs": [],
+      "resource_links": {},
       "quote_positions": {
         "54-year-old": [
           298,
@@ -5135,26 +4955,26 @@
         "54-year-old woman": [
           3567
         ],
-        "stage IIIB triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023": [
-          335
-        ],
-        "Doe is a 54-year-old female with a history of stage IIIB triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023.": [
-          289
-        ],
         "Recent PET/CT from 05/02/2026 demonstrated multiple FDG-avid hepatic lesions, bilateral pulmonary nodules, mediastinal adenopathy, and osseous metastases involving the thoracic spine.": [
           1062
         ],
         "Liver biopsy performed on 05/08/2026 confirmed metastatic poorly differentiated carcinoma consistent with breast primary.": [
           1246
         ],
-        "triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023": [
+        "triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023.": [
           346
         ],
-        "Repeat receptor testing remains ER negative (<1%), PR negative (<1%), and HER2 negative (IHC 0), consistent with metastatic triple-negative breast cancer.": [
+        "Doe is a 54-year-old female with a history of stage IIIB triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023.": [
+          289
+        ],
+        "Repeat receptor testing remains ER negative (<1%)": [
           1368
         ],
         "Recent PET/CT from 05/02/2026 demonstrated multiple FDG-avid hepatic lesions, bilateral pulmonary nodules, mediastinal adenopathy, and osseous metastases involving the thoracic spine. Liver biopsy performed on 05/08/2026 confirmed metastatic poorly differentiated carcinoma consistent with breast primary. Repeat receptor testing remains ER negative (<1%), PR negative (<1%), and HER2 negative (IHC 0), consistent with metastatic triple-negative breast cancer.": [
           1062
+        ],
+        "PR negative (<1%)": [
+          1419
         ],
         "HER2 negative (IHC 0)": [
           1442,
@@ -5163,14 +4983,23 @@
         "Liver biopsy: * Metastatic poorly differentiated carcinoma compatible with breast primary * ER negative * PR negative * HER2 negative (IHC 0) * PD-L1 CPS: 3": [
           3399
         ],
+        "PD-L1 CPS: 3": [
+          3543
+        ],
+        "stage IIIB triple-negative invasive ductal carcinoma of the left breast diagnosed in 2023.": [
+          335
+        ],
         "Disease recurrence confirmed by biopsy.": [
           3794
         ],
-        "invasive ductal carcinoma of the left breast diagnosed in 2023": [
+        "invasive ductal carcinoma of the left breast diagnosed in 2023.": [
           362
         ],
         "Surgical pathology demonstrated residual invasive disease measuring 2.8 cm with 4/16 positive lymph nodes.": [
           587
+        ],
+        "left modified radical mastectomy with axillary lymph node dissection in 01/2024. Surgical pathology demonstrated residual invasive disease measuring 2.8 cm with 4/16 positive lymph nodes.": [
+          506
         ],
         "WBC: 5.8": [
           3043
@@ -5199,14 +5028,11 @@
         "PET/CT 05/02/2026: * Multiple hypermetabolic liver lesions * Bilateral pulmonary metastatic nodules": [
           3166
         ],
-        "PET/CT 05/02/2026: * Multiple hypermetabolic liver lesions * Bilateral pulmonary metastatic nodules * Mediastinal adenopathy * T7 and T9 osseous metastatic lesions": [
-          3166
-        ],
         "MRI brain 05/10/2026: * No intracranial metastatic disease": [
           3330
         ],
-        "* Hypertension": [
-          2179
+        "Hypertension": [
+          2181
         ],
         "ECOG performance status currently 1.": [
           3834
@@ -5214,17 +5040,17 @@
         "The patient remained without evidence of disease until approximately 3 months ago when she began developing persistent dry cough, fatigue, right upper quadrant discomfort, and unintentional weight loss of approximately 6 kg.": [
           837
         ],
-        "when she began developing persistent dry cough, fatigue, right upper quadrant discomfort, and unintentional weight loss of approximately 6 kg": [
+        "when she began developing persistent dry cough, fatigue, right upper quadrant discomfort, and unintentional weight loss of approximately 6 kg.": [
           919
-        ],
-        "left modified radical mastectomy with axillary lymph node dissection in 01/2024. Surgical pathology demonstrated residual invasive disease measuring 2.8 cm with 4/16 positive lymph nodes.": [
-          506
         ],
         "metastatic triple-negative breast cancer involving liver, lungs, mediastinal nodes, and bone": [
           3590
         ],
         "after progression following prior anthracycline-, taxane-, and capecitabine-based treatment.": [
           1594
+        ],
+        "prior anthracycline-, taxane-, and capecitabine-based treatment": [
+          1622
         ],
         "Initial treatment included neoadjuvant dose-dense AC-T chemotherapy": [
           426
@@ -5238,10 +5064,10 @@
         "received adjuvant capecitabine.": [
           805
         ],
-        "prior anthracycline-, taxane-, and capecitabine-based treatment.": [
-          1622
+        "Initial treatment included neoadjuvant dose-dense AC-T chemotherapy followed by left modified radical mastectomy with axillary lymph node dissection in 01/2024.": [
+          426
         ],
-        "left modified radical mastectomy with axillary lymph node dissection in 01/2024": [
+        "left modified radical mastectomy with axillary lymph node dissection in 01/2024.": [
           506
         ],
         "followed by left modified radical mastectomy with axillary lymph node dissection in 01/2024.": [
@@ -5268,10 +5094,7 @@
         "after dental clearance": [
           4262
         ],
-        "Initial treatment included neoadjuvant dose-dense AC-T chemotherapy followed by left modified radical mastectomy with axillary lymph node dissection in 01/2024.": [
-          426
-        ],
-        "unintentional weight loss of approximately 6 kg": [
+        "unintentional weight loss of approximately 6 kg.": [
           1013
         ],
         "4/16 positive lymph nodes": [
@@ -5304,6 +5127,9 @@
         ],
         "and received adjuvant capecitabine.": [
           801
+        ],
+        "Repeat receptor testing remains ER negative (<1%), PR negative (<1%), and HER2 negative (IHC 0), consistent with metastatic triple-negative breast cancer.": [
+          1368
         ],
         "Patient presents today to discuss second-line systemic therapy options": [
           1523
@@ -5403,6 +5229,9 @@
         ],
         "* Multiple hypermetabolic liver lesions * Bilateral pulmonary metastatic nodules * Mediastinal adenopathy * T7 and T9 osseous metastatic lesions": [
           3185
+        ],
+        "PET/CT 05/02/2026: * Multiple hypermetabolic liver lesions * Bilateral pulmonary metastatic nodules * Mediastinal adenopathy * T7 and T9 osseous metastatic lesions": [
+          3166
         ],
         "MRI brain 05/10/2026:": [
           3330
@@ -6605,7 +6434,7 @@
       },
       "date_evidence": "PET/CT 05/02/2026: * Multiple hypermetabolic liver lesions * Bilateral pulmonary metastatic nodules * Mediastinal adenopathy * T7 and T9 osseous metastatic lesions",
       "documentation_date": "2026-05-14",
-      "cancer_context_ref": "cancer:breast_cancer",
+      "cancer_context_ref": null,
       "parent_frame_ref": "frame-defac61740d68edfda",
       "validation": "supported",
       "basis": "dated_section"
@@ -6627,7 +6456,7 @@
       },
       "date_evidence": "PET/CT 05/02/2026: * Multiple hypermetabolic liver lesions * Bilateral pulmonary metastatic nodules * Mediastinal adenopathy * T7 and T9 osseous metastatic lesions",
       "documentation_date": "2026-05-14",
-      "cancer_context_ref": "cancer:breast_cancer",
+      "cancer_context_ref": null,
       "parent_frame_ref": "frame-defac61740d68edfda",
       "validation": "supported",
       "basis": "dated_section"
@@ -6759,7 +6588,7 @@
       },
       "date_evidence": null,
       "documentation_date": "2026-05-14",
-      "cancer_context_ref": "cancer:breast_cancer",
+      "cancer_context_ref": null,
       "parent_frame_ref": null,
       "validation": "unresolved",
       "basis": "unknown"
@@ -7280,11 +7109,11 @@
       "document_model_name": "gpt-6-sol",
       "document_model_reasoning_effort": "xhigh",
       "screen_cancer_text_model_name": "gpt-6-luna",
-      "screen_cancer_text_model_reasoning_effort": "xhigh",
+      "screen_cancer_text_model_reasoning_effort": "medium",
       "screen_cancer_text_batch_max_items": 20,
       "screen_cancer_text_batch_max_chars": 12000,
       "structured_model_name": "gpt-6-sol",
-      "structured_model_reasoning_effort": "xhigh",
+      "structured_model_reasoning_effort": "medium",
       "allow_interpretation": true,
       "enable_document_llm": true,
       "enable_semantic_verification": true,
@@ -7292,8 +7121,10 @@
       "enable_cancer_text_screening_regex": true,
       "enable_cancer_text_screening_llm": true,
       "enable_structured_llm": true,
-      "document_llm_workers": 4,
-      "document_batch_max_items": 1,
+      "document_llm_workers": 8,
+      "document_batch_max_items": 4,
+      "document_batch_max_note_chars": 1500,
+      "document_llm_only_batch_max_items": 6,
       "document_batch_max_chars": 12000,
       "document_max_chars": 0,
       "document_chunk_chars": 12000,
@@ -7307,46 +7138,46 @@
   },
   "llm_usage": {
     "total": {
-      "calls": 4,
-      "input_tokens": 120470,
-      "cached_input_tokens": 63321,
-      "uncached_input_tokens": 57149,
-      "output_tokens": 37084,
-      "total_tokens": 157554,
-      "time_elapsed": 279.2,
-      "estimated_cost_usd": 0.5218647,
+      "calls": 3,
+      "input_tokens": 94927,
+      "cached_input_tokens": 60547,
+      "uncached_input_tokens": 34380,
+      "output_tokens": 28619,
+      "total_tokens": 123546,
+      "time_elapsed": 170.8,
+      "estimated_cost_usd": 0.3835394,
       "cost_estimate_available": true,
-      "known_cost_usd": 0.5218647,
+      "known_cost_usd": 0.3835394,
       "unpriced_calls": 0,
-      "clock_time_elapsed": 280.4
+      "clock_time_elapsed": 171.7
     },
     "by_model": {
       "gpt-6-sol": {
-        "calls": 4,
-        "input_tokens": 120470,
-        "cached_input_tokens": 63321,
-        "uncached_input_tokens": 57149,
-        "output_tokens": 37084,
-        "total_tokens": 157554,
-        "time_elapsed": 279.2,
-        "estimated_cost_usd": 0.5218647,
+        "calls": 3,
+        "input_tokens": 94927,
+        "cached_input_tokens": 60547,
+        "uncached_input_tokens": 34380,
+        "output_tokens": 28619,
+        "total_tokens": 123546,
+        "time_elapsed": 170.8,
+        "estimated_cost_usd": 0.3835394,
         "cost_estimate_available": true,
-        "known_cost_usd": 0.5218647,
+        "known_cost_usd": 0.3835394,
         "unpriced_calls": 0
       }
     },
     "provider": "openai",
     "this_run": {
-      "calls": 4,
-      "input_tokens": 120470,
-      "cached_input_tokens": 63321,
-      "uncached_input_tokens": 57149,
-      "output_tokens": 37084,
-      "total_tokens": 157554,
-      "time_elapsed": 279.2,
-      "estimated_cost_usd": 0.5218647,
+      "calls": 3,
+      "input_tokens": 94927,
+      "cached_input_tokens": 60547,
+      "uncached_input_tokens": 34380,
+      "output_tokens": 28619,
+      "total_tokens": 123546,
+      "time_elapsed": 170.8,
+      "estimated_cost_usd": 0.3835394,
       "cost_estimate_available": true,
-      "known_cost_usd": 0.5218647,
+      "known_cost_usd": 0.3835394,
       "unpriced_calls": 0
     },
     "checkpoint_reuse": {

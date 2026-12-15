@@ -3,10 +3,12 @@
   "patient_id": "test_03",
   "bundle_path": "textfiles/test_03.txt",
   "input_type": "plain_text",
-  "run_time": "2026-12-11T18:42:18Z",
+  "run_time": "2026-12-14T06:35:25Z",
   "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9",
   "facts": [
     {
+      "document_sequence": null,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "age",
@@ -71,6 +73,8 @@
       "fact_id": "fact-b8d6817c4f1e5b78"
     },
     {
+      "document_sequence": null,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "gender",
@@ -116,6 +120,8 @@
       "fact_id": "fact-72930a56702267b9"
     },
     {
+      "document_sequence": 2,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "ajcc_m",
@@ -126,7 +132,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Initial staging with CT imaging of the chest, abdomen, and pelvis demonstrated no evidence of distant metastatic disease.",
-      "rationale": "“Initial staging with CT imaging ... demonstrated no evidence of distant metastatic disease”; a negative clinical staging assessment supports cM0.",
+      "rationale": "Initial clinical staging CT found no distant metastases, establishing cM0 at that initial assessment.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
@@ -135,7 +141,7 @@
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_03:PlainTextDocument.text",
         "evidence": "Initial staging with CT imaging of the chest, abdomen, and pelvis demonstrated no evidence of distant metastatic disease.",
-        "reason": "“Initial staging with CT imaging ... demonstrated no evidence of distant metastatic disease”; a negative clinical staging assessment supports cM0.",
+        "reason": "Initial clinical staging CT found no distant metastases, establishing cM0 at that initial assessment.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -160,9 +166,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-59e6c7b7effeaa73ec"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -171,6 +175,8 @@
       "fact_id": "fact-7406b3c42400a372"
     },
     {
+      "document_sequence": 3,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "ajcc_m",
@@ -181,7 +187,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "No distant metastases were identified (M0).",
-      "rationale": "The source explicitly states “M0.”",
+      "rationale": "The source explicitly states M0; this is the earlier surgical staging assessment.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
@@ -208,9 +214,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-3f931cbb1da2ec8ee6"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -219,6 +223,8 @@
       "fact_id": "fact-e0d7b16d2b267337"
     },
     {
+      "document_sequence": 7,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "ajcc_m",
@@ -229,7 +235,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Image-guided biopsy of a liver lesion confirmed metastatic colorectal adenocarcinoma consistent with the known primary tumor.",
-      "rationale": "“Biopsy of a liver lesion confirmed metastatic colorectal adenocarcinoma” from the known primary; pathological confirmation of distant metastasis supports pM1.",
+      "rationale": "Biopsy confirmed that the distant liver lesion was metastatic colorectal adenocarcinoma, establishing pathologically confirmed M1 disease at the later assessment.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
@@ -238,7 +244,7 @@
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_03:PlainTextDocument.text",
         "evidence": "Image-guided biopsy of a liver lesion confirmed metastatic colorectal adenocarcinoma consistent with the known primary tumor.",
-        "reason": "“Biopsy of a liver lesion confirmed metastatic colorectal adenocarcinoma” from the known primary; pathological confirmation of distant metastasis supports pM1.",
+        "reason": "Biopsy confirmed that the distant liver lesion was metastatic colorectal adenocarcinoma, establishing pathologically confirmed M1 disease at the later assessment.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -263,9 +269,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-d677617d8c0d3068ed"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -274,6 +278,8 @@
       "fact_id": "fact-1993c04b6ab409bf"
     },
     {
+      "document_sequence": 3,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "ajcc_n",
@@ -311,9 +317,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-bc3778132d6af896ba"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -322,6 +326,8 @@
       "fact_id": "fact-3fb402d3c6a0dac3"
     },
     {
+      "document_sequence": 3,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "ajcc_t",
@@ -359,9 +365,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-2471da8c271603c3ed"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -370,6 +374,8 @@
       "fact_id": "fact-4c376df5bf5ab7ff"
     },
     {
+      "document_sequence": 4,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "biomarkers",
@@ -407,9 +413,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-1b81c07412f28c239a"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -418,6 +422,8 @@
       "fact_id": "fact-3c800f9e4a26c420"
     },
     {
+      "document_sequence": 4,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "biomarkers",
@@ -455,9 +461,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-1b81c07412f28c239a"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -466,6 +470,8 @@
       "fact_id": "fact-561a8f9ab5b2ff0d"
     },
     {
+      "document_sequence": 4,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "biomarkers",
@@ -503,9 +509,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-8a273b87832ac603fc"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -514,6 +518,8 @@
       "fact_id": "fact-9f3b4b1c13f3f61b"
     },
     {
+      "document_sequence": 4,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "biomarkers",
@@ -524,7 +530,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "NRAS remained wild type",
-      "rationale": "NRAS wild type denotes no detected NRAS mutation.",
+      "rationale": "NRAS wild type states that no NRAS mutation was detected.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
@@ -551,9 +557,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-8a273b87832ac603fc"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -562,6 +566,8 @@
       "fact_id": "fact-207bc44c2940cc9b"
     },
     {
+      "document_sequence": 4,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "biomarkers",
@@ -599,9 +605,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-8a273b87832ac603fc"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -610,6 +614,8 @@
       "fact_id": "fact-f8ade617abb0956f"
     },
     {
+      "document_sequence": 4,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "biomarkers",
@@ -647,9 +653,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-e56585197385ec8566"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -658,6 +662,8 @@
       "fact_id": "fact-b54b301fcc5ce4fa"
     },
     {
+      "document_sequence": 7,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "broad_disease_stage",
@@ -667,8 +673,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "The patient is therefore assessed as having recurrent metastatic colorectal cancer that has relapsed",
-      "rationale": "The assessment states “recurrent metastatic colorectal cancer”; metastatic colorectal cancer supports an advanced-stage classification in this assessment scope.",
+      "evidence": "Image-guided biopsy of a liver lesion confirmed metastatic colorectal adenocarcinoma consistent with the known primary tumor.",
+      "rationale": "Biopsy-confirmed distant liver metastasis from the documented colon cancer establishes advanced-stage disease at the later assessment, not at initial staging.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
@@ -676,8 +682,8 @@
       "derivation": {
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_03:PlainTextDocument.text",
-        "evidence": "The patient is therefore assessed as having recurrent metastatic colorectal cancer that has relapsed",
-        "reason": "The assessment states “recurrent metastatic colorectal cancer”; metastatic colorectal cancer supports an advanced-stage classification in this assessment scope.",
+        "evidence": "Image-guided biopsy of a liver lesion confirmed metastatic colorectal adenocarcinoma consistent with the known primary tumor.",
+        "reason": "Biopsy-confirmed distant liver metastasis from the documented colon cancer establishes advanced-stage disease at the later assessment, not at initial staging.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -686,9 +692,9 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_03:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "The patient is therefore assessed as having recurrent metastatic colorectal\ncancer that has relapsed",
+      "date_evidence": "Image-guided biopsy of a liver lesion\nconfirmed metastatic colorectal adenocarcinoma consistent with the known\nprimary tumor.",
       "temporal_role": "assessment",
-      "source_frame_ref": "frame-b611e191c1909dc1c5",
+      "source_frame_ref": "frame-d677617d8c0d3068ed",
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -702,17 +708,17 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-b611e191c1909dc1c5"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-9c467050960e9309"
+      "fact_id": "fact-33bc9f0f77e9d7a9"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "cancers",
@@ -723,7 +729,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Colonoscopy identified a partially obstructing sigmoid colon mass, and biopsy confirmed moderately differentiated adenocarcinoma.",
-      "rationale": "Biopsy confirmed adenocarcinoma in the identified sigmoid colon mass, establishing colon cancer.",
+      "rationale": "Biopsy-confirmed adenocarcinoma of the sigmoid colon mass establishes colon cancer.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
@@ -732,7 +738,7 @@
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_03:PlainTextDocument.text",
         "evidence": "Colonoscopy identified a partially obstructing sigmoid colon mass, and biopsy confirmed moderately differentiated adenocarcinoma.",
-        "reason": "Biopsy confirmed adenocarcinoma in the identified sigmoid colon mass, establishing colon cancer.",
+        "reason": "Biopsy-confirmed adenocarcinoma of the sigmoid colon mass establishes colon cancer.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -757,9 +763,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-45c2737de6d522426c"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -768,6 +772,8 @@
       "fact_id": "fact-4237bd982898d865"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "disease_status",
@@ -777,8 +783,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "Colonoscopy identified a partially obstructing sigmoid colon mass, and biopsy confirmed moderately differentiated adenocarcinoma.",
-      "rationale": "The initial presentation led to discovery of a sigmoid mass and biopsy confirmation of adenocarcinoma, supporting newly diagnosed disease at that initial assessment, not at recurrence.",
+      "evidence": "Colonoscopy identified a partially obstructing sigmoid colon mass, and biopsy confirmed moderately differentiated adenocarcinoma. Initial staging with CT imaging of the chest, abdomen, and pelvis demonstrated no evidence of distant metastatic disease.",
+      "rationale": "The diagnostic colonoscopy and biopsy followed by initial staging establish newly diagnosed disease in that initial assessment scope.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
@@ -786,8 +792,8 @@
       "derivation": {
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_03:PlainTextDocument.text",
-        "evidence": "Colonoscopy identified a partially obstructing sigmoid colon mass, and biopsy confirmed moderately differentiated adenocarcinoma.",
-        "reason": "The initial presentation led to discovery of a sigmoid mass and biopsy confirmation of adenocarcinoma, supporting newly diagnosed disease at that initial assessment, not at recurrence.",
+        "evidence": "Colonoscopy identified a partially obstructing sigmoid colon mass, and biopsy confirmed moderately differentiated adenocarcinoma. Initial staging with CT imaging of the chest, abdomen, and pelvis demonstrated no evidence of distant metastatic disease.",
+        "reason": "The diagnostic colonoscopy and biopsy followed by initial staging establish newly diagnosed disease in that initial assessment scope.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -796,9 +802,9 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_03:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "Colonoscopy identified\na partially obstructing sigmoid colon mass, and biopsy confirmed moderately\ndifferentiated adenocarcinoma.",
-      "temporal_role": "assessment",
-      "source_frame_ref": "frame-45c2737de6d522426c",
+      "date_evidence": "Colonoscopy identified\na partially obstructing sigmoid colon mass, and biopsy confirmed moderately\ndifferentiated adenocarcinoma. Initial staging with CT imaging of the\nchest, abdomen, and pelvis demonstrated no evidence of distant metastatic\ndisease.",
+      "temporal_role": null,
+      "source_frame_ref": null,
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -812,17 +818,17 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-45c2737de6d522426c"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-4d933846502fa1f4"
+      "fact_id": "fact-f1fae284506dee03"
     },
     {
+      "document_sequence": 8,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "disease_status",
@@ -832,8 +838,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "The patient is therefore assessed as having recurrent metastatic colorectal cancer that has relapsed",
-      "rationale": "The assessment explicitly calls the colorectal cancer recurrent.",
+      "evidence": "The patient is therefore assessed as having recurrent metastatic colorectal cancer that has relapsed after curative-intent surgery and prior oxaliplatin-based adjuvant chemotherapy.",
+      "rationale": "The later assessment explicitly calls the cancer recurrent.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
@@ -844,9 +850,9 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_03:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "The patient is therefore assessed as having recurrent metastatic colorectal\ncancer that has relapsed",
-      "temporal_role": "assessment",
-      "source_frame_ref": "frame-b611e191c1909dc1c5",
+      "date_evidence": "The patient is therefore assessed as having recurrent metastatic colorectal\ncancer that has relapsed after curative-intent surgery and prior\noxaliplatin-based adjuvant chemotherapy.",
+      "temporal_role": null,
+      "source_frame_ref": null,
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -860,17 +866,17 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-b611e191c1909dc1c5"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-f86ffc69eec11ebd"
+      "fact_id": "fact-21c466d69bf10bf9"
     },
     {
+      "document_sequence": 8,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "disease_status",
@@ -880,8 +886,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "The patient is therefore assessed as having recurrent metastatic colorectal cancer that has relapsed",
-      "rationale": "The assessment explicitly says the cancer “has relapsed.”",
+      "evidence": "The patient is therefore assessed as having recurrent metastatic colorectal cancer that has relapsed after curative-intent surgery and prior oxaliplatin-based adjuvant chemotherapy.",
+      "rationale": "The later assessment explicitly says the cancer relapsed after prior treatment.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
@@ -892,9 +898,9 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_03:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "The patient is therefore assessed as having recurrent metastatic colorectal\ncancer that has relapsed",
-      "temporal_role": "assessment",
-      "source_frame_ref": "frame-b611e191c1909dc1c5",
+      "date_evidence": "The patient is therefore assessed as having recurrent metastatic colorectal\ncancer that has relapsed after curative-intent surgery and prior\noxaliplatin-based adjuvant chemotherapy.",
+      "temporal_role": null,
+      "source_frame_ref": null,
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -908,17 +914,17 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-b611e191c1909dc1c5"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-439b11f4b0a28322"
+      "fact_id": "fact-e0a3c65d3ef276f5"
     },
     {
+      "document_sequence": 8,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "disease_status",
@@ -929,7 +935,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Current disease status is consistent with chemotherapy-refractory progression following first-line adjuvant treatment in the setting of MSS, KRAS-mutated colorectal cancer.",
-      "rationale": "Current disease status is expressly assessed as chemotherapy-refractory progression.",
+      "rationale": "The current disease assessment describes chemotherapy-refractory progression, supporting generic refractory disease without specifying platinum-refractory disease.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
@@ -965,6 +971,8 @@
       "fact_id": "fact-5a588dbc468f50ee"
     },
     {
+      "document_sequence": 3,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "histologic_invasiveness",
@@ -975,20 +983,13 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Final surgical pathology showed a tumor invading through the muscularis propria into the pericolorectal tissues, consistent with pT3 disease.",
-      "rationale": "Pathology describes a tumor “invading through the muscularis propria into the pericolorectal tissues”; that documented tissue invasion establishes invasive disease.",
+      "rationale": "Pathology describes tumor invading through the muscularis propria into surrounding tissues.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
       "source_value": null,
-      "derivation": {
-        "action": "semantic_verification",
-        "source_ref": "PlainTextDocument/test_03:PlainTextDocument.text",
-        "evidence": "Final surgical pathology showed a tumor invading through the muscularis propria into the pericolorectal tissues, consistent with pT3 disease.",
-        "reason": "Pathology describes a tumor “invading through the muscularis propria into the pericolorectal tissues”; that documented tissue invasion establishes invasive disease.",
-        "source_fact_ids": [],
-        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
-      },
-      "establishment": "derived",
+      "derivation": null,
+      "establishment": "direct",
       "validation": "supported",
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_03:PlainTextDocument.text",
@@ -1009,9 +1010,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-2471da8c271603c3ed"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -1020,6 +1019,8 @@
       "fact_id": "fact-047b7e150f2e44c4"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "histologies",
@@ -1029,7 +1030,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "biopsy confirmed moderately differentiated adenocarcinoma.",
+      "evidence": "Colonoscopy identified a partially obstructing sigmoid colon mass, and biopsy confirmed moderately differentiated adenocarcinoma.",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
@@ -1041,7 +1042,7 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_03:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "biopsy confirmed moderately\ndifferentiated adenocarcinoma.",
+      "date_evidence": "Colonoscopy identified\na partially obstructing sigmoid colon mass, and biopsy confirmed moderately\ndifferentiated adenocarcinoma.",
       "temporal_role": "assessment",
       "source_frame_ref": "frame-45c2737de6d522426c",
       "treatment_period": null,
@@ -1057,17 +1058,17 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-45c2737de6d522426c"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-c951a374c0d48a24"
+      "fact_id": "fact-27e30d6750f77b75"
     },
     {
+      "document_sequence": 7,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "histologies",
@@ -1105,9 +1106,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-d677617d8c0d3068ed"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -1116,6 +1115,8 @@
       "fact_id": "fact-6938e557a3b812d7"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "lab_values",
@@ -1149,7 +1150,7 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_03:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "Baseline carcinoembryonic antigen (CEA) at diagnosis was elevated at 8.6 ng/mL.",
+      "date_evidence": "Baseline\ncarcinoembryonic antigen (CEA) at diagnosis was elevated at 8.6 ng/mL.",
       "temporal_role": "assessment",
       "source_frame_ref": "frame-b1f7c1f8f5cb66b25b",
       "treatment_period": null,
@@ -1165,9 +1166,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-b1f7c1f8f5cb66b25b"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -1176,6 +1175,8 @@
       "fact_id": "fact-9f4681ad5e67d1ae"
     },
     {
+      "document_sequence": 6,
+      "sequence_chunk": null,
       "temporal_evidence": [
         {
           "kind": "relative",
@@ -1186,7 +1187,7 @@
           "relation": "after",
           "anchor_kind": "event",
           "anchor_evidence": "completion of\nadjuvant therapy",
-          "anchor_source_ref": null,
+          "anchor_source_ref": "PlainTextDocument/test_03:PlainTextDocument.text",
           "anchor_boundary": "end",
           "offset": {
             "minimum": 9.0,
@@ -1196,7 +1197,7 @@
             "maximum_inclusive": true,
             "approximate": true
           },
-          "approximate": true,
+          "approximate": false,
           "evidence": "During routine surveillance approximately nine months after completion of\nadjuvant therapy, serial laboratory monitoring demonstrated a progressive\nrise in CEA to 17.4 ng/mL."
         }
       ],
@@ -1257,6 +1258,8 @@
       "fact_id": "fact-4ca3739eb7e73ea8"
     },
     {
+      "document_sequence": 5,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "lines_of_therapy",
@@ -1267,7 +1270,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "the patient received standard first-line adjuvant chemotherapy with CAPOX (capecitabine plus oxaliplatin) for six months.",
-      "rationale": "The received CAPOX course is explicitly called “first-line adjuvant chemotherapy”; its six-month duration is also stated.",
+      "rationale": "The received adjuvant CAPOX chemotherapy is explicitly called first-line; this does not establish a metastatic-treatment line.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
@@ -1294,9 +1297,7 @@
       },
       "line_number": 1,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-12a96cae83cdbfb609"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -1311,6 +1312,8 @@
       "fact_id": "fact-251f4e0a9c61354c"
     },
     {
+      "document_sequence": 7,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "metastatic_sites",
@@ -1321,13 +1324,20 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Image-guided biopsy of a liver lesion confirmed metastatic colorectal adenocarcinoma consistent with the known primary tumor.",
-      "rationale": "Biopsy of a liver lesion confirmed metastatic colorectal adenocarcinoma.",
+      "rationale": "A biopsy of a liver lesion confirmed metastatic adenocarcinoma from the known colorectal primary, establishing liver metastasis.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
       "source_value": null,
-      "derivation": null,
-      "establishment": "direct",
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_03:PlainTextDocument.text",
+        "evidence": "Image-guided biopsy of a liver lesion confirmed metastatic colorectal adenocarcinoma consistent with the known primary tumor.",
+        "reason": "A biopsy of a liver lesion confirmed metastatic adenocarcinoma from the known colorectal primary, establishing liver metastasis.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
       "validation": "supported",
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_03:PlainTextDocument.text",
@@ -1348,9 +1358,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-d677617d8c0d3068ed"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -1359,6 +1367,8 @@
       "fact_id": "fact-f0db1ba2f88f92d7"
     },
     {
+      "document_sequence": 3,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "residual_disease",
@@ -1369,7 +1379,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Surgical margins were negative, indicating an R0 resection.",
-      "rationale": "“Surgical margins were negative, indicating an R0 resection”; R0 supports no residual tumor at the post-resection surgical assessment, not a later disease-free status.",
+      "rationale": "The documented R0 resection indicates no residual tumor at the post-resection assessment; it does not establish the patient's later disease status.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
@@ -1378,7 +1388,7 @@
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_03:PlainTextDocument.text",
         "evidence": "Surgical margins were negative, indicating an R0 resection.",
-        "reason": "“Surgical margins were negative, indicating an R0 resection”; R0 supports no residual tumor at the post-resection surgical assessment, not a later disease-free status.",
+        "reason": "The documented R0 resection indicates no residual tumor at the post-resection assessment; it does not establish the patient's later disease status.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -1403,9 +1413,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-99875cfc4f03f49699"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -1414,6 +1422,8 @@
       "fact_id": "fact-e376015430dd0f03"
     },
     {
+      "document_sequence": 2,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "solid_tumor_extent",
@@ -1424,7 +1434,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Initial staging with CT imaging of the chest, abdomen, and pelvis demonstrated no evidence of distant metastatic disease.",
-      "rationale": "Initial CT staging explicitly found no evidence of distant metastatic disease.",
+      "rationale": "Initial staging CT explicitly found no evidence of distant metastatic disease.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
@@ -1451,9 +1461,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-59e6c7b7effeaa73ec"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -1462,6 +1470,8 @@
       "fact_id": "fact-3d20e592fd99fabc"
     },
     {
+      "document_sequence": 3,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "solid_tumor_extent",
@@ -1499,9 +1509,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-bc3778132d6af896ba"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -1510,6 +1518,8 @@
       "fact_id": "fact-cbdb00a31328356b"
     },
     {
+      "document_sequence": 3,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "solid_tumor_extent",
@@ -1547,9 +1557,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-3f931cbb1da2ec8ee6"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -1558,6 +1566,63 @@
       "fact_id": "fact-bd11fb7dccdcade5"
     },
     {
+      "document_sequence": 3,
+      "sequence_chunk": null,
+      "temporal_evidence": [],
+      "polarity": "positive",
+      "group": "solid_tumor_extent",
+      "term": "regionally advanced",
+      "date": null,
+      "source": "document",
+      "source_key": null,
+      "resource_type": null,
+      "resource_id": null,
+      "evidence": "Final surgical pathology showed a tumor invading through the muscularis propria into the pericolorectal tissues, consistent with pT3 disease. Four of nineteen examined regional lymph nodes were positive for metastatic carcinoma, corresponding to pN2a status. No distant metastases were identified (M0).",
+      "rationale": "For this colon cancer, pT3 disease with four positive regional nodes (pN2a) and M0 establishes regionally advanced, non-distant disease at surgical staging.",
+      "confidence": 1.0,
+      "cancer_context_ref": "cancer:colon_cancer",
+      "source_concept": null,
+      "source_value": null,
+      "derivation": {
+        "action": "semantic_verification",
+        "source_ref": "PlainTextDocument/test_03:PlainTextDocument.text",
+        "evidence": "Final surgical pathology showed a tumor invading through the muscularis propria into the pericolorectal tissues, consistent with pT3 disease. Four of nineteen examined regional lymph nodes were positive for metastatic carcinoma, corresponding to pN2a status. No distant metastases were identified (M0).",
+        "reason": "For this colon cancer, pT3 disease with four positive regional nodes (pN2a) and M0 establishes regionally advanced, non-distant disease at surgical staging.",
+        "source_fact_ids": [],
+        "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
+      },
+      "establishment": "derived",
+      "validation": "supported",
+      "treatment_status": null,
+      "source_ref": "PlainTextDocument/test_03:PlainTextDocument.text",
+      "documentation_date": null,
+      "date_evidence": "Final surgical pathology showed a tumor invading\nthrough the muscularis propria into the pericolorectal tissues, consistent\nwith pT3 disease. Four of nineteen examined regional lymph nodes were\npositive for metastatic carcinoma, corresponding to pN2a status. No distant\nmetastases were identified (M0).",
+      "temporal_role": null,
+      "source_frame_ref": null,
+      "treatment_period": null,
+      "assessment_ref": null,
+      "specimen_ref": null,
+      "course_ref": null,
+      "occurrence_ref": null,
+      "concept_ref": {
+        "category": "solid_tumor_extent",
+        "node": "regionally_advanced",
+        "axis": "terms",
+        "state": "regionally_advanced"
+      },
+      "line_number": null,
+      "qualifiers": {
+        "proposed_temporal": {},
+        "validation_method": "semantic_verification"
+      },
+      "relative_timing": [],
+      "duration": null,
+      "therapy_evidence": null,
+      "fact_id": "fact-6edb46ebe55a16c8"
+    },
+    {
+      "document_sequence": 7,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "solid_tumor_extent",
@@ -1595,9 +1660,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-d677617d8c0d3068ed"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -1606,6 +1669,8 @@
       "fact_id": "fact-5bfdc0eaf107e814"
     },
     {
+      "document_sequence": 3,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "stages",
@@ -1616,7 +1681,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Final surgical pathology showed a tumor invading through the muscularis propria into the pericolorectal tissues, consistent with pT3 disease. Four of nineteen examined regional lymph nodes were positive for metastatic carcinoma, corresponding to pN2a status. No distant metastases were identified (M0).",
-      "rationale": "The surgical assessment documents colon cancer with pT3, pN2a and M0; that combination corresponds to Stage IIIB colon cancer.",
+      "rationale": "The documented colon-cancer classification pT3 pN2a M0 corresponds to Stage IIIB.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
@@ -1625,7 +1690,7 @@
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_03:PlainTextDocument.text",
         "evidence": "Final surgical pathology showed a tumor invading through the muscularis propria into the pericolorectal tissues, consistent with pT3 disease. Four of nineteen examined regional lymph nodes were positive for metastatic carcinoma, corresponding to pN2a status. No distant metastases were identified (M0).",
-        "reason": "The surgical assessment documents colon cancer with pT3, pN2a and M0; that combination corresponds to Stage IIIB colon cancer.",
+        "reason": "The documented colon-cancer classification pT3 pN2a M0 corresponds to Stage IIIB.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -1659,6 +1724,8 @@
       "fact_id": "fact-612c4614d4aa7e83"
     },
     {
+      "document_sequence": 7,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "stages",
@@ -1669,7 +1736,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Image-guided biopsy of a liver lesion confirmed metastatic colorectal adenocarcinoma consistent with the known primary tumor.",
-      "rationale": "Biopsy confirmed colorectal cancer metastatic to the liver; distant metastatic colorectal cancer corresponds to Stage IV at this later assessment.",
+      "rationale": "Biopsy-confirmed liver metastasis from colon cancer establishes Stage IV disease at the later assessment.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
@@ -1678,7 +1745,7 @@
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_03:PlainTextDocument.text",
         "evidence": "Image-guided biopsy of a liver lesion confirmed metastatic colorectal adenocarcinoma consistent with the known primary tumor.",
-        "reason": "Biopsy confirmed colorectal cancer metastatic to the liver; distant metastatic colorectal cancer corresponds to Stage IV at this later assessment.",
+        "reason": "Biopsy-confirmed liver metastasis from colon cancer establishes Stage IV disease at the later assessment.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -1703,9 +1770,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-d677617d8c0d3068ed"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -1714,6 +1779,8 @@
       "fact_id": "fact-6a6329b43966546f"
     },
     {
+      "document_sequence": 8,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapeutic_response",
@@ -1724,7 +1791,7 @@
       "resource_type": null,
       "resource_id": null,
       "evidence": "Current disease status is consistent with chemotherapy-refractory progression following first-line adjuvant treatment in the setting of MSS, KRAS-mutated colorectal cancer.",
-      "rationale": "The current assessment explicitly describes chemotherapy-refractory disease progression following treatment.",
+      "rationale": "The current post-treatment disease assessment explicitly describes progression.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
@@ -1760,6 +1827,8 @@
       "fact_id": "fact-56c80f1d52dcfff0"
     },
     {
+      "document_sequence": 3,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "treatment_intent",
@@ -1769,8 +1838,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "after curative-intent surgery and prior oxaliplatin-based adjuvant chemotherapy.",
-      "rationale": "The source explicitly describes the prior surgery as “curative-intent”; this is historical surgical intent.",
+      "evidence": "relapsed after curative-intent surgery and prior oxaliplatin-based adjuvant chemotherapy",
+      "rationale": "The source explicitly describes the prior surgery as curative-intent; this is historical intent, not an assertion about current treatment.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
@@ -1781,9 +1850,9 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_03:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "after curative-intent surgery and prior\noxaliplatin-based adjuvant chemotherapy.",
-      "temporal_role": "assessment",
-      "source_frame_ref": "frame-97e63b20ee01b24733",
+      "date_evidence": "relapsed after curative-intent surgery and prior\noxaliplatin-based adjuvant chemotherapy",
+      "temporal_role": null,
+      "source_frame_ref": null,
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -1797,17 +1866,17 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-97e63b20ee01b24733"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-a0273412fba1bda9"
+      "fact_id": "fact-e8e63f6477db6b6f"
     },
     {
+      "document_sequence": 5,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "treatment_setting",
@@ -1845,9 +1914,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-12a96cae83cdbfb609"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -1862,6 +1929,8 @@
       "fact_id": "fact-f2f3eab02d74adcd"
     },
     {
+      "document_sequence": 5,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "drugs",
@@ -1899,9 +1968,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-12a96cae83cdbfb609"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -1916,6 +1983,8 @@
       "fact_id": "fact-22778204c64a2b31"
     },
     {
+      "document_sequence": 5,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "drugs",
@@ -1953,9 +2022,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-12a96cae83cdbfb609"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -1970,6 +2037,8 @@
       "fact_id": "fact-569ef68dcdab28bd"
     },
     {
+      "document_sequence": 5,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "regimens",
@@ -1979,7 +2048,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "the patient received standard first-line adjuvant chemotherapy with CAPOX (capecitabine plus oxaliplatin) for six months.",
+      "evidence": "the patient received standard first-line adjuvant chemotherapy with CAPOX (capecitabine plus oxaliplatin) for six months. Treatment was completed",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
@@ -1988,12 +2057,12 @@
       "derivation": null,
       "establishment": "direct",
       "validation": "supported",
-      "treatment_status": "received",
+      "treatment_status": "completed",
       "source_ref": "PlainTextDocument/test_03:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "the patient received standard first-line\nadjuvant chemotherapy with CAPOX (capecitabine plus oxaliplatin) for six\nmonths.",
+      "date_evidence": "the patient received standard first-line\nadjuvant chemotherapy with CAPOX (capecitabine plus oxaliplatin) for six\nmonths. Treatment was completed",
       "temporal_role": "unknown",
-      "source_frame_ref": "frame-12a96cae83cdbfb609",
+      "source_frame_ref": null,
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -2007,9 +2076,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-12a96cae83cdbfb609"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -2021,9 +2088,11 @@
         "evidence": "for six months"
       },
       "therapy_evidence": null,
-      "fact_id": "fact-c9d8a25ed753e31b"
+      "fact_id": "fact-7b76c3ca9eeb1bd7"
     },
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapies",
@@ -2061,9 +2130,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-45c2737de6d522426c"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -2072,6 +2139,8 @@
       "fact_id": "fact-827d06bc25c5c382"
     },
     {
+      "document_sequence": 3,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapies",
@@ -2081,8 +2150,8 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "subsequently underwent laparoscopic sigmoid colectomy with regional lymphadenectomy.",
-      "rationale": "The patient underwent sigmoid colectomy with regional lymphadenectomy after diagnosis of a sigmoid colon adenocarcinoma, establishing cancer surgery.",
+      "evidence": "The patient subsequently underwent laparoscopic sigmoid colectomy with regional lymphadenectomy.",
+      "rationale": "The patient underwent sigmoid colectomy with regional lymphadenectomy following diagnosis of a sigmoid colon cancer, establishing delivered cancer surgery.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
       "source_concept": null,
@@ -2090,8 +2159,8 @@
       "derivation": {
         "action": "semantic_verification",
         "source_ref": "PlainTextDocument/test_03:PlainTextDocument.text",
-        "evidence": "subsequently underwent laparoscopic sigmoid colectomy with regional lymphadenectomy.",
-        "reason": "The patient underwent sigmoid colectomy with regional lymphadenectomy after diagnosis of a sigmoid colon adenocarcinoma, establishing cancer surgery.",
+        "evidence": "The patient subsequently underwent laparoscopic sigmoid colectomy with regional lymphadenectomy.",
+        "reason": "The patient underwent sigmoid colectomy with regional lymphadenectomy following diagnosis of a sigmoid colon cancer, establishing delivered cancer surgery.",
         "source_fact_ids": [],
         "catalog_sha256": "119f053de0eca0da123735cd2c2e0b72a95cc2089ddfad1ee1b02a149a065dd9"
       },
@@ -2100,9 +2169,9 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_03:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "subsequently underwent laparoscopic sigmoid colectomy with\nregional lymphadenectomy.",
-      "temporal_role": "procedure",
-      "source_frame_ref": "frame-7374e37b612d74c0ed",
+      "date_evidence": "The patient subsequently underwent laparoscopic sigmoid colectomy with\nregional lymphadenectomy.",
+      "temporal_role": "unknown",
+      "source_frame_ref": null,
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -2116,17 +2185,17 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-7374e37b612d74c0ed"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-d9177013eb660ee8"
+      "fact_id": "fact-bc6f8bf8cf60717f"
     },
     {
+      "document_sequence": 3,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapies",
@@ -2136,7 +2205,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "subsequently underwent laparoscopic sigmoid colectomy with regional lymphadenectomy.",
+      "evidence": "The patient subsequently underwent laparoscopic sigmoid colectomy with regional lymphadenectomy.",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
@@ -2148,9 +2217,9 @@
       "treatment_status": null,
       "source_ref": "PlainTextDocument/test_03:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "subsequently underwent laparoscopic sigmoid colectomy with\nregional lymphadenectomy.",
-      "temporal_role": "procedure",
-      "source_frame_ref": "frame-7374e37b612d74c0ed",
+      "date_evidence": "The patient subsequently underwent laparoscopic sigmoid colectomy with\nregional lymphadenectomy.",
+      "temporal_role": "unknown",
+      "source_frame_ref": null,
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -2164,17 +2233,17 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-7374e37b612d74c0ed"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
       "duration": null,
       "therapy_evidence": null,
-      "fact_id": "fact-501480365c7f581c"
+      "fact_id": "fact-89301065ca429f94"
     },
     {
+      "document_sequence": 3,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapies",
@@ -2212,9 +2281,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-99875cfc4f03f49699"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -2223,6 +2290,8 @@
       "fact_id": "fact-90110507dbb82731"
     },
     {
+      "document_sequence": 5,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapies",
@@ -2232,7 +2301,7 @@
       "source_key": null,
       "resource_type": null,
       "resource_id": null,
-      "evidence": "the patient received standard first-line adjuvant chemotherapy with CAPOX (capecitabine plus oxaliplatin) for six months.",
+      "evidence": "the patient received standard first-line adjuvant chemotherapy with CAPOX (capecitabine plus oxaliplatin) for six months. Treatment was completed",
       "rationale": "Exact source term or reviewed catalog alias in genuine evidence.",
       "confidence": 1.0,
       "cancer_context_ref": "cancer:colon_cancer",
@@ -2241,12 +2310,12 @@
       "derivation": null,
       "establishment": "direct",
       "validation": "supported",
-      "treatment_status": "received",
+      "treatment_status": "completed",
       "source_ref": "PlainTextDocument/test_03:PlainTextDocument.text",
       "documentation_date": null,
-      "date_evidence": "the patient received standard first-line\nadjuvant chemotherapy with CAPOX (capecitabine plus oxaliplatin) for six\nmonths.",
+      "date_evidence": "the patient received standard first-line\nadjuvant chemotherapy with CAPOX (capecitabine plus oxaliplatin) for six\nmonths. Treatment was completed",
       "temporal_role": "unknown",
-      "source_frame_ref": "frame-12a96cae83cdbfb609",
+      "source_frame_ref": null,
       "treatment_period": null,
       "assessment_ref": null,
       "specimen_ref": null,
@@ -2260,9 +2329,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-12a96cae83cdbfb609"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -2274,9 +2341,11 @@
         "evidence": "for six months"
       },
       "therapy_evidence": null,
-      "fact_id": "fact-e6ed90579bf3363f"
+      "fact_id": "fact-ef5c1790004b6a62"
     },
     {
+      "document_sequence": 7,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "therapies",
@@ -2314,9 +2383,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-d677617d8c0d3068ed"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -2325,6 +2392,8 @@
       "fact_id": "fact-57397f1566d021a6"
     },
     {
+      "document_sequence": 2,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "ajcc_m",
@@ -2371,9 +2440,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-59e6c7b7effeaa73ec"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -2382,6 +2449,8 @@
       "fact_id": "fact-e37657d5b000a887"
     },
     {
+      "document_sequence": 7,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "ajcc_m",
@@ -2428,9 +2497,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-d677617d8c0d3068ed"
-        },
+        "proposed_temporal": {},
         "validation_method": "semantic_verification"
       },
       "relative_timing": [],
@@ -2439,6 +2506,8 @@
       "fact_id": "fact-868c2f612b91cfbe"
     },
     {
+      "document_sequence": 3,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "ajcc_n",
@@ -2485,9 +2554,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-bc3778132d6af896ba"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -2496,6 +2563,8 @@
       "fact_id": "fact-c5e7d60028289924"
     },
     {
+      "document_sequence": 3,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "polarity": "positive",
       "group": "ajcc_t",
@@ -2542,9 +2611,7 @@
       },
       "line_number": null,
       "qualifiers": {
-        "proposed_temporal": {
-          "source_frame_ref": "frame-2471da8c271603c3ed"
-        },
+        "proposed_temporal": {},
         "validation_method": "deterministic_validation"
       },
       "relative_timing": [],
@@ -2555,6 +2622,8 @@
   ],
   "cancer_contexts": [
     {
+      "document_sequence": 1,
+      "sequence_chunk": null,
       "temporal_evidence": [],
       "context_ref": "cancer:colon_cancer",
       "cancer_term": "Colon Cancer",
@@ -2566,6 +2635,8 @@
   ],
   "future_treatment_mentions": [
     {
+      "document_sequence": 8,
+      "sequence_chunk": null,
       "temporal_resolution": {},
       "temporal_evidence": [],
       "status": "candidate",
@@ -2587,7 +2658,7 @@
       "fhir_path": "PlainTextDocument.text",
       "cancer_context_ref": "cancer:colon_cancer",
       "validation": "supported",
-      "establishment": "direct",
+      "establishment": "derived",
       "qualifier_verdicts": {
         "status:candidate": {
           "validation": "supported",
@@ -2598,7 +2669,7 @@
         "line_of_therapy:second line": {
           "validation": "supported",
           "establishment": "direct",
-          "reason": "The patient is explicitly described as a candidate for second-line systemic therapy. This supports the prospective line designation, not treatment receipt.",
+          "reason": "The patient is explicitly described as a candidate for second-line systemic therapy; this does not imply treatment was received.",
           "date_validation": null,
           "source_value_validation": null
         },
@@ -2623,7 +2694,7 @@
         "concepts:lines_of_therapy/second line": {
           "validation": "supported",
           "establishment": "direct",
-          "reason": "“Candidate for second-line systemic therapy” directly names the second-line concept as a prospective option.",
+          "reason": "The candidate treatment is explicitly called second-line systemic therapy.",
           "date_validation": null,
           "source_value_validation": null
         },
@@ -2650,6 +2721,13 @@
           "establishment": "direct",
           "reason": "Future option or qualifier stated explicitly or by a reviewed alias.",
           "action": "deterministic_validation"
+        },
+        "concepts:therapies/anti-angiogenic therapy": {
+          "validation": "supported",
+          "establishment": "derived",
+          "reason": "The proposed combination includes anti-VEGF therapy. Inhibiting VEGF is an anti-angiogenic approach; the proposal does not establish receipt.",
+          "date_validation": null,
+          "source_value_validation": null
         },
         "relationship:combination": {
           "validation": "supported",
@@ -2726,7 +2804,7 @@
           {
             "group": "drug_classes",
             "term": "anti-VEGF",
-            "evidence": "in combination with anti-VEGF\ntherapy",
+            "evidence": "anti-VEGF\ntherapy",
             "concept_ref": {
               "category": "drug_classes",
               "node": "anti_vegf",
@@ -2735,6 +2813,19 @@
             },
             "validation": "unresolved",
             "establishment": "direct"
+          },
+          {
+            "group": "therapies",
+            "term": "anti-angiogenic therapy",
+            "evidence": "anti-VEGF\ntherapy",
+            "concept_ref": {
+              "category": "therapies",
+              "node": "anti_angiogenic_therapy",
+              "axis": "terms",
+              "state": "anti_angiogenic_therapy"
+            },
+            "validation": "unresolved",
+            "establishment": "derived"
           }
         ],
         "alternatives": [],
@@ -2754,7 +2845,7 @@
           },
           "validation": "supported",
           "establishment": "direct",
-          "rationale": "“Candidate for second-line systemic therapy” directly names the second-line concept as a prospective option.",
+          "rationale": "The candidate treatment is explicitly called second-line systemic therapy.",
           "derivation": null
         },
         {
@@ -2805,7 +2896,7 @@
         {
           "group": "drug_classes",
           "term": "anti-VEGF",
-          "evidence": "in combination with anti-VEGF\ntherapy",
+          "evidence": "anti-VEGF\ntherapy",
           "concept_ref": {
             "category": "drug_classes",
             "node": "anti_vegf",
@@ -2815,6 +2906,21 @@
           "validation": "supported",
           "establishment": "direct",
           "rationale": "Future option or qualifier stated explicitly or by a reviewed alias.",
+          "derivation": null
+        },
+        {
+          "group": "therapies",
+          "term": "anti-angiogenic therapy",
+          "evidence": "anti-VEGF\ntherapy",
+          "concept_ref": {
+            "category": "therapies",
+            "node": "anti_angiogenic_therapy",
+            "axis": "terms",
+            "state": "anti_angiogenic_therapy"
+          },
+          "validation": "supported",
+          "establishment": "derived",
+          "rationale": "The proposed combination includes anti-VEGF therapy. Inhibiting VEGF is an anti-angiogenic approach; the proposal does not establish receipt.",
           "derivation": null
         }
       ],
@@ -2830,9 +2936,11 @@
   ],
   "therapy_course_mentions": [
     {
+      "document_sequence": 3,
+      "sequence_chunk": null,
       "temporal_resolution": {},
       "temporal_evidence": [],
-      "course_id": "course-a62c1c317ba6d7b9",
+      "course_id": "course-611546a833a1048c",
       "status": "received",
       "episode_ref": null,
       "cancer_context_ref": "cancer:colon_cancer",
@@ -2863,20 +2971,20 @@
       "delivery_pattern": "concurrent",
       "delivery_ids": [],
       "outcomes": [],
-      "evidence": "subsequently underwent laparoscopic sigmoid colectomy with regional lymphadenectomy.",
+      "evidence": "The patient subsequently underwent laparoscopic sigmoid colectomy with regional lymphadenectomy.",
       "source_ref": "PlainTextDocument/test_03:PlainTextDocument.text",
       "source_frame_ref": null,
       "temporal_role": null,
-      "proposed_temporal": {
-        "source_frame_ref": "frame-7374e37b612d74c0ed"
-      },
+      "proposed_temporal": {},
       "source_fact_ids": [],
       "components": []
     },
     {
+      "document_sequence": 5,
+      "sequence_chunk": null,
       "temporal_resolution": {},
       "temporal_evidence": [],
-      "course_id": "course-b1b1203b175a2ad9",
+      "course_id": "course-ae68d963ac275145",
       "status": "completed",
       "episode_ref": null,
       "cancer_context_ref": "cancer:colon_cancer",
@@ -2917,7 +3025,7 @@
       "delivery_pattern": "concurrent",
       "delivery_ids": [],
       "outcomes": [],
-      "evidence": "Following recovery from surgery, the patient received standard first-line adjuvant chemotherapy with CAPOX (capecitabine plus oxaliplatin) for six months. Treatment was completed with manageable toxicities including mild peripheral neuropathy and intermittent gastrointestinal side effects.",
+      "evidence": "Following recovery from surgery, the patient received standard first-line adjuvant chemotherapy with CAPOX (capecitabine plus oxaliplatin) for six months. Treatment was completed",
       "source_ref": "PlainTextDocument/test_03:PlainTextDocument.text",
       "source_frame_ref": null,
       "temporal_role": null,
@@ -2937,6 +3045,7 @@
       "source_order": 0,
       "encounter_refs": [],
       "reason_refs": [],
+      "resource_links": {},
       "quote_positions": {
         "54-year-old": [
           2
@@ -2980,17 +3089,17 @@
         "HER2 testing was negative.": [
           1247
         ],
-        "The patient is therefore assessed as having recurrent metastatic colorectal cancer that has relapsed": [
-          2091
-        ],
         "Colonoscopy identified a partially obstructing sigmoid colon mass, and biopsy confirmed moderately differentiated adenocarcinoma.": [
           197
         ],
+        "Colonoscopy identified a partially obstructing sigmoid colon mass, and biopsy confirmed moderately differentiated adenocarcinoma. Initial staging with CT imaging of the chest, abdomen, and pelvis demonstrated no evidence of distant metastatic disease.": [
+          197
+        ],
+        "The patient is therefore assessed as having recurrent metastatic colorectal cancer that has relapsed after curative-intent surgery and prior oxaliplatin-based adjuvant chemotherapy.": [
+          2091
+        ],
         "Current disease status is consistent with chemotherapy-refractory progression following first-line adjuvant treatment in the setting of MSS, KRAS-mutated colorectal cancer.": [
           2273
-        ],
-        "biopsy confirmed moderately differentiated adenocarcinoma.": [
-          268
         ],
         "Baseline carcinoembryonic antigen (CEA) at diagnosis was elevated at 8.6 ng/mL.": [
           1274
@@ -3013,11 +3122,14 @@
         "Final surgical pathology showed a tumor invading through the muscularis propria into the pericolorectal tissues, consistent with pT3 disease. Four of nineteen examined regional lymph nodes were positive for metastatic carcinoma, corresponding to pN2a status. No distant metastases were identified (M0).": [
           546
         ],
-        "after curative-intent surgery and prior oxaliplatin-based adjuvant chemotherapy.": [
-          2192
+        "relapsed after curative-intent surgery and prior oxaliplatin-based adjuvant chemotherapy": [
+          2183
         ],
-        "subsequently underwent laparoscopic sigmoid colectomy with regional lymphadenectomy.": [
-          461
+        "the patient received standard first-line adjuvant chemotherapy with CAPOX (capecitabine plus oxaliplatin) for six months. Treatment was completed": [
+          1387
+        ],
+        "The patient subsequently underwent laparoscopic sigmoid colectomy with regional lymphadenectomy.": [
+          449
         ],
         "The patient is a candidate for second-line systemic therapy with irinotecan-based treatment such as FOLFIRI in combination with anti-VEGF therapy.": [
           2446
@@ -3028,10 +3140,10 @@
         "irinotecan-based treatment such as FOLFIRI": [
           2511
         ],
-        "in combination with anti-VEGF therapy": [
-          2554
+        "anti-VEGF therapy": [
+          2574
         ],
-        "Following recovery from surgery, the patient received standard first-line adjuvant chemotherapy with CAPOX (capecitabine plus oxaliplatin) for six months. Treatment was completed with manageable toxicities including mild peripheral neuropathy and intermittent gastrointestinal side effects.": [
+        "Following recovery from surgery, the patient received standard first-line adjuvant chemotherapy with CAPOX (capecitabine plus oxaliplatin) for six months. Treatment was completed": [
           1354
         ],
         "A 54-year-old male, with colorectal adenocarcinoma,": [
@@ -3044,6 +3156,9 @@
           449,
           2091,
           2446
+        ],
+        "subsequently underwent laparoscopic sigmoid colectomy with regional lymphadenectomy.": [
+          461
         ],
         "Additional pathologic evaluation demonstrated moderately differentiated histology with lymphovascular invasion present.": [
           849
@@ -3065,6 +3180,12 @@
         ],
         "Restaging CT imaging revealed multiple new hepatic lesions and enlarged retroperitoneal lymph nodes suspicious for recurrent metastatic disease.": [
           1820
+        ],
+        "The patient is therefore assessed as having recurrent metastatic colorectal cancer that has relapsed": [
+          2091
+        ],
+        "after curative-intent surgery and prior oxaliplatin-based adjuvant chemotherapy.": [
+          2192
         ],
         "Current disease status is consistent with chemotherapy-refractory progression": [
           2273
@@ -3678,11 +3799,11 @@
       "document_model_name": "gpt-6-sol",
       "document_model_reasoning_effort": "xhigh",
       "screen_cancer_text_model_name": "gpt-6-luna",
-      "screen_cancer_text_model_reasoning_effort": "xhigh",
+      "screen_cancer_text_model_reasoning_effort": "medium",
       "screen_cancer_text_batch_max_items": 20,
       "screen_cancer_text_batch_max_chars": 12000,
       "structured_model_name": "gpt-6-sol",
-      "structured_model_reasoning_effort": "xhigh",
+      "structured_model_reasoning_effort": "medium",
       "allow_interpretation": true,
       "enable_document_llm": true,
       "enable_semantic_verification": true,
@@ -3690,8 +3811,10 @@
       "enable_cancer_text_screening_regex": true,
       "enable_cancer_text_screening_llm": true,
       "enable_structured_llm": true,
-      "document_llm_workers": 4,
-      "document_batch_max_items": 1,
+      "document_llm_workers": 8,
+      "document_batch_max_items": 4,
+      "document_batch_max_note_chars": 1500,
+      "document_llm_only_batch_max_items": 6,
       "document_batch_max_chars": 12000,
       "document_max_chars": 0,
       "document_chunk_chars": 12000,
@@ -3706,45 +3829,45 @@
   "llm_usage": {
     "total": {
       "calls": 3,
-      "input_tokens": 93218,
-      "cached_input_tokens": 61845,
-      "uncached_input_tokens": 31373,
-      "output_tokens": 20745,
-      "total_tokens": 113963,
-      "time_elapsed": 156.6,
-      "estimated_cost_usd": 0.296729,
+      "input_tokens": 85403,
+      "cached_input_tokens": 60547,
+      "uncached_input_tokens": 24856,
+      "output_tokens": 26207,
+      "total_tokens": 111610,
+      "time_elapsed": 157.0,
+      "estimated_cost_usd": 0.3359754,
       "cost_estimate_available": true,
-      "known_cost_usd": 0.296729,
+      "known_cost_usd": 0.3359754,
       "unpriced_calls": 0,
-      "clock_time_elapsed": 158.4
+      "clock_time_elapsed": 158.6
     },
     "by_model": {
       "gpt-6-sol": {
         "calls": 3,
-        "input_tokens": 93218,
-        "cached_input_tokens": 61845,
-        "uncached_input_tokens": 31373,
-        "output_tokens": 20745,
-        "total_tokens": 113963,
-        "time_elapsed": 156.6,
-        "estimated_cost_usd": 0.296729,
+        "input_tokens": 85403,
+        "cached_input_tokens": 60547,
+        "uncached_input_tokens": 24856,
+        "output_tokens": 26207,
+        "total_tokens": 111610,
+        "time_elapsed": 157.0,
+        "estimated_cost_usd": 0.3359754,
         "cost_estimate_available": true,
-        "known_cost_usd": 0.296729,
+        "known_cost_usd": 0.3359754,
         "unpriced_calls": 0
       }
     },
     "provider": "openai",
     "this_run": {
       "calls": 3,
-      "input_tokens": 93218,
-      "cached_input_tokens": 61845,
-      "uncached_input_tokens": 31373,
-      "output_tokens": 20745,
-      "total_tokens": 113963,
-      "time_elapsed": 156.6,
-      "estimated_cost_usd": 0.296729,
+      "input_tokens": 85403,
+      "cached_input_tokens": 60547,
+      "uncached_input_tokens": 24856,
+      "output_tokens": 26207,
+      "total_tokens": 111610,
+      "time_elapsed": 157.0,
+      "estimated_cost_usd": 0.3359754,
       "cost_estimate_available": true,
-      "known_cost_usd": 0.296729,
+      "known_cost_usd": 0.3359754,
       "unpriced_calls": 0
     },
     "checkpoint_reuse": {

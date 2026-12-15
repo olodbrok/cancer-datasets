@@ -1,0 +1,96 @@
+patient_id:	test_14
+bundle_path:	textfiles/test_14.txt
+input_type:	plain_text
+run_time:	2026-12-13T21:14:58Z
+# episode_position orders facts and treatment decisions within each episode. Ties leave order open. Blanks are unplaced.
+# sequence orders observations on one clinical axis within the cancer context (# established, ~ approximate, #? unresolved).
+# Planned dates describe intended treatment. The decision position uses note order or documentation time.
+# course_id groups treatment events. course_relationship shows components, ordered steps or alternatives. ? marks unresolved grouping.
+matched_terms:
+date	end_date	documented	cancer	episode_position	type	category	term	value	sequence	status	course_id	course_relationship
+unknown	unknown	unknown	Multiple Myeloma	1	fact	lab_values	Hb value reported	8.7 g/dL	~1			
+unknown	unknown	unknown	Multiple Myeloma	1	fact	lab_values	creatinine value reported	1.1 mg/dL	~1			
+2021-12-02	unknown	unknown	Multiple Myeloma	2	fact	myeloma_extent	systemic myeloma		~1			
+2021-12-02	unknown	unknown	Multiple Myeloma	2	fact	therapies	biopsy		~1	performed		
+unknown	unknown	unknown	Multiple Myeloma	2	fact	biomarkers	No del(17p) deletion detected					
+unknown	unknown	unknown	Multiple Myeloma	2	fact	cancers	Multiple Myeloma					
+unknown	unknown	unknown	Multiple Myeloma	2	fact	disease_status	newly diagnosed disease		~1			
+unknown	unknown	unknown	Multiple Myeloma	3	fact	therapies	radiation therapy			started	C3	step 1 / sequential
+unknown	unknown	unknown	Multiple Myeloma	3	fact	treatment_intent	palliative intent					
+unknown	unknown	unknown	Multiple Myeloma	4	fact	drug_classes	glucocorticoids		~1	started	C3	step 2 / sequential
+unknown	unknown	unknown	Multiple Myeloma	4	fact	drug_classes	immunomodulatory drugs		~1	started	C3	step 2 / sequential
+unknown	unknown	unknown	Multiple Myeloma	4	fact	drug_classes	proteasome inhibitors		~1	started	C3	step 2 / sequential
+unknown	unknown	unknown	Multiple Myeloma	4	fact	drugs	bortezomib		~1	started	C3	step 2 / sequential
+unknown	unknown	unknown	Multiple Myeloma	4	fact	drugs	dexamethasone		~1	started	C3	step 2 / sequential
+unknown	unknown	unknown	Multiple Myeloma	4	fact	drugs	lenalidomide		~1	started	C3	step 2 / sequential
+unknown	unknown	unknown	Multiple Myeloma	4	fact	regimens	VRd			started	C3	step 2 / sequential
+unknown	unknown	unknown	Multiple Myeloma	4	fact	therapies	cancer-directed therapy		~1	started	C3	step 2 / sequential
+unknown	unknown	unknown	Multiple Myeloma	4	fact	therapies	immunotherapy		~1	started	C3	step 2 / sequential
+unknown	unknown	unknown	Multiple Myeloma	4	fact	therapies	systemic therapy		~1	started	C3	step 2 / sequential
+unknown	unknown	unknown	Multiple Myeloma	4	fact	therapies	targeted therapy		~1	started	C3	step 2 / sequential
+unknown	unknown	unknown	Multiple Myeloma	5	fact	drug_classes	proteasome inhibitors		~2	received		
+unknown	unknown	unknown	Multiple Myeloma	5	fact	drugs	bortezomib		~2	received		
+unknown	unknown	unknown	Multiple Myeloma	5	fact	therapies	cancer-directed therapy		~2	received		
+unknown	unknown	unknown	Multiple Myeloma	5	fact	therapies	systemic therapy		~2	received		
+unknown	unknown	unknown	Multiple Myeloma	5	fact	therapies	targeted therapy		~2	received		
+unknown	unknown	unknown	Multiple Myeloma	6	fact	therapeutic_response	partial response		~1			
+unknown	unknown	unknown	Multiple Myeloma	7	fact	drug_classes	alkylating agents			received	C1	step 1 / sequential
+unknown	unknown	unknown	Multiple Myeloma	7	fact	drugs	melphalan			received	C1	step 1 / sequential
+unknown	unknown	unknown	Multiple Myeloma	7	fact	therapies	cancer-directed therapy		~3	received	C1	step 1 / sequential
+unknown	unknown	unknown	Multiple Myeloma	7	fact	therapies	chemotherapy			received	C1	step 1 / sequential
+unknown	unknown	unknown	Multiple Myeloma	7	fact	therapies	systemic therapy		~3	received	C1	step 1 / sequential
+2022-05-20	unknown	unknown	Multiple Myeloma	8	fact	therapies	autologous hematopoietic stem cell transplantation			performed	C1	step 2 / sequential
+2022-05-20	unknown	unknown	Multiple Myeloma	8	fact	therapies	cancer-directed therapy		~4	performed	C1	step 2 / sequential
+unknown	unknown	unknown	Multiple Myeloma	9	fact	therapies	biopsy		~2	performed		
+unknown	unknown	unknown	Multiple Myeloma	10	fact	drug_classes	immunomodulatory drugs		~2	started	C4	
+unknown	unknown	unknown	Multiple Myeloma	10	fact	drugs	lenalidomide		~2	started	C4	
+unknown	unknown	unknown	Multiple Myeloma	10	fact	therapies	cancer-directed therapy		~5	started	C4	
+unknown	unknown	unknown	Multiple Myeloma	10	fact	therapies	immunotherapy		~2	started	C4	
+unknown	unknown	unknown	Multiple Myeloma	10	fact	therapies	systemic therapy		~4	started	C4	
+unknown	unknown	unknown	Multiple Myeloma	10	fact	treatment_setting	maintenance					
+unknown	unknown	unknown	Multiple Myeloma	11	fact	clinical_conditions	neutropenia					
+unknown	unknown	unknown	Multiple Myeloma	11	fact	lab_values	ANC low					
+2024	unknown	unknown	Multiple Myeloma	12	fact	disease_status	relapsed disease		~2			
+2024	unknown	unknown	Multiple Myeloma	12	fact	disease_status	relapsed or refractory disease		~2			
+2025-03	unknown	unknown	Multiple Myeloma	13	fact	disease_status	lenalidomide refractory disease		~3			
+2025-03	unknown	unknown	Multiple Myeloma	13	fact	disease_status	refractory disease		~3			
+2025-03	unknown	unknown	Multiple Myeloma	13	fact	disease_status	relapsed or refractory disease		~3			
+2025-03	unknown	unknown	Multiple Myeloma	13	fact	drug_classes	immunomodulatory drugs		~3	received		
+2025-03	unknown	unknown	Multiple Myeloma	13	fact	drugs	lenalidomide		~3	received		
+2025-03	unknown	unknown	Multiple Myeloma	13	fact	therapies	biopsy		~3	performed		
+2025-03	unknown	unknown	Multiple Myeloma	13	fact	therapies	cancer-directed therapy		~6	received		
+2025-03	unknown	unknown	Multiple Myeloma	13	fact	therapies	immunotherapy		~3	received		
+2025-03	unknown	unknown	Multiple Myeloma	13	fact	therapies	systemic therapy		~5	received		
+unknown	unknown	unknown	Multiple Myeloma	13	fact	myeloma_extent	systemic myeloma		~2			
+unknown	unknown	unknown	Multiple Myeloma	14	fact	therapeutic_response	progressive disease		~2			
+unknown	unknown	unknown	Multiple Myeloma	15	fact	drug_classes	immunomodulatory drugs		~4	documented		
+unknown	unknown	unknown	Multiple Myeloma	15	fact	drugs	lenalidomide		~4	documented		
+unknown	unknown	unknown	Multiple Myeloma	15	fact	therapies	immunotherapy		~4	documented		
+2025-04-15	unknown	unknown	Multiple Myeloma	16	fact	drug_classes	anti-CD38			started	C2	part 1 / concurrent
+2025-04-15	unknown	unknown	Multiple Myeloma	16	fact	drug_classes	glucocorticoids		~2	started	C2	part 1 / concurrent
+2025-04-15	unknown	unknown	Multiple Myeloma	16	fact	drug_classes	monoclonal antibodies			started	C2	part 1 / concurrent
+2025-04-15	unknown	unknown	Multiple Myeloma	16	fact	drugs	daratumumab			started	C2	part 1 / concurrent
+2025-04-15	unknown	unknown	Multiple Myeloma	16	fact	drugs	dexamethasone		~2	started	C2	part 1 / concurrent
+2025-04-15	unknown	unknown	Multiple Myeloma	16	fact	therapies	cancer-directed therapy		~7	started	C2	part 1 / concurrent
+2025-04-15	unknown	unknown	Multiple Myeloma	16	fact	therapies	immunotherapy		~5	started	C2	part 1 / concurrent
+2025-04-15	unknown	unknown	Multiple Myeloma	16	fact	therapies	systemic therapy		~6	started	C2	part 1 / concurrent
+2025-04-15	unknown	unknown	Multiple Myeloma	16	fact	therapies	targeted therapy		~3	started	C2	part 1 / concurrent
+unknown	unknown	unknown	Multiple Myeloma	17	fact	drug_classes	immunomodulatory drugs		~5	started	C2	part 2
+unknown	unknown	unknown	Multiple Myeloma	17	fact	drugs	pomalidomide			started	C2	part 2
+unknown	unknown	unknown	Multiple Myeloma	17	fact	therapies	cancer-directed therapy		~8	started	C2	part 2
+unknown	unknown	unknown	Multiple Myeloma	17	fact	therapies	immunotherapy		~6	started	C2	part 2
+unknown	unknown	unknown	Multiple Myeloma	17	fact	therapies	systemic therapy		~7	started	C2	part 2
+unknown	unknown	unknown	Multiple Myeloma	18	fact	clinical_conditions	current or history of interstitial lung disease (ILD) or pneumonia					
+unknown	unknown	unknown	Multiple Myeloma	19	fact	lab_values	ANC value reported	1.4 x 10^9/L				
+unknown	unknown	unknown	Multiple Myeloma	19	fact	lab_values	Hb value reported	11.6 g/dL	~2			
+unknown	unknown	unknown	Multiple Myeloma	19	fact	lab_values	creatinine value reported	1.02 mg/dL	~2			
+unknown	unknown	unknown	Multiple Myeloma	19	fact	lab_values	platelet count value reported	134.0 x 10^9/L				
+unknown	unknown	unknown	Multiple Myeloma	20	option	therapies	biopsy			under consideration		single
+unknown	unknown	unknown	Multiple Myeloma	20	planned	therapies	systemic therapy			scheduled		single
+unknown	unknown	unknown	Multiple Myeloma	20	planned	therapies	cancer-directed therapy			scheduled		single
+unknown	unknown	unknown	Multiple Myeloma	20	planned	drugs	dexamethasone			planned		single
+unknown	unknown	unknown	Multiple Myeloma	20	planned	therapies	systemic therapy			planned		single
+unknown	unknown	unknown	Multiple Myeloma	20	planned	drug_classes	glucocorticoids			planned		single
+unknown	unknown	unknown	Multiple Myeloma	20	planned	therapies	cancer-directed therapy			planned		single
+unknown	unknown	unknown	Multiple Myeloma		fact	age	60 <= age < 70					
+unknown	unknown	unknown	Multiple Myeloma		fact	gender	male					

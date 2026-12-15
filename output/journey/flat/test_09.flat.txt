@@ -10,6 +10,7 @@ ajcc_t	T3b
 broad_disease_stage	advanced stage
 cancers	Prostate Cancer
 cancers	Solid Tumor
+disease_status	newly diagnosed disease
 gender	male
 gleason	total Gleason score >=8
 histologic_invasiveness	invasive
@@ -20,12 +21,13 @@ lab_values	PSA value reported
 lines_of_therapy	untreated
 organ_function	adequate renal function
 performance	ECOG 0
+recurrence_risk	high risk of recurrence or progression
 solid_tumor_extent	locally advanced
 solid_tumor_extent	no distant metastases
 solid_tumor_extent	regional lymph node(s) negative
 therapies	biopsy
 proposed_therapies:
-proposed_therapies/therapies	cancer-directed therapy
 proposed_therapies/therapies	radiation therapy
 proposed_therapies/therapies	endocrine therapy
+proposed_therapies/therapies	cancer-directed therapy
 proposed_therapies/therapies	systemic therapy

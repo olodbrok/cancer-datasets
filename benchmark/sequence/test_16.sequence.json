@@ -1,0 +1,184 @@
+{
+  "patient_id": "test_16",
+  "extract_sha256": "1699e27498da649e420f1ae1ca1a1241e4c82bfc675de1384dcb288a697e1c59",
+  "events": [
+    {
+      "document_sequence": 1,
+      "event": "February 2023 malignancy diagnosis, omental biopsy and baseline CA-125",
+      "members": [
+        "cancer:fallopian_tube_cancer",
+        "fact-4c2475275422d2da",
+        "fact-fcf6c3071f89e914",
+        "fact-34bc619a2ada30a5",
+        "measurement-91f3f729e666c320"
+      ]
+    },
+    {
+      "document_sequence": 2,
+      "event": "Three preoperative cycles",
+      "members": [
+        "fact-3b7cba5cb643a5ea",
+        "fact-c852ec859e417d5b",
+        "component-6d8278cf8b43d1fc",
+        "measurement-1c912410fed0164a"
+      ]
+    },
+    {
+      "document_sequence": 3,
+      "event": "May 23 interval surgery and operative residual disease assessment",
+      "members": [
+        "fact-c85d3d3db2a017b8",
+        "fact-d9676a358d55f8d6",
+        "component-a3d567a6464c7419"
+      ]
+    },
+    {
+      "document_sequence": 4,
+      "event": "Surgical pathology identifying the tubal primary and stage",
+      "members": [
+        "fact-ed8063dcc33b6dbe",
+        "fact-98e03ae52311729c",
+        "fact-b6cb0225d5192333",
+        "fact-7bc96094f0e54450",
+        "measurement-016cb2ccd3af7032"
+      ]
+    },
+    {
+      "document_sequence": 5,
+      "event": "Postoperative doublet completed in August 2023",
+      "members": [
+        "fact-df96f9835dc066f0",
+        "fact-9a85a106c0440f71",
+        "component-b43209e4b5866fbf",
+        "measurement-aeeb9b7a4fbdbfd6"
+      ]
+    },
+    {
+      "document_sequence": 6,
+      "event": "Post-treatment CT and CA-125 response",
+      "members": [
+        "fact-dc46f0c20b1834a5",
+        "measurement-409e0859874b0143"
+      ]
+    },
+    {
+      "document_sequence": 7,
+      "event": "Observation chosen over maintenance",
+      "members": [
+        "fact-11aba4817a486f3b",
+        "future_treatment_mentions/1"
+      ]
+    },
+    {
+      "document_sequence": 8,
+      "event": "First recurrence in November 2024",
+      "members": [
+        "fact-e96fdc55bb46c809"
+      ]
+    },
+    {
+      "document_sequence": 9,
+      "event": "Relapse regimen exposure before the interim scan",
+      "members": [
+        "fact-6cac3a2fa16f4184",
+        "fact-da56a3b618665d42"
+      ]
+    },
+    {
+      "document_sequence": 10,
+      "event": "Partial response after three cycles of the relapse regimen",
+      "members": [
+        "fact-67c3bf3740aaa888"
+      ]
+    },
+    {
+      "document_sequence": 11,
+      "event": "Completion of six cycles on April 11 2025",
+      "members": [
+        "course-1ba62545d6865968",
+        "measurement-c90d088417efa179"
+      ]
+    },
+    {
+      "document_sequence": 12,
+      "event": "Progression on the July 23 scan",
+      "members": [
+        "fact-8a9034d007aa599a",
+        "measurement-7ad22f686b2da11a"
+      ]
+    },
+    {
+      "document_sequence": 13,
+      "event": "July 29 paracentesis",
+      "members": [
+        "measurement-c06125a652138a6f"
+      ]
+    },
+    {
+      "document_sequence": 14,
+      "event": "August 7 review, laboratory panel and treatment discussion",
+      "members": [
+        "fact-80edde847cfb4d4c",
+        "fact-ac9cf5449357dd82",
+        "fact-a71561f4c83b7668",
+        "fact-4d769529224b663a",
+        "fact-981de1ff3574b229",
+        "future_treatment_mentions/0",
+        "future_treatment_mentions/4",
+        "future_treatment_mentions/5",
+        "measurement-f3c1964feb5eca13"
+      ]
+    },
+    {
+      "document_sequence": 15,
+      "event": "FOLR1 result in the August 12 addendum",
+      "members": [
+        "fact-6d67b66f3a7e4588"
+      ]
+    },
+    {
+      "document_sequence": 16,
+      "event": "August 12 decision for mirvetuximab and paclitaxel cancellation",
+      "members": [
+        "future_treatment_mentions/2",
+        "future_treatment_mentions/3"
+      ]
+    },
+    {
+      "document_sequence": null,
+      "event": "Initial regimen spans surgery and two treatment phases",
+      "members": [
+        "course-1075f14ba1d89140"
+      ]
+    },
+    {
+      "document_sequence": null,
+      "event": "Germline and tumor testing have no clear dates relative to chemotherapy and CT",
+      "members": [
+        "fact-912440b81ec6c09a",
+        "fact-dea142d66573db5c"
+      ]
+    },
+    {
+      "document_sequence": null,
+      "event": "Prolonged thrombocytopenia predates observation but overlaps treatment and recovery",
+      "members": [
+        "fact-e074cc3037b36ea3"
+      ]
+    },
+    {
+      "document_sequence": null,
+      "event": "Prior platinum exposure spans multiple treatment phases",
+      "members": [
+        "fact-4b5abe8a02804e93"
+      ]
+    },
+    {
+      "document_sequence": null,
+      "event": "Earlier pelvic measurement has no scan date relative to cycle three or six",
+      "members": [
+        "measurement-829e82167233c677"
+      ]
+    }
+  ]
+}

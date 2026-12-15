@@ -1,0 +1,93 @@
+{
+  "patient_id": "test_07",
+  "extract_sha256": "99033f3371b528be2ce5fa5f8e2d7c7a08882a2d54b270d94b4176633a3b773e",
+  "events": [
+    {
+      "document_sequence": 1,
+      "event": "Original colon diagnosis and staging in 2022",
+      "members": [
+        "cancer:colon_cancer",
+        "fact-71399ea2497eed62",
+        "fact-ed01326e3cae6770",
+        "fact-4ff49d40985e43b3",
+        "fact-385f41ef584c9167",
+        "fact-062c1478dd430ed8",
+        "fact-327f1ba17bd4fc51",
+        "fact-b0403471e989f434",
+        "fact-4b88e0d2ed41ae7a",
+        "fact-7134b410c9c61a7c",
+        "fact-05ab476071462714",
+        "fact-a5aeb05d72a140c5",
+        "fact-d7c57c5ff6df1c59",
+        "fact-523794373d94132a"
+      ]
+    },
+    {
+      "document_sequence": 2,
+      "event": "Curative resection with negative margins",
+      "members": [
+        "fact-d664ed63e095ecbf",
+        "fact-6a62c2347823c6fa",
+        "fact-30ae1401de26203a",
+        "component-c1cacf8b5fb1d878"
+      ]
+    },
+    {
+      "document_sequence": 3,
+      "event": "Postoperative FOLFOX",
+      "members": [
+        "fact-df24ab93e312009a",
+        "fact-dfd2ce48c6e0698c",
+        "fact-6774a1a7a468dc0f",
+        "component-78a857bdbd4e11de"
+      ]
+    },
+    {
+      "document_sequence": 4,
+      "event": "Disease-free surveillance",
+      "members": [
+        "fact-e3a59448f5015c77"
+      ]
+    },
+    {
+      "document_sequence": 5,
+      "event": "Recurrent liver disease on imaging",
+      "members": [
+        "fact-7eb8a5da95386a38",
+        "fact-6acb23a01eb36a0d",
+        "fact-7ca78406e0d37253",
+        "fact-15a9d120c7ac6bff",
+        "fact-e7beb2462cdb797c",
+        "fact-59b5a7ba43185013",
+        "fact-3683ea30c954e15c",
+        "measurement-67df218246337677"
+      ]
+    },
+    {
+      "document_sequence": 6,
+      "event": "Current performance status and laboratory findings",
+      "members": [
+        "fact-78a8e49037f9a4bd",
+        "fact-1b75bd9407cd79c9",
+        "fact-af11d10be5787f09"
+      ]
+    },
+    {
+      "document_sequence": null,
+      "event": "Primary tumor profiling has no stated timing relative to recurrence",
+      "members": [
+        "fact-7b8000916082ec0a",
+        "fact-f6a053f2abfb94b9",
+        "fact-c165829cbfb54e2a",
+        "fact-8451e286258ca88f"
+      ]
+    },
+    {
+      "document_sequence": null,
+      "event": "The course covers both surgery and adjuvant chemotherapy",
+      "members": [
+        "course-b6f8272396d8a147"
+      ]
+    }
+  ]
+}

@@ -2,108 +2,114 @@ patient_id:	test_11
 bundle_path:	textfiles/test_11.txt
 input_type:	plain_text
 run_time:	2026-11-02T21:04:46Z
+# episode_position orders facts and treatment decisions within each episode. Ties leave order open. Blanks are unplaced.
+# sequence orders observations on one clinical axis within the cancer context (# established, ~ approximate, #? unresolved).
+# Planned dates describe intended treatment. The decision position uses note order or documentation time.
+# course_id groups treatment events. course_relationship shows components, ordered steps or alternatives. ? marks unresolved grouping.
 matched_terms:
-date	documentation_date	cancer	status	category	term	value	source_key
-2021	unknown	Breast Cancer	fact	ajcc_m	M0		
-2021	unknown	Breast Cancer	fact	broad_disease_stage	early stage		
-2021	unknown	Breast Cancer	fact	cancers	Breast Cancer		
-2021	unknown	Breast Cancer	fact	cancers	Solid Tumor		
-2021	unknown	Breast Cancer	fact	disease_status	newly diagnosed disease		
-2021	unknown	Breast Cancer	fact	solid_tumor_extent	no distant metastases		
-2021	unknown	Breast Cancer	fact	stages	Stage II		
-2021	unknown	Breast Cancer	fact	stages	Stage IIA		
-2023	unknown	Colon Cancer	fact	cancers	Colon Cancer		
-2023	unknown	Colon Cancer	fact	cancers	Colorectal Cancer		
-2023	unknown	Colon Cancer	fact	cancers	Solid Tumor		
-2023	unknown	Colon Cancer	fact	disease_status	newly diagnosed disease		
-unknown	unknown	unknown	fact	age	50 <= age < 60		
-unknown	unknown	Colon Cancer	fact	ajcc_m	M0		
-unknown	unknown	Colon Cancer	fact	ajcc_m	M1		
-unknown	unknown	Colon Cancer	fact	ajcc_m	cM0		
-unknown	unknown	Colon Cancer	fact	ajcc_m	pM1		
-unknown	unknown	Colon Cancer	fact	ajcc_n	N2		
-unknown	unknown	Colon Cancer	fact	ajcc_n	N2a		
-unknown	unknown	Colon Cancer	fact	ajcc_n	pN2		
-unknown	unknown	Colon Cancer	fact	ajcc_n	pN2a		
-unknown	unknown	Colon Cancer	fact	ajcc_t	T3		
-unknown	unknown	Colon Cancer	fact	ajcc_t	pT3		
-unknown	unknown	Breast Cancer	fact	biomarkers	HER2 status negative		
-unknown	unknown	Breast Cancer	fact	biomarkers	HR positive		
-unknown	unknown	Colon Cancer	fact	broad_disease_stage	advanced stage		
-unknown	unknown	Colon Cancer	fact	clinical_conditions	anemia		
-unknown	unknown	Colon Cancer	fact	disease_status	recurrent disease		
-unknown	unknown	Colon Cancer	fact	disease_status	relapsed or refractory disease		
-unknown	unknown	Breast Cancer	fact	drug_classes	alkylating agents		
-unknown	unknown	Colon Cancer	fact	drug_classes	anti-VEGF		
-unknown	unknown	Colon Cancer	fact	drug_classes	antimetabolites		
-unknown	unknown	Colon Cancer	fact	drug_classes	antimetabolites		
-unknown	unknown	Colon Cancer	fact	drug_classes	fluoropyrimidines		
-unknown	unknown	Colon Cancer	fact	drug_classes	fluoropyrimidines		
-unknown	unknown	Colon Cancer	fact	drug_classes	folate analogs		
-unknown	unknown	Colon Cancer	fact	drug_classes	folate analogs		
-unknown	unknown	Breast Cancer	fact	drug_classes	microtubule inhibitors		
-unknown	unknown	Colon Cancer	fact	drug_classes	monoclonal antibodies		
-unknown	unknown	Colon Cancer	fact	drug_classes	platinum agents		
-unknown	unknown	Breast Cancer	fact	drug_classes	taxanes		
-unknown	unknown	Colon Cancer	fact	drug_classes	topoisomerase inhibitors		
-unknown	unknown	Colon Cancer	fact	drugs	bevacizumab		
-unknown	unknown	Breast Cancer	fact	drugs	cyclophosphamide		
-unknown	unknown	Breast Cancer	fact	drugs	docetaxel		
-unknown	unknown	Colon Cancer	fact	drugs	fluorouracil		
-unknown	unknown	Colon Cancer	fact	drugs	fluorouracil		
-unknown	unknown	Colon Cancer	fact	drugs	irinotecan		
-unknown	unknown	Colon Cancer	fact	drugs	leucovorin		
-unknown	unknown	Colon Cancer	fact	drugs	leucovorin		
-unknown	unknown	Colon Cancer	fact	drugs	oxaliplatin		
-unknown	unknown	unknown	fact	gender	female		
-unknown	unknown	Breast Cancer	fact	histologic_invasiveness	invasive		
-unknown	unknown	Colon Cancer	fact	histologic_invasiveness	invasive		
-unknown	unknown	Colon Cancer	fact	histologies	adenocarcinoma		
-unknown	unknown	Colon Cancer	fact	histologies	adenocarcinoma		
-unknown	unknown	Colon Cancer	fact	histologies	carcinoma		
-unknown	unknown	Breast Cancer	fact	histologies	carcinoma		
-unknown	unknown	Colon Cancer	fact	histologies	epithelial		
-unknown	unknown	Breast Cancer	fact	histologies	epithelial		
-unknown	unknown	Breast Cancer	fact	lines_of_therapy	first line		
-unknown	unknown	Colon Cancer	fact	lines_of_therapy	first line		
-unknown	unknown	Colon Cancer	fact	lines_of_therapy	second line		
-unknown	unknown	Colon Cancer	fact	metastatic_sites	liver metastases		
-unknown	unknown	Colon Cancer	fact	metastatic_sites	liver metastases		
-unknown	unknown	Colon Cancer	fact	metastatic_sites	lung metastases		
-unknown	unknown	Colon Cancer	fact	metastatic_sites	visceral metastases		
-unknown	unknown	Colon Cancer	fact	performance	ECOG 1	1.0	
-unknown	unknown	Colon Cancer	fact	regimens	FOLFIRI		
-unknown	unknown	Colon Cancer	fact	regimens	FOLFOX		
-unknown	unknown	Breast Cancer	fact	regimens	TC		
-unknown	unknown	Breast Cancer	fact	residual_disease	no residual disease		
-unknown	unknown	Colon Cancer	fact	solid_tumor_extent	distant metastases		
-unknown	unknown	Colon Cancer	fact	solid_tumor_extent	localized		
-unknown	unknown	Colon Cancer	fact	solid_tumor_extent	lymph node(s) positive		
-unknown	unknown	Colon Cancer	fact	solid_tumor_extent	no distant metastases		
-unknown	unknown	Colon Cancer	fact	solid_tumor_extent	regional lymph node(s) positive		
-unknown	unknown	Colon Cancer	fact	solid_tumor_extent	regionally advanced		
-unknown	unknown	Colon Cancer	fact	stages	Stage III		
-unknown	unknown	Colon Cancer	fact	stages	Stage IIIB		
-unknown	unknown	Colon Cancer	fact	stages	Stage IV		
-unknown	unknown	Colon Cancer	fact	therapeutic_response	progressive disease		
-unknown	unknown	Colon Cancer	fact	therapies	anti-angiogenic therapy		
-unknown	unknown	Colon Cancer	fact	therapies	biopsy		
-unknown	unknown	Breast Cancer	fact	therapies	biopsy		
-unknown	unknown	Colon Cancer	fact	therapies	biopsy		
-unknown	unknown	Colon Cancer	fact	therapies	cancer surgery		
-unknown	unknown	Breast Cancer	fact	therapies	cancer surgery		
-unknown	unknown	Colon Cancer	fact	therapies	cancer-directed therapy		
-unknown	unknown	Colon Cancer	fact	therapies	cancer-directed therapy		
-unknown	unknown	Colon Cancer	fact	therapies	cancer-directed therapy		
-unknown	unknown	Breast Cancer	fact	therapies	cancer-directed therapy		
-unknown	unknown	Colon Cancer	fact	therapies	chemotherapy		
-unknown	unknown	Colon Cancer	fact	therapies	chemotherapy		
-unknown	unknown	Breast Cancer	fact	therapies	chemotherapy		
-unknown	unknown	Breast Cancer	fact	therapies	endocrine therapy		
-unknown	unknown	Colon Cancer	fact	therapies	systemic therapy		
-unknown	unknown	Breast Cancer	fact	therapies	systemic therapy		
-unknown	unknown	Colon Cancer	fact	therapies	systemic therapy		
-unknown	unknown	Colon Cancer	fact	therapies	targeted therapy		
-unknown	unknown	Breast Cancer	fact	treatment_setting	adjuvant setting		
-unknown	unknown	Colon Cancer	fact	treatment_setting	adjuvant setting		
-unknown	unknown	Colon Cancer	fact	lab_values	Hb low		
+date	end_date	documented	cancer	episode_position	type	category	term	value	sequence	status	course_id	course_relationship
+2021	unknown	unknown	Breast Cancer	1	fact	ajcc_m	M0					
+2021	unknown	unknown	Breast Cancer	1	fact	biomarkers	HER2 status negative					
+2021	unknown	unknown	Breast Cancer	1	fact	biomarkers	HR positive					
+2021	unknown	unknown	Breast Cancer	1	fact	broad_disease_stage	early stage					
+2021	unknown	unknown	Breast Cancer	1	fact	cancers	Breast Cancer					
+2021	unknown	unknown	Breast Cancer	1	fact	cancers	Solid Tumor					
+2021	unknown	unknown	Breast Cancer	1	fact	disease_status	newly diagnosed disease					
+2021	unknown	unknown	Breast Cancer	1	fact	histologic_invasiveness	invasive					
+2021	unknown	unknown	Breast Cancer	1	fact	histologies	carcinoma					
+2021	unknown	unknown	Breast Cancer	1	fact	histologies	epithelial					
+2021	unknown	unknown	Breast Cancer	1	fact	solid_tumor_extent	no distant metastases					
+2021	unknown	unknown	Breast Cancer	1	fact	stages	Stage II					
+2021	unknown	unknown	Breast Cancer	1	fact	stages	Stage IIA					
+unknown	unknown	unknown	Breast Cancer	2	fact	therapies	biopsy			performed	C1	step 1 / concurrent
+unknown	unknown	unknown	Breast Cancer	2	fact	therapies	cancer surgery			performed	C1	step 1 / concurrent
+unknown	unknown	unknown	Breast Cancer	3	fact	drug_classes	alkylating agents			received	C1	step 2 / concurrent
+unknown	unknown	unknown	Breast Cancer	3	fact	drug_classes	microtubule inhibitors			received	C1	step 2 / concurrent
+unknown	unknown	unknown	Breast Cancer	3	fact	drug_classes	taxanes			received	C1	step 2 / concurrent
+unknown	unknown	unknown	Breast Cancer	3	fact	drugs	cyclophosphamide			received	C1	step 2 / concurrent
+unknown	unknown	unknown	Breast Cancer	3	fact	drugs	docetaxel			received	C1	step 2 / concurrent
+unknown	unknown	unknown	Breast Cancer	3	fact	lines_of_therapy	first line					
+unknown	unknown	unknown	Breast Cancer	3	fact	regimens	TC			received	C1	sequential
+unknown	unknown	unknown	Breast Cancer	3	fact	therapies	cancer-directed therapy			received	C1	step 2 / concurrent
+unknown	unknown	unknown	Breast Cancer	3	fact	therapies	chemotherapy			received	C1	step 2 / concurrent
+unknown	unknown	unknown	Breast Cancer	3	fact	therapies	endocrine therapy			received	C1	step 3 / sequential
+unknown	unknown	unknown	Breast Cancer	3	fact	therapies	systemic therapy			received	C1	step 2 / concurrent
+unknown	unknown	unknown	Breast Cancer	3	fact	treatment_setting	adjuvant setting					
+unknown	unknown	unknown	Breast Cancer	4	fact	residual_disease	no residual disease					
+2023	unknown	unknown	Colon Cancer	1	fact	clinical_conditions	anemia					
+2023	unknown	unknown	Colon Cancer	1	fact	lab_values	Hb low					
+2023	unknown	unknown	Colon Cancer	2	fact	cancers	Colon Cancer					
+2023	unknown	unknown	Colon Cancer	2	fact	cancers	Colorectal Cancer					
+2023	unknown	unknown	Colon Cancer	2	fact	cancers	Solid Tumor					
+2023	unknown	unknown	Colon Cancer	2	fact	disease_status	newly diagnosed disease		~1			
+2023	unknown	unknown	Colon Cancer	2	fact	histologies	adenocarcinoma		~1			
+2023	unknown	unknown	Colon Cancer	2	fact	histologies	carcinoma		~1			
+2023	unknown	unknown	Colon Cancer	2	fact	histologies	epithelial		~1			
+2023	unknown	unknown	Colon Cancer	2	fact	therapies	biopsy		~1	performed		
+2023	unknown	unknown	Colon Cancer	3	fact	ajcc_m	M0					
+2023	unknown	unknown	Colon Cancer	3	fact	ajcc_m	cM0					
+2023	unknown	unknown	Colon Cancer	3	fact	solid_tumor_extent	localized					
+2023	unknown	unknown	Colon Cancer	3	fact	solid_tumor_extent	no distant metastases		~1			
+2023	unknown	unknown	Colon Cancer	4	fact	therapies	cancer surgery			performed		
+2023	unknown	unknown	Colon Cancer	4	fact	therapies	cancer-directed therapy		~1	performed		
+2023	unknown	unknown	Colon Cancer	5	fact	ajcc_n	N2					
+2023	unknown	unknown	Colon Cancer	5	fact	ajcc_n	N2a					
+2023	unknown	unknown	Colon Cancer	5	fact	ajcc_n	pN2					
+2023	unknown	unknown	Colon Cancer	5	fact	ajcc_n	pN2a					
+2023	unknown	unknown	Colon Cancer	5	fact	ajcc_t	T3					
+2023	unknown	unknown	Colon Cancer	5	fact	ajcc_t	pT3					
+2023	unknown	unknown	Colon Cancer	5	fact	histologic_invasiveness	invasive					
+2023	unknown	unknown	Colon Cancer	5	fact	solid_tumor_extent	lymph node(s) positive					
+2023	unknown	unknown	Colon Cancer	5	fact	solid_tumor_extent	regional lymph node(s) positive					
+2023	unknown	unknown	Colon Cancer	5	fact	solid_tumor_extent	regionally advanced					
+2023	unknown	unknown	Colon Cancer	5	fact	stages	Stage III					
+2023	unknown	unknown	Colon Cancer	5	fact	stages	Stage IIIB					
+unknown	unknown	unknown	Colon Cancer	6	fact	drug_classes	antimetabolites		~1	received	C3	
+unknown	unknown	unknown	Colon Cancer	6	fact	drug_classes	fluoropyrimidines		~1	received	C3	
+unknown	unknown	unknown	Colon Cancer	6	fact	drug_classes	folate analogs		~1	received	C3	
+unknown	unknown	unknown	Colon Cancer	6	fact	drug_classes	platinum agents			received	C3	
+unknown	unknown	unknown	Colon Cancer	6	fact	drugs	fluorouracil		~1	received	C3	
+unknown	unknown	unknown	Colon Cancer	6	fact	drugs	leucovorin		~1	received	C3	
+unknown	unknown	unknown	Colon Cancer	6	fact	drugs	oxaliplatin			received	C3	
+unknown	unknown	unknown	Colon Cancer	6	fact	lines_of_therapy	first line					
+unknown	unknown	unknown	Colon Cancer	6	fact	regimens	FOLFOX			received	C3	
+unknown	unknown	unknown	Colon Cancer	6	fact	therapies	cancer-directed therapy		~2	received	C3	
+unknown	unknown	unknown	Colon Cancer	6	fact	therapies	chemotherapy		~1	received	C3	
+unknown	unknown	unknown	Colon Cancer	6	fact	therapies	systemic therapy		~1	received	C3	
+unknown	unknown	unknown	Colon Cancer	6	fact	treatment_setting	adjuvant setting					
+unknown	unknown	unknown	Colon Cancer	7	fact	ajcc_m	M1					
+unknown	unknown	unknown	Colon Cancer	7	fact	ajcc_m	pM1					
+unknown	unknown	unknown	Colon Cancer	7	fact	broad_disease_stage	advanced stage					
+unknown	unknown	unknown	Colon Cancer	7	fact	disease_status	recurrent disease		~2			
+unknown	unknown	unknown	Colon Cancer	7	fact	disease_status	relapsed or refractory disease		~2			
+unknown	unknown	unknown	Colon Cancer	7	fact	histologies	adenocarcinoma		~2			
+unknown	unknown	unknown	Colon Cancer	7	fact	histologies	carcinoma		~2			
+unknown	unknown	unknown	Colon Cancer	7	fact	histologies	epithelial		~2			
+unknown	unknown	unknown	Colon Cancer	7	fact	metastatic_sites	liver metastases		~1			
+unknown	unknown	unknown	Colon Cancer	7	fact	solid_tumor_extent	distant metastases		~2			
+unknown	unknown	unknown	Colon Cancer	7	fact	stages	Stage IV					
+unknown	unknown	unknown	Colon Cancer	7	fact	therapies	biopsy		~2	performed		
+unknown	unknown	unknown	Colon Cancer	8	fact	drug_classes	anti-VEGF			started	C2	concurrent
+unknown	unknown	unknown	Colon Cancer	8	fact	drug_classes	antimetabolites		~2	started	C2	concurrent
+unknown	unknown	unknown	Colon Cancer	8	fact	drug_classes	fluoropyrimidines		~2	started	C2	concurrent
+unknown	unknown	unknown	Colon Cancer	8	fact	drug_classes	folate analogs		~2	started	C2	concurrent
+unknown	unknown	unknown	Colon Cancer	8	fact	drug_classes	monoclonal antibodies			started	C2	concurrent
+unknown	unknown	unknown	Colon Cancer	8	fact	drug_classes	topoisomerase inhibitors			started	C2	concurrent
+unknown	unknown	unknown	Colon Cancer	8	fact	drugs	bevacizumab			started	C2	concurrent
+unknown	unknown	unknown	Colon Cancer	8	fact	drugs	fluorouracil		~2	started	C2	concurrent
+unknown	unknown	unknown	Colon Cancer	8	fact	drugs	irinotecan			started	C2	concurrent
+unknown	unknown	unknown	Colon Cancer	8	fact	drugs	leucovorin		~2	started	C2	concurrent
+unknown	unknown	unknown	Colon Cancer	8	fact	lines_of_therapy	second line					
+unknown	unknown	unknown	Colon Cancer	8	fact	regimens	FOLFIRI			started	C2	concurrent
+unknown	unknown	unknown	Colon Cancer	8	fact	therapies	anti-angiogenic therapy			started	C2	concurrent
+unknown	unknown	unknown	Colon Cancer	8	fact	therapies	cancer-directed therapy		~3	started	C2	concurrent
+unknown	unknown	unknown	Colon Cancer	8	fact	therapies	chemotherapy		~2	started	C2	concurrent
+unknown	unknown	unknown	Colon Cancer	8	fact	therapies	systemic therapy		~2	started	C2	concurrent
+unknown	unknown	unknown	Colon Cancer	8	fact	therapies	targeted therapy			started	C2	concurrent
+unknown	unknown	unknown	Colon Cancer	9	fact	metastatic_sites	liver metastases		~2			
+unknown	unknown	unknown	Colon Cancer	9	fact	metastatic_sites	lung metastases					
+unknown	unknown	unknown	Colon Cancer	9	fact	metastatic_sites	visceral metastases		~2			
+unknown	unknown	unknown	Colon Cancer	9	fact	therapeutic_response	progressive disease					
+unknown	unknown	unknown	Colon Cancer	10	fact	performance	ECOG 1	1.0				
+unknown	unknown	unknown	unknown		fact	age	50 <= age < 60					
+unknown	unknown	unknown	unknown		fact	gender	female					
